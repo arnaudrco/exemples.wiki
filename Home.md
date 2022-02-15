@@ -1,5 +1,11 @@
 Welcome to the exemples wiki!
 
+Sommaire:
+1. [page 1](# exemples)
+
+
+***
+
 # exemples
 
 
