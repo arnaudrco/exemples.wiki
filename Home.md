@@ -3,7 +3,7 @@ Welcome to the exemples wiki!
 Sommaire:
 
 1. [exemples](#exemples)
-2. [Les afficheurs](#afficheurs)
+1. [afficheurs](#afficheurs)
 
 ***
 
@@ -58,4 +58,7 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
 
+# afficheurs
+
+https://github.com/arnaudrco/exemples/wiki/Les-afficheurs
 
