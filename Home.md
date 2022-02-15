@@ -3,6 +3,7 @@ Welcome to the exemples wiki!
 Sommaire:
 
 1. [exemples](#exemples)
+2. [afficheurs](#afficheurs)
 
 ***
 
