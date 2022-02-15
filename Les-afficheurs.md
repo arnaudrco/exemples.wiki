@@ -2,11 +2,11 @@
 
 ![spi](https://github.com/arnaudrco/exemples/blob/main/afficheur.png)
 
-FabGl ne s'utilise qu'avec un esp32 mais il permet de réaliser des afficheurs à distance sur des écrans [VGA](https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf)
-
 Nous proposons 3 exemples avec des librairies differentes très pratiques
 
 Une fois la librairie installée, n'hesitez pas à essayer les exemples proposés très ludiques
+
+FabGl ne s'utilise qu'avec un esp32 mais il permet de réaliser des afficheurs à distance sur des écrans [VGA](https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf)
 
 ## librairie eSPI
 
