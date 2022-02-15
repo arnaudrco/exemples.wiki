@@ -1,5 +1,7 @@
 Welcome to the exemples wiki!
 
+https://github.com/arnaudrco/exemples/wiki/Les-afficheurs
+
 # exemples
 
 [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
