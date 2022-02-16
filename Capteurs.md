@@ -1,15 +1,23 @@
+Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes de capteurs disponibles pour arduino : nous avons regroupé les montages des exemples suivant les types de capteurs. Une réristance thermique va utiliser 2 fils. Certains n'utilisent qu'un seul fil de commande et deux fils d'alimentation, d'autres dialoguent avec l'automate avec 2 fils de commande ( emission / réception RX TX ) ou un protocole numérique 
+
 # capteurs  analogiques
 
 
 ## capteurs solaires
 
 une cellule solaire est très pratique : avec une cellule, la voiture robot de festisol va suivre une [ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee), en prenant deux cellules, la voiture festisol va suivre les rayons de soleil 
-
+ds18b20
 
 
 # capteurs  avec un fil de commande
 
-[capteur de température et d'humidité DHT 11](https://github.com/arnaudrco/exemples/blob/main/dht11.png)
+capteur de température et d'humidité DHT 11
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/dht11.png)
+
+capteur de temperature ds18b20 
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/ds18b20.png)
 
 # capteurs  avec deux fils de commande
 
