@@ -1,6 +1,16 @@
-# afficheurs 
+Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Nous proposons des montages simples pour les tester ou les utiliser dans des applications ludiques.
 
-quelques afficheurs simples ( 4 fils SPI)
+# afficheurs dédiés arduino
+
+# afficheurs avec un seul fil de commande
+
+# afficheurs avec un deux fils de commande ( protocole SPI)
+
+# afficheurs avectrois fils de commande
+
+# afficheurs avec plus de trois fils de commande
+
+quelques afficheurs simples utilisent au moins 4 fils ( protocole SPI)
 
 ![spi](https://github.com/arnaudrco/exemples/blob/main/afficheur.png)
 
