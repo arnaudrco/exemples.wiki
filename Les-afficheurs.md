@@ -4,7 +4,7 @@ Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de co
 
 # afficheurs avec un seul fil de commande
 
-# afficheurs avec un deux fils de commande ( protocole SPI)
+# afficheurs avec un deux fils de commande ( protocole I2C)
 
 # afficheurs avectrois fils de commande
 
