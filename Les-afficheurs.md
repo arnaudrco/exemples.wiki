@@ -14,6 +14,10 @@ Il ne va pas rester beaucoup d'entrées disponible, mais il suffit de l'adapter 
 
 # afficheurs avec trois fils de commande
 
+Les afficheurs ili9341 utilisent 3 fils ( protocole SPI)
+
+https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/esp8266-weather-station-StEtienne/read-meteo.pdf
+
 # afficheurs avec plus de trois fils de commande
 
 quelques afficheurs simples utilisent au moins 4 fils ( protocole SPI)
