@@ -1,4 +1,12 @@
+# capteurs  analogiques
+
+## capteurs solaires
+
+[une voiture pour suivre une ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee)
+
 # capteurs  avec un fil de commande
+
+[capteur de température et d'humidité DHT 11](https://github.com/arnaudrco/exemples/blob/main/dht11.png)
 
 # capteurs  avec deux fils de commande
 
