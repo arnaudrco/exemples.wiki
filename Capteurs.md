@@ -5,8 +5,8 @@ Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes
 
 ## capteurs solaires
 
-une cellule solaire est très pratique : avec une cellule, la voiture robot de festisol va suivre une [ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee), en prenant deux cellules, la voiture festisol va suivre les rayons de soleil 
-ds18b20
+une cellule solaire est très pratique : avec une cellule, la voiture robot de festisol va suivre une [ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee), en prenant deux cellules, la [voiture festisol](https://github.com/arnaudrco/festisol/tree/main/voiture va suivre les rayons de soleil 
+
 
 
 # capteurs  avec un fil de commande
