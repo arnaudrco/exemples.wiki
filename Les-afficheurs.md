@@ -6,7 +6,9 @@ Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de co
 
 # afficheurs avec un deux fils de commande ( protocole I2C)
 
-# afficheurs avectrois fils de commande
+![i2c](https://github.com/arnaudrco/exemples/blob/main/i2c.png)
+
+# afficheurs avec trois fils de commande
 
 # afficheurs avec plus de trois fils de commande
 
