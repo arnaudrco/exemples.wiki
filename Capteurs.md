@@ -1,8 +1,11 @@
 # capteurs  analogiques
 
+
 ## capteurs solaires
 
-[une voiture pour suivre une ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee)
+une cellule solaire est très pratique : avec une cellule, la voiture robot de festisol va suivre une [ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee), en prenant deux cellules, la voiture festisol va suivre les rayons de soleil 
+
+
 
 # capteurs  avec un fil de commande
 
