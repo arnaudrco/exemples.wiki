@@ -4,6 +4,7 @@ Sommaire:
 
 1. [exemples](#exemples)
 1. [afficheurs](#afficheurs)
+1. [capteurs](#capteurs)
 
 ***
 
@@ -62,3 +63,6 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 
 https://github.com/arnaudrco/exemples/wiki/Les-afficheurs
 
+# capteurs
+
+https://github.com/arnaudrco/exemples/wiki/Capteurs
