@@ -6,7 +6,7 @@ Il ne va pas rester beaucoup d'entrées disponible, mais il suffit de l'adapter 
 
 [un détecteur de CO2 avec un écran arduino](https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf)
 
-# afficheurs avec un deux fils de commande ( protocole I2C)
+# afficheurs avec deux fils de commande ( protocole I2C)
 
 ![i2c](https://github.com/arnaudrco/exemples/blob/main/i2c.png)
 
