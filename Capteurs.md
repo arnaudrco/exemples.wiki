@@ -1,3 +1,6 @@
+# capteurs  avec un fil de commande
+
+# capteurs  avec deux fils de commande
 
 ## utilisation d'accéléromètres 
 
@@ -5,7 +8,6 @@ ce sont des composants très répandus, économiques et efficaces
 
 [utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression : 
 
-Développement de Michel : En le bougeant j'animais des leds, je crois me souvenir que la couleur dépendait de la direction, et l'intensité de l'accélération.
 
 ## caméléon
 
