@@ -45,8 +45,6 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
 
-![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
-
 ## WebCam
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/webcam.jpg)
