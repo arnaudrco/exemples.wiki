@@ -8,7 +8,7 @@ Il ne va pas rester beaucoup d'entrées disponible, mais il suffit de l'adapter 
 
 # afficheurs avec un seul fil de commande
 
-# afficheurs avec un deux flesils de commande ( protocole I2C)
+# afficheurs avec un deux fils de commande ( protocole I2C)
 
 ![i2c](https://github.com/arnaudrco/exemples/blob/main/i2c.png)
 
