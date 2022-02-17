@@ -10,9 +10,9 @@ Il ne va pas rester beaucoup d'entrées disponible, mais il suffit de l'adapter 
 
 ![i2c](https://github.com/arnaudrco/exemples/blob/main/i2c.png)
 
-![domotique](https://github.com/arnaudrco/exemples/blob/main/domotique.png)
+Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs organiques (OLED) pour réaliser une  [boucle-de-courant](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf) avec des afficheurs à segment
 
-Ce sont des afficheurs très faciles avec peu de connexions comme pour réaliser une  [boucle-de-courant](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf)
+![domotique](https://github.com/arnaudrco/exemples/blob/main/domotique.png)
 
 # afficheurs avec trois fils de commande
 
