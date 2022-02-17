@@ -2,6 +2,7 @@ Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes
 
 # capteurs  analogiques
 
+![affiche](https://github.com/arnaudrco/exemples/blob/main/solaire.png)
 
 ## capteurs solaires
 
