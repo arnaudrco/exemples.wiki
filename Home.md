@@ -3,9 +3,9 @@ Welcome to the exemples wiki!
 Sommaire:
 
 1. [exemples](#exemples)
-1. [archives](#Archives)
 1. [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 
 ***
 
