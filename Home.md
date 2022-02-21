@@ -3,8 +3,8 @@ Welcome to the exemples wiki!
 Sommaire:
 
 1. [exemples](#exemples)
-1. [afficheurs](#afficheurs)
-1. [capteurs](#capteurs)
+1. [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 ***
 
@@ -58,11 +58,3 @@ niveau 4 : les robots ; interagir avec un environnement
 niveau 5 : système ; éco-système, intelligence artificielle , serveur, domotique ; le Raspberry pi est interdit d'importation en Australie mais c'est un outil très puissant! 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
-
-# afficheurs
-
-https://github.com/arnaudrco/exemples/wiki/Les-afficheurs
-
-# capteurs
-
-https://github.com/arnaudrco/exemples/wiki/Capteurs
