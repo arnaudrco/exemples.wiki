@@ -1,3 +1,10 @@
+
+derniers ajouts :
+
+Montage de capteurs à ultrason 
+
+![Détection à ultrasons, webcam, reconnaissance d'objets pour voiture](https://github.com/arnaudrco/exemples/blob/main/decoupe.png)
+
 [Les-afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 
 [Montages en python CROUS](https://github.com/arnaudrco/CROUS-micro-python)
