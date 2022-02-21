@@ -49,16 +49,7 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 
 [réaliser un afficheur à distance avec un vieil écran VGA](https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf)
 
-# 
 
 
-# Archives
 
-[mesurer un courant sur place ou à distance](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf)
-
-[un dé pour donner la direction et l'accélération](https://github.com/arnaudrco/exemples/blob/main/de-accelerometre/de-accelerom%C3%A8tre.mp4)
-
-[Une manette de jeux pour jouer avec la souris sous arduino](https://github.com/arnaudrco/exemples/blob/main/manette-de-jeux-pro/read-me-manette.pdf)
-
-[Une guirlande de Noel sous arduino](https://github.com/arnaudrco/exemples/blob/main/guirlande/read-me-guirlande.pdf)
 
