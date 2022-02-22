@@ -1,4 +1,4 @@
-Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Nous proposons des montages simples pour les tester ou les utiliser dans des applications ludiques.
+Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Heureusement, la documentation est abondante. Nous proposons des montages simples pour les tester ou les utiliser dans des applications ludiques.
 
 # afficheurs dédiés arduino
 
@@ -20,7 +20,7 @@ Les afficheurs ili9341 utilisent 3 fils ( protocole SPI). Ne pas oublier de mett
 
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/esp8266-weather-station-StEtienne/read-meteo.pdf
 
-Les afficheurs utilisent 3 fils de commande avec un protocole maitre/esclave (SPI) de dialogue entre un automate maitre et un afficheur esclave avec une horloge (CLK), une donnée souvent appelée MOSI ou SDA, et une validation (CS pour chip select). D'autres commandes sont  reliées à l'automate : une mise à zero ( RST ou RES ) et une validation de donnée ( DS ). 
+Les afficheurs utilisent 3 fils de commande avec un protocole maitre/esclave (SPI) de dialogue entre un automate maitre et un afficheur esclave avec une horloge (CLK), une donnée de sortie du maitre vers l'esclave ( Master Output Slave In : MOSI/SDA), et une validation (CS pour Chip Select). D'autres commandes sont  reliées à l'automate : une mise à zero ( RST ou RES ) et une validation de donnée ( DS ). 
 
 ![spi](https://github.com/arnaudrco/exemples/blob/main/afficheur.png)
 
