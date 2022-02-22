@@ -20,8 +20,6 @@ Les afficheurs ili9341 utilisent 3 fils ( protocole SPI). Ne pas oublier de mett
 
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/esp8266-weather-station-StEtienne/read-meteo.pdf
 
-# afficheurs avec plus de trois fils de commande
-
 Les afficheurs utilisent 3 fils de commande avec un protocole maitre/esclave (SPI) de dialogue entre un automate maitre et un afficheur esclave avec une horloge (CLK), une donnée souvent appelée MOSI ou SDA, et une validation (CS pour chip select). D'autres commandes sont  reliées à l'automate : une mise à zero ( RST ou RES ) ou une validation de donnée ( DS ). 
 
 ![spi](https://github.com/arnaudrco/exemples/blob/main/afficheur.png)
