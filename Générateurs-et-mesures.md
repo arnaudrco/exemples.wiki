@@ -2,7 +2,7 @@ Générateurs et mesures de toutes sortes :
 
 # ondes
 
-[avec un seul potentiometre, nous allons créer un générateur de fréquences : la position du potentiometre en appyant sur la touche reset enregistre la gamme de fréquence](https://github.com/arnaudrco/exemples/tree/main/AD9833-potentiometre-scan)
+[avec un seul potentiometre, nous allons créer un générateur de fréquences : la position du potentiometre enregistre la gamme de fréquence  en appuyant sur la touche reset](https://github.com/arnaudrco/exemples/tree/main/AD9833-potentiometre-scan)
 
 0 : f= 100 x valeur du potentiometre
 
