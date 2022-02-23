@@ -16,15 +16,15 @@ Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs
 
 # afficheurs avec trois fils de commande
 
-Les afficheurs sont très ludiques pour tester des capteurs comme le capteur de gestuelle adps9960 : il indique les mouvements de la main ou du doigt : une flèche sur l'afficheur ili9143 pour indiquer le déplacement
+Les afficheurs sont très ludiques pour tester des capteurs comme le capteur de gestuelle adps9960 : il indique les mouvements de la main ou du doigt : une flèche sur l'afficheur pour indiquer le déplacement
 
 ![gestuelle](https://github.com/arnaudrco/exemples/blob/main/geste.png)
 
-un gros rond ou un petit sur l'afficheur ili9143 pour indiquer le rapprochement ou l'éloignement
+un gros rond ou un petit sur l'afficheur pour indiquer le rapprochement ou l'éloignement
 
 ![gestuelle](https://github.com/arnaudrco/exemples/blob/main/gestuelle.png) 
 
-Nous pouvons aussi l'utiliser pour faire de la colorimètrie ( cf capteurs )
+Nous pouvons aussi l'utiliser pour faire de la colorimètrie ( rubrique capteurs )
 
 [video détecteur de couleur](https://github.com/arnaudrco/exemples/blob/main/adps9960.mp4)
 
