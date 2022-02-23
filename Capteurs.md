@@ -35,6 +35,11 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 
 [un caméleon avec 3 méthodes de colorimétrie](https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf)
 
+Nous pouvons aussi utiliser un ancien capteur très amusant de gestuelle adps9960
+
+[video détecteur de couleur](https://github.com/arnaudrco/exemples/blob/main/adps9960.mp4)
+
+
 
 ## proximètre
 
