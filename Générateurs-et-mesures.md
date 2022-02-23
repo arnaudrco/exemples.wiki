@@ -5,8 +5,11 @@ Générateurs et mesures de toutes sortes :
 [avec un seul potentiometre, nous allons créer un générateur de fréquences : la position du potentiometre en appyant sur la touche reset enregistre la gamme de fréquence](https://github.com/arnaudrco/exemples/tree/main/AD9833-potentiometre-scan)
 
 0 : f= 100 x valeur du potentiometre
+
 1 : f= 1000 
+
 2 : f= 10000 
+
 3 : f= 100000 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/AD9833-potentiometre-scan/ad9833.png)
