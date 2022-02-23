@@ -1,4 +1,4 @@
-
+[video utilisation d'un détecteur de gestuelle et de couleur adps9960](https://github.com/arnaudrco/exemples/blob/main/adps9960.mp4)
 
 [mesurer un courant sur place ou à distance](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf)
 
