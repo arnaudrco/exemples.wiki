@@ -17,8 +17,12 @@ Générateurs et mesures de toutes sortes :
 
 # signaux de toutes sortes
 
-Un générateur de signaux est utile pour réparer un circuit. Nous pouvons utiliser des montages tout fait
+Un générateur de signaux est utile pour réparer un circuit. Les rapports entre les fréquences sont amusants à observer, ainsi que le rapport cyclique
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/onde.png)
 
 # courant
+
+une alimentation de PC de récupération et voici notre générateur de tension prêt 
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/alimentation.png)
