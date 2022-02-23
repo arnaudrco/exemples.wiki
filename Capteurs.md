@@ -39,7 +39,7 @@ Nous pouvons aussi utiliser un ancien capteur très amusant de gestuelle adps996
 
 [video détecteur de couleur](https://github.com/arnaudrco/exemples/blob/main/adps9960.mp4)
 
-
+## capteur optique gestuelle
 
 ## proximètre
 
