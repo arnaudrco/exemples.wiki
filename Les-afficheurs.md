@@ -16,6 +16,8 @@ Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs
 
 # afficheurs avec trois fils de commande
 
+![gestuelle](https://github.com/arnaudrco/exemples/blob/main/gestuelle.png) ![gestuelle](https://github.com/arnaudrco/exemples/blob/main/geste.png)
+
 Les afficheurs ili9341 utilisent 3 fils ( protocole SPI). Ne pas oublier de mettre les autres fils sur la masse ( état 0 ) ou la tension (3V pour l'état 1) en suivant les exemples.
 
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/esp8266-weather-station-StEtienne/read-meteo.pdf
