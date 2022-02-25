@@ -18,7 +18,7 @@ nous utilisons des emetteurs ou des récepteurs radio pour réaliser un [scanner
 
 # par infrarouge
 
-https://github.com/arnaudrco/exemples/tree/main/Telecommande-IR-servomoteur
+Nous pouvons faire de même avec une diode infrarouge. Le code d'une télécommande peut être décodé puis renvoyé avec un arduino emetteur qui sert de télécommande, ou un arduino recepteur pour [actionner-un-servomoteur](https://github.com/arnaudrco/exemples/tree/main/Telecommande-IR-servomoteur)
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/ir.png)
 
