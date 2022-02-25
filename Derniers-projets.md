@@ -1,6 +1,10 @@
 
 derniers ajouts :
 
+[Une télécommande-sur-écran-arduino](https://github.com/arnaudrco/exemples/tree/main/tft-bateau-servo) avec 5 pavés directionnels : en appuyant sur un pavé, il apparaît en bas de l'écran et la commande est envoyée 
+
+[Recycler-une-vieille-télécommande-infrarouge](https://github.com/arnaudrco/exemples/tree/main/Telecommande-IR-servomoteur)
+
 [Source](https://github.com/anumby-source/developpement-voiture/tree/main/esp-ultrason-simple) et vidéo [Capteur](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/ultrason.mp4) pour une [Voiture-Détection-ultrasons ](https://github.com/arnaudrco/exemples/blob/main/ultrason.mp4) pour le montage de capteurs à ultrason 
 
 ![Détection à ultrasons, webcam, reconnaissance d'objets pour voiture](https://github.com/arnaudrco/exemples/blob/main/decoupe.png)
