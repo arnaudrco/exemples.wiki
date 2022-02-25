@@ -12,7 +12,7 @@ Pensez à installer la librairie "RCSwitch" : elle peut aussi servir pour tout u
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/bateau.png)
 
-nous utilisons des emetteurs ou des récepteurs radio pour réaliser un [scanner-radio-433MHz](https://github.com/arnaudrco/exemples/tree/main/scanner-radio-433MHz) : le protocole de communication de la télécommande et le code sont alors affichés de cette commande de porte de garage (en bas à droite)
+nous utilisons des emetteurs ou des récepteurs radio pour réaliser un [scanner-radio-433MHz](https://github.com/arnaudrco/exemples/tree/main/scanner-radio-433MHz) : le protocole de communication de la télécommande et le code sont alors affichés de cette commande de porte de garage ou de coffre de voiture (en bas à droite)
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/scanner-radio-433MHz/scanner.png)
 
