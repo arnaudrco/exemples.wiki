@@ -20,6 +20,8 @@ nous utilisons des emetteurs ou des récepteurs radio pour réaliser un [scanner
 
 https://github.com/arnaudrco/exemples/tree/main/Telecommande-IR-servomoteur
 
+![affiche](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/ir.png)
+
 Pensez à installer la librairie "IRremote" : elle peut aussi servir pour recycler une vieille télécommande d'appareil électronique pour commander le déplacement d'un servomoteur 
 
 # par wifi
