@@ -1,4 +1,4 @@
-Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Heureusement, la documentation est abondante. Nous proposons des montages simples pour les tester ou les utiliser dans des [exemples-ludiques](https://github.com/arnaudrco/exemples/wiki) ou en choisissant dans le chapitre ses [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Heureusement, la documentation est abondante. Nous proposons des montages simples pour les tester ou les utiliser dans des [exemples-ludiques](https://github.com/arnaudrco/exemples) ou en choisissant dans le chapitre ses [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 # afficheurs dédiés arduino
 
