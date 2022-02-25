@@ -4,6 +4,8 @@ Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de co
 
 Les afficheurs dédiés utilisent tous les connecteurs. Il ne va pas rester beaucoup d'entrées disponibles, mais il suffit de l'adapter sur le support uno ou mega ; pour arduino,nous avons réalisé un détecteur de CO2 et plein de jouets faciles à monter [un détecteur de CO2 avec un écran arduino](https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf)
 
+![domotique](https://github.com/arnaudrco/festisol/blob/main/co2/calibration.png)
+
 # afficheurs avec deux fils de commande ( protocole I2C)
 
 ![i2c](https://github.com/arnaudrco/exemples/blob/main/i2c.png)
