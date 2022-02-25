@@ -12,7 +12,7 @@ Pensez à installer la librairie "RCSwitch" : elle peut aussi servir pour tout u
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/bateau.png)
 
-nous utilisons des emetteurs ou des récepteurs radio pour réaliser un [scanner-radio-433MHz](https://github.com/arnaudrco/exemples/tree/main/scanner-radio-433MHz) : le protocole de communication de la télécommande et le code sont alors affichés 
+nous utilisons des emetteurs ou des récepteurs radio pour réaliser un [scanner-radio-433MHz](https://github.com/arnaudrco/exemples/tree/main/scanner-radio-433MHz) : le protocole de communication de la télécommande et le code sont alors affichés de cette commande de porte de garage (en bas à droite)
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/scanner-radio-433MHz/scanner.png)
 
@@ -24,4 +24,5 @@ Pensez à installer la librairie "IRremote" : elle peut aussi servir pour recycl
 
 # par wifi
 
-https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf
+plein de télécommandes amusantes par wifi pour réaliser des  [jouets](https://github.com/anumby-source/jouets/wiki) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf)
+
