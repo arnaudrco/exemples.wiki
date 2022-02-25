@@ -6,11 +6,15 @@ avec un afficheur dédié arduino, nous dessinons un [écran](https://github.com
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/ecran.png)
 
-nous utilisons des emetteurs/récepteurs radio et un [scanner-radio-433MHz](https://github.com/arnaudrco/exemples/tree/main/scanner-radio-433MHz) 
+
 
 Pensez à installer la librairie "RCSwitch" : elle peut aussi servir pour tout un ensemble de matériels comme des prises télécommandées : elle est très bien faite. Voici une vue de l'intérieur du boitier arduino : l'emetteur est branché sur le connecteur en bas (ISCP)
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/bateau.png)
+
+nous utilisons des emetteurs ou des récepteurs radio pour réaliser un [scanner-radio-433MHz](https://github.com/arnaudrco/exemples/tree/main/scanner-radio-433MHz) : le protocole de communication de la télécommande et le code sont alors affichés 
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/scanner-radio-433MHz/scanner.png)
 
 # par infrarouge
 
