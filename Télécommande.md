@@ -14,5 +14,10 @@ Pensez à installer la librairie "RCSwitch" : elle peut aussi servir pour tout u
 
 # par infrarouge
 
+https://github.com/arnaudrco/exemples/tree/main/Telecommande-IR-servomoteur
+
+Pensez à installer la librairie "IRremote" : elle peut aussi servir pour recycler une vieille télécommande d'appareil électronique pour commander le déplacement d'un servomoteur 
+
 # par wifi
 
+https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf
