@@ -2,7 +2,9 @@ Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de co
 
 # afficheurs dédiés arduino
 
-Les afficheurs dédiés utilisent tous les connecteurs. Il ne va pas rester beaucoup d'entrées disponibles, mais il suffit de l'adapter sur le support uno ou mega ; pour arduino,nous avons réalisé un détecteur de CO2 et plein de jouets faciles à monter [un détecteur de CO2 avec un écran arduino](https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf)
+Les afficheurs dédiés utilisent tous les connecteurs. Il ne va pas rester beaucoup d'entrées disponibles, mais il suffit de l'adapter sur le support uno ou mega ; pour arduino,nous avons réalisé un détecteur de CO2 et plein de jouets faciles à monter [un détecteur de CO2 avec un écran arduino](https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf) avec une calibration automatique ou no
+
+![domotique](https://github.com/arnaudrco/festisol/blob/main/co2/co2.png)
 
 Le réglage des écrans pour avoir une interface tactile n'est pas simple. Chaque écran utilise des sorties particulières mais une librairie est très pratique : MCUFRIEND_kbv et l'exemple de code TouchScreen_Calibr_native fournit les bonnes sorties en l'utilisant avec son écran
 
