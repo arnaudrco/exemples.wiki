@@ -4,6 +4,8 @@ Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de co
 
 Les afficheurs dédiés utilisent tous les connecteurs. Il ne va pas rester beaucoup d'entrées disponibles, mais il suffit de l'adapter sur le support uno ou mega ; pour arduino,nous avons réalisé un détecteur de CO2 et plein de jouets faciles à monter [un détecteur de CO2 avec un écran arduino](https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf)
 
+Le réglage des écrans pour avoir une interface tactile n'est pas simple. Chaque écran utilise des sorties particilières mais une librairie est très pratique : MCUFRIEND_kbv et l'exemple de code TouchScreen_Calibr_native
+
 ![domotique](https://github.com/arnaudrco/festisol/blob/main/co2/calibration.png)
 
 # afficheurs avec deux fils de commande ( protocole I2C)
@@ -36,9 +38,9 @@ Les afficheurs utilisent 3 fils de commande avec un protocole maitre/esclave (SP
 
 ![spi](https://github.com/arnaudrco/exemples/blob/main/afficheur.png)
 
-Nous proposons 3 exemples avec des librairies differentes très pratiques
+Nous proposons 3 exemples avec des librairies différentes très pratiques
 
-Une fois la librairie installée, n'hesitez pas à essayer les exemples proposés très ludiques
+Une fois la librairie installée, n’hésitez pas à essayer les exemples proposés très ludiques
 
 FabGl ne s'utilise qu'avec un esp32 mais il permet de réaliser des afficheurs à distance sur des écrans [VGA](https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf)
 
