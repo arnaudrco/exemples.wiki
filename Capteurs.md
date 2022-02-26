@@ -25,7 +25,7 @@ capteur de temperature ds18b20
 ## utilisation d'accéléromètres 
 
 ce sont des composants très répandus, économiques et efficaces 
-[![capteur de couleur](https://github.com/arnaudrco/exemples/blob/main/couleur.png)](https://dai.ly/x88bc4n "capteur de couleur")
+
 [utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression
 
 
