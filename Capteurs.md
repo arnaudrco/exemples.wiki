@@ -6,7 +6,7 @@ Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes
 
 ## capteurs solaires
 
-une cellule solaire est très pratique : avec une cellule, la voiture robot de festisol va suivre une [ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee), en prenant deux cellules, la [voiture festisol](https://github.com/arnaudrco/festisol/tree/main/voiture) va suivre les rayons de soleil 
+une cellule solaire est très pratique : avec une cellule, la voiture robot de festisol va suivre une [ligne-blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee), en prenant deux cellules, la [voiture-festisol](https://github.com/arnaudrco/festisol/tree/main/voiture) va suivre les rayons de soleil 
 
 
 
@@ -61,4 +61,4 @@ Une webcam est utilisée dans le projet en cours  [developpement-voiture](https:
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/webcam.png)
 
-La webcam se connecte sur[l'électronique-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
+La webcam se connecte sur l'[électronique-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
