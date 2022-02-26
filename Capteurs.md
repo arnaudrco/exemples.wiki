@@ -53,6 +53,8 @@ Il est dans les exemples de capteurs sans programmation [clique-et-connect](http
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
 
+Les alimentations 0 et 5V sont cachées en dessous de l'automate esp ; les deux fils sortant de l'automate D1 et D2 sont les deux fils RX(jaune) et TX(vert) de commande du GPS
+
 ## WebCam
 
 Une webcam est utilisée dans le projet en cours  [developpement-voiture](https://github.com/anumby-source/developpement-voiture) est sur le site anumby 
