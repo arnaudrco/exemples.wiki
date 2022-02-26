@@ -49,6 +49,8 @@ Nous pouvons aussi utiliser un ancien capteur très amusant de gestuelle adps996
 
 ## GPS
 
+Il est dans les exemples de capteurs sans programmation [clique-et-connect](https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/click-and-connect.pdf)
+
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
 
 ## WebCam
