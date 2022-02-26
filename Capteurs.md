@@ -61,4 +61,4 @@ Une webcam est utilisée dans le projet en cours  [developpement-voiture](https:
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/webcam.png)
 
-
+La webcam se connecte sur[l'électronique-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
