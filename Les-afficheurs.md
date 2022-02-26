@@ -26,6 +26,8 @@ Les afficheurs sont très ludiques pour tester des capteurs comme le capteur de 
 
 un gros rond ou un petit sur l'afficheur pour indiquer le rapprochement ou l'éloignement
 
+## adps9960
+
 ![gestuelle](https://github.com/arnaudrco/exemples/blob/main/gestuelle.png) 
 
 Nous pouvons aussi l'utiliser pour faire de la colorimètrie ( rubrique capteurs )
