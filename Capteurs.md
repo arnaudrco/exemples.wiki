@@ -41,7 +41,7 @@ Nous pouvons aussi utiliser un ancien capteur très amusant de gestuelle adps996
 
 ## capteur optique gestuelle
 
-[capteur-de-couleur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#adps9960)
+Affichage du [capteur-de-couleur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#adps9960)
 
 ## proximètre
 
