@@ -26,7 +26,7 @@ capteur de temperature ds18b20
 
 ce sont des composants très répandus, économiques et efficaces 
 
-[utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression : 
+[utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression
 
 
 ## caméléon
@@ -55,6 +55,8 @@ Il est dans les exemples de capteurs sans programmation [clique-et-connect](http
 
 ## WebCam
 
+Une webcam est utilisée dans le projet en cours  [developpement-voiture](https://github.com/anumby-source/developpement-voiture) est sur le site anumby 
+
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/webcam.png)
 
-Le projet en cours  [developpement-voiture](https://github.com/anumby-source/developpement-voiture) est sur le site anumby 
+
