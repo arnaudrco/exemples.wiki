@@ -18,6 +18,12 @@ Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs
 
 ![domotique](https://github.com/arnaudrco/exemples/blob/main/domotique.png)
 
+# matrices de diodes
+
+afficheurs à matrices de diodes (max7219)
+
+![max7219](https://github.com/arnaudrco/exemples/blob/main/max7219.gif)
+
 Les afficheurs sont très ludiques pour tester des capteurs comme le capteur de gestuelle adps9960 : il indique les mouvements de la main ou du doigt : une flèche sur l'afficheur pour indiquer le déplacement
 
 ![gestuelle](https://github.com/arnaudrco/exemples/blob/main/geste.png)
