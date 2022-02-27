@@ -10,6 +10,12 @@ Le réglage des écrans pour avoir une interface tactile n'est pas simple. Chaqu
 
 ![domotique](https://github.com/arnaudrco/festisol/blob/main/co2/calibration.png)
 
+# matrices de diodes
+
+afficheurs à matrices de diodes (max7219)
+
+![max7219](https://github.com/arnaudrco/exemples/blob/main/max7219.gif)
+
 # afficheurs avec deux fils de commande ( protocole I2C)
 
 ![i2c](https://github.com/arnaudrco/exemples/blob/main/i2c.png)
@@ -17,12 +23,6 @@ Le réglage des écrans pour avoir une interface tactile n'est pas simple. Chaqu
 Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs organiques (OLED) pour réaliser une  [boucle-de-courant](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf) avec des afficheurs à segments
 
 ![domotique](https://github.com/arnaudrco/exemples/blob/main/domotique.png)
-
-# matrices de diodes
-
-afficheurs à matrices de diodes (max7219)
-
-![max7219](https://github.com/arnaudrco/exemples/blob/main/max7219.gif)
 
 Les afficheurs sont très ludiques pour tester des capteurs comme le capteur de gestuelle adps9960 : il indique les mouvements de la main ou du doigt : une flèche sur l'afficheur pour indiquer le déplacement
 
