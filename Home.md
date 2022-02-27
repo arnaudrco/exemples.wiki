@@ -18,10 +18,6 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 # Exemples
 
-un petit composant optique [capteur-de-gestuelle](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#adps9960) utilisé pour faire de la colorimétrie 
-
-![voiture](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
-
 Voulez vous comprendre le fonctionnement des appareils électroniques qui nous entourent ? Vous initiez aux logiciels libres ? Ou simplement réaliser un montage à emporter chez vous ?
 Vous pouvez être accompagnés pour réaliser un montage pour économiser l’énergie,  pour recycler des anciens jouets,  ou jouer avec des composants : des cellules photovoltaïques pour réaliser un tracker solaire , un détecteur de CO2 pour mesurer la pollution, un colorimètre pour faire un caméléon , un capteur de pression-température-humidité  pour une station météo, un détecteur à ultra-son pour une harpe musicale, ou une installation de domotique, des objets connectés, un robot, un arrosage pour un jardin partagé …
 Nous proposons des ateliers numériques gratuits sous forme d’une boîte à outils pour monter des petits projets à partir de composants économiques, sans développer de code, avec l’environnement de développement « arduino » ou un simple paramétrage. En associant des bibliothèques toutes faites de composants, nous pouvons ainsi tester de multiples capteurs ou réaliser des projets ensemble
@@ -40,7 +36,8 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
 
-Nous proposons aussi le [developpement-d'une-voiture-multifonction-sur-anumby](https://github.com/anumby-source/developpement-voiture/wiki) et le [developpement-de-jouets-sur-anumby](https://github.com/anumby-source/jouets/wiki)
+Nous proposons aussi le [developpement-d'une-voiture-multifonction-sur-anumby](https://github.com/anumby-source/developpement-voiture/wiki) et le [developpement-de-jouets-sur-anumby](https://github.com/anumby-source/jouets/wiki) ou un petit composant optique [capteur-de-gestuelle](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#adps9960) utilisé pour faire de la colorimétrie 
+
 
 
 
