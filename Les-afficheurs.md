@@ -18,8 +18,6 @@ Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs
 
 ![domotique](https://github.com/arnaudrco/exemples/blob/main/domotique.png)
 
-# afficheurs avec trois fils de commande
-
 Les afficheurs sont très ludiques pour tester des capteurs comme le capteur de gestuelle adps9960 : il indique les mouvements de la main ou du doigt : une flèche sur l'afficheur pour indiquer le déplacement
 
 ![gestuelle](https://github.com/arnaudrco/exemples/blob/main/geste.png)
@@ -32,7 +30,7 @@ un gros rond ou un petit sur l'afficheur pour indiquer le rapprochement ou l'él
 
 Nous pouvons aussi l'utiliser pour faire de la colorimètrie ( rubrique capteurs )
 
-[video détecteur de couleur](https://github.com/arnaudrco/exemples/blob/main/adps9960.mp4)
+# afficheurs avec trois fils de commande
 
 Les afficheurs ili9341 utilisent 3 fils ( protocole SPI). Ne pas oublier de mettre les autres fils sur la masse ( état 0 ) ou la tension (3V pour l'état 1) en suivant les exemples.
 
