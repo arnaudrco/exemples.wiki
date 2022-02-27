@@ -18,6 +18,8 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 # Exemples
 
+un petit composant optique [capteur-de-gestuelle](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#adps9960) utilisé pour faire de la colorimétrie 
+
 ![voiture](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
 
 Voulez vous comprendre le fonctionnement des appareils électroniques qui nous entourent ? Vous initiez aux logiciels libres ? Ou simplement réaliser un montage à emporter chez vous ?
