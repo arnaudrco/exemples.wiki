@@ -37,7 +37,7 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 
 Nous pouvons aussi utiliser un ancien capteur très amusant de gestuelle adps9960
 
-[![capteur de couleur](https://github.com/arnaudrco/exemples/blob/main/couleur.png)](https://dai.ly/x88bc4n "capteur de couleur")
+![adps9960](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
 
 ## capteur optique gestuelle
 
