@@ -1,6 +1,10 @@
 
 derniers ajouts :
 
+[miner des duinos](https://github.com/arnaudrco/exemples/blob/main/esp32-duino-oled) avec un simple esp !
+
+![miner des duinos](https://github.com/arnaudrco/exemples/blob/main/esp32-duino-oled/duino.png)
+
 [Une télécommande-sur-écran-arduino](https://github.com/arnaudrco/exemples/tree/main/tft-bateau-servo) avec 5 pavés directionnels : en appuyant sur un pavé : la commande est envoyée 
 
 [Recycler-une-vieille-télécommande-infrarouge](https://github.com/arnaudrco/exemples/tree/main/Telecommande-IR-servomoteur)
