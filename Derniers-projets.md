@@ -1,6 +1,8 @@
 
 derniers ajouts :
 
+![miner des duinos](https://raw.githubusercontent.com/arnaudrco/exemples/main/esp32-duino-oled/duino-oled.png)
+
 [miner des duinos](https://github.com/arnaudrco/exemples/blob/main/esp32-duino-oled) avec un simple esp !
 
 ![miner des duinos](https://github.com/arnaudrco/exemples/blob/main/esp32-duino-oled/duino.png)
