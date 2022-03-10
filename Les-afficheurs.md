@@ -20,7 +20,11 @@ afficheurs à matrices de diodes (max7219)
 
 ![i2c](https://github.com/arnaudrco/exemples/blob/main/i2c.png)
 
-Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs organiques (OLED) pour réaliser un [minage-de-duino-coins](https://github.com/arnaudrco/exemples/tree/main/esp32-duino-oled), une  [boucle-de-courant](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf) avec des afficheurs à segments
+Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs organiques (OLED) pour réaliser un [minage-de-duino-coins](https://github.com/arnaudrco/exemples/tree/main/esp32-duino-oled) qui affiche la vitesse (hash-rate en KHz) et la progression
+
+![i2c](https://github.com/arnaudrco/exemples/blob/main/ic2.png)
+
+Une  [boucle-de-courant](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf) avec des afficheurs à segments
 
 ![domotique](https://github.com/arnaudrco/exemples/blob/main/domotique.png)
 
