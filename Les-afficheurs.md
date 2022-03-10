@@ -56,20 +56,20 @@ Une fois la librairie installée, n’hésitez pas à essayer les exemples propo
 
 FabGl ne s'utilise qu'avec un esp32 mais il permet de réaliser des afficheurs à distance sur des écrans [VGA](https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf)
 
-## librairie eSPI
+## bibliothèque eSPI
 
 [écran de grande taille ST7789](https://github.com/arnaudrco/exemples/tree/main/TFT_7789_Mandlebrot)
 
 [écran de petites taille ST7735](https://github.com/arnaudrco/exemples/tree/main/TFT-7735-128-160)
 
-## librairie Adafruit
+## bibliothèque Adafruit
 
 https://github.com/arnaudrco/exemples/tree/main/esp-graphicstest
 
-## librairie FabGl
+## bibliothèque FabGl
 
 https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf
 
-## librairie SSD1306
+## bibliothèque SSD1306
 
-[écran TFT_ili9341_demo ](https://github.com/arnaudrco/exemples/tree/main/TFT_ili9341_demo)
+Des démonstrations de menu avec cette bibliothèque qui gère  plein d'autres écrans comme l'[écran TFT_ili9341_demo ](https://github.com/arnaudrco/exemples/tree/main/TFT_ili9341_demo)
