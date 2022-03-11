@@ -8,4 +8,6 @@
 
 [Une guirlande de Noel sous arduino](https://github.com/arnaudrco/exemples/blob/main/guirlande/read-me-guirlande.pdf)
 
-Dans le [répertoire](https://github.com/anumby-source/jouets/tree/main), testez des montages sans soudure sur un arduino nano sur une breadboard (board) en branchant un afficheur et un capteur (xxx-xxx).Par exemple : [board_9163_9960](https://github.com/anumby-source/jouets/tree/main/board_9163_9960) utilise un afficheur  et un capteur, en reliant directement l'afficheur ili9163 en respectant les pins modifiables dans le code, les broches SCL et SDA du capteur adps9960  SDA : pin 11 et SCK: pin 13 sont cachées sous l'automate arduino
+Montages faciles sans soudure :Dans le [répertoire](https://github.com/anumby-source/jouets/tree/main), testez des montages sans soudure sur un arduino nano sur une breadboard (board) en branchant un afficheur et un capteur (xxx-xxx).
+
+[board_9163_9960](https://github.com/anumby-source/jouets/tree/main/board_9163_9960) utilise un afficheur  et un capteur, en reliant directement l'afficheur ili9163 en respectant les pins modifiables dans le code, les broches SCL et SDA du capteur adps9960  SDA : pin 11 et SCK: pin 13 sont cachées sous l'automate arduino
