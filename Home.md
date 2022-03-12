@@ -37,7 +37,7 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
 
 
-
+Vous trouverez dans [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) les fichiers pdf avec des explications sur les montages 
 
 
 
