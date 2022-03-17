@@ -1,4 +1,4 @@
-Mieux connaître sa consommation électrique donne l’occasion de faire des économies d'énergie!
+Mieux connaître sa consommation électrique donne l’occasion de savoir comment faire des économies d'énergie!
 
 ![home-energie](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/home-energie.png)
 
