@@ -8,7 +8,9 @@ https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation
 
 Le site  [cachem](https://www.cachem.fr/domoticz-owl-cm-180-consommation-electrique-temps-reel/) et [anumby](https://www.anumby.org/projet-compteur-de-consommation-electrique-portable/) donnent des photos et des explications  
 
+![kit](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/kit-owl.png)
 
+Nous allons regarder comment monter le capteur du kit de montage 
 
 ## Montage OWL au niveau du tableau électrique
 
