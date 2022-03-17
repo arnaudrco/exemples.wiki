@@ -52,4 +52,4 @@ Le serveur a été installé sur un orange pi avec 512 Mo de RAM en suivant [ins
 
 ![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/orange.png)
 
-L'installation avec une commande en ligne curl est automatisée https://www.sigmdel.ca/michel/ha/opi/domopiz_01_fr.html#Install_Domoticz
+L'installation avec une commande en ligne "curl -sSL install.domoticz.com | sudo bash" est automatisée et décrite par https://www.sigmdel.ca/michel/ha/opi/domopiz_01_fr.html#Install_Domoticz
