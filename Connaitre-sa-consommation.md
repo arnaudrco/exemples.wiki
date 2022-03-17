@@ -14,8 +14,6 @@ Le site  [cachem](https://www.cachem.fr/domoticz-owl-cm-180-consommation-electri
 
 ![home-disjoncteur](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/instal-compteur.png)
 
-![tableau](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/install-disjoncteur.png)
-
 ## Montage OWL au niveau du disjoncteur
 
 ![home-disjoncteur](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/install-disjoncteur.png)
@@ -30,7 +28,7 @@ Le schéma électrique du bornier avec les 2 fils L1 et L2 de sortie
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/TIC.png)
 
-Nous isolons la sortie par un opto-coupleur 
+Nous isolons la sortie par un opto-coupleur décrite dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/opto.png)
 
@@ -46,7 +44,8 @@ Le serveur a été installé sur un orange pi avec 512 Mo de RAM en suivant [ins
 
 ![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/orange.png)
 
-Je ne recommande pas l'installation en ligne de commande avec orangepi-config : elle est possible mais fastidieuse
+l'installation en ligne de commande avec orangepi-config est possible mais fastidieuse
 
 ![home-energie](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/hass.png)
 
+L'installation avec une commande en ligne curl est bien plus automatisée https://www.sigmdel.ca/michel/ha/opi/domopiz_01_fr.html#Install_Domoticz
