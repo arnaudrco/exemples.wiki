@@ -40,14 +40,14 @@ Le serveur a été installé sur un raspberry pi 4 avec 2 Go de RAM en suivant [
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/pi4.png)
 
+l'installation est automatique en prenant la carte SD toute préparée ; l'installation en ligne de commande avec raspbian-config ou orangepi-config est possible mais fastidieuse
+
+![home-energie](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/hass.png)
+
 # Serveur Domoticz
 
 Le serveur a été installé sur un orange pi avec 512 Mo de RAM en suivant [installation](https://www.sigmdel.ca/michel/ha/opi/domopiz_01_fr.html#Domoticz_Settings) .
 
 ![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/orange.png)
 
-l'installation en ligne de commande avec orangepi-config est possible mais fastidieuse
-
-![home-energie](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/hass.png)
-
-L'installation avec une commande en ligne curl est bien plus automatisée https://www.sigmdel.ca/michel/ha/opi/domopiz_01_fr.html#Install_Domoticz
+L'installation avec une commande en ligne curl est automatisée https://www.sigmdel.ca/michel/ha/opi/domopiz_01_fr.html#Install_Domoticz
