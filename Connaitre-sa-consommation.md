@@ -34,6 +34,8 @@ Nous isolons la sortie par un opto-coupleur décrite dans le site https://minipr
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/opto.png)
 
+Nous avons maintenant l'information de notre consommation. Nous pouvons aller plus loin en suivant notre consommation avec un serveur : enedis pour le compteur linky ou notre propre serveur avec Home Assistant ou Domoticz
+
 # Serveur Home Assistant
 
 Le serveur a été installé sur un raspberry pi 4 avec 2 Go de RAM en suivant [installation](https://www.home-assistant.io/installation/raspberrypi) . Si vous voulez vous amuser à l'utiliser en mode ligne en connectant un écran sur la prise micro HDMI du pi le login est "root" sans mot de passe  
