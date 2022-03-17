@@ -6,11 +6,31 @@ https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation
 
 # Capteur OWL
 
+Le site  [cachem](https://www.cachem.fr/domoticz-owl-cm-180-consommation-electrique-temps-reel/) et [anumby](https://www.anumby.org/projet-compteur-de-consommation-electrique-portable/) donnent des photos et des explications  
+
+
+
+## Montage OWL au niveau du tableau électrique
+
+![home-disjoncteur](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/instal-compteur.png)
+
+![tableau](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/install-disjoncteur.png)
+
+## Montage OWL au niveau du disjoncteur
+
+![home-disjoncteur](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/install-disjoncteur.png)
+
 # Capteur LINKY
 
 Nous avons 2 fils L1 et L2 disponibles sur le bornier LINKY
 
+![bornier](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/bornier.png)
+
+Le schéma électrique du bornier avec les 2 fils L1 et L2 de sortie
+
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/TIC.png)
+
+Nous isolons la sortie par un opto-coupleur 
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/opto.png)
 
