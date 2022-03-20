@@ -40,9 +40,14 @@ Nous avons maintenant l'information de notre consommation. Nous pouvons aller pl
 
 Le serveur a été installé sur un raspberry pi 4 avec 2 Go de RAM en suivant [installation](https://www.home-assistant.io/installation/raspberrypi) . Si vous voulez vous amuser à l'utiliser en mode ligne en connectant un écran sur la prise micro HDMI du pi le login est "root" sans mot de passe  
 
-![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/pi4.png)
+![pi4](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/pi4.png)
+
+Une autre version avec les cartes amovibles "cm4" est possible avec seulement 1Go de mémoire. Ce module pi4 est très sobre en énergie et utilise environ 2 Watts. En prenant une version eMMC vous n'avez même pas besoin de prendre une carte SD et le démarrage est foudroyant !
+
+![cm4](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/cm4.png)
 
 l'installation est automatique en prenant la carte SD toute préparée ; l'installation en ligne de commande avec raspbian-config ou orangepi-config est possible mais fastidieuse
+
 
 ![home-energie](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/hass.png)
 
