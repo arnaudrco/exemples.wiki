@@ -42,7 +42,7 @@ Le serveur a été installé sur un raspberry pi 4 avec 2 Go de RAM en suivant [
 
 ![pi4](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/pi4.png)
 
-Une autre version avec les cartes amovibles "cm4" est possible avec seulement 1Go de mémoire. Ce module pi4 est très sobre en énergie et utilise environ 2 Watts. En prenant une version eMMC vous n'avez même pas besoin de prendre une carte SD et le démarrage est foudroyant !
+Une autre version  raspberry pi 4 avec les cartes amovibles "cm4" est possible avec seulement 1Go de mémoire. Ce module pi4 est très sobre en énergie et utilise environ 2 Watts. En prenant une version eMMC vous n'avez même pas besoin de prendre une carte SD et le démarrage est foudroyant !
 
 ![cm4](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/cm4.png)
 
