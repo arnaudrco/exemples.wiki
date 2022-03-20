@@ -12,11 +12,9 @@ Sommaire:
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 ***
-
-![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
-
 anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) Ateliers Numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 # Exemples
 
 Voulez vous comprendre le fonctionnement des appareils électroniques qui nous entourent ? Vous initiez aux logiciels libres ? Ou simplement réaliser un montage à emporter chez vous ?
@@ -36,7 +34,6 @@ niveau 4 : les robots ; interagir avec un environnement
 niveau 5 : système ; éco-système, intelligence artificielle , serveur, domotique ; le Raspberry pi est interdit d'importation en Australie mais c'est un outil très puissant! 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
-
 
 Vous trouverez dans [jouets](https://github.com/anumby-source/jouets/wiki) les fichiers pdf avec des explications sur les montages et les  [codes](https://github.com/arnaudrco/exemples)
 
