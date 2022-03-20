@@ -62,3 +62,21 @@ L'installation avec une seule ligne de commande "curl -sSL install.domoticz.com 
 Maintenant, vous pouvez vous amuser à réaliser un boîtier en 3D ou un socle en bois
 
 ![pione](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/pione.png)
+
+## consommation
+
+![consommation](https://github.com/arnaudrco/exemples/blob/main/consommation.png)
+
+
+## consommation
+
+![consommation](https://github.com/arnaudrco/exemples/blob/main/consommation.png)
+
+## mesure
+
+![mesure](https://github.com/arnaudrco/exemples/blob/main/mesure.png)
+
+## mesure
+
+![meteo](https://github.com/arnaudrco/exemples/blob/main/meteo.png)
+
