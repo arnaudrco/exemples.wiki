@@ -63,12 +63,9 @@ Maintenant, vous pouvez vous amuser à réaliser un boîtier en 3D ou un socle e
 
 ![pione](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/pione.png)
 
-## consommation
+## lecture de la consommation électrique
 
-![consommation](https://github.com/arnaudrco/exemples/blob/main/consommation.png)
-
-
-## consommation
+la consommation électrique est détaillée
 
 ![consommation](https://github.com/arnaudrco/exemples/blob/main/consommation.png)
 
@@ -76,7 +73,8 @@ Maintenant, vous pouvez vous amuser à réaliser un boîtier en 3D ou un socle e
 
 ![mesure](https://github.com/arnaudrco/exemples/blob/main/mesure.png)
 
-## mesure
+## affichage de la meteo
 
 ![meteo](https://github.com/arnaudrco/exemples/blob/main/meteo.png)
 
+Merci à Frédéric et Julio d'Anumby pour leur aide et les copies d'écran
