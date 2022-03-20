@@ -30,7 +30,7 @@ Le schéma électrique du bornier avec les 2 fils L1 et L2 de sortie
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/TIC.png)
 
-Nous isolons la sortie par un opto-coupleur décrite dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/
+Nous isolons la sortie par un opto-coupleur décrit dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/opto.png)
 
