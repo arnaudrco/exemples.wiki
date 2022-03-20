@@ -69,7 +69,7 @@ la consommation électrique est détaillée
 
 ![consommation](https://github.com/arnaudrco/exemples/blob/main/consommation.png)
 
-## mesure
+## onglet sur les capteurs reliés au serveur 
 
 ![mesure](https://github.com/arnaudrco/exemples/blob/main/mesure.png)
 
