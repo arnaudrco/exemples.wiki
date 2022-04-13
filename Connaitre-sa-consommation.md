@@ -14,9 +14,13 @@ Nous allons regarder comment monter le capteur du kit de montage
 
 ## Montage OWL au niveau du tableau électrique
 
+nous avons installé le capteur sur le fil marron du tableau électrique en prenant bien soin de couper le courant 
+
 ![home-disjoncteur](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/instal-compteur.png)
 
 ## Montage OWL au niveau du disjoncteur
+
+nous avons installé le capteur sur le fil noir du tableau électrique en prenant bien soin de couper le courant 
 
 ![home-disjoncteur](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/install-disjoncteur.png)
 
