@@ -38,6 +38,10 @@ Le montage décrit dans le site https://miniprojets.net/index.php/2019/06/28/rec
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/opto.png)
 
+Il est aussi possible d'utiliser les connecteurs C1 C2 pour remonter l'information si vous n'avez pas l'option heure creuse
+
+![C1C2](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/C1C2.png)
+
 Nous avons maintenant l'information de notre consommation. Nous pouvons aller plus loin en suivant notre consommation avec un serveur : enedis pour le compteur linky ou notre propre serveur avec Home Assistant ou Domoticz
 
 # Serveur Home Assistant
