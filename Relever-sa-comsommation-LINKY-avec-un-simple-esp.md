@@ -1,10 +1,25 @@
 # Capteur esp Tasmato
 
+Nous pouvons relever notre comsommation LINKY avec un simple esp relié au compteur Linky  ! Cet article utilise [Charles Hallard](https://github.com/hallard/WeMos-TIC)
+
 ![tasmota](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/tasmota.png)
+
+Amusez vous à télécharger le logiciel Tasmata sur un esp en appuyant sur la touche "connect" ! Il faut un navigateur compatible avec "web browser" comme chromium. Brancher un esp sur prise USB et en même temps naviguer sur l'adresse https://jason2866.github.io/Tasmota-specials/
 
 ![install](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/install.png)
 
+Déclarer sur la page configuration l'entrée Téléinfo Rx sur la pin GPIO13 (ou D7) pour un esp 8266
+
 ![conf](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/conf.png)
+
+Pin Function 	ESP32 	ESP8266
+Téléinfo Rx 	GPIO23 	GPIO13 D7
+RGB Led 	GPIO18 	GPIO14  
+I2C SDA 	GPIO21 	GPIO4   D2
+I2C SDL 	GPIO22 	GPIO5   D1
+OnBoard LED 	GPIO22 	GPIO16
+
+Il reste à brancher le fil de téléinformation de votre compteur en utilisant LINKY 
 
 # Capteur LINKY
 
