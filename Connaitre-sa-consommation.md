@@ -30,6 +30,8 @@ Nous avons 2 fils L1 et L2 disponibles sur le bornier LINKY
 
 ![bornier](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/bornier.png)
 
+Vous pouvez vous amuser à [relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
+
 # Serveur Home Assistant
 
 Le serveur a été installé sur un raspberry pi 4 avec 2 Go de RAM en suivant [installation](https://www.home-assistant.io/installation/raspberrypi) . Si vous voulez vous amuser à l'utiliser en mode ligne en connectant un écran sur la prise micro HDMI du pi le login est "root" sans mot de passe  
