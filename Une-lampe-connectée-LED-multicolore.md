@@ -11,11 +11,11 @@ De nouveaux outils s'installent sans programmation, en branchant un esp sur une 
 
 Amusez vous à télécharger le logiciel WLED sur un esp en appuyant sur la touche "connect" ! Il faut un navigateur compatible avec "web browser" comme chromium. Brancher un esp sur prise USB et en même temps naviguer sur l'adresse https://install.wled.me/
 
-une fois installé vous pouvez vous connecter sur votre LED avec le mot de passe wled1234
+une fois installé vous pouvez vous connecter sur votre LED avec l'adresse 1.2.3.4 avec le mot de passe wled1234
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-ap.png)
 
-amusez-vous à installer votre serveur : WLED s'intégre dans Home Assistant
+amusez-vous à installer votre propre serveur : WLED s'intégre dans Home Assistant
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-home.png)
 
