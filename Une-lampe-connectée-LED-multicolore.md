@@ -14,6 +14,10 @@ une fois installé vous pouvez vous connecter sur votre LED avec l'adresse 1.2.3
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-ap.png)
 
+vous pouvez vous connecter aussi sur son adresse si vous enregistrez le code WIFI de votre box
+
+![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled.png)
+
 amusez-vous à installer votre propre serveur : WLED s'intégre dans Home Assistant
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-home.png)
