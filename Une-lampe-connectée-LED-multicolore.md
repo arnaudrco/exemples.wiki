@@ -1,6 +1,6 @@
 # ajouter des objets connectés 
 
-amusez-vous à ajouter des objets connectés ! Voici une led multicolore installée sur une planche sans contact : l'entrée de la LED est branchée sur D4
+amusez-vous à ajouter des objets connectés ! Voici une led multicolore installée sur une planche sans contact : l'entrée de la LED est branchée sur D4 d'un esp8266 mini D1
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-d1.png)
 
