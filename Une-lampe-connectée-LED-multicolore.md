@@ -19,4 +19,10 @@ amusez-vous à installer votre serveur : WLED s'intégre dans Home Assistant
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-home.png)
 
+appuyer sur le bouton save pour l'enregistrer dans home assitant
+
+![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-home.png)
+
+amusez vous à monter votre propre installation
+
 https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation
