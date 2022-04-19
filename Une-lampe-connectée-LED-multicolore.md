@@ -4,12 +4,13 @@ amusez-vous à ajouter des objets connectés ! De nouveaux outils s'installent s
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-install.png)
 
-utilisez un navigateur comme Chromium avec l'adresse
 
-https://install.wled.me/
+Amusez vous à télécharger le logiciel WLED sur un esp en appuyant sur la touche "connect" ! Il faut un navigateur compatible avec "web browser" comme chromium. Brancher un esp sur prise USB et en même temps naviguer sur l'adresse https://install.wled.me/
 
 une fois installé vous pouvez vous connecter sur votre LED avec le mot de passe wled1234
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-ap.png)
 
+amusez-vous à installer votre serveur : WLED s'intégre dans Home Assistant
 
+https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation
