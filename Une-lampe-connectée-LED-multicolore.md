@@ -7,7 +7,6 @@ amusez-vous à ajouter des objets connectés ! Voici une led multicolore install
 De nouveaux outils s'installent sans programmation, en branchant un esp sur une prise USB https://www.thegeekpub.com/274631/wled-how-to-setup-and-configure-wled/
 
 ![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-install.png)
-![dd](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/wled-install.png)
 
 Amusez vous à télécharger le logiciel WLED sur un esp en appuyant sur la touche "connect" ! Il faut un navigateur compatible avec "web browser" comme chromium. Brancher un esp sur prise USB et en même temps naviguer sur l'adresse https://install.wled.me/
 
