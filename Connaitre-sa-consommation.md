@@ -74,3 +74,5 @@ la consommation électrique est détaillée
 ![meteo](https://github.com/arnaudrco/exemples/blob/main/meteo.png)
 
 Merci à Frédéric et Julio d'Anumby pour leur aide et les copies d'écran
+
+[Amusez-vous à ajouter une une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
