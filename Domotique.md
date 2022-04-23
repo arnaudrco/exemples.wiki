@@ -52,7 +52,7 @@ amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Tra
 
 amusez vous à construire des automatismes ! 
 
-Avec [node-red](https://deltalabprototype.fr/wp-content/uploads/2019/10/Serveur-NodeRED.pdf) vous créer des tableaux de bords pour visualiser les informations 
+Avec [node-red](https://deltalabprototype.fr/wp-content/uploads/2019/10/Serveur-NodeRED.pdf) vous créer des tableaux de bords pour visualiser les informations : un interrupteur pour commander une lampe, une jauge de température et une jauge d'humidité 
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-temperature.png)
 
