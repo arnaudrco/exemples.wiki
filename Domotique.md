@@ -17,6 +17,11 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 amusez vous à construire vos propres objets connectés !
 
+![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-esp.png)
+
+Amusez vous à construire [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore) avec un module très économique ( quelques euros )
+
+
 # reseau
 
 amusez vous à construire votre réseau de communication ! Le réseau domestique avec une box wifi se visualise en entrant l'adresse de sa box
@@ -35,8 +40,10 @@ amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Tra
 
 amusez vous à construire des automatismes ! 
 
-L'outil [node-red](http://hallard.me/pitinfo/) associe des noeuds comme des briques et vous reliez les noeuds ensemble
+Avec [node-red](https://deltalabprototype.fr/wp-content/uploads/2019/10/Serveur-NodeRED.pdf) vous créer des tableaux de bords pour visualiser les informations 
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-temperature.png)
+
+L'outil [node-red](http://hallard.me/pitinfo/) associe des nœuds comme des briques et vous reliez les noeuds ensemble
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-red.png)
