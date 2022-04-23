@@ -32,7 +32,7 @@ esp-easy pour paramétrer les automatismes que nous allons voir
 
 # reseau
 
-amusez vous à construire votre réseau de communication ! Le réseau domestique avec une box wifi se visualise en entrant l'adresse de sa box. 
+amusez vous à construire votre réseau de communication ! Le réseau domestique avec une box wifi se visualise en entrant l'adresse de sa box. Pour une bbox https://mabbox.bytel.fr/peripherique.html
 
 ![box](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-box.png)
 
