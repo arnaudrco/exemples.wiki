@@ -1,6 +1,6 @@
 # Capteur esp Tasmato
 
-Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32
+Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32 : nous relions les fils (blanc et rouge) L1 L2 venant du compteur Linky à gauche, l'entrée pin 23 de l'esp32 décode le signal 
 
 ![tele](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-tele.png)
 
