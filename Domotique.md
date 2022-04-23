@@ -38,7 +38,7 @@ amusez vous à construire votre réseau de communication ! Le réseau domestique
 
 La couche réseau contient des adresses xx.xx.xx.xx comme tasmota 192.168.1.65 : amusez vous à taper l'adresse dans un navigateur, vous allez rentrer dans votre objet connecté !
 
-![box](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-box.png)
+![tasmota](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-tasmota.png)
 
 # automatismes
 
