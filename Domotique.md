@@ -1,0 +1,42 @@
+amusez vous à automatiser votre maison ! nous allons créer des objets connectés qui seront intégrés dans un réseau de communication et jouer avec les automatismes
+
+Sommaire:
+
+1. [des objets connectés](#objets)
+1. [un réseau de communication](https://github.com/arnaudrco/exemples/wiki/reseau)
+1. [les automatismes](https://github.com/arnaudrco/exemples/wiki/automatismes)
+1. [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
+1. [Lire sa consommation avec un esp relié au compteur LINKY](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
+1. [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+***
+anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) Ateliers Numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
+# objets
+
+amusez vous à construire vos propres objets connectés !
+
+# reseau
+
+amusez vous à construire votre réseau de communication ! Le réseau domestique avec une box wifi se visualise en entrant l'adresse de sa box
+
+![box](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-box.png)
+
+# automatismes
+
+## échanges d'information par MQTT
+
+amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Transport"  est très pratique et illustré [mqtt](https://www.sigmdel.ca/michel/ha/domo/domo_03_fr.html#MQTTinDomoticz)
+
+![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
+
+## visualisation d'information par node-red
+
+amusez vous à construire des automatismes ! 
+
+L'outil [node-red](http://hallard.me/pitinfo/) associe des noeuds comme des briques et vous reliez les noeuds ensemble
+
+![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-temperature.png)
+
+![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-red.png)
