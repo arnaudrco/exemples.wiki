@@ -44,6 +44,8 @@ Avec [node-red](https://deltalabprototype.fr/wp-content/uploads/2019/10/Serveur-
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-temperature.png)
 
-L'outil [node-red](http://hallard.me/pitinfo/) associe des nœuds comme des briques et vous reliez les noeuds ensemble
+L'outil [node-red](http://hallard.me/pitinfo/) associe des nœuds comme des briques et vous reliez les nœuds ensemble
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-red.png)
+
+Pour aller plus loin : [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) 
