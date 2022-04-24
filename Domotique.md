@@ -66,11 +66,11 @@ La couche réseau contient des adresses xx.xx.xx.xx comme tasmota 192.168.1.65 :
 
 ## échanges d'information par MQTT
 
-amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Transport"  est très pratique et illustré [mqtt](https://www.sigmdel.ca/michel/ha/domo/domo_03_fr.html#MQTTinDomoticz)
+amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Transport"  est très pratique et bien illustré dans [mqtt](https://www.sigmdel.ca/michel/ha/domo/domo_03_fr.html#MQTTinDomoticz) : il va servir de sonde pour lire ou écrire tous les messages des objets connectés très facilement. 
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
-Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau : il va servir de sonde pour lire ou écrire tous les messages des objets connectés très facilement. Les petits "orange pi" ont une très faible consommation avec leur fréquence de travail qui s'ajuste à la charge : ce sont mes préférés
+Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau. Les petits "orange pi" ont une très faible consommation avec leur fréquence de travail qui s'ajuste à la charge : ce sont mes préférés
 
 ![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-orange.png)
 
