@@ -33,7 +33,7 @@ mon outil préféré est esp-easy qui est un mécano pour ajouter des  [afficheu
 
 ![horloge](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-horloge.png)
 
-les entrées sont paramétrables avec le menu "hardware"
+les entrées sont paramétrables avec le menu "hardware" en reliant les 2 fils SDA et SCL du capteur sur les entrées GPIO de l'esp
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-hardware.png)
 
