@@ -17,11 +17,15 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 amusez vous à construire vos propres objets connectés ! Il existe plusieurs outils : le plus simple est peut-être WLED
 
+## WLED
+
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-esp.png)
 
 Amusez vous à construire [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore) avec un module très économique ( quelques euros ). Sans programmation, sans installation de logiciel en branchant un module esp sur une prise USB de votre PC !
 
-mon outil préféré est esp-easy si vous voulez paramétrer les entrées ou des [règles](https://espeasy.readthedocs.io/en/latest/Rules/Rules.html)
+## esp-easy
+
+mon outil préféré est esp-easy si vous voulez paramétrer les entrées 
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-hardware.png)
 
@@ -29,7 +33,7 @@ esp-easy pour paramétrer les automatismes que nous allons voir
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-control.png)
 
-esp-easy sur un matériel SonOff 
+esp-easy sur un matériel SonOff. Amusez vous à rentrer des [règles](https://espeasy.readthedocs.io/en/latest/Rules/Rules.html) pour ajouter un bouton interrupteur
 
 ![sonoff](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-sonoff.png)
 
