@@ -29,7 +29,11 @@ Avec une led neopixel et un esp, voici votre premier objet connecté
 
 ## ESP Easy
 
-mon outil préféré est esp-easy si vous voulez paramétrer les entrées 
+mon outil préféré est esp-easy qui est un mécano pour ajouter des  [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) ou des [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) : ici un afficheur à segment sur l'avant et un capteur de pression branché à l'arrière. Dès que le module est connecté sur le réseau wifi, l'horloge se met à l'heure d'internet et je peux même piloter la luminosité de l'afficheur et lire la température et la pression à distance 
+
+![horloge](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-horloge.png)
+
+les entrées sont paramétrables avec le menu "hardware"
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-hardware.png)
 
