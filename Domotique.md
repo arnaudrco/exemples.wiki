@@ -64,6 +64,10 @@ La couche réseau contient des adresses xx.xx.xx.xx comme tasmota 192.168.1.65 :
 
 ![tasmota](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-tasmota.png)
 
+notre esp tasmota est bavard en fait : si nous ouvrons l'onglet console, les messages envoyés sont lisibles 
+
+![console](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-console.png)
+
 # automatismes
 
 ## échanges d'information par MQTT
