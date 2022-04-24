@@ -37,7 +37,7 @@ les entrées sont paramétrables avec le menu "hardware" en reliant les 2 fils S
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-hardware.png)
 
-esp-easy pour paramétrer les automatismes comme ThingSpeak, Domoticz ou OpenHab du chapitre suivant [les automatismes](https://github.com/arnaudrco/exemples/wiki/automatismes)
+L'onglet "Controller" de esp-easy est pour paramétrer les envois de messages automatiques pour ThingSpeak,Domoticz ou OpenHab du chapitre suivant [les automatismes](https://github.com/arnaudrco/exemples/wiki/automatismes)
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-control.png)
 
