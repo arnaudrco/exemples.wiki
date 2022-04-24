@@ -19,9 +19,13 @@ amusez vous à construire vos propres objets connectés ! Il existe plusieurs ou
 
 ## WLED
 
+Amusez vous à construire [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore) avec un module très économique ( quelques euros ). Sans programmation, sans installation de logiciel en branchant un module esp sur une prise USB de votre PC !
+
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-esp.png)
 
-Amusez vous à construire [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore) avec un module très économique ( quelques euros ). Sans programmation, sans installation de logiciel en branchant un module esp sur une prise USB de votre PC !
+Avec une led neopixel et un esp, voici votre premier objet connecté
+
+![neo](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-neo.png)
 
 ## ESP Easy
 
@@ -40,6 +44,13 @@ esp-easy sur un matériel SonOff. Amusez vous à rentrer des [règles](https://e
 esp-easy avec un GPS 
 
 ![gps](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-gps.png)
+
+
+## Tasmota
+
+Une sonde ampèremétrique pzem
+
+![pzem](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-pzem.png)
 
 # reseau
 
@@ -62,6 +73,10 @@ amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Tra
 Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau : il va servir de sonde pour lire ou écrire tous les messages des objets connectés très facilement. Les petits "orange pi" ont une très faible consommation avec leur fréquence de travail qui s'ajuste à la charge : ce sont mes préférés
 
 ![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-orange.png)
+
+Pour les experts en récupération, un ancien serveur Wyze peut faire un excellente sonde MQTT et faire tourner Domoticz
+
+![wyze](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-wyze.png)
 
 ## visualisation d'information par node-red
 
