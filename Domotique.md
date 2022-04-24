@@ -48,6 +48,10 @@ amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Tra
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
+Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau : il va servir de sonde pour lire ou écrire tous les messages des objets connectés très facilement
+
+![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-orange.png)
+
 ## visualisation d'information par node-red
 
 amusez vous à construire des automatismes ! 
