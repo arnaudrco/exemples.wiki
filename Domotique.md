@@ -76,7 +76,7 @@ Pour réaliser un banc de test, amusez vous à programmer un lecteur de message 
 
 Pour les experts en récupération, un ancien serveur Wyze peut faire un excellente sonde MQTT et faire tourner Domoticz
 
-![wyze](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-wyze.png)
+![wyze](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-wyse.png)
 
 ## visualisation d'information par node-red
 
