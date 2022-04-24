@@ -23,7 +23,7 @@ amusez vous à construire vos propres objets connectés ! Il existe plusieurs ou
 
 Amusez vous à construire [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore) avec un module très économique ( quelques euros ). Sans programmation, sans installation de logiciel en branchant un module esp sur une prise USB de votre PC !
 
-## esp-easy
+## ESP Easy
 
 mon outil préféré est esp-easy si vous voulez paramétrer les entrées 
 
