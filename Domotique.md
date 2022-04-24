@@ -17,13 +17,11 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 Amusez vous à construire vos propres objets connectés ! Il existe plusieurs outils : le plus simple est peut-être WLED
 
-## WLED
-
-Amusez vous à construire [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore) avec un module très économique ( quelques euros ). Sans programmation, sans installation de logiciel en branchant un module esp sur une prise USB de votre PC !
-
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-esp.png)
 
-Avec une led neopixel et un esp, voici votre premier objet connecté
+## WLED
+
+Amusez vous à construire [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore) avec un module très économique ( quelques euros ). Sans programmation, sans installation de logiciel en branchant un module esp sur une prise USB de votre PC ! Avec une led neopixel et un esp, voici notre premier objet connecté
 
 ![neo](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-neo.png)
 
