@@ -29,6 +29,13 @@ esp-easy pour paramétrer les automatismes que nous allons voir
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-control.png)
 
+esp-easy sur un matériel SonOff 
+
+![sonoff](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-sonoff.png)
+
+esp-easy avec un GPS 
+
+![gps](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-gps.png)
 
 # reseau
 
@@ -60,8 +67,12 @@ Avec [node-red](https://deltalabprototype.fr/wp-content/uploads/2019/10/Serveur-
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-temperature.png)
 
+vous pouvez créer autant de jauges que vous voulez en multipliant les noeuds
+
+![jauge](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-jauge.png)
+
 L'outil [node-red](http://hallard.me/pitinfo/) associe des nœuds comme des briques et vous reliez les nœuds ensemble
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-red.png)
 
-Pour aller plus loin : [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) 
+Pour aller plus loin, amusez vous à ajouter home assistant et des sondes de lecture de la consommation électrique : [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) 
