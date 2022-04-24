@@ -33,11 +33,11 @@ mon outil préféré est esp-easy qui est un mécano pour ajouter des  [afficheu
 
 ![horloge](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-horloge.png)
 
-les entrées sont paramétrables avec le menu "hardware" en reliant les 2 fils SDA et SCL du capteur sur les entrées GPIO de l'esp
+les entrées sont paramétrables avec le menu "hardware" en reliant les 2 fils SDA et SCL du capteur sur les entrées GPIO 12 et 13 de l'esp
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-hardware.png)
 
-esp-easy pour paramétrer les automatismes que nous allons voir 
+esp-easy pour paramétrer les automatismes comme ThingSpeak, Domoticz ou OpenHab du chapitre suivant [les automatismes](https://github.com/arnaudrco/exemples/wiki/automatismes)
 
 ![esp](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-control.png)
 
