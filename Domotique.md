@@ -1,4 +1,4 @@
-amusez vous à automatiser votre maison ! Il est possible d'acheter une installation de domotique toute faite ; le plus amusant est de la construire pas à pas et à très peu de frais avec des logiciels open source et un peu de matériel ; il est même possible de récupérer du matériel d'occasion pour faire un serveur ; en procédant de façon progressive nous allons voir notre installation s'agrandir rapidement, nous comprendrons les mécanismes en jeu : nous allons créer des **objets connectés** qui seront intégrés dans un **réseau de communication** et jouer avec les **automatismes** des échanges de messages, de visualisation ou de commandes des appareils !
+Amusez vous à automatiser votre maison ! Il est possible d'acheter une installation de domotique toute faite ; le plus amusant est de la construire pas à pas et à très peu de frais avec des logiciels open source et un peu de matériel ; il est même possible de récupérer du matériel d'occasion pour faire un serveur ; en procédant de façon progressive nous allons voir notre installation s'agrandir rapidement, nous comprendrons les mécanismes en jeu : nous allons créer des **objets connectés** qui seront intégrés dans un **réseau de communication** et jouer avec les **automatismes** des échanges de messages, de visualisation ou de commandes des appareils !
 
 Sommaire:
 
@@ -15,7 +15,7 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 # objets
 
-amusez vous à construire vos propres objets connectés ! Il existe plusieurs outils : le plus simple est peut-être WLED
+Amusez vous à construire vos propres objets connectés ! Il existe plusieurs outils : le plus simple est peut-être WLED
 
 ## WLED
 
@@ -54,7 +54,7 @@ Une sonde ampèremétrique pzem
 
 # reseau
 
-amusez vous à construire votre réseau de communication ! Le réseau domestique avec une box wifi se visualise en entrant l'adresse de sa box. Pour une bbox https://mabbox.bytel.fr/peripherique.html
+Amusez vous à construire votre réseau de communication ! Le réseau domestique avec une box wifi se visualise en entrant l'adresse de sa box. Pour une bbox https://mabbox.bytel.fr/peripherique.html
 
 ![box](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-box.png)
 
@@ -66,7 +66,7 @@ La couche réseau contient des adresses xx.xx.xx.xx comme tasmota 192.168.1.65 :
 
 ## échanges d'information par MQTT
 
-amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Transport"  est très pratique et bien illustré dans [mqtt](https://www.sigmdel.ca/michel/ha/domo/domo_03_fr.html#MQTTinDomoticz) : il va servir de sonde pour lire ou écrire tous les messages des objets connectés très facilement. 
+Amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Transport"  est très pratique et bien illustré dans [mqtt](https://www.sigmdel.ca/michel/ha/domo/domo_03_fr.html#MQTTinDomoticz) : il va servir de sonde pour lire ou écrire tous les messages des objets connectés très facilement. 
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
