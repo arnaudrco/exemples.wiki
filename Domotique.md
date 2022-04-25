@@ -339,4 +339,4 @@ La console Domoticz donne les informations brutes de tous les objets créés (de
 
 ![fred](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-fred.png)
 
-Pour aller plus loin, amusez vous à ajouter home assistant et des sondes de lecture de la consommation électrique : [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) 
+Pour aller plus loin, amusez vous à ajouter home assistant, Domoticz, des sondes de lecture de la consommation électrique comme OWL : [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) 
