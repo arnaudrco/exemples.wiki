@@ -81,9 +81,7 @@ Pour réaliser un banc de test, amusez vous à programmer un lecteur de message 
 
 
 
-…/…
-
-pin1_check:
+-          mosquitto_sub -d -t "#" 
 
   /* mosquitto_sub -d -t "#" */
 
@@ -109,9 +107,6 @@ Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT
 20
 Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/humidity', ... (2 bytes))
 22
-
-…/…
-
 
 
 Les petits "orange pi" ont une très faible consommation avec leur fréquence de travail qui s'ajuste à la charge : ce sont mes préférés
