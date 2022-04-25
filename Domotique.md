@@ -133,7 +133,7 @@ Amusez vous à ajouter des pièces ! Un capteur Wemos de température et de pres
 
 ![cave](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-cave.png)
 
-
+Amusez vous à importer ou exporter vos constructions de noeuds en les copiant dans le presse papier :
 
 [
     {
