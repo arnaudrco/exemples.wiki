@@ -133,4 +133,204 @@ Amusez vous à ajouter des pièces ! Un capteur Wemos de température et de pres
 
 ![cave](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-cave.png)
 
+
+
+[
+    {
+        "id": "9bf5f6ee.ccc2",
+        "type": "mqtt in",
+        "z": "933aac79c0fce8c5",
+        "name": "/SonOffExp/DHT/temperature",
+        "topic": "/SonOffExp/DHT/temperature",
+        "qos": "2",
+        "datatype": "auto",
+        "broker": "f7d42a6a.f2773",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 200,
+        "y": 120,
+        "wires": [
+            [
+                "b1343d9f.f02ec8",
+                "f64e044.1503c78"
+            ]
+        ]
+    },
+    {
+        "id": "9ddeed13.933398",
+        "type": "mqtt in",
+        "z": "933aac79c0fce8c5",
+        "name": "/SonOffExp/DHT/humidity",
+        "topic": "/SonOffExp/DHT/humidity",
+        "qos": "2",
+        "broker": "f7d42a6a.f2773",
+        "inputs": 0,
+        "x": 210,
+        "y": 180,
+        "wires": [
+            [
+                "1afa6a4d.750416"
+            ]
+        ]
+    },
+    {
+        "id": "c1e829f1.f8da48",
+        "type": "mqtt out",
+        "z": "933aac79c0fce8c5",
+        "name": "/SonOffExp/gpio/12",
+        "topic": "/SonOffExp/gpio/12",
+        "qos": "",
+        "retain": "",
+        "broker": "f7d42a6a.f2773",
+        "x": 510,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "f64e044.1503c78",
+        "type": "debug",
+        "z": "933aac79c0fce8c5",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "x": 510,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "f664bc30.e2369",
+        "type": "ui_switch",
+        "z": "933aac79c0fce8c5",
+        "name": "GPIO 12",
+        "label": "GPIO 12",
+        "tooltip": "",
+        "group": "a8eec00.2bc294",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "1",
+        "onvalueType": "num",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "0",
+        "offvalueType": "num",
+        "officon": "",
+        "offcolor": "",
+        "x": 260,
+        "y": 240,
+        "wires": [
+            [
+                "c1e829f1.f8da48"
+            ]
+        ]
+    },
+    {
+        "id": "b1343d9f.f02ec8",
+        "type": "ui_gauge",
+        "z": "933aac79c0fce8c5",
+        "name": "Gauge : Température",
+        "group": "a8eec00.2bc294",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Température DHT22",
+        "label": "ESP Easy - MQTT",
+        "format": "{{value}}°C",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#66ccff",
+            "#ff8000",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "className": "",
+        "x": 480,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "1afa6a4d.750416",
+        "type": "ui_gauge",
+        "z": "933aac79c0fce8c5",
+        "name": "Gauge : Humidité",
+        "group": "a8eec00.2bc294",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Humidité DHT22",
+        "label": "ESP Easy - MQTT",
+        "format": "{{value}}",
+        "min": "20",
+        "max": "50",
+        "colors": [
+            "#66ccff",
+            "#ff8000",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "className": "",
+        "x": 490,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "f7d42a6a.f2773",
+        "type": "mqtt-broker",
+        "name": "pi0",
+        "broker": "192.168.1.90",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "compatmode": false,
+        "protocolVersion": "4",
+        "keepalive": "0",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "sessionExpiry": ""
+    },
+    {
+        "id": "a8eec00.2bc294",
+        "type": "ui_group",
+        "name": "Bureau",
+        "tab": "4988bdbb.4732e4",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": true
+    },
+    {
+        "id": "4988bdbb.4732e4",
+        "type": "ui_tab",
+        "z": "933aac79c0fce8c5",
+        "name": "Ecran Principal",
+        "icon": "home",
+        "order": 2
+    }
+]
+
 Pour aller plus loin, amusez vous à ajouter home assistant et des sondes de lecture de la consommation électrique : [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) 
