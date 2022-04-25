@@ -77,7 +77,44 @@ Amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Tra
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
-Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau. Les petits "orange pi" ont une très faible consommation avec leur fréquence de travail qui s'ajuste à la charge : ce sont mes préférés
+Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau. 
+
+
+
+…/…
+
+pin1_check:
+
+  /* mosquitto_sub -d -t "#" */
+
+   Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_91CD9C/SENSOR', ... (213 bytes))
+{"TIC":{"ADCO":"041763022391","OPTARIF":"BASE","ISOUSC":25,"BASE":33351347,"PTEC":"TH..","IINST1":1,"IINST2":0,"IINST3":1,"IMAX1":60,"IMAX2":60,"IMAX3":60,"PMAX":4628,"PAPP":460,"HHPHC":"A","MOTDETAT":0,"PPOT":0}}
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/temperature', ... (2 bytes))
+20
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/humidity', ... (2 bytes))
+22
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/Cave_36/bmp/Temperature', ... (2 bytes))
+14
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_91CD9C/SENSOR', ... (213 bytes))
+{"TIC":{"ADCO":"041763022391","OPTARIF":"BASE","ISOUSC":25,"BASE":33351347,"PTEC":"TH..","IINST1":1,"IINST2":0,"IINST3":1,"IMAX1":60,"IMAX2":60,"IMAX3":60,"PMAX":4628,"PAPP":460,"HHPHC":"A","MOTDETAT":0,"PPOT":0}}
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/temperature', ... (2 bytes))
+20
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/humidity', ... (2 bytes))
+22
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_91CD9C/SENSOR', ... (213 bytes))
+{"TIC":{"ADCO":"041763022391","OPTARIF":"BASE","ISOUSC":25,"BASE":33351347,"PTEC":"TH..","IINST1":1,"IINST2":0,"IINST3":1,"IMAX1":60,"IMAX2":60,"IMAX3":60,"PMAX":4628,"PAPP":460,"HHPHC":"A","MOTDETAT":0,"PPOT":0}}
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/Cave_36/bmp/Temperature', ... (2 bytes))
+14
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/temperature', ... (2 bytes))
+20
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/humidity', ... (2 bytes))
+22
+
+…/…
+
+
+
+Les petits "orange pi" ont une très faible consommation avec leur fréquence de travail qui s'ajuste à la charge : ce sont mes préférés
 
 ![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-orange.png)
 
