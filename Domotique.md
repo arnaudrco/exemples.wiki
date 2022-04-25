@@ -101,4 +101,8 @@ L'outil [node-red](http://hallard.me/pitinfo/) associe des nœuds comme des briq
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-red.png)
 
+Amusez vous à ajouter des pièces ! Un capteur Wemos de température et de pression est installé à la cave et donne une bonne idée pour suivre le vieillissement des bouteilles 
+
+![cave](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-cave.png)
+
 Pour aller plus loin, amusez vous à ajouter home assistant et des sondes de lecture de la consommation électrique : [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) 
