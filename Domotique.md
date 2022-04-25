@@ -77,15 +77,11 @@ Amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Tra
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
-Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau. 
-
-
+Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau. Une sonde très pratique ! Ce n'est pas facile à lire mais vous avez un suivi de tous les messages reçus par un Orange Pi (orangepion) et 3 objets connectés de relevé de télémesure (tele), de commande de lumière (SonOff) et de capteur placé à la cave (Cave_36) en rentrant une seule ligne de commande
 
 -          mosquitto_sub -d -t "#" 
 
-  /* mosquitto_sub -d -t "#" */
-
-   Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_91CD9C/SENSOR', ... (213 bytes))
+Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_91CD9C/SENSOR', ... (213 bytes))
 {"TIC":{"ADCO":"041763022391","OPTARIF":"BASE","ISOUSC":25,"BASE":33351347,"PTEC":"TH..","IINST1":1,"IINST2":0,"IINST3":1,"IMAX1":60,"IMAX2":60,"IMAX3":60,"PMAX":4628,"PAPP":460,"HHPHC":"A","MOTDETAT":0,"PPOT":0}}
 Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT/temperature', ... (2 bytes))
 20
