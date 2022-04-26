@@ -34,7 +34,7 @@ Nous isolons par un opto-coupleur la sortie L1 L2 venant du compteur
 
 Le montage décrit dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/
 
-![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/opto.png)
+![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-814.png)
 
 Il est aussi possible d'utiliser les connecteurs C1 C2 pour remonter l'information si vous n'avez pas l'option heure creuse
 
