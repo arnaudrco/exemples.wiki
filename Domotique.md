@@ -125,6 +125,10 @@ vous pouvez créer autant de jauges que vous voulez en multipliant les noeuds
 
 ![jauge](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-jauge.png)
 
+c'est très pratique : amusez vous à choisir des tableaux de bords (dashboard) en les installant 
+
+![dashboard](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-dashboard.png)
+
 L'outil [node-red](http://hallard.me/pitinfo/) associe des nœuds comme des briques et vous reliez les nœuds ensemble
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-red.png)
