@@ -337,6 +337,10 @@ Amusez vous à importer ou exporter vos constructions de noeuds en les copiant d
     }
 ]
 
+Node red utilise le raccourci ctrl-i pour importer un fichier ou du texte collé dans le presse-papier
+
+![import](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-import.png)
+
 ## visualisation d'information par Domoticz
 
 La console Domoticz donne les informations brutes de tous les objets créés (devices)
