@@ -137,7 +137,11 @@ Amusez vous à ajouter des pièces ! Un capteur Wemos de température et de pres
 
 ![cave](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-cave.png)
 
-Amusez vous à importer ou exporter vos constructions de noeuds en les copiant dans le presse papier :
+Amusez vous à importer ou exporter vos constructions de noeuds ! Node red utilise le raccourci ctrl-i pour importer un fichier ou du texte collé dans le presse-papier
+
+![import](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-import.png)
+
+Copiez dans le presse papier :
 
 [
     {
@@ -337,9 +341,7 @@ Amusez vous à importer ou exporter vos constructions de noeuds en les copiant d
     }
 ]
 
-Node red utilise le raccourci ctrl-i pour importer un fichier ou du texte collé dans le presse-papier
 
-![import](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-import.png)
 
 ## visualisation d'information par Domoticz
 
