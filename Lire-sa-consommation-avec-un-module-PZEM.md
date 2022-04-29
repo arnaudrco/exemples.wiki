@@ -20,5 +20,16 @@ vous avez même une console
 
 ![console](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-console.png)
 
+Vous pouvez même automatiser la configuration de votre module en recopiant le texte 
+
+{“NAME”:“PZEM-004”,“GPIO”:[255,255,255,255,98,62,255,255,255,255,255,255,255],“FLAG”:15,“BASE”:18}
+
+Et si j'ai plusieurs modules PZEM ? Tasmota ne gère qu'un module : amusez vous à créer plusieurs PZEM
+
+https://github.com/xlyric/multi-Pzem-esp8266-domoticz
+
+ou l'écrire vous même à partir d'un arduino
+
+https://codeload.github.com/olehs/PZEM004T/zip/master
 
 [Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
