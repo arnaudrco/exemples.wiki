@@ -30,4 +30,4 @@ https://github.com/xlyric/multi-Pzem-esp8266-domoticz
 
 ou l'écrire vous même à partir d'un arduino et la bibliothèque https://codeload.github.com/olehs/PZEM004T/zip/master
 
-[Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
+amusez vous à [relever-ma-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
