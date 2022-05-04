@@ -1,6 +1,10 @@
 
 derniers ajouts :
 
+Des points d'accès fantômes avec un simple esp ! [wifi](https://github.com/spacehuhn/esp8266_beaconSpam/tree/master/esp8266_beaconSpam)
+
+![wifi](https://github.com/arnaudrco/exemples/blob/main/esp-beacon/wifi.png)
+
 ![miner des duinos](https://raw.githubusercontent.com/arnaudrco/exemples/main/esp32-duino-oled/duino-oled.png)
 
 [miner des duinos](https://github.com/arnaudrco/exemples/blob/main/esp32-duino-oled) avec un simple esp !
