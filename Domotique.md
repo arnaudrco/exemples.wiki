@@ -73,7 +73,7 @@ notre esp tasmota est bavard en fait : si nous ouvrons l'onglet console, les mes
 
 ## échanges d'information par MQTT
 
-Amusez vous à échanger des informations ! L'outil "Message Queue Telemetry Transport"  est très pratique et bien illustré dans [mqtt](https://www.sigmdel.ca/michel/ha/domo/domo_03_fr.html#MQTTinDomoticz) : il va servir de sonde pour lire ou écrire tous les messages des objets connectés très facilement. 
+Amusez vous à échanger des informations ! Vous utilisez déjà HTTP pour rentrer une adresse sur le réseau. MQTT est beaucoup moins gourmand en ressources que HTTP. L'outil "Message Queue Telemetry Transport"  est très pratique et bien illustré dans [mqtt](https://www.sigmdel.ca/michel/ha/domo/domo_03_fr.html#MQTTinDomoticz) : il va servi pour lire ou écrire tous les messages des objets connectés très facilement. 
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
