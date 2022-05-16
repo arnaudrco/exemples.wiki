@@ -50,7 +50,7 @@ esp-easy avec un GPS
 
 ## Tasmota
 
-La sonde ampèremétrique pzem est très pratique avec des sorties RX et TX pour se brancher sur une prise USB ou un module connecté
+Tasmota est très pratique pour relier des capteurs et les visualiser. Amusez-vous à connecter la sonde ampèremétrique pzem avec ses broches RX et TX sur une prise USB ou un module connecté
 
 ![pzem](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-pzem.png)
 
