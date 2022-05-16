@@ -45,6 +45,8 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 
 Amusez vous à monter des jouets ! Vous trouverez dans [jouets](https://github.com/anumby-source/jouets/wiki) les fichiers pdf avec des explications sur les montages et les [codes](https://github.com/arnaudrco/exemples)
 
+Retrouver des exemples de [domotique](https://github.com/arnaudrco/exemples/wiki/Domotique)
+
 
 
 
