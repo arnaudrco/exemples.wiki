@@ -6,11 +6,11 @@ avec un générateur de fréquence réglé sur 50 Hz et une longueur d'impulsion
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo.png)
 
-Nous pouvons nous amuser à ajouter un compteur 4017 en reliant le générateur et l'entrée horloge (CLK)
+Nous pouvons nous amuser à ajouter un compteur CD 4017 en reliant le générateur et l'entrée horloge (CLK)
 
 ![4017](https://github.com/arnaudrco/exemples/blob/main/servo/servo-4017.png)
 
-avec un générateur de fréquence réglé sur 500 Hz et un compteur 4017 qui divise par 10  
+avec un générateur de fréquence réglé sur 500 Hz et le compteur qui divise par 10  
 
 ![servo-10](https://github.com/arnaudrco/exemples/blob/main/servo/servo-10.png)
 
