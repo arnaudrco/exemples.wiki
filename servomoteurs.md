@@ -6,7 +6,7 @@ avec un générateur de fréquence réglé sur 50 Hz et une longueur d'impulsion
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo.png)
 
-Nous pouvons nous amuser à ajouter un compteur 4017 
+Nous pouvons nous amuser à ajouter un compteur 4017 en reliant le générateur et l'entrée horloge (CLK)
 
 ![4017](https://github.com/arnaudrco/exemples/blob/main/servo/servo-4017.png)
 
@@ -14,4 +14,4 @@ avec un générateur de fréquence réglé sur 500 Hz et un compteur 4017 qui di
 
 ![servo-10](https://github.com/arnaudrco/exemples/blob/main/servo/servo-10.png)
 
-
+https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture
