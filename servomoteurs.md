@@ -2,7 +2,7 @@ les  [servomoteurs](http://www.lirtex.com/fr/robotics/servo-motors-information-a
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo-fonctionnement.png)
 
-avec un générateur de fréquence réglé sur 50 Hz et une longueur d'impulsion de 3% à 15% de la période 
+avec un générateur de fréquence réglé sur 50 Hz et une longueur d'impulsion de 5% à 10% de la période 
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo.png)
 
