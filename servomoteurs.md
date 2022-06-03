@@ -4,15 +4,15 @@ les  [servomoteurs](http://www.lirtex.com/fr/robotics/servo-motors-information-a
 
 Des appareils spécifiques fournissent des testeurs de servomoteurs mais un simple générateur de fréquence avec une fonction "duty" fait l'affaire ! 
 
-avec le générateur de fréquence réglé sur 50 Hz et une longueur d'impulsion de 5% à 10% de la période "duty" 
+Réglons le générateur de fréquence sur 50 Hz et une longueur d'impulsion de 5% à 10% de la période "duty" 
 
-avec une fréquence de 50 Hz la période est de 20 ms
+Avec une fréquence de 50 Hz la période est de 20 ms, et le niveau à l'état haut 5% à 10% de 20 ms soit 1ms à 2ms, exactement ce que nous voulions !
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo.png)
 
 Mais un générateur de fréquence sans la fonction "duty" fait l'affaire ! Nous pouvons nous amuser à ajouter un compteur CD 4017 en reliant le générateur et l'entrée horloge (CLK)
 
-avec une fréquence de 500 Hz la période est de 2 ms soit pour 10 impulsions les 20 ms de notre précédent générateur
+avec une fréquence de 500 Hz la période est de 2 ms soit pour 10 impulsions les 20 ms de notre précédent générateur. en faisant varier la fréquence de 500 Hz à 1000 Hz nous retrouvons nos impulsions de 2ms à 1ms !
 
 ![4017](https://github.com/arnaudrco/exemples/blob/main/servo/servo-4017.png)
 
