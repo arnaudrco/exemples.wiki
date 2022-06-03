@@ -2,11 +2,17 @@ les  [servomoteurs](http://www.lirtex.com/fr/robotics/servo-motors-information-a
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo-fonctionnement.png)
 
-avec un générateur de fréquence réglé sur 50 Hz et une longueur d'impulsion de 5% à 10% de la période 
+Des appareils spécifiques fournissent des testeurs de servomoteurs mais un simple générateur de fréquence avec une fonction "duty" fait l'affaire ! 
+
+avec le générateur de fréquence réglé sur 50 Hz et une longueur d'impulsion de 5% à 10% de la période "duty" 
+
+avec une fréquence de 50 Hz la période est de 20 ms
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo.png)
 
-Nous pouvons nous amuser à ajouter un compteur CD 4017 en reliant le générateur et l'entrée horloge (CLK)
+Mais un générateur de fréquence sans la fonction "duty" fait l'affaire ! Nous pouvons nous amuser à ajouter un compteur CD 4017 en reliant le générateur et l'entrée horloge (CLK)
+
+avec une fréquence de 500 Hz la période est de 2 ms soit pour 10 impulsions les 20 ms de notre précédent générateur
 
 ![4017](https://github.com/arnaudrco/exemples/blob/main/servo/servo-4017.png)
 
