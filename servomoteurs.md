@@ -16,7 +16,7 @@ avec une fréquence de 500 Hz la période est de 2 ms soit pour 10 impulsions le
 
 ![4017](https://github.com/arnaudrco/exemples/blob/main/servo/servo-4017.png)
 
-avec un générateur de fréquence réglé sur 500 Hz et le compteur qui divise par 10  
+Montage avec un générateur de fréquence réglé sur 500 Hz et le compteur qui divise par 10  
 
 ![servo-10](https://github.com/arnaudrco/exemples/blob/main/servo/servo-10.png)
 
