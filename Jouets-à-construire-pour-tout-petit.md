@@ -4,4 +4,4 @@ Certains enfants adorents jouer avec de vrais fils électriques et cela peut com
 
 Avec une boite en bois je perce des emplacements pour des fiches "bananes" qui seront rangées dans la boîte 
 
-![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit.png)
+![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-bois.png)
