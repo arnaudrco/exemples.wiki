@@ -32,7 +32,7 @@ Voulez vous comprendre le fonctionnement des appareils électroniques qui nous e
 Vous pouvez être accompagnés pour réaliser un montage pour économiser l’énergie,  pour recycler des anciens jouets,  ou jouer avec des composants : des cellules photovoltaïques pour réaliser un tracker solaire , un détecteur de CO2 pour mesurer la pollution, un colorimètre pour faire un caméléon , un capteur de pression-température-humidité  pour une station météo, un détecteur à ultra-son pour une harpe musicale, ou une installation de domotique, des objets connectés, un robot, un arrosage pour un jardin partagé …
 Nous proposons des ateliers numériques gratuits sous forme d’une boîte à outils pour monter des petits projets à partir de composants économiques, sans développer de code, avec l’environnement de développement « arduino » ou un simple paramétrage. En associant des bibliothèques toutes faites de composants, nous pouvons ainsi tester de multiples capteurs ou réaliser des projets ensemble
 
-5 niveaux sont proposés ( électronique, arduino, wifi, robot, système )
+5 [niveaux](https://github.com/anumby-source/jouets/wiki) sont proposés ( électronique, arduino, wifi, robot, système )
 
 niveau 1  : préparation de la boite à outils ; recyclage d'appareils ménagers, de jouets : garder des composants ; garder des bouts des fils électriques, récupérer des fiches, des prises USB, demander aux ateliers une plaque de circuit  "breadbord" pour réaliser des montages sans soudure
 
