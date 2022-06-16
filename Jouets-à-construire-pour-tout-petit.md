@@ -5,3 +5,7 @@ Certains enfants adorents jouer avec de vrais fils électriques et cela peut com
 Avec une boite en bois je perce des emplacements pour des fiches "bananes" qui seront rangées dans la boîte 
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-bois.png)
+
+Dans la boîte, j'installe une pile rechargeable avec une résistance de 4,7 ohms pour éviter les court-circuits
+
+![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-dedans.png)
