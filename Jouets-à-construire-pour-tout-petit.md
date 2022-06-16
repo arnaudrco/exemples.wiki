@@ -2,7 +2,7 @@ Certains enfants adorents jouer avec de vrais fils électriques et cela peut com
 
 ![kit](https://github.com/arnaudrco/exemples/blob/main/kit.png)
 
-Avec une boite en bois je perce des emplacements pour des fiches "bananes" qui seront rangées dans la boîte 
+J'ai préféré faire un bloc indépendant pour la batterie. Avec une boite en bois je perce des emplacements pour des fiches "bananes" qui seront rangées dans la boîte 
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-bois.png)
 
