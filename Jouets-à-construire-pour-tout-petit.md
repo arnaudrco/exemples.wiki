@@ -6,6 +6,6 @@ Avec une boite en bois je perce des emplacements pour des fiches "bananes" qui s
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-bois.png)
 
-Dans la boîte, j'installe une pile rechargeable avec une résistance de 4,7 ohms pour éviter les court-circuits
+Dans la boîte, j'installe une pile rechargeable avec une résistance de 4,7 ohms pour éviter les court-circuits. Je m'amuse à ajouter une LED  cachée dans le "E" de délicieux et une résistance de 150 ohms !
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-dedans.png)
