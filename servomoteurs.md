@@ -20,4 +20,6 @@ Montage avec un générateur de fréquence réglé sur 500 Hz et le compteur qui
 
 ![servo-10](https://github.com/arnaudrco/exemples/blob/main/servo/servo-10.png)
 
+Les possibilités sont nombreuses pour apprendre la logique et créer de nouveaux montages : avec un compteur, nous créons une séquence de commande de 10 moteurs  avec un seul fil !
+
 Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
