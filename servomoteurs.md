@@ -30,4 +30,8 @@ avec un module arduino et un joystick, nous commandons 2 servo-moteurs
 
 [accès au code pour générer une séquence de commande](https://github.com/arnaudrco/exemples/tree/main/servo)
 
+Avec un oscilloscope, la séquence de commande est en haut en jaune. Nous avons aussi ajouté un condensateur qui se décharge à chaque nouvelle impulsion : il commande la synchronisation : le reset de notre 4017.
+
+![signal](https://github.com/arnaudrco/exemples/blob/main/servo/servo-signal.png)
+
 Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
