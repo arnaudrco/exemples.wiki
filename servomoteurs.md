@@ -28,6 +28,6 @@ avec un module arduino et un joystick, nous commandons 2 servo-moteurs
 
 ![joystick](https://github.com/arnaudrco/exemples/blob/main/servo/servo-joystick.png)
 
-[accès au code](https://github.com/arnaudrco/exemples/tree/main/servo)
+[accès au code pour générer une séquence de commande](https://github.com/arnaudrco/exemples/tree/main/servo)
 
 Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
