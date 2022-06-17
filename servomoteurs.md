@@ -30,7 +30,7 @@ avec un module arduino et un joystick, nous commandons 2 servo-moteurs
 
 [accès au code pour générer une séquence de commande](https://github.com/arnaudrco/exemples/tree/main/servo)
 
-Avec un oscilloscope, la séquence de commande est en haut en jaune. Pour réaliser une commande sans fil, nous branchons la commande sur l'entrée d'un emetteur. Pour le récepteur nous avons  ajouté un condensateur qui se décharge à chaque nouvelle impulsion : il commande la synchronisation avec la pin MR (master reset pin 15) de notre 4017.
+Avec un oscilloscope, la séquence de commande est en haut en jaune. Pour réaliser une commande sans fil, nous branchons la commande sur l'entrée d'un emetteur. Pour le récepteur nous avons  ajouté un condensateur qui se décharge à chaque nouvelle impulsion représenté en bleu. C'est une capacité 47 nF avec une résistance de 100 Kohms qui il commande la synchronisation avec la pin MR (master reset pin 15) de notre 4017 à chaque nouvelle trame de 20ms.
 
 ![signal](https://github.com/arnaudrco/exemples/blob/main/servo/servo-signal.png)
 
