@@ -4,7 +4,7 @@ Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy.png)
 
-la librairie Gamer à enregistrer lors de la première fois  
+la librairie Gamer est à enregistrer lors de la première compilation  
 
 https://github.com/techwillsaveus/Gamer/tree/master/examples
 
