@@ -12,3 +12,6 @@ https://github.com/rikcross/TWSU
 
 https://github.com/mattbrailsford/DiyGamer
 
+Paint : dessin d'un motif 8x8 pixels
+start pour enregistrer ou effacer un pixel
+déplacement avec les flèches de direction
