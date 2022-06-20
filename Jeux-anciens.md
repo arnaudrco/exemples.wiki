@@ -4,7 +4,7 @@ Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy.png)
 
-8 ans, c'est une éternité en informatique ! Les liens sont brisés sur le site du constucteur coréen ; la librairie Gamer est à enregistrer lors de la première compilation  
+8 ans, c'est une éternité en informatique ! Les liens sont brisés sur le site du constucteur coréen ; la librairie Gamer est à enregistrer lors de la première compilation ; amusez vous à jouer avec les chaines de caractères (printString), la cellule sensible à la lumière, le capteur IR de télécommande, les LEDs etc.
 
 Paint : dessin d'un motif 8x8 pixels
 
