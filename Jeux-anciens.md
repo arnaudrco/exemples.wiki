@@ -1,10 +1,10 @@
 Réparation de jeux anciens
 
-Les liens sont brisés sur le site du constucteur. Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
+Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy.png)
 
-la librairie Gamer est à enregistrer lors de la première compilation  
+Les liens sont brisés sur le site du constucteur coréen ; la librairie Gamer est à enregistrer lors de la première compilation  
 
 https://github.com/techwillsaveus/Gamer/tree/master/examples
 
