@@ -7,7 +7,9 @@ Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
 8 ans, c'est une éternité en informatique ! Les liens sont brisés sur le site du constucteur coréen ; la librairie Gamer est à enregistrer lors de la première compilation  
 
 Paint : dessin d'un motif 8x8 pixels
+
 start pour enregistrer ou effacer un pixel
+
 déplacement avec les flèches de direction
 
 Voici plein d'idées de montages 
