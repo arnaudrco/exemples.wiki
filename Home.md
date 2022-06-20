@@ -7,6 +7,7 @@ Sommaire:
 1. [Exemples](#Exemples)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [ Jouets anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
