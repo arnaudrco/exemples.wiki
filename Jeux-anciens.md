@@ -1,5 +1,13 @@
 Réparation de jeux anciens
 
+# Kits arduino
+
+![diy](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/bateau.png)
+
+https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo
+
+# Kit DIY-gamer
+
 Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy.png)
