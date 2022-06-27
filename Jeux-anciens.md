@@ -6,6 +6,10 @@ Réparation de jeux anciens
 
 https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo
 
+Avec l'immense bibliothèque de jeux sous arduino, amusez vous à ajouter des cartes (shield)
+
+![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-bouclier.png)
+
 # Kit DIY-gamer
 
 Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
