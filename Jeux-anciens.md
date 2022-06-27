@@ -2,7 +2,7 @@ Réparation de jeux anciens
 
 # Kits arduino
 
-Avec l'immense bibliothèque de jeux sous arduino, amusez vous à ajouter des cartes (shield) avec des joysticks, des leds, un buzzer 
+Avec l'immense bibliothèque de jeux sous [arduino](https://github.com/arnaudrco/exemples/tree/main/ateliers-arduino) , amusez vous à ajouter des cartes (shield) avec des joysticks, des leds, un buzzer 
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-bouclier.png)
 
