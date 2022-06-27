@@ -2,19 +2,20 @@ Réparation de jeux anciens
 
 # Kits arduino
 
-Un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) avec un arduino pour faire plein de jouets nouveaux comme une télécommande de bateau 
-
-![diy](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/bateau.png)
-
-https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo
-
-Avec l'immense bibliothèque de jeux sous arduino, amusez vous à ajouter des cartes (shield) avec des joysticks, des leds, des servomoteurs 
+Avec l'immense bibliothèque de jeux sous arduino, amusez vous à ajouter des cartes (shield) avec des joysticks, des leds, un buzzer 
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-bouclier.png)
 
 Amusez vous à ajouter des  [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-servo.png)
+
+Un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) avec un arduino pour faire plein de jouets nouveaux comme une télécommande de bateau 
+
+![diy](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/bateau.png)
+
+https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo
+
 # Kit DIY-gamer
 
 Le kit DIY-gamer de TWSU fonctionne avec un arduino uno
