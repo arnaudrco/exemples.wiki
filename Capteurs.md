@@ -75,6 +75,12 @@ Le code pour utiliser un HCM5883 avec un afficheur NOKIA de récupération est [
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/clique-et-test/board5110-compas/test.png)
 
-## capteur CO2, CO, poussière
+## tester chaque capteur avec un vieil afficheur Nokia
+
+Amusez vous a assembler des capteurs et un afficheur pour comprendre leur fonctionnement !
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/clique-et-test/test-detecteur.png)
 
 https://github.com/arnaudrco/exemples/tree/main/clique-et-test
+
+https://github.com/anumby-source/jouets/wiki
