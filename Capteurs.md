@@ -1,5 +1,6 @@
 Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes de capteurs disponibles pour arduino : nous avons regroupé les montages des exemples suivant les types de capteurs. Une réristance thermique va utiliser 2 fils. Certains n'utilisent qu'un seul fil de commande et deux fils d'alimentation, d'autres dialoguent avec l'automate avec 2 fils de commande ( emission / réception RX TX ) ou un protocole numérique 
 
+
 # capteurs  analogiques
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/solaire.png)
@@ -21,6 +22,7 @@ capteur de temperature ds18b20
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ds18b20.png)
 
 # capteurs  avec deux fils de commande
+
 
 ## utilisation d'accéléromètres 
 
@@ -66,3 +68,13 @@ Une webcam est utilisée dans le projet en cours  [developpement-voiture](https:
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/webcam.png)
 
 La webcam se connecte sur l'[électronique-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
+
+## capteur  de champ magnétique
+
+Le code pour utiliser un HCM5883 avec un afficheur NOKIA de récupération est [ici](https://github.com/arnaudrco/exemples/blob/main/clique-et-test/board5110-compas)
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/clique-et-test/board5110-compas/test.png)
+
+## capteur CO2, CO, poussière
+
+https://github.com/arnaudrco/exemples/tree/main/clique-et-test
