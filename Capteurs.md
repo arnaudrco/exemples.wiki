@@ -75,7 +75,7 @@ Le code pour utiliser un HCM5883 avec un afficheur NOKIA de récupération est [
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/clique-et-test/board5110-compas/test.png)
 
-## tester chaque capteur avec un vieil afficheur Nokia
+## tester chaque capteur avec un afficheur 
 
 Amusez vous a assembler des capteurs et un afficheur pour comprendre leur fonctionnement !
 
