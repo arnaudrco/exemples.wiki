@@ -42,6 +42,12 @@ Nous pouvons aussi l'utiliser pour faire de la colorimètrie ( rubrique capteurs
 
 # afficheurs avec trois fils de commande
 
+## écran Nokia 5110
+
+Les écrans Nokia se branche directement sur la plaque de montage
+
+![co2](https://github.com/arnaudrco/exemples/blob/main/clique-et-test/board_5110_ccs811_rco/co2.png)
+
 Les afficheurs ili9341 utilisent 3 fils ( protocole SPI). Ne pas oublier de mettre les autres fils sur la masse ( état 0 ) ou la tension (3V pour l'état 1) en suivant les exemples.
 
 https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/esp8266-weather-station-StEtienne/read-meteo.pdf
