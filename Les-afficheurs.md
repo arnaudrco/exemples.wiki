@@ -44,9 +44,11 @@ Nous pouvons aussi l'utiliser pour faire de la colorimètrie ( rubrique capteurs
 
 ## écran Nokia 5110
 
-Les écrans Nokia se branche directement sur la plaque de montage
+Les écrans Nokia se branche directement sur la plaque de montage en repérant la masse GND sur l'écran et arduino avec un exemple de code de test  [ici](https://github.com/arnaudrco/exemples/tree/main/clique-et-test/board)
 
 ![co2](https://github.com/arnaudrco/exemples/blob/main/clique-et-test/board_5110_ccs811_rco/co2.png)
+
+voir d'autres capteurs sur https://github.com/arnaudrco/exemples/wiki/Capteurs
 
 Les afficheurs ili9341 utilisent 3 fils ( protocole SPI). Ne pas oublier de mettre les autres fils sur la masse ( état 0 ) ou la tension (3V pour l'état 1) en suivant les exemples.
 
