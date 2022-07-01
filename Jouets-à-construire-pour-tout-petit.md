@@ -9,3 +9,7 @@ J'ai préféré faire un bloc indépendant pour la batterie. Avec une boite en b
 Dans la boîte, j'installe une pile rechargeable avec une résistance de 4,7 ohms pour éviter les court-circuits. Je m'amuse à ajouter une LED  cachée dans le "E" de délicieux et une résistance de 150 ohms !
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-dedans.png)
+
+Amusez vous à ajouter des douilles supplémentaires !
+
+![kit-bois](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy-haut.png)
