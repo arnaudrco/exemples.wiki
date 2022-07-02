@@ -10,6 +10,10 @@ Dans la boîte, j'installe une pile rechargeable avec une résistance de 4,7 ohm
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/kit-dedans.png)
 
+Maintenant, amusez vous à récupérer un vieux moteur, des ampoules ou un buzzer ancien et branchez les avec des fiches "bananes" !
+
+https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-banane.png
+
 Amusez vous à ajouter des douilles supplémentaires ! Ici, nous avons 3 prises rouges (+), 3 noires (-), et 2 plots intermédiaires au milieu pour monter 2 appareils en série
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy-haut.png)
