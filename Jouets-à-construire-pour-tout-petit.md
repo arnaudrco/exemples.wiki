@@ -18,4 +18,4 @@ Amusez vous à ajouter des douilles supplémentaires ! Ici, nous avons 3 prises 
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy-haut.png)
 
-https://github.com/anumby-source/jouets/wiki
+Pour aller plus loin https://github.com/anumby-source/jouets/wiki
