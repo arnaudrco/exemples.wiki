@@ -17,3 +17,5 @@ Maintenant, amusez vous à récupérer un vieux moteur, des ampoules ou un buzze
 Amusez vous à ajouter des douilles supplémentaires ! Ici, nous avons 3 prises rouges (+), 3 noires (-), et 2 plots intermédiaires au milieu pour monter 2 appareils en série
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy-haut.png)
+
+https://github.com/anumby-source/jouets/wiki
