@@ -35,3 +35,8 @@ Avec un oscilloscope, la séquence de commande est en haut en jaune. Pour réali
 ![signal](https://github.com/arnaudrco/exemples/blob/main/servo/servo-signal.png)
 
 Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
+
+Avec un module mpu9250 nous avons un servomoteur asservi en angle
+
+https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
+
