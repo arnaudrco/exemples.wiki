@@ -30,6 +30,10 @@ ce sont des composants très répandus, économiques et efficaces
 
 [utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression
 
+Amusez vous à monter un servomoteur avec votre accéléromètre
+
+https://github.com/anumby-source/jouets/tree/main/board_9250_servo
+
 
 ## caméléon
 
