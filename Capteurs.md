@@ -32,8 +32,7 @@ ce sont des composants très répandus, économiques et efficaces
 
 Amusez vous à monter un servomoteur avec votre accéléromètre
 
-https://github.com/anumby-source/jouets/tree/main/board_9250_servo
-
+https://github.com/arnaudrco/exemples/blob/main/de-accelerometre/6050/6050.ino
 
 ## caméléon
 
