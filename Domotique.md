@@ -77,6 +77,10 @@ Amusez vous à échanger des informations ! Vous utilisez déjà HTTP pour rentr
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
+[Mosquitto](https://randomnerdtutorials.com/esp32-mqtt-publish-subscribe-arduino-ide/) va écrire des messages vers des objets connectés 
+
+![Visio](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/mosquitto-out.png)
+
 Pour réaliser un banc de test, amusez vous à programmer un lecteur de message mqtt comme mosquitto sur un petit raspberry ou un orange pi en notant son adresse sur le réseau. Une sonde très pratique ! Ce n'est pas facile à lire mais vous avez un suivi de tous les messages reçus par un Orange Pi (orangepion) et 3 objets connectés de relevé de télémesure (tele), de commande de lumière (SonOff) et de capteur placé à la cave (Cave_36) en rentrant une seule ligne de commande
 
 -          mosquitto_sub -d -t "#" 
