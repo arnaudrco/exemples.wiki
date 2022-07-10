@@ -4,7 +4,7 @@ Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 
 
 ![tele](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-tele.png)
 
-Nous pouvons relever notre comsommation LINKY avec un simple esp relié au compteur Linky avec un opto-coupleur PC814 ! Cet article utilise [Charles Hallard](https://github.com/hallard/WeMos-TIC)
+Nous pouvons relever notre comsommation LINKY avec un simple esp relié au compteur Linky avec un opto-coupleur PC814 ! Pour aller plus loins consulter le [github](https://github.com/hallard/WeMos-TIC)
 
 ![tasmota](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/tasmota.png)
 
