@@ -1,8 +1,10 @@
 # Afficher des données par MQTT 
 
-Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans PC et sans smartphone. 
+Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans PC et sans smartphone. Avec un esp et un afficheur OLED, je récupère la température d'un capteur distant n'importe ou sur le réseau. 
 
 ![test](https://github.com/arnaudrco/exemples/blob/main/mqtt-dht/mqtt.png)
+
+le code se trouve [ici][https://github.com/arnaudrco/exemples/tree/main/mqtt-dht)
 
 merci à Julio de Bures pour son aide
 
