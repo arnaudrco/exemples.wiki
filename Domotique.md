@@ -72,7 +72,9 @@ notre esp tasmota est bavard en fait : si nous ouvrons l'onglet console, les mes
 
 # automatismes
 
-https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT
+## un réseau sans logiciel de domotique avec MQTT
+
+[un réseau sans logiciel de domotique avec MQTT](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT)
 
 
 ## visualisation d'information par node-red
