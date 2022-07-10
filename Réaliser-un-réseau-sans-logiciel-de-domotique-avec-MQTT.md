@@ -1,7 +1,10 @@
 # Afficher des données par MQTT 
 
+Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans PC et sans smartphone. 
+
 ![test](https://github.com/arnaudrco/exemples/blob/main/mqtt-dht/mqtt.png)
 
+merci à Julio de Bures pour son aide
 
 ## échanges d'information par MQTT
 
