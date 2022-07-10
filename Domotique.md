@@ -5,7 +5,7 @@ Sommaire:
 1. [des objets connectés](#objets)
 1. [un réseau de communication](https://github.com/arnaudrco/exemples/wiki/reseau)
 1. [un réseau sans logiciel de domotique avec MQTT](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT)
-1. [les automatismes](https://github.com/arnaudrco/exemples/wiki/automatismes)
+1. [les logiciels des domotique](#automatismes)
 1. [Une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
 1. [Lire sa consommation avec un esp relié au compteur LINKY](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
 1. [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
