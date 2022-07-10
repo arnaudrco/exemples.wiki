@@ -4,7 +4,7 @@ Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans P
 
 ![test](https://github.com/arnaudrco/exemples/blob/main/mqtt-dht/mqtt.png)
 
-le code se trouve [ici][https://github.com/arnaudrco/exemples/tree/main/mqtt-dht)
+le code se trouve [ici](https://github.com/arnaudrco/exemples/tree/main/mqtt-dht)
 
 merci à Julio de Bures pour son aide
 
