@@ -1,8 +1,14 @@
 # Afficher des données par MQTT 
 
-Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans PC et sans smartphone. Avec un esp et un afficheur OLED, je récupère la température d'un capteur distant n'importe ou sur le réseau. 
+Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans PC et sans smartphone. Avec un esp et un afficheur OLED, je récupère la température d'un capteur distant n'importe ou sur le réseau. Voici un automate pour communiquer entre 2 objets connectés 
 
 ![test](https://github.com/arnaudrco/exemples/blob/main/mqtt-dht/mqtt.png)
+
+1) Sur l'objet connecté distant : déclarer dans son protocole MQTT un "topic", par exemple une temperature d'un capteur DHT sur un dispositif SonOff sur le topic "/SonOffExp/DHT/temperature"
+
+2) Sur votre esp, recopier le logiciel pour lire l'information distante publiée sur le topic déclaré dans MQTT_SERIAL_RECEIVER_CH
+
+3) brancher l'écran OLED sur les pins 26, 25 pour  SDA et SCL : l'écran OLED va lire "24" si la température lue est de 24°
 
 le code se trouve [ici](https://github.com/arnaudrco/exemples/tree/main/mqtt-dht)
 
