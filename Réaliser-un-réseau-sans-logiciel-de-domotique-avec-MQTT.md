@@ -10,7 +10,7 @@ Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans P
 
 3) brancher l'écran OLED sur les pins 26, 25 pour  SDA et SCL : l'écran OLED va lire "24" si la température lue est de 24°
 
-le code se trouve [ici](https://github.com/arnaudrco/exemples/tree/main/mqtt-dht)
+le code se trouve [ici](https://github.com/arnaudrco/exemples/tree/main/mqtt-dht) ou pour plusieurs topics [ici](https://github.com/arnaudrco/exemples/blob/main/mqtt-double/mqtt-double.ino)
 
 merci à Julio de Bures pour son aide
 
