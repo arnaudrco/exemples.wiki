@@ -6,6 +6,10 @@ Avec l'immense bibliothèque de jeux sous [arduino](https://github.com/arnaudrco
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-bouclier.png)
 
+Pour afficher des segments le code est [ici](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/Led_Display/Led_Display.ino)
+
+![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/Led_Display/dyi-multi.png)
+
 Amusez vous à ajouter des  [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-servo.png)
