@@ -4,7 +4,7 @@ Générateurs et mesures de toutes sortes :
 
 capteur de champ magnétique
 
-Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer
+Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors
 
 https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME.md
 
