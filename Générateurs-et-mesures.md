@@ -2,6 +2,12 @@ Générateurs et mesures de toutes sortes :
 
 # champ magnétique
 
+capteur de champ magnétique
+
+Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer
+
+https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME.md
+
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/champ.png)
 
 # fréquences 
