@@ -10,6 +10,11 @@ https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME.md
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/champ.png)
 
+Le montage utilise 2 oscillateurs de Colpitts branchés sur une porte logique NAND d'un circuit intégré très économique CD4011
+
+![colpitts](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/colpitts.png)
+
+
 # fréquences 
 
 
