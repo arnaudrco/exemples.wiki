@@ -14,6 +14,7 @@ Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND 
 
 ![colpitts](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/colpitts.png)
 
+http://schema-montage-electronique.blogspot.com/2012/09/un-detecteur-de-metaux-tres-sensible.html
 
 # fréquences 
 
