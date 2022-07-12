@@ -62,7 +62,9 @@ Client mosqsub|2821-orangepion received PUBLISH (d0, q0, r0, m0, '/SonOffExp/DHT
 Les petits "orange pi" ont une très faible consommation avec leur fréquence de travail qui s'ajuste à la charge : ce sont mes préférés
 
 ![orange](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-orange.png)
-
+https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation
 Pour les experts en récupération, un ancien serveur Wyze peut faire un excellente sonde MQTT et faire tourner Domoticz
 
 ![wyze](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-wyse.png)
+
+Allez plus loin pour [connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
