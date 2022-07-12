@@ -10,6 +10,8 @@ Pour afficher des segments le code est [ici](https://github.com/arnaudrco/exempl
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/Led_Display/dyi-multi.png)
 
+Pour le shield joystick, la bibliothèque est [ici](https://github.com/arnaudrco/exemples/tree/main/DIY-gamer/shield-joystick)
+
 Amusez vous à ajouter des  [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
 ![diy](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/kit-servo.png)
