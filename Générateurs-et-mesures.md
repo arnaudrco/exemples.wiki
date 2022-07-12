@@ -1,5 +1,9 @@
 Générateurs et mesures de toutes sortes : 
 
+# champ magnétique
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/champ.png)
+
 # fréquences 
 
 
