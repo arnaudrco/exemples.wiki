@@ -25,7 +25,7 @@ Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND 
 
 https://user-images.githubusercontent.com/90700891/178440713-50278df6-b641-4403-97e2-cd89286fb585.mp4
 
-Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND d'un circuit intégré très économique CD4011
+Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND du circuit intégré CD4011
 
 capacités suivant la self : 2 x 2 nF pour une fréquence de 200 KHz
 
