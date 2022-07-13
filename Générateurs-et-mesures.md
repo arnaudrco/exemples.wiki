@@ -8,6 +8,16 @@ Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récup�
 
 https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME.md
 
+Nous utilisons un circuit économique CD4011 composé de 4 portes logiques "et" suivies de "non" logique 
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/4011-logique.png)
+
+Le schéma électrique
+
+![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/4011.png)
+
+Le montage électrique sur une plaquette epoxy
+
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/champ.png)
 
 Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND d'un circuit intégré très économique CD4011
