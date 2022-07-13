@@ -10,7 +10,7 @@ Nous utilisons un circuit économique CD4011 composé de 4 portes logiques "et" 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/4011-logique.png)
 
-Le schéma électrique
+Le schéma électrique version piézoélectrique  (à brancher sur la sortie à droite) 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/4011.png)
 
