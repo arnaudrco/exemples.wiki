@@ -22,6 +22,29 @@ Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND 
 
 ![colpitts](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/colpitts.png)
 
+
+https://user-images.githubusercontent.com/90700891/178440713-50278df6-b641-4403-97e2-cd89286fb585.mp4
+
+Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND d'un circuit intégré très économique CD4011
+
+capacités suivant la self : 2 x 2 nF pour une fréquence de 200 KHz
+
+capacités suivant le nombre de tours de fil téléphone : 2 x 22 nF pour 3 m de fil
+ 
+Pour le filtre passe bas :résistance de 15 Kohms avec une capacité de 22 nF
+
+La porte NAND prend en entrée les 2 oscillateurs et fournit un signal dont la valeur moyenne est de 3/4 du voltage du 4011
+
+résistance ajoutée de 47 Kohms vers la masse 
+
+Calcul du colpitts :
+
+![colpitts](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/colpitss-calcul.png)
+
+Passe bas d'ordre 1 :
+
+![passe bas](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/passe-bas.png)
+
 http://schema-montage-electronique.blogspot.com/2012/09/un-detecteur-de-metaux-tres-sensible.html
 
 # fréquences 
