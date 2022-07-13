@@ -41,7 +41,7 @@ Calcul du colpitts :
 
 ![colpitts](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/colpitss-calcul.png)
 
-Passe bas d'ordre 1 :
+Passe bas d'ordre 1 pour ne garder que les fréquences audibles sous 20 KHz
 
 ![passe bas](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/passe-bas.png)
 
