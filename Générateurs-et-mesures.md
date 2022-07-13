@@ -2,9 +2,7 @@ Générateurs et mesures de toutes sortes :
 
 # champ magnétique
 
-capteur de champ magnétique
-
-Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors
+Un capteur de champ magnétique existe tout intégré dans la rubrique sur les capteurs [ici](https://github.com/arnaudrco/exemples/wiki/Capteurs). Mais je peux le faire aussi avec un simple circuit logique. Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors
 
 https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME.md
 
@@ -16,7 +14,7 @@ Le schéma électrique
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/4011.png)
 
-Le montage électrique sur une plaquette epoxy
+Le montage électrique sur une plaquette époxy
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/champ.png)
 
