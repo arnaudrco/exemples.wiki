@@ -1,6 +1,32 @@
 Banc électronique Proto 204
 
 # Mode d'emploi
+
+A = alim 5V
+B = alim 3 à 15V
+connecteurs pour A et B 
+Compteur / chrono numérique
+détection sonore sur HP
+
+Base de temps fixe 1 KHz à 1 MHz 
+
+Générateur BF variable de 1 à 100 KHz
+
+3 monostables 0,1 ms à 1 s ( réglable x 1,2 ou 5)
+Trigger à seuil ajustable
+retard descente ou montée 150 micro seconde, 2 ms
+
+12 interfaces CMOS  > TTL
+
+3 mémoires JK entrés 
+ampli BF sonore sur HP
+détecteur de front
+détecteur  d'impulsion
+
+composants
+12 condos 4.7 nF à 10uF
+4 transistors de sortie puissance 5A (PNP et NPN)
+5 potentiomètres de 100 à 1 Mohm
 # Composants
 
 CIRCUITS INTEGRES LOGIQUES CMOS
