@@ -2,6 +2,17 @@ Banc électronique Proto 204
 
 # Mode d'emploi
 # Composants
+
+BYW 29-200 (200 v. 8 A.) 10
+ BYV 71-400 10
+ ESM 765-100 (100 v. 10 A.) 7
+ BY 500 (800 V – 5 A) 5
+ BY ??? (1000 V – 1,5 A) 3
+ SKE 1/12H1 (1, 2 KV – 1 A, diode THT) 18
+ BYX 21/100 (100 V – 30 A. boitier metal) 8
+ E 1100 (50 V - 30 A, boitier métal) 4
+ KBS005 (pont, boitier métal à vis) 8
+ Pont 50 A – 24 V (boitier métal à vis) 1
 # Applications
 
 Amusez vous à faire un compteur modulo 8 avec les 3 bascules JK
