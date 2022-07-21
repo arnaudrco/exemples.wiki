@@ -69,3 +69,7 @@ En reliant les bascules les unes derrières les autres, voici un [registre à d�
 En reliant l'entrée avec des sorties vous chiffrez vos messages !
 
 ![image](https://user-images.githubusercontent.com/90700891/180146715-17085340-7267-4194-b7f0-462d72586c42.png)
+
+En savoir plus sur le blog
+
+https://www.repaircafe-orsay.org/un-nouvel-atelier-electronique-au-proto-204/
