@@ -2,6 +2,8 @@ Banc électronique Proto 204
 
 # Mode d'emploi
 
+![image](https://user-images.githubusercontent.com/90700891/180148678-8d403fd1-3820-4a81-a688-9cba00f08f16.png)
+
 A = alim 5V
 B = alim 3 à 15V
 connecteurs pour A et B 
