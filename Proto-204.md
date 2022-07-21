@@ -60,10 +60,10 @@ Amusez vous à faire un chenillard avec les 6 bascules Data d'un 74174
 
 ![image](https://user-images.githubusercontent.com/90700891/179928630-5022ba50-0093-4896-8fea-d9d02afb1ea3.png)
 
-En reliant les bascules les unes derrières les autres, voici un registre à décalage
+En reliant les bascules les unes derrières les autres, voici un [registre à décalage](https://fr.wikipedia.org/wiki/Registre_%C3%A0_d%C3%A9calage)
 
 ![image](https://user-images.githubusercontent.com/90700891/180146644-911eb1b4-a4dc-40d9-81b5-0eba5721eaf1.png)
 
-En reliant l'entrée avec des sorties 
+En reliant l'entrée avec des sorties vous chiffrez vos messages !
 
 ![image](https://user-images.githubusercontent.com/90700891/180146715-17085340-7267-4194-b7f0-462d72586c42.png)
