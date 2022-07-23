@@ -58,6 +58,13 @@ DIODES
 
 # Applications
 
+
+Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
+
+![image](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/555.png)
+
+
+
 Amusez vous à faire un compteur modulo 8 avec les 3 bascules JK
 
 ![image](https://user-images.githubusercontent.com/90700891/179905993-328502a1-d45d-47e8-b1d8-d33b944a6a8d.png)
