@@ -20,16 +20,17 @@ Amusez vous à échanger des informations ! Vous utilisez déjà HTTP pour rentr
 
 ![mqtt](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-mqtt.png)
 
-# Échanger des données MQTT avec un esp
+## Échanger des données MQTT avec un esp
 
-Amusez vous à utiliser un esp pour échanger des messages en utilisant les exemples de la librairie TinyMqtt
+Amusez vous à utiliser un esp pour échanger des messages en utilisant les exemples de la librairie TinyMqtt pour un réseau d'objets à la maison
 
 [simple-broker](https://github.com/hsaturn/TinyMqtt) va échanger des messages avec des objets connectés 
 
 ## Mosquitto
 
-
 [Mosquitto](https://randomnerdtutorials.com/esp32-mqtt-publish-subscribe-arduino-ide/) va échanger des messages avec des objets connectés 
+
+Mosquitto s'installe sur un petit raspberry 
 
 ![Visio](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/mosquitto-out.png)
 
