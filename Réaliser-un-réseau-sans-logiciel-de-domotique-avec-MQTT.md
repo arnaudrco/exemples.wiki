@@ -1,5 +1,7 @@
 # Afficher des données par MQTT 
 
+![test](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/esp.png)
+
 Amusez vous à réaliser un réseau sans logiciel de domotique avec MQTT, sans PC et sans smartphone. Avec un esp et un afficheur OLED, je récupère la température d'un capteur distant n'importe ou sur le réseau. Voici un automate pour communiquer entre 2 objets connectés 
 
 ![test](https://github.com/arnaudrco/exemples/blob/main/mqtt-dht/mqtt.png)
