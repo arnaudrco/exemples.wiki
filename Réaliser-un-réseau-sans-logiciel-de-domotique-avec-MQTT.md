@@ -28,6 +28,11 @@ Amusez vous à utiliser un esp pour échanger des messages en utilisant les exem
 
 [simple-broker](https://github.com/hsaturn/TinyMqtt) va échanger des messages avec des objets connectés 
 
+le fonctionnement de MQTT peut se comparer à un journal ( "broker") 
+* on s'abonne au journal ( "subscribe") 
+* le journal enregistre les évènements et les publient ("publish") 
+* tous les objets connectés à MQTT peuvent communiquer avec très peu de ressources informatiques
+
 ## Mosquitto
 
 [Mosquitto](https://randomnerdtutorials.com/esp32-mqtt-publish-subscribe-arduino-ide/) va échanger des messages avec des objets connectés 
