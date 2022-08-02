@@ -61,6 +61,8 @@ DIODES
 
 Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
 
+https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-8001-e9e74753f54d.mp4
+
 ![image](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/555.png)
 
 
