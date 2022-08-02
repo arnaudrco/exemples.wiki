@@ -20,7 +20,7 @@ retard descente ou montée 150 micro seconde, 2 ms
 
 12 interfaces CMOS  > TTL
 
-3 mémoires JK entrés 
+3 mémoires JK entrées 
 ampli BF sonore sur HP
 détecteur de front
 détecteur  d'impulsion
