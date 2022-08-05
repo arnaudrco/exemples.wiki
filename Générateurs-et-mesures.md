@@ -65,6 +65,11 @@ La fréquence est lue par un oscilloscope ici et varie de 13 à 33 MHz suivant l
 
 ![image](https://user-images.githubusercontent.com/90700891/183016317-8eef02a3-aba4-4e5a-8135-2098673903ac.png)
 
+Avec une [Calculatrice pour Oscillateur Colpitts ](https://www.calculatoratoz.com/fr/colpitts-oscillator-Calculators/CalcList-2379) nous avons la fréquence et la capacité de notre schéma
+
+![image](https://user-images.githubusercontent.com/90700891/183020242-168ba521-9e98-424b-9f36-fc384d3693fe.png)
+
+
 # fréquences 
 
 
