@@ -61,7 +61,7 @@ Nous avons un oscillateur avec deux capacités C1 et C2 identiques et une des 4 
 
 ![image](https://user-images.githubusercontent.com/90700891/183243627-4bae078f-1d58-4213-b4bd-3c1cc6c9324a.png)
 
-Le 74LS00 est identique au CD4011 pour le brochage
+Le 74LS00 est identique au CD4011 pour le brochage. N'importe quel circuit logique récupéré sur une ancienne plaque électronique avec un inverseur peut convenir s'il accepte de travailler à haute fréquence pour des petites inductances . Les séries 74HC00 plus récentes fonctionnent très bien aussi !
 
 ![image](https://user-images.githubusercontent.com/90700891/183243314-e4417f76-171d-4c9a-9297-5e203353a2d0.png)
 
