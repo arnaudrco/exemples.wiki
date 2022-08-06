@@ -59,7 +59,7 @@ Il est facile de mesurer une fréquence. Un appareil spécifique existe pour mes
 
 Nous avons un oscillateur avec deux capacités C1 et C2 identiques et une des 4 portes logiques. Nous utilisons une porte logique des 3 restantes pour avoir un signal plus carré pour les hautes fréquences. 
 
-![image](https://github.com/arnaudrco/exemples/raw/main/ateliers-arduino/colpitts.png)
+![image](https://user-images.githubusercontent.com/90700891/183243627-4bae078f-1d58-4213-b4bd-3c1cc6c9324a.png)
 
 Le 74LS00 est identique au CD4011 pour le brochage
 
