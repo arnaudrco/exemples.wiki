@@ -57,7 +57,7 @@ Il est facile de mesurer une fréquence. Un appareil spécifique existe pour mes
 
 ![image](https://user-images.githubusercontent.com/90700891/183016660-ece7ec2c-8a40-4c21-bfc2-32ef0df9db37.png)
 
-Nous avons un oscillateur avec deux capacités et une porte logique 
+Nous avons un oscillateur avec deux capacités C1 et C2 identiques et une des 4 portes logiques. Nous utilisons une porte logique des 3 restantes pour avoir un signal plus carré pour les hautes fréquences. 
 
 ![image](https://github.com/arnaudrco/exemples/raw/main/ateliers-arduino/colpitts.png)
 
