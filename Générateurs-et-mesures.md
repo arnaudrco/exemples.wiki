@@ -61,6 +61,10 @@ Nous avons un oscillateur avec deux capacités et une porte logique
 
 ![image](https://github.com/arnaudrco/exemples/raw/main/ateliers-arduino/colpitts.png)
 
+Le 74LS00 est identique au CD4011 pour le brochage
+
+![image](https://user-images.githubusercontent.com/90700891/183243314-e4417f76-171d-4c9a-9297-5e203353a2d0.png)
+
 Le montage a été fait un soudant les fils à l’arrière de la plaque de bakélite
 
 ![image](https://user-images.githubusercontent.com/90700891/183016831-47a7b8bf-74bd-407f-b83e-0a8bd39b46a0.png)
