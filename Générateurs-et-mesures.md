@@ -1,4 +1,4 @@
-Générateurs et mesures de toutes sortes : 
+Générateurs et mesures de toutes sortes : les instruments de mesure professionnels sont souvent volumineux et peu accessibles. Amusez vous a construires vos propres instruments ! Il existe des kits ou des modules de type arduino très économiques. En associant ces éléments équipez vous facilement ou monter un projet pour chasser les trésors
 
 # champ magnétique
 
