@@ -77,6 +77,10 @@ Avec une [Calculatrice pour Oscillateur Colpitts ](https://www.calculatoratoz.co
 
 ![image](https://user-images.githubusercontent.com/90700891/183020242-168ba521-9e98-424b-9f36-fc384d3693fe.png)
 
+Avec un navigateur, nous avons directement l'inductance en mH (milliHenri) en rentrant la fréquence en MHz
+
+![image](https://user-images.githubusercontent.com/90700891/183591053-3a0d5253-675e-478e-835f-f7d8cc169945.png)
+
 
 # fréquences 
 
