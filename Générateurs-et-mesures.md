@@ -2,9 +2,9 @@ Générateurs et mesures de toutes sortes : les instruments de mesure profession
 
 # champ magnétique
 
-Un capteur de champ magnétique existe tout intégré dans la rubrique sur les capteurs [ici](https://github.com/arnaudrco/exemples/wiki/Capteurs). Mais je peux le faire aussi avec un simple circuit logique. Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors
+Un capteur de champ magnétique existe tout intégré dans la rubrique sur les capteurs [ici](https://github.com/arnaudrco/exemples/wiki/Capteurs). Mais je peux le faire aussi avec un simple circuit logique. Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors. Le détecteur émet un son plus ou moins aigu en fonction des objets métalliques qui passent devant lui.
 
-https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME.md
+https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME-COLPITTS.md
 
 Nous utilisons un circuit économique CD4011 composé de 4 portes logiques "et" suivies de "non" logique 
 
