@@ -40,3 +40,5 @@ Avec un module mpu9250 nous avons un servomoteur asservi en angle
 
 https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
 
+Aller plus loin en réalisant des instruments de [mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+
