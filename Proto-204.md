@@ -87,4 +87,6 @@ En savoir plus sur le blog
 
 https://www.repaircafe-orsay.org/un-nouvel-atelier-electronique-au-proto-204/
 
-Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures) et tester des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+
+
