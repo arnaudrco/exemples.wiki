@@ -18,7 +18,7 @@ Amusez vous à ajouter des douilles supplémentaires ! Ici, nous avons 3 prises 
 
 ![kit-bois](https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/diy-haut.png)
 
-Voici le jouet opérationnel
+Voici le jouet opérationnel avec plein de nouveaux accessoires de récupération 
 
 ![image](https://user-images.githubusercontent.com/90700891/188305852-a0163f13-09c5-4519-9e6e-6ad3a6ee8a19.png)
 
