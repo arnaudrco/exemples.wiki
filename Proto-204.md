@@ -66,7 +66,7 @@ la fréquence lue par un fréquencemètre sur la sortie C (pin8) est divisée pa
 
 ![image](https://user-images.githubusercontent.com/90700891/188436894-e0dfd232-adfb-474f-8ece-640c9d898aa7.png)
 
-Voici le montage réalisé sans soudure, il ne reste qu'à alimenter le rouge (5V), le moins (0V) et les entrées/sorties en jaune.
+Voici le montage réalisé sans soudure, il ne reste qu'à alimenter le rouge (5V), le moins (0V) en bleu et les entrées/sorties respectivement en haut à gauche et à droite en jaune.
 
 ![image](https://user-images.githubusercontent.com/90700891/188459439-31510bfc-22b2-4f6c-91ca-cfe1d37cf29e.png)
 
