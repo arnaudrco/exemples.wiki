@@ -58,6 +58,9 @@ DIODES
 
 # Applications
 
+Les fréquencemètres sont limités ? Amusez vous à faire un diviser par 10 la fréquence lue par un fréquencemètre avec un 7490
+
+![image](https://user-images.githubusercontent.com/90700891/188422566-fb31af54-7b9c-4b19-9575-93b8529125a7.png)
 
 Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
 
