@@ -62,6 +62,11 @@ Les fréquencemètres sont limités ? Amusez vous à diviser par 10 la fréquenc
 
 ![image](https://user-images.githubusercontent.com/90700891/188422566-fb31af54-7b9c-4b19-9575-93b8529125a7.png)
 
+la fréquence lue par un fréquencemètre sur la sortie C (pin8) est divisée par 10
+
+![image](https://user-images.githubusercontent.com/90700891/188436894-e0dfd232-adfb-474f-8ece-640c9d898aa7.png)
+
+
 Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
 
 https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-8001-e9e74753f54d.mp4
