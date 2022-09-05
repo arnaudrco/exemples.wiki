@@ -70,10 +70,11 @@ Voici le montage réalisé sans soudure, il ne reste qu'à alimenter le rouge (5
 
 ![image](https://user-images.githubusercontent.com/90700891/188459439-31510bfc-22b2-4f6c-91ca-cfe1d37cf29e.png)
 
-Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz 
+Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz. 
 
 ![image](https://user-images.githubusercontent.com/90700891/188459622-06f2ea33-e04d-49cb-ab4f-996181d686f7.png)
 
+Le circuit 74LS90 travaille à plus de 40 MHz. Pour ce montage, nous sommes limités à 20 MHz par le fréquencemètre peu stable au dessus de 2 MHz. Mais nous pouvons ajouter un autre circuit 74LS90 ou un simple diviseur par 2 en cascade.
 
 Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
 
