@@ -74,7 +74,10 @@ Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz.
 
 ![image](https://user-images.githubusercontent.com/90700891/188459622-06f2ea33-e04d-49cb-ab4f-996181d686f7.png)
 
-Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus basses, nous pouvons aussi ajouter ou remplacer le 74LS90 par des diviseurs par 2 en cascade.
+Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus basses, nous pouvons aussi ajouter ou remplacer le 74LS90 par des diviseurs par 2 en cascade. Le 74LS90 est composé de 4 diviseurs par 2
+
+![image](https://user-images.githubusercontent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
+
 
 Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
 
