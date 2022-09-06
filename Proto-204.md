@@ -58,27 +58,6 @@ DIODES
 
 # Applications
 
-Augmenter la fréquence maximale ? Les fréquencemètres sont limités ? Amusez vous à diviser par 10 la fréquence lue par un fréquencemètre avec un 7490 pour lire des plus hautes fréquences.
-
-![image](https://user-images.githubusercontent.com/90700891/188422566-fb31af54-7b9c-4b19-9575-93b8529125a7.png)
-
-la fréquence lue par un fréquencemètre sur la sortie C (pin8) est divisée par 10
-
-![image](https://user-images.githubusercontent.com/90700891/188436894-e0dfd232-adfb-474f-8ece-640c9d898aa7.png)
-
-Voici le montage réalisé sans soudure, il ne reste qu'à alimenter le rouge (5V), le moins (0V) en bleu et les entrées/sorties respectivement en haut à gauche et à droite en jaune.
-
-![image](https://user-images.githubusercontent.com/90700891/188459439-31510bfc-22b2-4f6c-91ca-cfe1d37cf29e.png)
-
-Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz. 
-
-![image](https://user-images.githubusercontent.com/90700891/188459622-06f2ea33-e04d-49cb-ab4f-996181d686f7.png)
-
-Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus basses, nous pouvons aussi ajouter ou remplacer le 74LS90 par des diviseurs par 2 en cascade. Le 74LS90 est composé de 4 diviseurs par 2
-
-![image](https://user-images.githubusercontent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
-
-
 Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
 
 https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-8001-e9e74753f54d.mp4
@@ -102,6 +81,29 @@ En reliant les bascules les unes derrières les autres, voici un [registre à d�
 En reliant l'entrée avec des sorties vous chiffrez vos messages !
 
 ![image](https://user-images.githubusercontent.com/90700891/180146715-17085340-7267-4194-b7f0-462d72586c42.png)
+
+# Fréquencemètres améliorés
+
+Augmenter la fréquence maximale ? Les fréquencemètres sont limités ? Amusez vous à diviser par 10 la fréquence lue par un fréquencemètre avec un 7490 pour lire des plus hautes fréquences.
+
+![image](https://user-images.githubusercontent.com/90700891/188422566-fb31af54-7b9c-4b19-9575-93b8529125a7.png)
+
+la fréquence lue par un fréquencemètre sur la sortie C (pin8) est divisée par 10
+
+![image](https://user-images.githubusercontent.com/90700891/188436894-e0dfd232-adfb-474f-8ece-640c9d898aa7.png)
+
+Voici le montage réalisé sans soudure, il ne reste qu'à alimenter le rouge (5V), le moins (0V) en bleu et les entrées/sorties respectivement en haut à gauche et à droite en jaune.
+
+![image](https://user-images.githubusercontent.com/90700891/188459439-31510bfc-22b2-4f6c-91ca-cfe1d37cf29e.png)
+
+Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz. 
+
+![image](https://user-images.githubusercontent.com/90700891/188459622-06f2ea33-e04d-49cb-ab4f-996181d686f7.png)
+
+Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus basses, nous pouvons aussi ajouter ou remplacer le 74LS90 par des diviseurs par 2 en cascade. Le 74LS90 est composé de 4 diviseurs par 2
+
+![image](https://user-images.githubusercontent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
+
 
 En savoir plus sur le blog
 
