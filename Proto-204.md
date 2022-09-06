@@ -66,7 +66,7 @@ https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-
 
 
 
-Amusez vous à faire un compteur modulo 8 avec les 3 bascules JK
+Amusez vous à faire un compteur modulo 8 avec les 3 bascules JK d'un 7474
 
 ![image](https://user-images.githubusercontent.com/90700891/179905993-328502a1-d45d-47e8-b1d8-d33b944a6a8d.png)
 
