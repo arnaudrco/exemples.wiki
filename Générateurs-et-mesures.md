@@ -84,7 +84,6 @@ Avec un navigateur, nous avons directement l'inductance L en mH (milliHenri) en 
 
 # fréquences 
 
-
 [avec un seul potentiometre, nous allons créer un générateur de fréquences : la position du potentiometre enregistre la gamme de fréquence  en appuyant sur la touche reset](https://github.com/arnaudrco/exemples/tree/main/AD9833-potentiometre-scan)
 
 0 : f= 100 x valeur du potentiometre
@@ -96,6 +95,8 @@ Avec un navigateur, nous avons directement l'inductance L en mH (milliHenri) en 
 3 : f= 100000 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/AD9833-potentiometre-scan/ad9833.png)
+
+[avec un fréquencemetre, je peux augmenter la fréquence maximale. Les fréquencemètres sont limités ? Amusez vous à   lire des plus hautes fréquences ](https://github.com/arnaudrco/exemples/wiki/Proto-204#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
 
 # signaux de toutes sortes
 
