@@ -82,7 +82,7 @@ En reliant l'entrée avec des sorties vous chiffrez vos messages !
 
 ![image](https://user-images.githubusercontent.com/90700891/180146715-17085340-7267-4194-b7f0-462d72586c42.png)
 
-# Fréquencemètres améliorés
+# Améliorer un fréquencemètre 
 
 Augmenter la fréquence maximale ? Les fréquencemètres sont limités ? Amusez vous à diviser par 10 la fréquence lue par un fréquencemètre avec un 7490 pour lire des plus hautes fréquences.
 
