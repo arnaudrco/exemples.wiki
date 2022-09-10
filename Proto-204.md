@@ -5,7 +5,7 @@ Welcome to the exemples wiki!
 Sommaire:
 
 1. [Ateliers](#Ateliers)
-1. [Banc](#composants)
+1. [Banc électronique](#Banc)
 1. [Applications](#Applications)
 1. [Mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Améliorer un fréquencemètre](#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
