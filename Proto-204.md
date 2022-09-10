@@ -11,7 +11,12 @@ Sommaire:
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 ***
+![image](https://user-images.githubusercontent.com/90700891/189484797-8dfc72bd-afca-4fe2-b746-b5dbc6412581.png)
 
+Ateliers numériques : Venez découvrir l'atelier du repair café au proto 204. Apportez votre ordinateur portable pour découvrir l'utilisation de logiciels libres. Vous pourrez repartir avec les nouveaux montages que vous aurez créés en participant à des commandes groupées. Nous proposons des ateliers numériques pour monter des petits projets à partir de composants économiques, sans développer de code"
+
+
+Ateliers textile : chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes... Venez réparer avec nous vos objets textiles ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles...) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser... ou créer à partir de vieux tissus ? 
 
 Banc électronique Proto 204
 
