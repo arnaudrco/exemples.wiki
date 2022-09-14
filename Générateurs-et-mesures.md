@@ -86,6 +86,9 @@ Avec un navigateur, nous avons directement l'inductance L en mH (milliHenri) en 
 
 ![image](https://user-images.githubusercontent.com/90700891/183591053-3a0d5253-675e-478e-835f-f7d8cc169945.png)
 
+Nous avons essayé au Proto 204 l'oscillateur, il marche
+
+![image](https://user-images.githubusercontent.com/90700891/190182932-2cfe7427-42c9-4e9d-928b-1ab15931dcdb.png)
 
 # fréquences 
 
