@@ -91,9 +91,11 @@ Avec un navigateur, nous avons directement l'inductance L en mH (milliHenri) en 
 
 ![image](https://user-images.githubusercontent.com/90700891/183591053-3a0d5253-675e-478e-835f-f7d8cc169945.png)
 
-Nous avons essayé au Proto 204 l'oscillateur, il marche
+Nous avons essayé au Proto 204 l'oscillateur, l'oscilloscope monte jusqu'à 10 MHz 
 
 ![image](https://user-images.githubusercontent.com/90700891/190182932-2cfe7427-42c9-4e9d-928b-1ab15931dcdb.png)
+
+Amusez vous dans [wiki Proto-204](https://github.com/arnaudrco/exemples/wiki/Proto-204) à [Améliorer un fréquencemètre](https://github.com/arnaudrco/exemples/wiki/Proto-204#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
 
 # fréquences 
 
