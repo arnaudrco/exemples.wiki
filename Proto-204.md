@@ -132,6 +132,14 @@ Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus
 
 ![image](https://user-images.githubusercontent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
 
+Les diviseurs de fréquence sont faciles à fabriquer avec une bascule
+
+![image](https://user-images.githubusercontent.com/90700891/190669067-cd851f27-3891-43d5-b34d-45bdfba67bec.png)
+
+avec une bascule JK [site](https://www.sonelec-musique.com/electronique_bases_diviseurs_frequence.html)
+
+![image](https://user-images.githubusercontent.com/90700891/190669651-cd38e917-d665-4573-a528-d3ee5a83911e.png)
+
 En savoir plus sur le blog
 
 https://www.repaircafe-orsay.org/un-nouvel-atelier-electronique-au-proto-204/
