@@ -11,7 +11,7 @@ Le prototype est réalisé avec un écouteur pour recevoir le battement de fréq
 ![image](https://user-images.githubusercontent.com/90700891/190603073-c7922720-ba8d-4f22-a4fa-2f46684bafdb.png)
 
 
-Nous utilisons un circuit économique CD4011 composé de 4 portes logiques "et" suivies de "non" logique 
+Nous utilisons un circuit économique CD4011 composé de 4 portes logiques "et" suivies de "non" logique. Pour réaliser un socialisateur n'importe quel circuit logique inverseur suffit. 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/4011-logique.png)
 
