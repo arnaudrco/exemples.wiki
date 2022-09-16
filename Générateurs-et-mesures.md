@@ -1,4 +1,4 @@
-Générateurs et mesures de toutes sortes : les instruments de mesure professionnels sont souvent volumineux et peu accessibles. Amusez vous a construires vos propres instruments ! Il existe des kits ou des modules de type arduino très économiques. En associant ces éléments équipez vous facilement ou monter un projet pour chasser les trésors
+Générateurs et mesures de toutes sortes : les instruments de mesure professionnels sont souvent volumineux et peu accessibles. Amusez vous a construire vos propres instruments ! Il existe des kits ou des modules de type arduino très économiques. En associant ces éléments équipez vous facilement ou monter un projet pour chasser les trésors
 
 # champ magnétique
 
@@ -6,7 +6,7 @@ Un capteur de champ magnétique existe tout intégré dans la rubrique sur les c
 
 https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME-COLPITTS.md
 
-Le prototype est réalisé avec un écouteur pour recevoir le battement de fréquence. Le fil électrique est enroulé autour d'une boite en carton
+Le prototype est réalisé avec un écouteur pour recevoir le battement de fréquence. Le fil électrique est enroulé autour d'une boite en carton. Lorsqu'un objet métallique est à proximité de la boîte, la fréquence varie fortement dans l'écouteur.
 
 ![image](https://user-images.githubusercontent.com/90700891/190603073-c7922720-ba8d-4f22-a4fa-2f46684bafdb.png)
 
@@ -26,7 +26,7 @@ Le montage électrique sur une plaquette époxy
 Le montage utilise 2 oscillateurs Colpitts branchés sur une porte logique NAND d'un circuit intégré très économique CD4011
 
 ![colpitts](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/colpitts.png)
-
+L
 
 https://user-images.githubusercontent.com/90700891/178440713-50278df6-b641-4403-97e2-cd89286fb585.mp4
 
@@ -105,7 +105,7 @@ Nous avons essayé au Proto 204 l'oscillateur, il marche
 
 2 : f= 10000 
 
-3 : f= 100000 
+3 : f= 100000 L
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/AD9833-potentiometre-scan/ad9833.png)
 
