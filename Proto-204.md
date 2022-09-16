@@ -144,7 +144,7 @@ Le fil jaune en bas relie les pins 2 et 6 (D et non Q) pour réaliser un diviseu
 
 ![image](https://user-images.githubusercontent.com/90700891/190683386-3994ec76-71da-464f-8db6-6f5057361987.png)
 
-Nous avons une division par 4 avec les 2 bascules D, c'est parfait pour lire un oscillateur jusqu'a 40 MHz sur une oscilloscope limité à 10 MHz du Proto 204
+Nous avons une division par 4 avec les 2 bascules D, c'est parfait pour lire un oscillateur jusqu'a 40 MHz sur une oscilloscope limité à 10 MHz du Proto 204 [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 
 En savoir plus sur le blog
 
