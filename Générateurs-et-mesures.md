@@ -6,6 +6,11 @@ Un capteur de champ magnétique existe tout intégré dans la rubrique sur les c
 
 https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME-COLPITTS.md
 
+Le prototype est réalisé avec un écouteur pour recevoir le battement de fréquence. Le fil électrique est enroulé autour d'une boite en carton
+
+![image](https://user-images.githubusercontent.com/90700891/190603073-c7922720-ba8d-4f22-a4fa-2f46684bafdb.png)
+
+
 Nous utilisons un circuit économique CD4011 composé de 4 portes logiques "et" suivies de "non" logique 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/4011-logique.png)
