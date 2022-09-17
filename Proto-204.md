@@ -33,6 +33,8 @@ Réalisation d'un four solaire : les miroirs en cours de découpage au Proto 204
 ![image](https://user-images.githubusercontent.com/90700891/190843056-f8b1bf26-8bc6-4292-92f3-e6b8592662bb.png)
 
 # Banc
+De nombreux composants et un banc de prototypage de circuits logiques sont disponibles
+![image](https://user-images.githubusercontent.com/90700891/190843310-d04a2658-70a3-44bf-a7e9-aa831b76ac5e.png)
 
 Banc électronique Proto 204
 
@@ -161,5 +163,7 @@ Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/ar
 # Ateliers soudage, bois, création
 
 Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
+![image](https://user-images.githubusercontent.com/90700891/190843249-1f69502e-47c1-41c1-88f7-26366e89130c.png)
+Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée !
 
 Pleins d'autres ateliers sont à découvrir...
