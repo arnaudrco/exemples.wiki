@@ -20,12 +20,15 @@ Sommaire:
 
 Les ateliers sont logés le long de l'Yvette au Proto 204 Faculté d'Orsay 9 Rue André Ampère, 91440 Bures-sur-Yvette
 ![image](https://user-images.githubusercontent.com/90700891/189873489-57a8205a-d51c-4c2a-a2a4-c31596c1507e.png)
+![image](https://user-images.githubusercontent.com/90700891/190842982-6e7070ac-034b-428f-9f50-10ce02dfa58d.png)
 
 Ateliers numériques : Venez découvrir l'atelier du repair café au proto 204. Apportez votre ordinateur portable pour découvrir l'utilisation de logiciels libres. Vous pourrez repartir avec les nouveaux montages que vous aurez créés en participant à des commandes groupées. Nous proposons des ateliers numériques pour monter des petits projets à partir de composants économiques, sans développer de code"
 
 
 Ateliers textile : chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes... Venez réparer avec nous vos objets textiles ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles...) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser... ou créer à partir de vieux tissus ? 
 ![image](https://user-images.githubusercontent.com/90700891/190842911-34bc59ce-c76b-4169-97cc-8f19e34c8839.png)
+Fiches de réalisation de montages
+![image](https://user-images.githubusercontent.com/90700891/190843016-373b4cb7-4f40-4a4c-a054-604a6a3b9a63.png)
 
 
 # Banc
