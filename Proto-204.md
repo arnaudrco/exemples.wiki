@@ -93,7 +93,7 @@ DIODES
 
 # Applications
 ## chargeur solaire avec un régulateur de tension
-Les piles boutons jetables envahissent nos appareils pour les jouets, les stations météos ou même les vélos électriques qui en ont pourtant pas besoin ! nous pouvons les remplacer par des batteries rechargeables. Réaliser un chargeur solaire pour batterie  en remplacement des piles boutons jetables avec un régulateur de tension et une cellule solaire. Une après midi ensoleillée suffit pour recharger les 2 piles de lampe de vélo et ne plus les jeter.
+Les piles boutons jetables envahissent nos appareils pour les jouets, les stations météos ou même les vélos électriques qui en ont pourtant pas besoin ! nous pouvons les remplacer par des batteries rechargeables. Réaliser un chargeur solaire pour batterie  en remplacement des piles boutons jetables avec un régulateur de tension TP4056 qui limite la tension de charge et une cellule solaire. Une après midi ensoleillée suffit pour recharger les 2 piles de lampe de vélo et ne plus les jeter.
 ![image](https://user-images.githubusercontent.com/90700891/190843474-a19d7799-1776-4636-a38f-d879db5a81be.png)
 ## faire de la musique avec un ne555
 Amusez vous à faire un oscillateur à base du très populaire ne555 [du TP](https://www.technologuepro.com/TP-Atelier-Electronique-Pratique/TP3-4-Applications-a-base-de-circuit-NE555.pdf)
