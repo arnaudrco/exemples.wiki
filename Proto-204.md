@@ -18,7 +18,7 @@ Sommaire:
 
 # Ateliers
 
-Les ateliers sont logés au Proto 204 Faculté d'Orsay 204 Rue André Ampère, 91440 Bures-sur-Yvette
+Les ateliers sont logés au Proto 204 Faculté d'Orsay 9 Rue André Ampère, 91440 Bures-sur-Yvette
 ![image](https://user-images.githubusercontent.com/90700891/189873489-57a8205a-d51c-4c2a-a2a4-c31596c1507e.png)
 
 Ateliers numériques : Venez découvrir l'atelier du repair café au proto 204. Apportez votre ordinateur portable pour découvrir l'utilisation de logiciels libres. Vous pourrez repartir avec les nouveaux montages que vous aurez créés en participant à des commandes groupées. Nous proposons des ateliers numériques pour monter des petits projets à partir de composants économiques, sans développer de code"
