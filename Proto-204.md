@@ -18,13 +18,15 @@ Sommaire:
 
 # Ateliers
 
-Les ateliers sont logés au Proto 204 Faculté d'Orsay 9 Rue André Ampère, 91440 Bures-sur-Yvette
+Les ateliers sont logés le long de l'Yvette au Proto 204 Faculté d'Orsay 9 Rue André Ampère, 91440 Bures-sur-Yvette
 ![image](https://user-images.githubusercontent.com/90700891/189873489-57a8205a-d51c-4c2a-a2a4-c31596c1507e.png)
 
 Ateliers numériques : Venez découvrir l'atelier du repair café au proto 204. Apportez votre ordinateur portable pour découvrir l'utilisation de logiciels libres. Vous pourrez repartir avec les nouveaux montages que vous aurez créés en participant à des commandes groupées. Nous proposons des ateliers numériques pour monter des petits projets à partir de composants économiques, sans développer de code"
 
 
 Ateliers textile : chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes... Venez réparer avec nous vos objets textiles ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles...) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser... ou créer à partir de vieux tissus ? 
+![image](https://user-images.githubusercontent.com/90700891/190842911-34bc59ce-c76b-4169-97cc-8f19e34c8839.png)
+
 
 # Banc
 
@@ -152,4 +154,8 @@ https://www.repaircafe-orsay.org/un-nouvel-atelier-electronique-au-proto-204/
 
 Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures) et tester des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
+# Ateliers soudage, bois, création
 
+Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
+
+Pleins d'autres ateliers sont à découvrir...
