@@ -29,7 +29,8 @@ Ateliers textile : chemises, pulls, tee-shirts, pantalons, jupes, vestes, servie
 ![image](https://user-images.githubusercontent.com/90700891/190842911-34bc59ce-c76b-4169-97cc-8f19e34c8839.png)
 Fiches de réalisation de montages
 ![image](https://user-images.githubusercontent.com/90700891/190843016-373b4cb7-4f40-4a4c-a054-604a6a3b9a63.png)
-
+Réalisation d'un four solaire : les miroirs en cours de découpage au Proto 204
+![image](https://user-images.githubusercontent.com/90700891/190843056-f8b1bf26-8bc6-4292-92f3-e6b8592662bb.png)
 
 # Banc
 
