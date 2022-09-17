@@ -102,13 +102,9 @@ https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/555.png)
 
+## compter avec des bascules logiques
 
-
-Amusez vous à faire un compteur modulo 8 avec les 3 bascules JK d'un 7474
-
-![image](https://user-images.githubusercontent.com/90700891/179905993-328502a1-d45d-47e8-b1d8-d33b944a6a8d.png)
-
-Amusez vous à faire un chenillard avec les 6 bascules Data d'un 74174
+Amusez vous à faire un chenillard avec les 6 bascules Data d'un 74174. Les bascules Data enregistrent l'état logique présent sur l'entrée D lors d'un front montant de l'horloge (CK)
 
 ![image](https://user-images.githubusercontent.com/90700891/179928630-5022ba50-0093-4896-8fea-d9d02afb1ea3.png)
 
@@ -119,6 +115,10 @@ En reliant les bascules les unes derrières les autres, voici un [registre à d�
 En reliant l'entrée avec des sorties vous chiffrez vos messages !
 
 ![image](https://user-images.githubusercontent.com/90700891/180146715-17085340-7267-4194-b7f0-462d72586c42.png)
+
+Amusez vous à faire un compteur modulo 8 avec les 3 bascules D d'un 7474. Les bascules Data enregistrent l'état logique présent sur l'entrée D lors d'un front montant de l'horloge (CK). En reliant la sortie inversée non Q de la bascule, vous obtenez une fréquence d'horloge en sortie divisée par 2 !
+
+![image](https://user-images.githubusercontent.com/90700891/179905993-328502a1-d45d-47e8-b1d8-d33b944a6a8d.png)
 
 # Améliorer un fréquencemètre 
 
