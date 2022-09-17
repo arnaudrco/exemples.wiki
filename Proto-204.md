@@ -33,11 +33,10 @@ Réalisation d'un four solaire : les miroirs en cours de découpage au Proto 204
 ![image](https://user-images.githubusercontent.com/90700891/190843056-f8b1bf26-8bc6-4292-92f3-e6b8592662bb.png)
 
 # Banc
-De nombreux composants et un banc de prototypage de circuits logiques sont disponibles
+De nombreux composants sont disponibles
 ![image](https://user-images.githubusercontent.com/90700891/190843310-d04a2658-70a3-44bf-a7e9-aa831b76ac5e.png)
 
-Banc électronique Proto 204
-
+Banc électronique Proto 204 : un banc de prototypage de circuits logiques 
 ![image](https://user-images.githubusercontent.com/90700891/180148678-8d403fd1-3820-4a81-a688-9cba00f08f16.png)
 
 A = alim 5V
