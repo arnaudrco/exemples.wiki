@@ -163,6 +163,7 @@ Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/ar
 
 Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
 ![image](https://user-images.githubusercontent.com/90700891/190843249-1f69502e-47c1-41c1-88f7-26366e89130c.png)
+
 Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée !
 
 Pleins d'autres ateliers sont à découvrir...
