@@ -171,11 +171,13 @@ Soudage d'une pièce métallique. Même une poussette en aluminium a été répa
 
  [Reliure](https://www.repaircafe-orsay.org/reutiliser-le-papier-reliure-zero-dechet/)  zéro-déchet
 
-![image](https://user-images.githubusercontent.com/90700891/190897936-1868f76c-4b8c-4ae5-bd02-c07b52fea6c3.png)
+![image](https://user-images.githubusercontent.com/90700891/190897869-adfa9631-4bf4-4890-bdab-8c2e8ec32791.png)
 
 Affûtage
 
-![image](https://user-images.githubusercontent.com/90700891/190897869-adfa9631-4bf4-4890-bdab-8c2e8ec32791.png)
+![image](https://user-images.githubusercontent.com/90700891/190897936-1868f76c-4b8c-4ae5-bd02-c07b52fea6c3.png)
 
+Bois
+![image](https://user-images.githubusercontent.com/90700891/190897996-8de2a2a5-dc9b-4bff-92e6-8ba95ec95914.png)
 
 Pleins d'autres ateliers sont à découvrir...
