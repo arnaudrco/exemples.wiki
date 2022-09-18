@@ -112,7 +112,7 @@ En reliant les bascules les unes derrières les autres, voici un [registre à d�
 
 ![image](https://user-images.githubusercontent.com/90700891/180146644-911eb1b4-a4dc-40d9-81b5-0eba5721eaf1.png)
 
-Les fils jaunes relient les sorties Q aux entrée D. Le fil vert reboucle l'entrée avec la sortie inversée de la dernière bascule
+Les fils jaunes relient les sorties Q aux entrée D. Le fil vert reboucle la sortie inversée Q4 de la dernière bascule avec l'entrée D1 : au bout de 4 tops d'horloge, la sortie s'inverse. C'est un diviseur par 4 de fréquence ! 
 
 ![image](https://user-images.githubusercontent.com/90700891/190902830-0e9f458c-5a32-4836-9ec5-a31627ea6873.png)
 
@@ -120,7 +120,7 @@ En reliant l'entrée avec des sorties vous chiffrez vos messages !
 
 ![image](https://user-images.githubusercontent.com/90700891/180146715-17085340-7267-4194-b7f0-462d72586c42.png)
 
-Amusez vous à faire un compteur modulo 8 avec les 3 bascules D d'un 7474. Les bascules Data enregistrent l'état logique présent sur l'entrée D lors d'un front montant de l'horloge (CK). En reliant la sortie inversée non Q de la bascule, vous obtenez une fréquence d'horloge en sortie divisée par 2 !
+Amusez vous à faire un compteur modulo 8 avec les 3 bascules D d'un 7474. Les bascules Data enregistrent l'état logique présent sur l'entrée D lors d'un front montant de l'horloge (CK). En reliant la sortie inversée non Q de la bascule, vous obtenez une fréquence d'horloge en sortie divisée par 2, par 4 pour 2 bascules, par 8 pour 3 etc...
 
 ![image](https://user-images.githubusercontent.com/90700891/179905993-328502a1-d45d-47e8-b1d8-d33b944a6a8d.png)
 
