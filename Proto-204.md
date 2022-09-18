@@ -104,9 +104,11 @@ https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-
 
 ## compter avec des bascules logiques
 
-Amusez vous à faire un chenillard avec les 6 bascules Data d'un 74174. Les bascules Data enregistrent l'état logique présent sur l'entrée D lors d'un front montant de l'horloge (CK)
+Amusez vous à faire un chenillard avec les 6 bascules Data d'un 74174 ou 4 bascules Data d'un 74175. Les bascules Data enregistrent l'état logique présent sur l'entrée D lors d'un front montant de l'horloge (CK)
 
 ![image](https://user-images.githubusercontent.com/90700891/179928630-5022ba50-0093-4896-8fea-d9d02afb1ea3.png)
+![image](https://user-images.githubusercontent.com/90700891/190903110-906917fe-5ef5-48e7-8dff-fd22102355c5.png)
+
 
 En reliant les bascules les unes derrières les autres, voici un [registre à décalage](https://fr.wikipedia.org/wiki/Registre_%C3%A0_d%C3%A9calage)
 
