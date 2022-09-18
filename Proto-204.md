@@ -187,6 +187,9 @@ Bois [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-repar
 
 ![image](https://user-images.githubusercontent.com/90700891/190897996-8de2a2a5-dc9b-4bff-92e6-8ba95ec95914.png)
 
+Pleins d'autres ateliers sont à découvrir 
 
+Sur Orsay, au Musée de la Lumière et de la Matière - Sciences ACO, cette carte de commande pour l'ancien accélérateur
 
-Pleins d'autres ateliers sont à découvrir...
+![image](https://user-images.githubusercontent.com/90700891/190912633-337c3466-2847-4691-a106-44806f2bde50.png)
+
