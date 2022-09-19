@@ -114,7 +114,7 @@ En reliant les bascules les unes derrières les autres, voici un [registre à d�
 
 ![image](https://user-images.githubusercontent.com/90700891/180146644-911eb1b4-a4dc-40d9-81b5-0eba5721eaf1.png)
 
-Les fils jaunes relient les sorties Q aux entrée D. Le fil vert reboucle la sortie inversée Q4 de la dernière bascule avec l'entrée D1 : au bout de 4 tops d'horloge, la sortie s'inverse. C'est un diviseur par 4 de fréquence ! 
+Les fils jaunes relient les sorties Q aux entrée D. Le fil vert reboucle la sortie inversée Q4 de la dernière bascule avec l'entrée D1 : au bout de 4 tops d'horloge, la sortie s'inverse. C'est un diviseur par 4 de fréquence en prenant comme état initial les 4 bascules à zéro par un reset ! 
 
 ![image](https://user-images.githubusercontent.com/90700891/190902830-0e9f458c-5a32-4836-9ec5-a31627ea6873.png)
 
