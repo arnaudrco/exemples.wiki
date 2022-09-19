@@ -179,7 +179,7 @@ Soudage d'une pièce métallique. Même une poussette en aluminium a été répa
 
 ![image](https://user-images.githubusercontent.com/90700891/190897869-adfa9631-4bf4-4890-bdab-8c2e8ec32791.png)
 
-Affûtage
+Affûtage https://www.repaircafe-orsay.org/affutage-maison-des-muses/
 
 ![image](https://user-images.githubusercontent.com/90700891/190897936-1868f76c-4b8c-4ae5-bd02-c07b52fea6c3.png)
 
