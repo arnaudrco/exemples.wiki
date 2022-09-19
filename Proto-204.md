@@ -189,7 +189,7 @@ Bois [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-repar
 
 Pleins d'autres ateliers sont à découvrir 
 
-Sur Orsay, au Musée de la Lumière et de la Matière - Sciences ACO, cette carte de commande pour l'ancien accélérateur
+Sur Orsay, rue Ampère, à 500 mètres du Proto 204 ( Musée de la Lumière et de la Matière - Sciences ACO ), cette carte de commande pour l'ancien accélérateur contient de nombreux circuits logiques
 
 ![image](https://user-images.githubusercontent.com/90700891/190912633-337c3466-2847-4691-a106-44806f2bde50.png)
 
