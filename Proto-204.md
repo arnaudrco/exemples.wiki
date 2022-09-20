@@ -148,7 +148,7 @@ Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus
 
 ![image](https://user-images.githubusercontent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
 
-Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D
+Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Amusez vous à faire un interrupteur "clap" qui allume puis éteint la lumière à chaque claquement de main !
 
 ![image](https://user-images.githubusercontent.com/90700891/190669067-cd851f27-3891-43d5-b34d-45bdfba67bec.png)
 
