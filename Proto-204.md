@@ -104,6 +104,21 @@ https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-
 
 ## compter avec des bascules logiques
 
+
+Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Amusez vous à faire un interrupteur "clap" qui allume puis éteint la lumière à chaque claquement de main !
+
+![image](https://user-images.githubusercontent.com/90700891/190669067-cd851f27-3891-43d5-b34d-45bdfba67bec.png)
+
+avec une bascule JK [référence](https://www.sonelec-musique.com/electronique_bases_diviseurs_frequence.html)
+
+![image](https://user-images.githubusercontent.com/90700891/190669651-cd38e917-d665-4573-a528-d3ee5a83911e.png)
+
+Le fil jaune en bas relie les pins 2 et 6 (D et non Q) pour réaliser un diviseur par 2 en bas et les pins 8 et 12 en haut. L'entrée est reliée au fil blanc à gauche 
+
+![image](https://user-images.githubusercontent.com/90700891/190683386-3994ec76-71da-464f-8db6-6f5057361987.png)
+
+Nous avons une division par 4 avec les 2 bascules D, c'est parfait pour lire un oscillateur jusqu'a 40 MHz sur une oscilloscope limité à 10 MHz du Proto 204 [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures). Pour les musiciens, nous avons en divisant par 2 un décalage d'un octave et de deux octaves en divisant par 4 
+
 Amusez vous à faire un chenillard avec les 6 bascules Data d'un 74174 ou 4 bascules Data d'un 74175. Les bascules Data enregistrent l'état logique présent sur l'entrée D lors d'un front montant de l'horloge (CK)
 
 ![image](https://user-images.githubusercontent.com/90700891/179928630-5022ba50-0093-4896-8fea-d9d02afb1ea3.png)
@@ -147,20 +162,6 @@ Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz.
 Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus basses en sortie, nous pouvons aussi ajouter ou remplacer le 74LS90 par des diviseurs par 2 en cascade. Le 74LS90 est composé de 4 diviseurs par 2 réalisés avec des bascules 
 
 ![image](https://user-images.githubusercontent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
-
-Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Amusez vous à faire un interrupteur "clap" qui allume puis éteint la lumière à chaque claquement de main !
-
-![image](https://user-images.githubusercontent.com/90700891/190669067-cd851f27-3891-43d5-b34d-45bdfba67bec.png)
-
-avec une bascule JK [référence](https://www.sonelec-musique.com/electronique_bases_diviseurs_frequence.html)
-
-![image](https://user-images.githubusercontent.com/90700891/190669651-cd38e917-d665-4573-a528-d3ee5a83911e.png)
-
-Le fil jaune en bas relie les pins 2 et 6 (D et non Q) pour réaliser un diviseur par 2 en bas et les pins 8 et 12 en haut. L'entrée est reliée au fil blanc à gauche 
-
-![image](https://user-images.githubusercontent.com/90700891/190683386-3994ec76-71da-464f-8db6-6f5057361987.png)
-
-Nous avons une division par 4 avec les 2 bascules D, c'est parfait pour lire un oscillateur jusqu'a 40 MHz sur une oscilloscope limité à 10 MHz du Proto 204 [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures). Pour les musiciens, nous avons en divisant par 2 un décalage d'un octave et de deux octaves en divisant par 4 
 
 En savoir plus sur le blog
 
