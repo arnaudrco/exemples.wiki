@@ -147,7 +147,7 @@ Augmenter la fréquence maximale ? Les fréquencemètres sont limités ? Amusez 
 
 ![image](https://user-images.githubusercontent.com/90700891/188422566-fb31af54-7b9c-4b19-9575-93b8529125a7.png)
 
-la fréquence lue par un fréquencemètre sur la sortie C (pin8) est divisée par 10
+la fréquence lue par un fréquencemètre sur la sortie C (pin8 correspondant aux états 4-5-6-7 )est divisée par 10
 
 ![image](https://user-images.githubusercontent.com/90700891/188436894-e0dfd232-adfb-474f-8ece-640c9d898aa7.png)
 
