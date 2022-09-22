@@ -1,11 +1,27 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-derniers ajouts :
+Sommaire:
+
+1. [derniers projets](#projets)
+1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+
+***
+
+
+# projets
+
+## wifi
 
 Des points d'accès fantômes avec un simple esp !
 
 ![wifi](https://github.com/arnaudrco/exemples/blob/main/esp-beacon/wifi.png)
 
  [recopier et enregistrer le code du github](https://github.com/spacehuhn/esp8266_beaconSpam) pour tester le programme
+
+## minage
 
 ![miner des duinos](https://raw.githubusercontent.com/arnaudrco/exemples/main/esp32-duino-oled/duino-oled.png)
 
