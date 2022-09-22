@@ -4,7 +4,7 @@ http://destroyedlolo.info/ESP/RepeteurWiFi/
 
 CMD>set ssid réseau_de_la_maison
 
-   SSID set (auto_connect = 1)
+>> SSID set (auto_connect = 1)
 
 CMD>set password MdP_pour_la_maison
 
