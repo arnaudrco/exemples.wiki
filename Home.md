@@ -4,7 +4,7 @@ Welcome to the exemples wiki!
 
 Sommaire:
 
-1. [Jouets](#Exemples)
+1. [Exemples](#Exemples)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
