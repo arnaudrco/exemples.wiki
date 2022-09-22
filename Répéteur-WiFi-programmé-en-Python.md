@@ -1,6 +1,4 @@
-Répéteur WiFi à base esp01 
-
-http://destroyedlolo.info/ESP/RepeteurWiFi/
+Répéteur WiFi à base esp01 décrit ici http://destroyedlolo.info/ESP/RepeteurWiFi/
 
 CMD>set ssid réseau_de_la_maison
 
