@@ -18,6 +18,9 @@ CMD>save
 
 CMD>reset
 
+Sortie USB du module esp 
+
+![image](https://user-images.githubusercontent.com/90700891/191843656-9217a125-d6ca-434c-b1e9-baffd96350a3.png)
 
 
 
