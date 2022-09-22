@@ -1,3 +1,9 @@
+Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
+
+Avec un module mpu9250 nous avons un servomoteur asservi en angle https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
+
+# servomoteurs
+
 les  [servomoteurs](http://www.lirtex.com/fr/robotics/servo-motors-information-and-control) sont controlés par une longueur d'impulsion de 1 ms à 2 ms pour parcourir un angle de 0 à 180°
 
 ![servo](https://github.com/arnaudrco/exemples/blob/main/servo/servo-fonctionnement.png)
@@ -30,15 +36,13 @@ avec un module arduino et un joystick, nous commandons 2 servo-moteurs
 
 [accès au code pour générer une séquence de commande](https://github.com/arnaudrco/exemples/tree/main/servo)
 
-Avec un oscilloscope, la séquence de commande est en haut en jaune. Pour réaliser une commande sans fil, nous branchons la commande sur l'entrée d'un emetteur. Pour le récepteur nous avons  ajouté un condensateur qui se décharge à chaque nouvelle impulsion représenté en bleu. C'est une capacité 47 nF avec une résistance de 100 Kohms qui il commande la synchronisation avec la pin MR (master reset pin 15) de notre 4017 à chaque nouvelle trame de 20ms.
-
-![signal](https://github.com/arnaudrco/exemples/blob/main/servo/servo-signal.png)
-
-Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
+Avec un oscilloscope, la séquence de commande est en haut en jaune. Pour réaliser une commande sans fil, nous branchons la commande sur l'entrée d'un emetteur. Pour le récepteur nous avons  ajouté un condensateur qui se décharge à chaque nouvelle impulsion représenté en bleu. C'est une capacité 47 nF Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
 
 Avec un module mpu9250 nous avons un servomoteur asservi en angle
 
-https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
+https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteuravec une résistance de 100 Kohms qui il commande la synchronisation avec la pin MR (master reset pin 15) de notre 4017 à chaque nouvelle trame de 20ms.
+
+![signal](https://github.com/arnaudrco/exemples/blob/main/servo/servo-signal.png)
 
 Aller plus loin en réalisant des instruments de [mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 
