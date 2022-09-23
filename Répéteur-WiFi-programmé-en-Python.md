@@ -1,4 +1,4 @@
-Répéteur WiFi à base esp décrit ici http://destroyedlolo.info/ESP/RepeteurWiFi/ ou en version C ici https://github.com/martin-ger/esp32_nat_router
+Répéteur WiFi à base esp testé ici en ligne de commande http://destroyedlolo.info/ESP/RepeteurWiFi/ ou en version C ici https://github.com/martin-ger/esp32_nat_router ou en microPython https://www.raspberryme.com/micropython-point-dacces-esp32-esp8266-ap/
 
 Nous avons créé un routeur avec un SSID test
 
