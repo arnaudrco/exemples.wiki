@@ -2,7 +2,7 @@ Répéteur WiFi à base esp testé ici en ligne de commande http://destroyedlolo
 
 ![image](https://user-images.githubusercontent.com/90700891/191966655-70a8e538-7023-45b7-bb46-88dfedeb648d.png)
 
-# avec l'interface arduino
+# Avec l'interface arduino
 
 Nous avons créé un routeur avec un SSID test
 
@@ -29,7 +29,7 @@ CMD>save
 
 CMD>reset
 
-# avec une interface web
+# Avec une interface web
 
 Amusez vous à créer une interface web pour paramétrer votre routeur directement sur une page internet ! Les fichiers pour le module esp32 ou esp32-C3 sont disponibles sur https://github.com/martin-ger/esp32_nat_router/tree/master/build  
 
