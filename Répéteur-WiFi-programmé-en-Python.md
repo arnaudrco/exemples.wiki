@@ -41,7 +41,11 @@ Le module esp devient alors un site internet avec une page web pour paramétrer 
 
 ![image](https://user-images.githubusercontent.com/90700891/191967246-9eca288b-36d0-497b-8bf0-97e9af522d57.png)
 
+voila, votre répéteur est créé !
+
 # en Python
+
+Nous allons utiliser le micro-programme MicroPython https://github.com/arnaudrco/CROUS-micro-python/wiki
 
 Amusez vous à programmer en MicroPython sur un esp avec https://RandomNerdTutorials.com. Le mot de passe du point d'accès créé est :
 
