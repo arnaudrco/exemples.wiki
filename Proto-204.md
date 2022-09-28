@@ -105,7 +105,7 @@ https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-
 ## compter avec des bascules logiques
 
 
-Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Amusez vous à faire un interrupteur "clap" qui allume puis éteint la lumière à chaque claquement de main !
+Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Pour prendre une image, la bascule D est un appareil photo qui enregistre la donnée D (data) en entrée. Il la recopie sur la sortie à chaque clock de l'horloge. J'inverse la sortie pour la présenter à l'entrée de la bascule. Amusez vous à faire un interrupteur "clap" qui allume puis éteint la lumière à chaque claquement de main !
 
 ![image](https://user-images.githubusercontent.com/90700891/190669067-cd851f27-3891-43d5-b34d-45bdfba67bec.png)
 
