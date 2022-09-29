@@ -40,7 +40,7 @@ Avec un oscilloscope, la séquence de commande est en haut en jaune. Pour réali
 
 Avec un module mpu9250 nous avons un servomoteur asservi en angle
 
-https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteuravec une résistance de 100 Kohms qui il commande la synchronisation avec la pin MR (master reset pin 15) de notre 4017 à chaque nouvelle trame de 20ms.
+https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteuravec une résistance de 100 Kohms qui commande la synchronisation avec la pin MR (master reset pin 15) de notre 4017 à chaque nouvelle trame de 20ms.
 
 ![signal](https://github.com/arnaudrco/exemples/blob/main/servo/servo-signal.png)
 
