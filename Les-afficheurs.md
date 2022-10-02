@@ -24,7 +24,7 @@ Ce sont des afficheurs très faciles avec peu de connexions comme les afficheurs
 
 ![i2c](https://github.com/arnaudrco/exemples/blob/main/ic2.png)
 
-Une  [boucle-de-courant](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf) avec des afficheurs à segments
+Une  [boucle-de-courant](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf) avec des afficheurs à segments sans soudure ni programmation
 
 ![domotique](https://github.com/arnaudrco/exemples/blob/main/domotique.png)
 
