@@ -80,4 +80,4 @@ https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf
 
 ## bibliothèque SSD1306
 
-Des démonstrations de menu avec cette bibliothèque qui gère  plein d'autres écrans comme l'[écran TFT_ili9341_demo ](https://github.com/arnaudrco/exemples/tree/main/TFT_ili9341_demo)
+Des démonstrations de menu avec cette bibliothèque qui gère d'autres écrans comme l'[écran TFT_ili9341_demo ](https://github.com/arnaudrco/exemples/tree/main/TFT_ili9341_demo)
