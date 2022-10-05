@@ -97,6 +97,12 @@ Nous avons essayé au Proto 204 l'oscillateur, l'oscilloscope monte jusqu'à 10 
 
 Amusez vous dans [wiki Proto-204](https://github.com/arnaudrco/exemples/wiki/Proto-204) à [Améliorer un fréquencemètre](https://github.com/arnaudrco/exemples/wiki/Proto-204#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
 
+Amusez vous à mesurer un décalage de phase entre 2 bobines
+
+
+![image](https://user-images.githubusercontent.com/90700891/194060831-5c608e34-9319-45b3-9ec1-cfceac541a0d.png)
+
+
 # fréquences 
 
 [avec un seul potentiometre, nous allons créer un générateur de fréquences : la position du potentiometre enregistre la gamme de fréquence  en appuyant sur la touche reset](https://github.com/arnaudrco/exemples/tree/main/AD9833-potentiometre-scan)
