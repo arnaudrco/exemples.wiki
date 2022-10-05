@@ -99,8 +99,11 @@ Amusez vous dans [wiki Proto-204](https://github.com/arnaudrco/exemples/wiki/Pro
 
 Amusez vous à mesurer un décalage de phase entre 2 bobines
 
-
 ![image](https://user-images.githubusercontent.com/90700891/194060831-5c608e34-9319-45b3-9ec1-cfceac541a0d.png)
+
+Ce montage ancien amplifie de signal 
+
+![image](https://user-images.githubusercontent.com/90700891/194061749-4b00dc9f-c5b0-42bc-b862-ac9f2a1165ba.png)
 
 
 # fréquences 
