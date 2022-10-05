@@ -97,11 +97,11 @@ Nous avons essayé au Proto 204 l'oscillateur, l'oscilloscope monte jusqu'à 10 
 
 Amusez vous dans [wiki Proto-204](https://github.com/arnaudrco/exemples/wiki/Proto-204) à [Améliorer un fréquencemètre](https://github.com/arnaudrco/exemples/wiki/Proto-204#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
 
-Amusez vous à mesurer un décalage de phase entre 2 bobines
+Amusez vous à mesurer un décalage de phase entre 2 bobines en ajustant le potentiomètre VR1 ( métaux ferreux ou non ferreux )
 
 ![image](https://user-images.githubusercontent.com/90700891/194060831-5c608e34-9319-45b3-9ec1-cfceac541a0d.png)
 
-Ce montage ancien amplifie de signal 
+Ce montage ancien amplifie de signal à la sortie VR2 (PEAK) 
 
 ![image](https://user-images.githubusercontent.com/90700891/194061749-4b00dc9f-c5b0-42bc-b862-ac9f2a1165ba.png)
 
