@@ -2,6 +2,8 @@ Générateurs et mesures de toutes sortes : les instruments de mesure profession
 
 # champ magnétique
 
+## décalage de fréquence
+
 Un capteur de champ magnétique existe tout intégré dans la rubrique sur les capteurs [ici](https://github.com/arnaudrco/exemples/wiki/Capteurs). Mais je peux le faire aussi avec un simple circuit logique. Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors. Le détecteur émet un son plus ou moins aigu en fonction des objets métalliques qui passent devant lui.
 
 https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/READ-ME-COLPITTS.md
@@ -96,6 +98,8 @@ Nous avons essayé au Proto 204 l'oscillateur, l'oscilloscope monte jusqu'à 10 
 ![image](https://user-images.githubusercontent.com/90700891/190182932-2cfe7427-42c9-4e9d-928b-1ab15931dcdb.png)
 
 Amusez vous dans [wiki Proto-204](https://github.com/arnaudrco/exemples/wiki/Proto-204) à [Améliorer un fréquencemètre](https://github.com/arnaudrco/exemples/wiki/Proto-204#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
+
+## décalage de phase
 
 Amusez vous à mesurer un décalage de phase entre 2 bobines en ajustant le potentiomètre VR1 ( métaux ferreux ou non ferreux )
 
