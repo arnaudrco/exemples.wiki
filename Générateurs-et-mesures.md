@@ -101,7 +101,7 @@ Amusez vous dans [wiki Proto-204](https://github.com/arnaudrco/exemples/wiki/Pro
 
 ## décalage de phase
 
-Amusez vous à mesurer un décalage de phase entre 2 bobines en ajustant le potentiomètre VR1 ( métaux ferreux ou non ferreux )
+Touche pas à ma canette ? Le détecteur émet un son plus ou moins fort en fonction des objets métalliques qui passent devant lui. Amusez vous à mesurer un décalage de phase entre 2 bobines en ajustant le potentiomètre VR1 ( métaux ferreux ou non ferreux )
 
 ![image](https://user-images.githubusercontent.com/90700891/194060831-5c608e34-9319-45b3-9ec1-cfceac541a0d.png)
 
