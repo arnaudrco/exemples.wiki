@@ -45,13 +45,13 @@ voila, votre répéteur est créé !
 
 # en Python
 
-Nous allons utiliser le micro-programme MicroPython https://github.com/arnaudrco/CROUS-micro-python/wiki
+Nous allons utiliser le micro-programme MicroPython avec le tuto disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
 Amusez vous à programmer en MicroPython sur un esp avec https://RandomNerdTutorials.com. Le mot de passe du point d'accès créé est :
 
 ![image](https://user-images.githubusercontent.com/90700891/191968064-d57f9428-5011-4a0b-97d0-a40a978e146a.png)
 
-https://github.com/arnaudrco/exemples/blob/main/boot.py
+code disponible [ici](https://github.com/arnaudrco/exemples/blob/main/boot.py)
 
 
 
