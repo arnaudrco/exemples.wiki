@@ -14,12 +14,28 @@ La brasure s’applique à toutes sortes de métaux, comme le cuivre ou l’acie
     2- Types de soudages / Brasage
 TIG : Tungsten Inert Gas, Un arc électrique entre une électrode et les pièces à souder chauffe les pièces et fait fondre le métal d’apport. Technique difficile à maitriser, s’utilise pour les travaux de précisions et pièces de faibles épaisseurs. Nécessite un matériel spécial et un gaz de protection assez onéreux. 
 
+![image](https://user-images.githubusercontent.com/90700891/196371488-443ee5ef-dafb-4ca2-9860-7089cebfffd3.png)
+
+![image](https://user-images.githubusercontent.com/90700891/196371583-3e9ea04c-ffc8-483d-a474-7796222b8e15.png)
+
+
 MIG : Metal inert gaz et Metal active gas. Un arc électrique au bout d’un fil de métal d’apport fait fondre les pièces à souder en même temps que le fil. Assez facile a mettre en œuvre après réglage, polyvalent, c’est un peu la soudure pour les nuls. Travail sur de fortes épaisseurs possible. Nécessite un matériel spécial et un gaz de protection assez onéreux. 
+
+![image](https://user-images.githubusercontent.com/90700891/196371562-b6a5074f-3cf6-4853-8864-ba0f434bb07f.png)
+
+![image](https://user-images.githubusercontent.com/90700891/196371630-f66af9cf-9f9e-4e57-958c-547373268bf0.png)
 
 ARC : Un arc est généré au bout d’une baguette de soudure enrobée faisant fondre les pièces et la baguette d’apport. Peut cher et extrêmement versatile pour les métaux ferreux, ne nécessite pas de gaz (l’enrobage est autour des électrodes), cela demande un tour de main pour faire de belles soudures. 
 
+![image](https://user-images.githubusercontent.com/90700891/196371664-50369e43-fe00-4444-a846-1c82d08e0eaf.png)
+
+![image](https://user-images.githubusercontent.com/90700891/196371691-c2bed142-e925-44ac-b0a7-ca2cbbfdf8cb.png)
+
 Brasure: Les pièces à braser sont chauffées et le métal d’apport fond à leurs contacts. Très facile à mettre en œuvre pour un cout réduit. Matériel pouvant être basique ou pas
 
+![image](https://user-images.githubusercontent.com/90700891/196371744-61130b21-fbb9-4eb0-8d68-8a5d00df64be.png)
+
+![image](https://user-images.githubusercontent.com/90700891/196371767-5d2e28af-2773-428b-9396-ce3d12dcd4e4.png)
 
     3- Températures
 En fonction des matériaux a assembler, le métal d’apport, le gaz de protection éventuel et la température a atteindre varient énormément. De 90 a 450deg pour l’étain (brasure tendre), 600 a 900 deg pour l’argent (brasure forte). 3400 a 4000 deg pour le TIG et 1500 deg pour le MIG.
