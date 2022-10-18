@@ -16,6 +16,8 @@ TIG : Tungsten Inert Gas, Un arc électrique entre une électrode et les pièce
 
 ![image](https://user-images.githubusercontent.com/90700891/196371488-443ee5ef-dafb-4ca2-9860-7089cebfffd3.png)
 
+Exemple de réalisation
+
 ![image](https://user-images.githubusercontent.com/90700891/196371583-3e9ea04c-ffc8-483d-a474-7796222b8e15.png)
 
 
@@ -23,17 +25,23 @@ MIG : Metal inert gaz et Metal active gas. Un arc électrique au bout d’un 
 
 ![image](https://user-images.githubusercontent.com/90700891/196371562-b6a5074f-3cf6-4853-8864-ba0f434bb07f.png)
 
+Exemple de réalisation
+
 ![image](https://user-images.githubusercontent.com/90700891/196371630-f66af9cf-9f9e-4e57-958c-547373268bf0.png)
 
 ARC : Un arc est généré au bout d’une baguette de soudure enrobée faisant fondre les pièces et la baguette d’apport. Peut cher et extrêmement versatile pour les métaux ferreux, ne nécessite pas de gaz (l’enrobage est autour des électrodes), cela demande un tour de main pour faire de belles soudures. 
 
 ![image](https://user-images.githubusercontent.com/90700891/196371664-50369e43-fe00-4444-a846-1c82d08e0eaf.png)
 
+Exemple de réalisation
+
 ![image](https://user-images.githubusercontent.com/90700891/196371691-c2bed142-e925-44ac-b0a7-ca2cbbfdf8cb.png)
 
 Brasure: Les pièces à braser sont chauffées et le métal d’apport fond à leurs contacts. Très facile à mettre en œuvre pour un cout réduit. Matériel pouvant être basique ou pas
 
 ![image](https://user-images.githubusercontent.com/90700891/196371744-61130b21-fbb9-4eb0-8d68-8a5d00df64be.png)
+
+Exemple de réalisation
 
 ![image](https://user-images.githubusercontent.com/90700891/196371767-5d2e28af-2773-428b-9396-ce3d12dcd4e4.png)
 
