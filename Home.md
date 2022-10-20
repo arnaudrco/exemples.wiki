@@ -7,9 +7,9 @@ L’art de la réparation
 Quoi de plus noble que de vouloir prolonger la vie de notre grille pain préféré ou de comprendre pourquoi le jouet du petit dernier ne fonctionne plus. 
 Qu’elle frustration d’avoir cet ordinateur qui refuse de rester allumé sans être constamment branché à une prise électrique. _
 Et bien voila une réponse a tout cela : LA REPARATION. 
-N’allez pas croire que tout est difficile voir impossible. Il suffit bien souvent d’un peu d’outillage, de bonne volonté et d’une once de temps à partager avec cet objet qui ne mérite pas la poubelle._
-Réparer, c’est un art. _
-Celui de ne pas se laisser faire par le consumérisme, mais c’est beaucoup plus encore. C’est de la curiosité, un soupçon de challenge, une pincée d’huile de coude, une stimulation de la matière grise et l’immense satisfaction d’avoir réussit a redonner un souffle nouveau a ce fer a vapeur, de l’appétit a ce mange disque, des envies de voyage a cette vieille valise, ou de la chaleur a cette veste décousue._
+N’allez pas croire que tout est difficile voir impossible. Il suffit bien souvent d’un peu d’outillage, de bonne volonté et d’une once de temps à partager avec cet objet qui ne mérite pas la poubelle.
+Réparer, c’est un art. 
+Celui de ne pas se laisser faire par le consumérisme, mais c’est beaucoup plus encore. C’est de la curiosité, un soupçon de challenge, une pincée d’huile de coude, une stimulation de la matière grise et l’immense satisfaction d’avoir réussit a redonner un souffle nouveau a ce fer a vapeur, de l’appétit a ce mange disque, des envies de voyage a cette vieille valise, ou de la chaleur a cette veste décousue.
 
 Vous allez me répondre que vous n’y connaissez rien, que c’est trop compliqué, que vous n’avez pas de fer à souder hop hop hop de mauvaises excuses que tout cela. 
 Le Repair Café est là pour vous. Pour vous montrer que c’est souvent facile, pour vous guider, vous aider mais pas pour vous tenir la main ou le faire a votre place. Nous le ferons ensemble et qui sait vous y prendrez gout et reviendrez avec d’autres objets, vous passerez le mot a d’autres personnes et ainsi, petit a petit collectivement nous arriverons à réduire nos ‘déchets’ et a prolonger la vie d’équipements qui serait parti en déchetterie faute a un fil coupé ou a un bouton cassé.
