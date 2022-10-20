@@ -29,12 +29,18 @@ Aller plus loin avec [Zero déchet](https://github.com/arnaudrco/festisol/wiki/Z
 
 ![image](https://user-images.githubusercontent.com/90700891/196885028-60bc6a14-22de-4cf6-a6b7-af573de542e1.png)
 
-Bien numéroter tous les emplacements des vis, prendre des photos à chaque étape du démontage, ôtez les plastiques bleus pour coller les connecteurs. Certaines vis sont cachées par des connecteurs ( 3 cercles entourés en jaune et rouge ) ou un disque en papier : vous devez enlever autant de vis que d'emplacement notés dans la pièce de rechange
+Bien numéroter tous les emplacements des vis, prendre des photos à chaque étape du démontage, ôtez les plastiques bleus placés sur les bandes adhésives autocollantes. Certaines vis sont cachées par des connecteurs ( 3 cercles entourés en jaune et rouge ) ou un disque en papier : vous devez enlever autant de vis que d'emplacement vus dans la pièce de rechange
 
 ![image](https://user-images.githubusercontent.com/90700891/196888394-04d4d7ad-d8b3-44d3-8d03-f6c5aaed25df.png)
+
+L’opération est délicate. La languette du connecteur de l'écran tactile doit être soulevée pour l'enlever. Ne pas forcer
+
+![image](https://user-images.githubusercontent.com/90700891/196890582-e04d52a4-f5f8-47d2-b46f-27bac20e7bd4.png)
 
 ### écran seul
 
 Il faut chauffer la dalle de verre avec un sèche cheveux. C'est possible mais si vous pouvez prenez plutôt le support intégré 
+
+Avec les photos prises au démontage, remettre toutes les vis et reposer les connecteurs sur les bandes adhésives autocollantes.
 
 Bonne réparation  
