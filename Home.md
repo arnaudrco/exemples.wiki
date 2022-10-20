@@ -4,9 +4,7 @@ Welcome to the exemples wiki!
 
 L’art de la réparation
 
-Quoi de plus noble que de vouloir prolonger la vie de notre grille pain préféré ou de comprendre pourquoi le jouet du petit dernier ne fonctionne plus. 
-Qu’elle frustration d’avoir cet ordinateur qui refuse de rester allumé sans être constamment branché à une prise électrique. _
-Et bien voila une réponse a tout cela : LA REPARATION. 
+Quoi de plus noble que de vouloir prolonger la vie de notre grille pain préféré ou de comprendre pourquoi le jouet du petit dernier ne fonctionne plus. Qu’elle frustration d’avoir cet ordinateur qui refuse de rester allumé sans être constamment branché à une prise électrique. Et bien voila une réponse a tout cela : LA REPARATION. 
 N’allez pas croire que tout est difficile voir impossible. Il suffit bien souvent d’un peu d’outillage, de bonne volonté et d’une once de temps à partager avec cet objet qui ne mérite pas la poubelle.
 Réparer, c’est un art. 
 Celui de ne pas se laisser faire par le consumérisme, mais c’est beaucoup plus encore. C’est de la curiosité, un soupçon de challenge, une pincée d’huile de coude, une stimulation de la matière grise et l’immense satisfaction d’avoir réussit a redonner un souffle nouveau a ce fer a vapeur, de l’appétit a ce mange disque, des envies de voyage a cette vieille valise, ou de la chaleur a cette veste décousue.
