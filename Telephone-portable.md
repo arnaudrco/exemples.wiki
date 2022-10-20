@@ -21,6 +21,8 @@ Aller plus loin avec [Zero déchet](https://github.com/arnaudrco/festisol/wiki/Z
 
 ## ajouter une protection
 
+Une bande de protection transparente pour livres ( peau d'ange ) peut faire l'affaire temporairement
+
 ![image](https://user-images.githubusercontent.com/90700891/196881931-066ed0ea-6c1a-47f9-bc7f-1b4d7ce90e8e.png)
 
 ## Changer l'écran
