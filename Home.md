@@ -13,7 +13,7 @@ Vous allez me répondre que vous n’y connaissez rien, que c’est trop compliq
 Le Repair Café est là pour vous. Pour vous montrer que c’est souvent facile, pour vous guider, vous aider mais pas pour vous tenir la main ou le faire a votre place. Nous le ferons ensemble et qui sait vous y prendrez gout et reviendrez avec d’autres objets, vous passerez le mot a d’autres personnes et ainsi, petit a petit collectivement nous arriverons à réduire nos ‘déchets’ et a prolonger la vie d’équipements qui serait parti en déchetterie faute a un fil coupé ou a un bouton cassé.
 Nous vous attendons, le tournevis à la main, le café sur la table et en plus avec le sourire. 
 
-Maxime, bénévole du repair café d'Orsay
+_Maxime, bénévole du repair café d'Orsay_
 
 
 Sommaire:
