@@ -8,9 +8,7 @@ L'électronique du chauffe eau est en 2 parties : le contrôle de la températur
 
 ![image](https://user-images.githubusercontent.com/90700891/197400214-f4ceacad-5fa6-406b-b752-9142e7449779.png)
 
-le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts 
-
-Nous devons donc augmenter la tension de sortie avec un convertisseur de tension élévateur. Son rendement est annoncé à 96%
+le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Si nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur. Son rendement est annoncé à 96%
 
 # Avec onduleur simple
 
