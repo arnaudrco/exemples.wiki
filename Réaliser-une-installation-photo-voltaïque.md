@@ -10,7 +10,7 @@ L'électronique du chauffe eau est en 2 parties : le contrôle de la températur
 
 le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts 
 
-Nous devons donc augmenter la tension de sortie de 18 V à 44 V avec un simple convertisseur de tension élévateur. Son rendement est annoncé à 96%
+Nous devons donc augmenter la tension de sortie avec un convertisseur de tension élévateur. Son rendement est annoncé à 96%
 
 # Avec onduleur simple
 
