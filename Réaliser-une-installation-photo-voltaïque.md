@@ -2,7 +2,7 @@ Réaliser une installation photo voltaïque
 
 # Sans onduleur 
 
-Un chauffe eau dépense une énergie considérable au repos : pour un 300 litres, la documentation constructeur indique 2.4 KW/jour pour maintenir une eau à 65° avec un delta de 5°
+Un chauffe eau dépense une énergie considérable au repos : pour un 300 litres, la documentation constructeur indique 2.4 KWh/jour pour maintenir une eau à 65° avec un delta de 5°
 
 L'électronique du chauffe eau est en 2 parties : le contrôle de la température est dans la partie basse ; les 3 relais contrôlant les 3 phases dans la partie haute
 
