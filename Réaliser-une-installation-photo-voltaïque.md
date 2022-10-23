@@ -8,7 +8,7 @@ L'électronique du chauffe eau est en 2 parties : le contrôle de la températur
 
 ![image](https://user-images.githubusercontent.com/90700891/197400214-f4ceacad-5fa6-406b-b752-9142e7449779.png)
 
-le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 44 Volts ( 220 V * 200 / 1000 )
+le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts 
 
 Nous devons donc augmenter la tension de sortie de 18 V à 44 V avec un simple convertisseur de tension élévateur. Son rendement est annoncé à 96%
 
@@ -22,6 +22,8 @@ Ce sont des kits très courant pour camping car. L'onduleur augmente la tension 
 # Avec onduleur intelligent
 
 ![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
+
+Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous contrôlons la température pour la faire descendre en dessous de 65°. En contrôlant l'allumage du ballon, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
 
 Aller plus loin avec l'Anumby
 
