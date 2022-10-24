@@ -24,6 +24,7 @@ Sommaire:
 * [ Jouets anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 * [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 * [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [ Installation photo voltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
