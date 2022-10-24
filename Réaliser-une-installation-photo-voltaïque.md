@@ -1,10 +1,11 @@
-Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
+Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
 
 # Sans onduleur 
 
-Un chauffe eau dépense une énergie considérable au repos : pour un 300 litres, la documentation constructeur indique 2.4 KWh/jour pour maintenir une eau à 65° avec un delta de 5°
+Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour 
 
-L'électronique du chauffe eau est en 2 parties : le contrôle de la température est dans la partie basse ; les 3 relais contrôlant les 3 phases dans la partie haute
+L'électronique du chauffe eau est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
+
 
 ![image](https://user-images.githubusercontent.com/90700891/197400214-f4ceacad-5fa6-406b-b752-9142e7449779.png)
 
