@@ -27,8 +27,7 @@ Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur e
 
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
 
-Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
-
+Réalisations et/ou projets en cours
 Francis J
 Fred C
 Hervé L
@@ -36,6 +35,8 @@ Michel R
 Nicolas G
 Pascale H
 Philippe G
+
+Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
 
 Aller plus loin avec l'Anumby
 
