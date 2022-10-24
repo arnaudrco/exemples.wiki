@@ -1,4 +1,4 @@
-Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est simple ; nous avons créé une groupe de discussion pour un achat groupé de matériel photo voltaïque, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres , l'échange d'expériences 
+Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel photo voltaïque, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
 
 # Sans onduleur 
 
@@ -25,7 +25,7 @@ Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, n
 
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
 
-Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message arnaud@repaircafe-orsay.org de Arnaud R
+Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
 
 Francis J
 Fred C
