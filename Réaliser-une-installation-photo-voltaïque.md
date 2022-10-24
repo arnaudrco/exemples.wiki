@@ -27,7 +27,7 @@ Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur e
 
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
 
-Réalisations et/ou projets en cours
+Réalisations et/ou projets en cours de
 Francis J
 Fred C
 Hervé L
