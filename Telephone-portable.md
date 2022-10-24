@@ -1,5 +1,9 @@
 Les smartphones sont fragiles : il suffit d'un choc ou simplement d'une batterie en panne. Il n'est pas toujours économiquement intéressant de le faire réparer un téléphone lorsque la réparation est à plus de 100 € pour un téléphone de moins de 200€. Amusons nous avec les réparateurs d'Orsay !
 
+![image](https://user-images.githubusercontent.com/90700891/197530577-664903f4-827f-49a9-a5f5-5b6260624f93.png)
+
+Pour réaliser le changement d'écran, la pièce de rechange est posée au centre entre le socle et le couvercle du téléphone ouvert : peu d'outils sont nécessaires pour réaliser la réparation
+
 # Changer la batterie
 
 relevez le numéro d'identification dans mon cas ZB555KL pour rechercher la pièce de rechange Asus Zenfone Max M1 ZB555KL
