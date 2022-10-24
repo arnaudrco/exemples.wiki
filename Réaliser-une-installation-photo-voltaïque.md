@@ -1,4 +1,4 @@
-Réaliser une installation photo voltaïque
+Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est simple ; nous avons créé une groupe de discussion pour un achat groupé de matériel photo voltaïque, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres , l'échange d'expériences 
 
 # Sans onduleur 
 
