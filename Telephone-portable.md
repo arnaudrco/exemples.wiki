@@ -2,7 +2,7 @@ Les smartphones sont fragiles : il suffit d'un choc ou simplement d'une batterie
 
 ![image](https://user-images.githubusercontent.com/90700891/197530577-664903f4-827f-49a9-a5f5-5b6260624f93.png)
 
-Pour réaliser le changement d'écran, la pièce de rechange est posée au centre entre le socle et le couvercle du téléphone ouvert : peu d'outils sont nécessaires pour réaliser la réparation
+La pièce de rechange est posée au centre entre le socle et le couvercle du téléphone ouvert : peu d'outils sont nécessaires pour réaliser la réparation
 
 # Changer la batterie
 
