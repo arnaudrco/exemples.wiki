@@ -21,7 +21,9 @@ Ce sont des kits très courant pour camping car. L'onduleur augmente la tension 
 
 ![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
 
-Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous contrôlons la température pour la faire descendre en dessous de 65°. En contrôlant l'allumage du ballon, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
+Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
+
+Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur est commandé via un relais passant ou pas sur un des fils du contacteur, le tout contrôlé par domoticz. 
 
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
 
