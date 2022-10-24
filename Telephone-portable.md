@@ -37,7 +37,7 @@ L'option avec support ( FRAME ) est celle que je préfère pour commander la pi�
 
 ![image](https://user-images.githubusercontent.com/90700891/196885028-60bc6a14-22de-4cf6-a6b7-af573de542e1.png)
 
-Bien numéroter tous les emplacements des vis, prendre des photos à chaque étape du démontage, ôtez les plastiques bleus placés sur les bandes adhésives autocollantes. Certaines vis sont cachées par des connecteurs ( 3 cercles entourés en jaune et rouge ) ou un disque en papier : vous devez enlever autant de vis que d'emplacement vus dans la pièce de rechange
+Bien numéroter tous les emplacements des vis, prendre des photos à chaque étape du démontage, ôtez les plastiques bleus placés sur les bandes adhésives autocollantes. Certaines vis sont cachées par des connecteurs ( 3 cercles entourés en jaune et rouge ) ou un disque en papier : vous devez enlever autant de vis que d'emplacements repérés dans la pièce de rechange
 
 ![image](https://user-images.githubusercontent.com/90700891/196888394-04d4d7ad-d8b3-44d3-8d03-f6c5aaed25df.png)
 
