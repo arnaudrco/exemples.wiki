@@ -33,7 +33,7 @@ Une bande de protection transparente pour livres ( peau d'ange ) peut faire l'af
 
 ### avec support intégré
 
-L'option avec support ( FRAME ) est celle que je préfère
+L'option avec support ( FRAME ) est celle que je préfère pour commander la pièce de rechange
 
 ![image](https://user-images.githubusercontent.com/90700891/196885028-60bc6a14-22de-4cf6-a6b7-af573de542e1.png)
 
