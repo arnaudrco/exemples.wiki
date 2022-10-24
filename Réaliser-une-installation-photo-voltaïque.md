@@ -44,34 +44,34 @@ Aller plus loin avec l'Anumby
 https://www.anumby.org/pv-routeur/
 
 # Présentation sur l’exploitation du photovoltaïque.
-1°/ Objectifs visés :
+## Objectifs visés :
 - Alimentations d’appareils divers sans fils.
 (alarmes/sirène&capteurs,caméras,arrosages,éclairages...)
 - Autonomie énergétique au niveau électrique.
 - Diminution de la facture énergie électrique.
-2°/ Choix des panneaux:
+## Choix des panneaux:
 - Technologies : mono/polycristallins,amorphes...
 - Dimensions et chassis support.
 - Tests et nombre et taille des cellules
-3°/ Notions théoriques de base:
+## Notions théoriques de base:
 - tension et intensité (type de cellules).
 - puissance, énergie.
 - rendement, ensoleillement.
 (MPPT/Maximum Power Point Tracking)
-4°/ Mise en œuvre des panneaux:
+## Mise en œuvre des panneaux:
 - exposition, parallèle ou série, sécurité.
 - connectique, refroidissement, entretien.
-5°/ Utilisation de l’énergie récupérée:
+## Utilisation de l’énergie récupérée:
 - convertisseurs couplés au réseau.
 - convertisseurs autonomes.
 - stockage dans des batteries,inertie, gravité...
 (batteries à flux, hydrogène, thermique, air comprimé)
-6°/ Autres sources d’énergie électrique:
+## Autres sources d’énergie électrique:
 - Thermogénérateur avec module Peltier.
 - Générateur Stirling ou à changement de phase.
 - éolienne, hydraulique, humaine.
 - groupe électrogène diesel ou essence.
-7°/ Conclusions:
+## Conclusions:
 - panneaux actuels peu écologiques.
 (sauf pour les zones dépourvues de distribution électrique)
 - facilité de mise en œuvre par un particulier.
