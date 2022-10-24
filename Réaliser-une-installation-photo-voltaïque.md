@@ -31,7 +31,7 @@ Plan de la documentation de Francis
 - groupe électrogène diesel ou essence.
 ## Conclusions:
 - panneaux actuels peu écologiques.
-(sauf pour les zones dépourvues de distribution électrique)
+(sauf en recyclage et pour les zones dépourvues de distribution électrique)
 - facilité de mise en œuvre par un particulier.
 - peu valable en hiver dans nos régions.
 - Énergie intermittente nécessitant un stockage.
