@@ -23,7 +23,9 @@ Ce sont des kits très courant pour camping car. L'onduleur augmente la tension 
 
 Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous contrôlons la température pour la faire descendre en dessous de 65°. En contrôlant l'allumage du ballon, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
 
-Vous avez un projet PV ou vous en avez installé vous même ? Rejoignez le groupe de discussion en envoyant un message arnaud@repaircafe-orsay.org avec Arnaud R
+[ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
+
+Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message arnaud@repaircafe-orsay.org de Arnaud R
 
 Francis J
 Fred C
