@@ -1,48 +1,5 @@
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
 
-# Sans onduleur 
-
-Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour 
-
-L'électronique du chauffe eau est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
-
-
-![image](https://user-images.githubusercontent.com/90700891/197400214-f4ceacad-5fa6-406b-b752-9142e7449779.png)
-
-le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur. Son rendement est annoncé à 96%
-
-# Avec onduleur simple
-
-Ce sont des kits très courant pour camping car. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
-
-![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
-
-
-# Avec onduleur intelligent
-
-![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
-
-Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
-
-Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur est commandé via un relais passant ou pas sur un des fils du contacteur, le tout contrôlé par le logiciel libre domoticz. 
-
-[ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
-
-Réalisations et/ou projets en cours de
-Francis J
-Fred C
-Hervé L
-Michel R
-Nicolas G
-Pascale H
-Philippe G
-
-Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
-
-Aller plus loin avec l'Anumby
-
-https://www.anumby.org/pv-routeur/
-
 # Présentation sur l’exploitation du photovoltaïque.
 ## Objectifs visés :
 - Alimentations d’appareils divers sans fils.
@@ -78,3 +35,48 @@ https://www.anumby.org/pv-routeur/
 - peu valable en hiver dans nos régions.
 - Énergie intermittente nécessitant un stockage.
 (coût du stockage élevé et faible durée de vie des batteries) 
+
+# Réalisations en cours
+## Sans onduleur 
+
+Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour 
+
+L'électronique du chauffe eau est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
+
+
+![image](https://user-images.githubusercontent.com/90700891/197400214-f4ceacad-5fa6-406b-b752-9142e7449779.png)
+
+le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur. Son rendement est annoncé à 96%
+
+## Avec onduleur simple
+
+Ce sont des kits très courant pour camping car. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
+
+![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
+
+
+## Avec onduleur intelligent
+
+![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
+
+Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
+
+Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur est commandé via un relais passant ou pas sur un des fils du contacteur, le tout contrôlé par le logiciel libre domoticz. 
+
+[ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
+
+Réalisations et/ou projets en cours de
+Francis J
+Fred C
+Hervé L
+Michel R
+Nicolas G
+Pascale H
+Philippe G
+
+Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
+
+Aller plus loin avec l'Anumby
+
+https://www.anumby.org/pv-routeur/
+
