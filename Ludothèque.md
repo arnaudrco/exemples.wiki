@@ -6,4 +6,4 @@ Belle construction avec des aimants
 
 ![image](https://user-images.githubusercontent.com/90700891/197532222-118d30eb-df08-4968-b53a-607845cdb6d5.png)
 
-Allez plus loin construire-pour-tout-petit [ici]https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+Allez plus loin construire-pour-tout-petit [ici](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
