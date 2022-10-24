@@ -1,6 +1,7 @@
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
 
 # Présentation sur l’exploitation du photovoltaïque.
+Plan de la documentation de Francis
 ## Objectifs visés :
 - Alimentations d’appareils divers sans fils.
 (alarmes/sirène&capteurs,caméras,arrosages,éclairages...)
