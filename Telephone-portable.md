@@ -52,3 +52,5 @@ Il faut chauffer la dalle de verre avec un sèche cheveux. C'est possible mais s
 Avec les photos prises au démontage, remettre toutes les vis et reposer les connecteurs sur les bandes adhésives autocollantes.
 
 Bonne réparation  
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
