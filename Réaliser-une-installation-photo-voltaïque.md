@@ -44,8 +44,15 @@ Un chauffe eau consomme  une énergie considérable uniquement pour maintenir un
 
 L'électronique du chauffe eau est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
 
-
 ![image](https://user-images.githubusercontent.com/90700891/197400214-f4ceacad-5fa6-406b-b752-9142e7449779.png)
+
+La température est lue par une sonde de régulation. Sa résistance diminue avec la température
+
+![image](https://user-images.githubusercontent.com/90700891/197777914-a7ba9495-783e-460b-bd87-8d081585a9d8.png)
+
+Sur ce modèle, le passage de mono à tri phasé est réversible et se fait avec un kit enclipsé dans le support
+
+![image](https://user-images.githubusercontent.com/90700891/197780493-d1f601fa-8335-4735-97d0-7cbf6596a379.png)
 
 le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur (inverter). Le rendement de l'élévateur est annoncé à 96%
 
@@ -54,14 +61,6 @@ le cas d'application proposé avec Francis est de réaliser une alimentation d'u
 Ce sont des kits très courant pour camping car. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
 
 ![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
-
-La température est lue par une sonde de régulation. Sa résistance diminue avec la température
-
-![image](https://user-images.githubusercontent.com/90700891/197777914-a7ba9495-783e-460b-bd87-8d081585a9d8.png)
-
-Le passage de mono à tri phasé se fait avec un kit enclipsé dans le support
-
-![image](https://user-images.githubusercontent.com/90700891/197780493-d1f601fa-8335-4735-97d0-7cbf6596a379.png)
 
 ## Avec onduleur intelligent
 
