@@ -55,15 +55,20 @@ Ce sont des kits très courant pour camping car. L'onduleur augmente la tension 
 
 ![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
 
+La température est lue par une sonde de régulation 
+
+![image](https://user-images.githubusercontent.com/90700891/197748562-85f6d4ad-49a5-4310-a038-219b485239d7.png)
+
+Le passage de mono à tri phasé se fait avec un kit enclipsé
+
+![image](https://user-images.githubusercontent.com/90700891/197746912-1b99ecb0-cb4b-4ad9-a1f2-8e684b8b75d2.png)
+
 
 ## Avec onduleur intelligent
 
 ![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
 
 Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
-
-![image](https://user-images.githubusercontent.com/90700891/197746912-1b99ecb0-cb4b-4ad9-a1f2-8e684b8b75d2.png)
-
 
 Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur est commandé via un relais passant ou pas sur un des fils du contacteur, le tout contrôlé par le logiciel libre domoticz. 
 
