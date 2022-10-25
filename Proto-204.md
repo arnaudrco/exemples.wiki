@@ -32,7 +32,7 @@ Ateliers numériques : Venez découvrir l'atelier du repair café au proto 204. 
 
 
 Ateliers textile : chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes... Venez réparer avec nous vos objets textiles ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles...) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser... ou créer à partir de vieux tissus ? 
-![image](https://user-images.githubusercontent.com/90700891/190842911-34bc59ce-c76b-4169-97cc-8f19e34c8839.png)
+
 Fiches de réalisation de montages
 ![image](https://user-images.githubusercontent.com/90700891/190843016-373b4cb7-4f40-4a4c-a054-604a6a3b9a63.png)
 Réalisation d'un four solaire : les miroirs en cours de découpage au Proto 204
