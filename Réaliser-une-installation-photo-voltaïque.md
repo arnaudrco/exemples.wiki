@@ -59,10 +59,7 @@ La température est lue par une sonde de régulation. Sa résistance diminue ave
 
 ![image](https://user-images.githubusercontent.com/90700891/197777914-a7ba9495-783e-460b-bd87-8d081585a9d8.png)
 
-Le passage de mono à tri phasé se fait avec un kit enclipsé
-
-![image](https://user-images.githubusercontent.com/90700891/197780996-a277f126-c5d5-479c-bbd5-c9f0e86bd489.png)
-
+Le passage de mono à tri phasé se fait avec un kit enclipsé dans le support
 
 ![image](https://user-images.githubusercontent.com/90700891/197780493-d1f601fa-8335-4735-97d0-7cbf6596a379.png)
 
