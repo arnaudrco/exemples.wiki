@@ -70,6 +70,12 @@ Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, n
 
 Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur est commandé via un relais passant ou pas sur un des fils du contacteur, le tout contrôlé par le logiciel libre domoticz. 
 
+## Maison intelligente
+
+Démonstrateur pédagogique de maison solaire de Philippe J
+
+![image](https://user-images.githubusercontent.com/90700891/197852049-76912b3d-741d-4d45-8f2a-29990e4f94d8.png)
+
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
 
 Réalisations et/ou projets en cours de
