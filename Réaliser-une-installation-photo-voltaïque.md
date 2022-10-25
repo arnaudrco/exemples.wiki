@@ -55,12 +55,9 @@ Ce sont des kits très courant pour camping car. L'onduleur augmente la tension 
 
 ![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
 
-La température est lue par une sonde de régulation 
+La température est lue par une sonde de régulation. Sa résistance diminue avec la température
 
 ![image](https://user-images.githubusercontent.com/90700891/197777914-a7ba9495-783e-460b-bd87-8d081585a9d8.png)
-
-
-![image](https://user-images.githubusercontent.com/90700891/197748562-85f6d4ad-49a5-4310-a038-219b485239d7.png)
 
 Le passage de mono à tri phasé se fait avec un kit enclipsé
 
