@@ -4,8 +4,7 @@ objets textiles ! Vous trouverez au proto 204 une machine à coudre, du matérie
 
 Les machines à coudre sont souvent réparables !
 
-![image](https://user-images.githubusercontent.com/90700891/197852049-76912b3d-741d-4d45-8f2a-29990e4f94d8.png)
-
+![image](https://user-images.githubusercontent.com/90700891/197853172-4464305b-67bf-4e67-b346-18e4c4a642c1.png)
 
 Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
