@@ -61,8 +61,7 @@ La température est lue par une sonde de régulation. Sa résistance diminue ave
 
 Le passage de mono à tri phasé se fait avec un kit enclipsé
 
-![image](https://user-images.githubusercontent.com/90700891/197746912-1b99ecb0-cb4b-4ad9-a1f2-8e684b8b75d2.png)
-
+![image](https://user-images.githubusercontent.com/90700891/197780493-d1f601fa-8335-4735-97d0-7cbf6596a379.png)
 
 ## Avec onduleur intelligent
 
