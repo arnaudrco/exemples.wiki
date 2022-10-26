@@ -62,7 +62,7 @@ Ce sont des kits très courant pour camping car. L'onduleur augmente la tension 
 
 ![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
 
-J'ai installé un petit panneau de 100x50 sur un chargeur et une ancienne batterie de voiture 
+Petit panneau de 100x50 installé sur un chargeur et une ancienne batterie de voiture 
 
 ![image](https://user-images.githubusercontent.com/90700891/198063714-57071c2d-5973-429c-9fff-cdd1c08d6bbb.png)
 
