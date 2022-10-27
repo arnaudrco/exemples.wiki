@@ -1,6 +1,16 @@
 # Précautions pour réparer
 
-https://atelier.sos-accessoire.com/reparer-micro-ondes-toute-securite-precautions/
+Mise en garde du site https://atelier.sos-accessoire.com/reparer-micro-ondes-toute-securite-precautions/
+
+On ne vous le dira jamais assez :  nous vous conseillons de faire très attention. Le four à micro-ondes est un appareil dangereux, même débranché. Il peut produire d’importantes décharges de courant qui peuvent être mortelles. En effet, la puissance électrique peut aller de 2000 à 6000 V, autant vous dire que vous mourrez sur le coup (de foudre – un peu d’humour dans cette prévention). Vous devrez donc débrancher le câble d’alimentation et surtout décharger le condensateur. Laissez également l’appareil se décharger au minimum 24 heures avant de le démonter, le temps que le condensateur se décharge.
+Le risque zéro n’existe pas ! Même avec les préventions exposées précédemment, vous pouvez encourir des risques. N’oubliez pas de vous munir d’une pince et/ou d’un tournevis isolés (à 5000 V) et de gants isolants.Les dommages corporels dus à l’électricité de votre micro-ondes sont les suivant :
+
+    Tachycardie
+    Electrocution
+    Electrisation/Brûlure par haute tension…
+
+
+
 
 ![image](https://user-images.githubusercontent.com/90700891/198220098-58e4a6bd-8ab0-4749-8d72-4093e1aba9e0.png)
 
