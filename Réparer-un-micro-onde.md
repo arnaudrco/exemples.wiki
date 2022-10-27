@@ -16,6 +16,8 @@ Le risque zéro n’existe pas ! Même avec les préventions exposées précéde
 
 # Réparer un contacteur
 
+Il est très frustrant de voir des micro-ondes jetés à la broyeuse alors qu'une simple pièce est en panne. Une réparation fréquente est une panne dans les contacteurs
+
 ![image](https://user-images.githubusercontent.com/90700891/198223374-076df8b8-949d-40b5-806f-a3f896040302.png)
 
 Micro Onde SAMSUNG avec affichage digital
@@ -26,6 +28,10 @@ Solution : remplacement du contacteur interne à impulsion en plastique par une 
 
 Observation : la panne doit être fréquente ; de nombreux sites proposent la pièce de rechange pour un prix moyen de 30 € hors frais de port 
 
-Il n’a pas été choisi de remplacer la pièce entière : le contacteur interne à impulsion est directement fixé sur le circuit imprimé et frotte sur le cuivre du circuit imprimé ; l’usure du contacteur est inéluctable et génèrera une nouvelle panne 
+Il n’a pas été choisi de remplacer la pièce entière : le contacteur interne à impulsion est directement fixé sur le circuit imprimé et frotte sur le cuivre du circuit imprimé ; l’usure du contacteur est inéluctable et générera une nouvelle panne 
+
+Voici la pièce qui a servi de remplacement pour moins de 2€ !
+![image](https://user-images.githubusercontent.com/90700891/198319118-8f21c2d9-18cd-4d15-a022-7ee147b17c5a.png)
+
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
