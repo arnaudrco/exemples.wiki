@@ -18,4 +18,4 @@ Observation : la panne doit être fréquente ; de nombreux sites proposent la pi
 
 Il n’a pas été choisi de remplacer la pièce entière : le contacteur interne à impulsion est directement fixé sur le circuit imprimé et frotte sur le cuivre du circuit imprimé ; l’usure du contacteur est inéluctable et génèrera une nouvelle panne 
 
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
