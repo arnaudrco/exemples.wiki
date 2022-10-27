@@ -25,7 +25,7 @@ pas toujours disponibles, à des prix élevés</p>
 
 Objet | réparabilité | commentaire
 -- | -- | --
-Imprimante | FAIBLE | Prix des cartouches élevés mais des pannes simples souvent 			d’origine mécanique
+Imprimante | FAIBLE | cartouches propriétaires quelques pannes simples souvent 			d’origine mécanique
 Gros électroménager | ++ | Problème des pièces détachées
 Petit électroménager | + | Beaucoup de cafetières, grille pain réparables avec beaucoup de 			patience
 Jouet | +++ | Des réparations souvent faciles à la grande satisfaction des 			utilisateurs
