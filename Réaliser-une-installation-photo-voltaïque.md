@@ -56,6 +56,8 @@ Sur ce modèle, le passage de mono à tri phasé est réversible et se fait avec
 
 le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur (inverter). Le rendement de l'élévateur est annoncé à 96%
 
+L'alimentation d'un chauffe eau avec une seule phase est pratique pour stoker du surplus d’énergie solaire. Pour le 300 litres, le constructeur indique 5 heures de chauffe avec 3 résistances : nous stockons de l'énergie pendant 15 heures avec un surplus de 1000W
+
 ## Avec onduleur simple
 
 Ce sont des kits très courant pour camping car. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
