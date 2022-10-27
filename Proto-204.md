@@ -25,8 +25,6 @@ Sommaire:
 
 # Ateliers
 
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
-
 Les ateliers sont logés le long de l'Yvette au Proto 204 Faculté d'Orsay 9 Rue André Ampère, 91440 Bures-sur-Yvette
 ![image](https://user-images.githubusercontent.com/90700891/189873489-57a8205a-d51c-4c2a-a2a4-c31596c1507e.png)
 ![image](https://user-images.githubusercontent.com/90700891/190842982-6e7070ac-034b-428f-9f50-10ce02dfa58d.png)
