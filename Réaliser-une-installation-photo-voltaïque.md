@@ -98,3 +98,5 @@ Aller plus loin avec l'Anumby
 
 https://www.anumby.org/pv-routeur/
 
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
+
