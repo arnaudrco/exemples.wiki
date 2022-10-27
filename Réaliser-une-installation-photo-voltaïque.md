@@ -104,5 +104,9 @@ Aller plus loin avec l'Anumby
 
 https://www.anumby.org/pv-routeur/
 
+Fiche technique d'un panneau 
+
+http://www.elysun.fr/pdf/elysun_mono_sanyo_240w.pdf
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
