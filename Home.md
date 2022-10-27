@@ -7,7 +7,7 @@ Sommaire:
 1. [Exemples](#Exemples)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-* [ Jouets anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 * [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 * [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
 * [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
