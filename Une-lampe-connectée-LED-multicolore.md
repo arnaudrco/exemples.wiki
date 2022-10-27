@@ -28,4 +28,4 @@ appuyer sur le bouton save pour l'enregistrer dans home assistant
 
 amusez vous à monter votre propre installation
 
-https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation
+https://github.com/arnaudrco/exemples/wiki
