@@ -25,12 +25,12 @@ pas toujours disponibles, à des prix élevés</p>
 
 Objet | réparabilité | commentaire
 -- | -- | --
-Imprimante | - | Prix des cartouches élevés mais des pannes simples souvent 			d’origine mécanique
+Imprimante | FAIBLE | Prix des cartouches élevés mais des pannes simples souvent 			d’origine mécanique
 Gros électroménager | ++ | Problème des pièces détachées
 Petit électroménager | + | Beaucoup de cafetières, grille pain réparables avec beaucoup de 			patience
 Jouet | +++ | Des réparations souvent faciles à la grande satisfaction des 			utilisateurs
 Informatique ( fixe ) | ++ | Possibilité de reconstruire un système type Linux avec une mise 			à niveau du disque, de la mémoire, du processeur
-Informatique ( portable ) | - | Des pannes mécaniques sur les pièces en mouvement : 			clavier, charnière d’ouverture 			Plus complexes à « upgrader »
+Informatique ( portable ) | + | Des pannes mécaniques sur les pièces en mouvement : 			clavier, charnière d’ouverture 			Plus complexes à « upgrader »
 
 
 <p>Points de vulnérabilité des appareils récents&nbsp;: nous
