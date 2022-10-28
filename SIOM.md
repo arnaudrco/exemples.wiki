@@ -69,6 +69,9 @@ http://www.siom.fr/appel-a-projets-participatifs/
 
 ![image](https://user-images.githubusercontent.com/90700891/198252728-cfb8d2d3-c960-4439-bdb5-7689ccb1a792.png)
 
+Pour ajouter des ajouter des articles ou ou des pages wiki
+
+https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles
 
 Atelier batterie ( Maxime )
 
