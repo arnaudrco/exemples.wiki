@@ -69,6 +69,9 @@ L'alimentation d'un chauffe eau avec une seule phase est pratique pour stoker du
 
 Il ne reste plus qu'à monter un moteur pas à pas pour avoir l'ensoleillement max en suivant la trajectoire du soleil !
 
+![image](https://user-images.githubusercontent.com/90700891/198596592-f982162a-4169-411d-b944-8d44e67be0da.png)
+
+
 ## Avec onduleur simple
 
 Ce sont des kits très courant pour camping car. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
@@ -112,6 +115,8 @@ Aller plus loin avec l'Anumby
 https://www.anumby.org/pv-routeur/
 
 Fiche technique d'un panneau donnée constructeur http://www.elysun.fr/pdf/elysun_mono_sanyo_240w.pdf
+![image](https://user-images.githubusercontent.com/90700891/198596626-f3a8ea55-01f7-4d53-b041-2e8627051fda.png)
+
 ![image](https://user-images.githubusercontent.com/90700891/198297051-57de0b39-ccb1-42b2-8d2d-d958e611b710.png)
 
 
