@@ -14,7 +14,7 @@ Soudage d'une pièce métallique. Même une poussette en aluminium a été répa
 
 ##  carriole
 
-Comme autrefois, nous construisons des carrioles à vélo avec 2 roues récupérées de vélo enfant
+Comme autrefois, nous construisons des carrioles à vélo avec 2 roues récupérées de vélo enfant [ rédaction en cours ]
 
 ![image](https://user-images.githubusercontent.com/90700891/198818327-0097bc55-9b72-49ff-aad4-504a5614989b.png)
 
