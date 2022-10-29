@@ -176,12 +176,7 @@ https://www.repaircafe-orsay.org/un-nouvel-atelier-electronique-au-proto-204/
 
 Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures) et tester des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs) faire de la [micro programmation CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
-# Ateliers soudage, bois, création
-
-Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
-![image](https://user-images.githubusercontent.com/90700891/190843249-1f69502e-47c1-41c1-88f7-26366e89130c.png)
-
-Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée !
+# Ateliers divers
 
 [Reliure](https://www.repaircafe-orsay.org/reutiliser-le-papier-reliure-zero-dechet/)  zéro-déchet
 
