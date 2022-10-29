@@ -177,21 +177,7 @@ https://www.repaircafe-orsay.org/un-nouvel-atelier-electronique-au-proto-204/
 
 Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures) et tester des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs) faire de la [micro programmation CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
-# Ateliers divers
-
-[Reliure](https://www.repaircafe-orsay.org/reutiliser-le-papier-reliure-zero-dechet/)  zéro-déchet
-
-![image](https://user-images.githubusercontent.com/90700891/190897869-adfa9631-4bf4-4890-bdab-8c2e8ec32791.png)
-
-Affûtage https://www.repaircafe-orsay.org/affutage-maison-des-muses/
-
-![image](https://user-images.githubusercontent.com/90700891/190897936-1868f76c-4b8c-4ae5-bd02-c07b52fea6c3.png)
-
-Bois [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
-
-![image](https://user-images.githubusercontent.com/90700891/190897996-8de2a2a5-dc9b-4bff-92e6-8ba95ec95914.png)
-
-Pleins d'autres ateliers sont à découvrir Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 Sur Orsay, rue Ampère, à 500 mètres du Proto 204 ( Musée de la Lumière et de la Matière - Sciences ACO ), cette carte de commande pour l'ancien accélérateur contient de nombreux circuits logiques
 
