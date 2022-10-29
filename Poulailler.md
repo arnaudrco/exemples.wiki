@@ -1,6 +1,8 @@
-# conception du poulailler
-
 Projet construit avec le Lycée d'Orsay
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
+# conception du poulailler
 
 Nathan a réalisé des plans du poulailler et nous avons commencé à démonter des palettes pour récupérer des lattes mais ce n'est pas terminé. Nathan a listé le matériel à acheter pour la conception du poulailler quand nous aurons récupéré la quantité de lattes nécessaire.
 
