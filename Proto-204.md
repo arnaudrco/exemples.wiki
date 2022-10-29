@@ -8,7 +8,7 @@ Sommaire:
 * [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
 * [Banc électronique](#Banc)
 * [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
-* [Atelier batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 * [Smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
 * [Micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
 * [Photovoltaique](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
