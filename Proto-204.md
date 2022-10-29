@@ -38,8 +38,6 @@ Ateliers textile : chemises, pulls, tee-shirts, pantalons, jupes, vestes, servie
 
 Fiches de réalisation de montages
 ![image](https://user-images.githubusercontent.com/90700891/190843016-373b4cb7-4f40-4a4c-a054-604a6a3b9a63.png)
-Réalisation d'un four solaire : les miroirs en cours de découpage au Proto 204
-![image](https://user-images.githubusercontent.com/90700891/190843056-f8b1bf26-8bc6-4292-92f3-e6b8592662bb.png)
 
 # Banc
 les circuits logiques sont très anciens mais ils aident à réaliser des montages sobres ; la sobriété vaut aussi pour les composants : pourquoi prendre un calculateur surdimensionné pour accomplir une tache simple ? De simples circuits logiques nous donnent des montages efficaces et peu gourmands en ressources. De nombreux composants sont disponibles
