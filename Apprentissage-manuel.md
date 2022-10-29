@@ -1,4 +1,4 @@
-Apprentissage : reliure bois affûtage
+Apprentissage : reliure, bois, affûtage, four solaire
 
 # Reliure
 
