@@ -1,5 +1,7 @@
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
 
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
 Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! Nous regardons des réalisations peu coûteuses
 
 ![image](https://user-images.githubusercontent.com/90700891/198267083-1164dcc4-eac3-4ba0-b448-7929471b307d.png)
