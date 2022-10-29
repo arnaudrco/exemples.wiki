@@ -2,6 +2,22 @@ Atelier soudure brasure avec réalisations et réparations
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
+# Réalisations
+
+Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
+
+##  réparation
+
+![image](https://user-images.githubusercontent.com/90700891/190843249-1f69502e-47c1-41c1-88f7-26366e89130c.png)
+
+Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée !
+
+##  carriole
+
+Comme autrefois, nous construisons des carrioles à vélo avec 2 roues récupérées de vélo enfant
+
+![image](https://user-images.githubusercontent.com/90700891/198818327-0097bc55-9b72-49ff-aad4-504a5614989b.png)
+
 # Principe
 
 La soudure / Brasure
@@ -70,22 +86,6 @@ Il y aura donc quasiment autant de solutions de soudure ou brasure que de condit
 Il existe aussi bien d’autres méthodes de ‘soudure’. Par laser, par friction, par plasma, par vague, par induction, à froid, etc.) Elles restent pour la plupart réservés à des usages industriels du fait de leurs couts et du matériel de mise en œuvre, même si la démocratisation de certaines techniques se fait de plus en plus présente (brasage par induction ou soudure à froid  par exemple).
 
 Il reste un point qui lui ne change pas, c’est que la soudure/brasure demande du temps et de l’entrainement pour en avoir une bonne maitrise, et il est souvent nécessaire de faire des essais sur des pièces sacrificielles afin de trouver les bons réglages (températures, courant, intensité, débit de gaz…) avant de se lancer.
-
-# Réalisations
-
-Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
-
-##  réparation
-
-![image](https://user-images.githubusercontent.com/90700891/190843249-1f69502e-47c1-41c1-88f7-26366e89130c.png)
-
-Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée !
-
-##  carriole
-
-Comme autrefois, nous construisons des carrioles à vélo avec 2 roues récupérées de vélo enfant
-
-![image](https://user-images.githubusercontent.com/90700891/198818327-0097bc55-9b72-49ff-aad4-504a5614989b.png)
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
