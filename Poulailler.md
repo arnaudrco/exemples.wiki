@@ -4,7 +4,18 @@ Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 # conception du poulailler
 
-Nathan a réalisé des plans du poulailler et nous avons commencé à démonter des palettes pour récupérer des lattes mais ce n'est pas terminé. Nathan a listé le matériel à acheter pour la conception du poulailler quand nous aurons récupéré la quantité de lattes nécessaire.
+Pour la construction, acheter des montants de 38x60x3000 (les deux premières valeurs peuvent changer de quelques millimètres) en bois traité. 
+
+Prendre ensuite des vis inoxydables à tête cruciforme d'au moins 5cm de long. Il en existe beaucoup de variantes, mais si ces conditions sont réunies, ça suffira. Pas besoin d'en prendre des très chères avec des "gadgets" comme l'auto perforation, c'est inutile et ça fragilise le bois. Pour assembler les planches : des clous inoxydables avec une tête de plus de 3 mm de diamètre, une longueur de plus de 4 cm, et un diamètre de plus de 2mm. Encore une fois, il y en a plein de variantes. 
+
+Prévoir un moyen de protéger le bois. Je conseille la lasure chêne foncée qui protège très bien, et ça tiendra une bonne dizaine d'années sans entretien. De plus, il faudra des pinceaux pour appliquer la protection.
+
+Prendre du feutre goudronné, mais la quantité dépendra vraiment de la qualité, de la largeur du rouleau mais aussi de sa longueur. Ce sera la dernière chose à mettre sur le poulailler, je pense donc que nous pourrons en discuter mercredi.
+Pour fixer ce feutre, il faudra soit des agrafes, qui rouillent vite, mais qui auront l'avantage de se poser vraiment facilement. Sinon, il faudra des clous inoxydables spéciaux, mais j'ai peur que ça coûte cher.
+
+Prendre 11 montants de 3m, environ 150 vis, 2000 clous et le moyen de protéger le bois. Je précise quand même que tout ce matériel est réutilisable dans d'autres projets et pas du tout spécifique. Par exemple pour construire des carrés potagers hors sol. Donc même s' il y aura quelques chutes, clous et vis en trop, ce ne sera jamais gâché. J'ai tout calculé pour qu'il y en ait le moins possible sans risquer de devoir refaire un aller retour en magasin qui serait sans doute désastreux au niveau écologique.
+
+A ce jour, Nathan a réalisé des plans du poulailler et nous avons commencé à démonter des palettes pour récupérer des lattes mais ce n'est pas terminé. Nathan a listé le matériel à acheter pour la conception du poulailler quand nous aurons récupéré la quantité de lattes nécessaire.
 
 # automatisme
 
