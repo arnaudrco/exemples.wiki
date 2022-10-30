@@ -73,7 +73,7 @@ Il ne reste plus qu'à monter un moteur pas à pas pour avoir l'ensoleillement m
 
 ![image](https://user-images.githubusercontent.com/90700891/198596592-f982162a-4169-411d-b944-8d44e67be0da.png)
 
-Avec un module électronique de machine numérique à 2€
+Avec un module électronique de machine numérique (CNC) pour arduino 
 
 ![image](https://user-images.githubusercontent.com/90700891/198824643-9f4304a0-ca2c-453d-bc4d-8b29729997a6.png)
 
