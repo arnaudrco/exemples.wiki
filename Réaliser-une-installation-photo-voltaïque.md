@@ -115,6 +115,13 @@ Démonstrateur pédagogique de maison solaire de Philippe J
 
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
 
+ 
+pour l'orientation EST OUEST En France en Moyenne sur l'Année https://www.objetsolaire.com/que-penser-d-une-exposition-est-ouest-pour-une-installation-photovoltaique.html
+
+- Un panneau solaire orienté plein Est ou plein Ouest nous fera perdre environs 20% par rapport au sud.
+- Un panneau à la verticale nous fera perdre environs 30 % d'énergie.
+- Un panneau à l'horizontal environ 15-17°
+
 Réalisations et/ou projets en cours de
 Francis J
 Fred C
@@ -123,6 +130,7 @@ Michel R
 Nicolas G
 Pascale H
 Philippe G
+Jean Luc L
 
 Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
 
