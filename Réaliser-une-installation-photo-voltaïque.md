@@ -87,6 +87,10 @@ Pour le construire, j'ai commencé à couper deux équerres à partir d'un morce
 
 ![image](https://user-images.githubusercontent.com/90700891/199767995-1c85e102-abf4-4b26-be79-8dd0654aaab9.png)
 
+Une barre horizontale blanche sert à bloquer le panneau avec le poids de la batterie rechargée par le panneau
+
+![image](https://user-images.githubusercontent.com/90700891/199770478-eafc7efd-7b4b-42d5-89f1-4b86e0407e96.png)
+
 
 ## Avec onduleur simple
 
