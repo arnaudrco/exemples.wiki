@@ -79,6 +79,10 @@ Avec un module électronique de machine numérique (CNC) pour arduino
 
 ## support en bois
 
+Petit panneau de 100x50 installé sur un chargeur et une ancienne batterie de voiture. Il est livré sans support. 
+
+![image](https://user-images.githubusercontent.com/90700891/198063714-57071c2d-5973-429c-9fff-cdd1c08d6bbb.png)
+
 Un simple support suffit pour les panneaux de camping car
 
 ![image](https://user-images.githubusercontent.com/90700891/199767243-2351b32a-7152-45fd-b0f9-86c3a06f76e0.png)
@@ -97,10 +101,6 @@ Une barre horizontale blanche sert à bloquer le panneau avec le poids de la bat
 Ce sont des kits très courant pour camping car. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
 
 ![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
-
-Petit panneau de 100x50 installé sur un chargeur et une ancienne batterie de voiture 
-
-![image](https://user-images.githubusercontent.com/90700891/198063714-57071c2d-5973-429c-9fff-cdd1c08d6bbb.png)
 
 
 ## Avec onduleur intelligent
