@@ -77,6 +77,8 @@ Avec un module électronique de machine numérique (CNC) pour arduino
 
 ![image](https://user-images.githubusercontent.com/90700891/198824643-9f4304a0-ca2c-453d-bc4d-8b29729997a6.png)
 
+Nous devrions gagner 30% de rendement avec un "tracker" par rapport à une exposition plein sud fixe [ à vérifier ]
+
 ## support en bois
 
 Petit panneau de 100x50 installé sur un chargeur et une ancienne batterie de voiture. Il est livré sans support. 
@@ -144,8 +146,6 @@ https://www.anumby.org/pv-routeur/
 
 Fiche technique d'un panneau donnée constructeur http://www.elysun.fr/pdf/elysun_mono_sanyo_240w.pdf
 ![image](https://user-images.githubusercontent.com/90700891/198596626-f3a8ea55-01f7-4d53-b041-2e8627051fda.png)
-
-![image](https://user-images.githubusercontent.com/90700891/198297051-57de0b39-ccb1-42b2-8d2d-d958e611b710.png)
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
