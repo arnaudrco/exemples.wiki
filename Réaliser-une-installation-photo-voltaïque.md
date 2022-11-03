@@ -77,6 +77,16 @@ Avec un module électronique de machine numérique (CNC) pour arduino
 
 ![image](https://user-images.githubusercontent.com/90700891/198824643-9f4304a0-ca2c-453d-bc4d-8b29729997a6.png)
 
+## support en bois
+
+Un simple support suffit pour les panneaux de camping car
+
+![image](https://user-images.githubusercontent.com/90700891/199767243-2351b32a-7152-45fd-b0f9-86c3a06f76e0.png)
+
+Pour le construire, j'ai commencé à couper deux équerres à partir d'un morceau carré pour une inclinaison de 45° 
+
+![image](https://user-images.githubusercontent.com/90700891/199767995-1c85e102-abf4-4b26-be79-8dd0654aaab9.png)
+
 
 ## Avec onduleur simple
 
