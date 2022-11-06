@@ -2,11 +2,8 @@ Réaliser une installation photo voltaïque : réaliser son installation tout se
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
-Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! Nous regardons des réalisations peu coûteuses 
+Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une installation autonome en 12V, très pratique si nous disposons d'une batterie, avec onduleur simple pour une installation autonome en 220 V et avec onduleur intelligent pour une installation reliée au secteur d'autoconsommation en 220V
 
-autonomie 12V 
-autonomie 220 V
-autoconsommation 220V
 
 ![image](https://user-images.githubusercontent.com/90700891/198267083-1164dcc4-eac3-4ba0-b448-7929471b307d.png)
 
