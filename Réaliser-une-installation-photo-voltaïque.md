@@ -68,6 +68,8 @@ le cas d'application proposé avec Francis est de réaliser une alimentation d'u
 
 ![image](https://user-images.githubusercontent.com/90700891/198300528-865f3991-1de9-45d1-a7e5-828684cf2a05.png)
 
+L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale https://github.com/aplavins/Arduino-MPPT/blob/master/Arduino-MPPT.ino
+
 L'alimentation d'un chauffe eau avec une seule phase est pratique pour stoker du surplus d’énergie solaire. Pour le 300 litres, le constructeur indique 5 heures de chauffe avec 3 résistances : nous stockons de l'énergie pendant 15 heures avec un surplus de 1000W
 
 Il ne reste plus qu'à monter un moteur pas à pas pour avoir l'ensoleillement max en suivant la trajectoire du soleil !
