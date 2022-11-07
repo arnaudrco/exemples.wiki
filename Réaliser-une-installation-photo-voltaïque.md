@@ -47,7 +47,7 @@ Plan de la documentation de Francis
 # Réalisations en cours
 ## Sans onduleur 
 
-Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour. L'isolation thermique est la prmière mesure à prendre ; le chauffage de l'eau en permanence peut être réduit à une fois tous les 3 jours ; un panneau solaire va compléter le chauffage pendant les heures ensoleillées ! 
+Une installation basse tension (12 V avec une batterie de récupération) est très courant pour les camping car. Mais ce n'est pas la seule possibilité. Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour. L'isolation thermique est la prmière mesure à prendre ; le chauffage de l'eau en permanence peut être réduit à une fois tous les 3 jours ; un panneau solaire va compléter le chauffage pendant les heures ensoleillées ! 
 
 
 L'électronique du chauffe eau est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
@@ -103,7 +103,7 @@ Une barre horizontale blanche sert à bloquer le panneau avec le poids de la bat
 
 ## Avec onduleur simple
 
-Ce sont des kits très courant pour camping car. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
+Ce sont des kits très courant pour une installation isolée. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
 
 ![image](https://user-images.githubusercontent.com/90700891/197401141-36008ac2-cb3e-4ec4-a3e3-a5135600207b.png)
 
