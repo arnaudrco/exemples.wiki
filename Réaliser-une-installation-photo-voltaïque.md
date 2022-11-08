@@ -43,10 +43,8 @@ Plan de la documentation de Francis
 - peu valable en hiver dans nos régions.
 - Énergie intermittente nécessitant un stockage.
 (coût du stockage élevé et faible durée de vie des batteries) 
-
 # Réalisations en cours
-## Basse tension : le plus simple !
-
+## Basse tension 
 Une installation basse tension (12 V avec une batterie de récupération) est très courant pour les camping car. Mais ce n'est pas la seule possibilité. Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour. L'isolation thermique est la prmière mesure à prendre ; le chauffage de l'eau en permanence peut être réduit à une fois tous les 3 jours ; un panneau solaire va compléter le chauffage pendant les heures ensoleillées ! 
 
 
@@ -131,7 +129,7 @@ Démonstrateur pédagogique de maison solaire de Philippe J
 
  
 pour l'orientation EST OUEST En France en Moyenne sur l'Année https://www.objetsolaire.com/que-penser-d-une-exposition-est-ouest-pour-une-installation-photovoltaique.html
-
+: le plus simple !
 - Un panneau solaire orienté plein Est ou plein Ouest nous fera perdre environs 20% par rapport au sud.
 - Un panneau à la verticale nous fera perdre environs 30 % d'énergie.
 - Un panneau à l'horizontal environ 15-17°
