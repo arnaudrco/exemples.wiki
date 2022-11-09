@@ -46,4 +46,7 @@ https://github.com/rikcross/TWSU
 
 https://github.com/mattbrailsford/DiyGamer
 
+Pour les cartes esp, enregistrer sous le gestionnaire de carte  https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+
+
 Pour aller plus projet de [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
