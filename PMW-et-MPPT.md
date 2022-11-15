@@ -1,0 +1,12 @@
+# adaptation de puissance par un découpage de la tension PMW
+
+![image](https://user-images.githubusercontent.com/90700891/201928118-e9c45bc9-ebe5-48b5-b17c-db2715e8f798.png)
+
+# adaptation de puissance optimal par MPPT
+
+L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale https://github.com/aplavins/Arduino-MPPT/blob/master/Arduino-MPPT.ino 
+
+MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
+
+![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
+
