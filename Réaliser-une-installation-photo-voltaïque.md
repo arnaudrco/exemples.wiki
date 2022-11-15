@@ -99,6 +99,7 @@ Une barre horizontale blanche sert à bloquer le panneau avec le poids de la bat
 
 ![image](https://user-images.githubusercontent.com/90700891/199770478-eafc7efd-7b4b-42d5-89f1-4b86e0407e96.png)
 
+pour aller plus loin sur l'adaptation entre le PV et les autres appareils https://github.com/arnaudrco/exemples/wiki/PMW-et-MPPT
 
 ## Avec onduleur simple
 
