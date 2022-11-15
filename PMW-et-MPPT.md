@@ -1,4 +1,8 @@
-# adaptation de puissance par un découpage de la tension PMW
+# adaptation de puissance par un découpage de la tension PWM
+
+Pour réduire la puissance délivrée, un découpage de la tension PWM 
+
+https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
 
 ![image](https://user-images.githubusercontent.com/90700891/201928118-e9c45bc9-ebe5-48b5-b17c-db2715e8f798.png)
 
