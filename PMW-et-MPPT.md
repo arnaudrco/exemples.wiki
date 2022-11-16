@@ -10,6 +10,11 @@ https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/pwm-es
 
 ![image](https://user-images.githubusercontent.com/90700891/201928118-e9c45bc9-ebe5-48b5-b17c-db2715e8f798.png)
 
+le montage utilise un transistor 2N2222 pour amplifier le signal vers le MOSFET 
+
+![image](https://user-images.githubusercontent.com/90700891/202277779-9ee9a58f-675d-4df2-ba0e-8a6504ecdf72.png)
+
+
 # adaptation de puissance optimal par MPPT
 
 L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale https://github.com/aplavins/Arduino-MPPT/blob/master/Arduino-MPPT.ino 
