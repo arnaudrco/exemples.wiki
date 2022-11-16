@@ -4,7 +4,7 @@ Pour réduire la puissance délivrée, un découpage de la tension PWM
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
 
-nous avons choisi un esp8266 
+nous avons choisi un esp8266 qui a une meilleure plage de contrôme du PWM de 1024 pas au lieu de 256 pour arduino
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/pwm-esp
 
