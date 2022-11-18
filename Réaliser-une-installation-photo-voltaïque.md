@@ -124,9 +124,9 @@ Le connecteur secteur n'est pas standard et j'ai du le modifier
 
 ![image](https://user-images.githubusercontent.com/90700891/202757873-cdfb5f8d-e10a-4adb-b3f3-cd3b045e6adb.png)
 
+Aller plus loin avec l'Anumby pour optimiser votre installation et utiliser un PV router lorsque la production d'électricité du PV est supérieure à la consommation [ici](https://www.anumby.org/pv-routeur/)
 
-
-Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
+Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le PVrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
 
 Fred utilise le contacteur hc/hp pour allumer son chauffe-eau, le contacteur est commandé par le logiciel libre domoticz. 
 
@@ -137,7 +137,6 @@ Démonstrateur pédagogique de maison solaire de Philippe J
 ![image](https://user-images.githubusercontent.com/90700891/197852049-76912b3d-741d-4d45-8f2a-29990e4f94d8.png)
 
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
-
  
 pour l'orientation EST OUEST En France en Moyenne sur l'Année https://www.objetsolaire.com/que-penser-d-une-exposition-est-ouest-pour-une-installation-photovoltaique.html
 : le plus simple !
@@ -156,10 +155,6 @@ Philippe G
 Jean Luc L
 
 Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
-
-Aller plus loin avec l'Anumby
-
-https://www.anumby.org/pv-routeur/
 
 Fiche technique d'un panneau donnée constructeur http://www.elysun.fr/pdf/elysun_mono_sanyo_240w.pdf
 
