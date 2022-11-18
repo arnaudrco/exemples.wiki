@@ -120,6 +120,10 @@ Les connecteurs ne sont pas tous normalisés, en montant un connecteur CM4, j'ai
 Le micro onduleur enphase a également était testé : le temps de synchronisation est plus long ( 3 minutes ) mais il ne chauffe pratiquement pas
 
 ![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
+Le connecteur secteur n'est pas standard et j'ai du le modifier 
+
+![image](https://user-images.githubusercontent.com/90700891/202757873-cdfb5f8d-e10a-4adb-b3f3-cd3b045e6adb.png)
+
 
 
 Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
