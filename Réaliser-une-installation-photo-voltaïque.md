@@ -116,6 +116,10 @@ Exemple d'une installation faite à Orsay en autoconsommation avec un panneau d'
 
 ![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
 
+Les connecteurs ne sont pas tous normalisés, en montant un connecteur CM4, j'ai transformé les prises
+![image](https://user-images.githubusercontent.com/90700891/202744250-929f2f54-0705-4e32-9423-241bd3a9cc47.png)
+
+
 Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
 
 Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur est commandé via un relais passant ou pas sur un des fils du contacteur, le tout contrôlé par le logiciel libre domoticz. 
