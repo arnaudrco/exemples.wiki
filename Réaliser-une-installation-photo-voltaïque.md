@@ -124,7 +124,7 @@ Le micro onduleur enphase a également était testé : le temps de synchronisati
 
 Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le pvrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
 
-Fred utilise le contacteur hc/hp pour allumer son chauffe-eau et le contacteur est commandé via un relais passant ou pas sur un des fils du contacteur, le tout contrôlé par le logiciel libre domoticz. 
+Fred utilise le contacteur hc/hp pour allumer son chauffe-eau, le contacteur est commandé par le logiciel libre domoticz. 
 
 ## Maison intelligente
 
