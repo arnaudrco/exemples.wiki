@@ -101,7 +101,7 @@ Une barre horizontale blanche sert à bloquer le panneau avec le poids de la bat
 
 pour aller plus loin sur l'adaptation entre le PV et les autres appareils https://github.com/arnaudrco/exemples/wiki/PMW-et-MPPT
 
-## Avec onduleur simple
+## Avec onduleur non relié au secteur
 
 Ce sont des kits très courant pour une installation isolée. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
 
@@ -109,6 +109,10 @@ Ce sont des kits très courant pour une installation isolée. L'onduleur augment
 
 
 ## Avec onduleur intelligent
+
+Exemple d'une installation faite à Orsay en autoconsommation avec un panneau d'occasion de 250 W Sanyo
+
+![image](https://user-images.githubusercontent.com/90700891/202686647-467c810d-2207-41ff-ad7d-e14d5380692b.png)
 
 ![image](https://user-images.githubusercontent.com/90700891/197400976-4dc335cf-418a-463b-b534-95400dc55c5f.png)
 
