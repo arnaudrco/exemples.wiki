@@ -49,6 +49,14 @@ Plan de la documentation de Francis
 ## Basse tension 
 Une installation basse tension (12 V avec une batterie de récupération) est très courant pour les camping car. Mais ce n'est pas la seule possibilité. Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour. L'isolation thermique est la prmière mesure à prendre ; le chauffage de l'eau en permanence peut être réduit à une fois tous les 3 jours ; un panneau solaire va compléter le chauffage pendant les heures ensoleillées ! 
 
+Le régulateur pour charger la batterie est installé à l'intérieur du garage
+
+![image](https://user-images.githubusercontent.com/90700891/203108130-002be35c-de3e-4852-be53-b9982ebfa8da.png)
+
+La batterie, le régulateur et le booster ( en rouge à droite ) qu'il reste à mettre dans un boitier étanche
+
+![image](https://user-images.githubusercontent.com/90700891/203108628-33db8451-07b1-49cf-969f-6caa2f5dc2c3.png)
+
 
 L'électronique existante du chauffe eau  est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
 
