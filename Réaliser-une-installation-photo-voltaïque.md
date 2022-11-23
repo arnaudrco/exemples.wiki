@@ -53,6 +53,11 @@ Le régulateur pour charger la batterie est installé à l'intérieur du garage
 
 ![image](https://user-images.githubusercontent.com/90700891/203108130-002be35c-de3e-4852-be53-b9982ebfa8da.png)
 
+Pour acceder au chauffe eau, un forêt spécial traverse le parpaing sur plus de 17 cm
+
+![image](https://user-images.githubusercontent.com/90700891/203561261-12501441-e8a3-480b-b14a-ec2c76f53593.png)
+
+
 La batterie, le régulateur et le booster ( en rouge à droite ) qu'il reste à mettre dans un boitier étanche
 
 ![image](https://user-images.githubusercontent.com/90700891/203108628-33db8451-07b1-49cf-969f-6caa2f5dc2c3.png)
