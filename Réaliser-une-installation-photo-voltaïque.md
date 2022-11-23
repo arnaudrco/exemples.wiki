@@ -57,6 +57,9 @@ La batterie, le régulateur et le booster ( en rouge à droite ) qu'il reste à 
 
 ![image](https://user-images.githubusercontent.com/90700891/203108628-33db8451-07b1-49cf-969f-6caa2f5dc2c3.png)
 
+Vue de l'installation avec un boitier (ouvert)
+
+![image](https://user-images.githubusercontent.com/90700891/203560585-88838462-b16b-4478-8f58-12db99b2fbe9.png)
 
 L'électronique existante du chauffe eau  est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
 
