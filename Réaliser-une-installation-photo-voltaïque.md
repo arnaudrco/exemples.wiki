@@ -58,7 +58,7 @@ Pour acceder au chauffe eau, un forêt spécial traverse le parpaing sur plus de
 ![image](https://user-images.githubusercontent.com/90700891/203561261-12501441-e8a3-480b-b14a-ec2c76f53593.png)
 
 
-La batterie, le régulateur et le booster ( en rouge à droite ) qu'il reste à mettre dans un boitier étanche
+La batterie, le régulateur et le booster ( en rouge à droite ) qu'il reste à mettre dans un boitier étanche. Le fil blanc alimenté en 60 V accède directement au chauffe eau placé derriere le mur du garage
 
 ![image](https://user-images.githubusercontent.com/90700891/203108628-33db8451-07b1-49cf-969f-6caa2f5dc2c3.png)
 
