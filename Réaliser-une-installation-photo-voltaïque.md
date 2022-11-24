@@ -2,6 +2,11 @@ Réaliser une installation photo voltaïque : réaliser son installation tout se
 
 ![image](https://user-images.githubusercontent.com/90700891/200879161-260f07f1-c368-4a50-a932-bc409151c144.png)
 
+montage basse tension pour une alimentation 12V
+
+![image](https://user-images.githubusercontent.com/90700891/203803212-f830d3cb-4cb8-4020-a5df-f8b9915fd011.png)
+
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une installation autonome en 12V, très pratique si nous disposons d'une batterie, avec onduleur simple pour une installation autonome en 220 V et avec onduleur intelligent pour une installation reliée au secteur d'autoconsommation en 220V
