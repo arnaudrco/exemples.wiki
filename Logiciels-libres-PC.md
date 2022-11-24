@@ -1,5 +1,7 @@
 Logiciels libres PC
 
+"rendez vous compte on nous oblige a prendre des logiciels gratuits"  expliquait sur france culture Ludovic Friat, vice-président du tribunal judiciaire de Bobigny et secrétaire général de l’Union Syndicale des magistrats (USM)
+
 # montage vidéo
 
 avec un logiciel de gravure DVD sous Linux comme Brasero en déposant les fichiers  sur le répertoire DVD
