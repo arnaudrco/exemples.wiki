@@ -20,6 +20,10 @@ https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animation
 
 # traitement de texte
 
+Nous apprenons à utiliser des logiciels comme LibreOffice https://framalibre.org/
+
+Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une ligne de commande linux
+
      flatpak install flathub org.onlyoffice.desktopeditors
 
 # arduino
