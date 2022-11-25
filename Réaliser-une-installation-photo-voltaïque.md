@@ -149,9 +149,9 @@ Le connecteur secteur n'est pas standard et j'ai du le modifier
 
 Aller plus loin avec l'Anumby pour optimiser votre installation et utiliser un PV router lorsque la production d'électricité du PV est supérieure à la consommation [ici](https://www.anumby.org/pv-routeur/)
 
-Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le PVrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude 
+Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le PVrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude Capture d’écran du 2022-11-25 15-29-10
 
-Fred utilise le contacteur hc/hp pour allumer son chauffe-eau, le contacteur est commandé par le logiciel libre domoticz. 
+Fred utilise le contacteur hc/hp pour alCapture d’écran du 2022-11-25 15-29-10lumer son chauffe-eau, le contacteur est commandé par le logiciel libre domoticz. 
 
 ## Maison intelligente
 
@@ -183,7 +183,7 @@ Fiche technique d'un panneau donnée constructeur http://www.elysun.fr/pdf/elysu
 
 ![image](https://user-images.githubusercontent.com/90700891/200191547-1cfb85e8-fc1a-4d32-bf73-a38e4c62a264.png)
 
-Ce panneau est doté d'une double couche amorphe et monocristallin
+Ce panneau est doté d'une triple couche amorphe et monocristallin
 
 ![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
 
