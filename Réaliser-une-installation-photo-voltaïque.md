@@ -183,5 +183,10 @@ Fiche technique d'un panneau donnée constructeur http://www.elysun.fr/pdf/elysu
 
 ![image](https://user-images.githubusercontent.com/90700891/200191547-1cfb85e8-fc1a-4d32-bf73-a38e4c62a264.png)
 
+Ce panneau est doté d'une double couche amorphe et monocristallin
+
+![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
+
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
