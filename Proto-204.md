@@ -15,6 +15,7 @@ Sommaire:
 * [Ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 * [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
 * [Apprentissage : reliure bois affûtage](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
+* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 1. [Applications](#Applications)
 1. [Mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Améliorer un fréquencemètre](#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
@@ -119,7 +120,7 @@ Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Pour p
 avec une bascule JK [référence](https://www.sonelec-musique.com/electronique_bases_diviseurs_frequence.html)
 
 ![image](https://user-images.githubusercontent.com/90700891/190669651-cd38e917-d665-4573-a528-d3ee5a83911e.png)
-
+Poulailler
 Le fil jaune en bas relie les pins 2 et 6 (D et non Q) pour réaliser un diviseur par 2 en bas et les pins 8 et 12 en haut. L'entrée est reliée au fil blanc à gauche. Un buzzer (en noir) est relié sur la sortie.
 
 ![image](https://user-images.githubusercontent.com/90700891/190683386-3994ec76-71da-464f-8db6-6f5057361987.png)
@@ -164,7 +165,7 @@ Voici le montage réalisé sans soudure, il ne reste qu'à alimenter le rouge (5
 
 Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz. 
 
-![image](https://user-images.githubusercontent.com/90700891/188459622-06f2ea33-e04d-49cb-ab4f-996181d686f7.png)
+![image](https://user-images.githubusercontent.com/90700891/188459622-06f2ea33-e04d-49cb-ab4f-99Poulailler6181d686f7.png)
 
 Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus basses en sortie, nous pouvons aussi ajouter ou remplacer le 74LS90 par des diviseurs par 2 en cascade. Le 74LS90 est composé de 4 diviseurs par 2 réalisés avec des bascules 
 
