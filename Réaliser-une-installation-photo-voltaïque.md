@@ -179,13 +179,16 @@ Jean Luc L
 
 Vous avez un projet PV, vous en avez installé vous même, vous avez commencé à rédiger une documentation ? Rejoignez le groupe de discussion en envoyant un message à l'adresse arnaud@repaircafe-orsay.org de Arnaud R
 
-Fiche technique d'un panneau donnée constructeur http://www.elysun.fr/pdf/elysun_mono_sanyo_240w.pdf
+"De plus en plus de panneaux photovoltaïques sont envoyés vers les filières de traitement en fin de vie. Toutefois, certains sont parfaitement fonctionnels et échappent à la destruction grâce au réemploi. Ces panneaux de « seconde vie » coûtent 3 à 4 fois moins cher que les modèles neufs, pour des performances presque identiques. Une bonne astuce pour construire sa propre centrale solaire à moindre frais, pour vous comme pour la planète" extrait de https://www.revolution-energetique.com/pourquoi-les-panneaux-solaires-recycles-coutent-si-peu-cher/
+
+Fiche technique d'un panneau installé à Bures donnée constructeur  http://www.elysun.fr/pdf/elysun_mono_sanyo_240w.pdf
 
 ![image](https://user-images.githubusercontent.com/90700891/200191547-1cfb85e8-fc1a-4d32-bf73-a38e4c62a264.png)
 
 Ce panneau est doté d'une triple couche amorphe et monocristallin
 
 ![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
+
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
