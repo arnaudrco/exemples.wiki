@@ -159,6 +159,8 @@ Démonstrateur pédagogique de maison solaire de Philippe J
 
 ![image](https://user-images.githubusercontent.com/90700891/197852049-76912b3d-741d-4d45-8f2a-29990e4f94d8.png)
 
+
+
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
  
 pour l'orientation EST OUEST En France en Moyenne sur l'Année https://www.objetsolaire.com/que-penser-d-une-exposition-est-ouest-pour-une-installation-photovoltaique.html
@@ -189,7 +191,7 @@ Ce panneau est doté d'une triple couche amorphe et monocristallin
 
 ![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
 
-
+Code pour orienter une cellule solaire avec un moteur pas à pas [ici](https://github.com/anumby-source/jouets/blob/main/tournesol-avec-pas-a-pas/tournesol-avec-pas-a-pas.ino)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
