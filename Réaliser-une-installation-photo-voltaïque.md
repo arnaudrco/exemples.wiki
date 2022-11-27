@@ -104,7 +104,7 @@ Avec un module électronique de machine numérique (CNC) pour arduino
 
 Nous devrions gagner 30% de rendement avec un "tracker" par rapport à une exposition plein sud fixe [ à vérifier ]
 
-Code pour orienter une cellule solaire avec un moteur pas à pas [ici](https://github.com/anumby-source/jouets/blob/main/tournesol-avec-pas-a-pas/tournesol-avec-pas-a-pas.ino) [wiki ici](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+Code pour orienter une cellule solaire avec un moteur pas à pas [ici](https://github.com/anumby-source/jouets/blob/main/tournesol-avec-pas-a-pas/tournesol-avec-pas-a-pas.ino) et [wiki](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 
 ## support en bois
 
