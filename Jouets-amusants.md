@@ -11,6 +11,7 @@ la lampe montée dans un boîtier à LED
 
 la lampe côté poussoir
 
-![image](https://user-images.githubusercontent.com/90700891/204152752-b09a0ff9-4f18-4e16-b66d-8412bf35f66e.png)
+![image](https://user-images.githubusercontent.com/90700891/204152796-5c063729-ee9d-40ba-9118-b6c2d2c829e4.png)
+
 
 
