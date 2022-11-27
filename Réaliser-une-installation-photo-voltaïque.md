@@ -104,6 +104,8 @@ Avec un module électronique de machine numérique (CNC) pour arduino
 
 Nous devrions gagner 30% de rendement avec un "tracker" par rapport à une exposition plein sud fixe [ à vérifier ]
 
+Code pour orienter une cellule solaire avec un moteur pas à pas [ici](https://github.com/anumby-source/jouets/blob/main/tournesol-avec-pas-a-pas/tournesol-avec-pas-a-pas.ino) [wiki ici](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+
 ## support en bois
 
 Petit panneau de 100x50 installé sur un chargeur et une ancienne batterie de voiture. Il est livré sans support. 
@@ -190,8 +192,6 @@ Fiche technique d'un panneau installé à Bures donnée constructeur  http://www
 Ce panneau est doté d'une triple couche amorphe et monocristallin
 
 ![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
-
-Code pour orienter une cellule solaire avec un moteur pas à pas [ici](https://github.com/anumby-source/jouets/blob/main/tournesol-avec-pas-a-pas/tournesol-avec-pas-a-pas.ino)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
