@@ -13,5 +13,20 @@ la lampe côté poussoir
 
 ![image](https://user-images.githubusercontent.com/90700891/204152796-5c063729-ee9d-40ba-9118-b6c2d2c829e4.png)
 
+# Jouer avec les sons
+
+![image](https://user-images.githubusercontent.com/90700891/204152812-dafb3903-f842-4f96-8797-f9f3b0d652e8.png)
+
+# Jouer avec des piles usagées
+
+Il reste encore un peu d'énergie dans les piles usagées 
+
+![image](https://user-images.githubusercontent.com/90700891/204152829-92dd00b3-3fe0-4257-bcc0-1aa6602d6353.png)
+
+Montage avec un circuit prévu pour les lampes solaires de jardin
+
+![image](https://user-images.githubusercontent.com/90700891/204152871-99db7b38-b482-4e35-ad9b-804f7c7164ee.png)
+
+
 
 
