@@ -16,6 +16,10 @@ ancien projet réalisé à Bures
 
 # éolienne horizontale
 
+pale en nylon d'une micro éolienne du commerce 
+
+![image](https://user-images.githubusercontent.com/90700891/204263394-9c1356bb-f289-4cbc-8a1d-8c9d6234650a.png)
+
 Une éolienne horizontale fournit de l'énergie alternative : les 3 fils rouges sont les sorties de l'alternateur
 
 ![image](https://user-images.githubusercontent.com/90700891/204246897-8320e279-0f18-4177-8758-450670a4f8da.png)
