@@ -28,6 +28,11 @@ Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une lig
 
 # arduino
 
+Une boite à outils avec plusieurs calculateurs arduino (8/16 MHz) esp8266 (80/160 MHz) esp32 (2x200 MHz) prototypes ou intégrés Modules M5
+
+![image](https://user-images.githubusercontent.com/90700891/204379242-efb52ce2-f66b-4090-835f-33b2a4a42583.png)
+
+
 https://github.com/anumby-source/jouets/wiki
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
