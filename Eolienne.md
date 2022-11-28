@@ -1,6 +1,6 @@
 # un mix énergétique intéressant
 
-Nous avons de multiples possibilités de générer de l'électricité avec des panneaux solaires, des moulins, ... et de l'éolien ; si nous avons plusieurs générateurs de basse tension en courant continu, les courants vont s'ajouter en utilisant des diodes de protection si les tensions d'entrées sont trop différentes
+Nous avons de multiples possibilités de générer de l'électricité avec des panneaux solaires, des moulins, ... ou de l'éolien ; si nous avons plusieurs générateurs de basse tension en courant continu, les courants vont s'ajouter en utilisant des diodes de protection si les tensions d'entrées sont trop différentes
 
 ![image](https://user-images.githubusercontent.com/90700891/204245886-edc93113-b266-46c8-b909-b67ca1e03a1e.png)
 
@@ -20,5 +20,5 @@ Une éolienne horizontale fournit de l'énergie alternative : les 3 fils rouges 
 
 ![image](https://user-images.githubusercontent.com/90700891/204246897-8320e279-0f18-4177-8758-450670a4f8da.png)
 
-
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
