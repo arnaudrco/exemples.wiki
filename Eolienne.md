@@ -4,6 +4,9 @@ Nous avons de multiples possibilités de générer de l'électricité avec des p
 
 ![image](https://user-images.githubusercontent.com/90700891/204245886-edc93113-b266-46c8-b909-b67ca1e03a1e.png)
 
+Pour 2 panneaux avec des expositions différentes, les courants s'ajoutent en utilisant des diodes 
+
+![image](https://user-images.githubusercontent.com/90700891/204247593-1f3ffb3e-21bb-44d8-adf2-b26cd40bf16f.png)
 
 # éolienne verticale
 
