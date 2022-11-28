@@ -11,6 +11,7 @@ Sommaire:
 * [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 * [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
 * [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 * [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
