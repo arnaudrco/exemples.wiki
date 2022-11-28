@@ -6,8 +6,7 @@ montage d'un panneau et d'un onduleur pour une alimentation 220 : c'est tout !
 
 Branchement de l'onduleur 220V à l’arrière du panneau : les 2 fils du panneau (CM4) sont en haut, la sortie de l'onduleur en bas à droite
 
-![image](https://user-images.githubusercontent.com/90700891/204264835-8120a9a6-64a2-4da8-91cc-a52f91811dd1.png)
-
+![image](https://user-images.githubusercontent.com/90700891/204265502-3e118e84-7149-4691-b47b-09cc41ad0b1a.png)
 
 montage basse tension pour une alimentation 12V
 
