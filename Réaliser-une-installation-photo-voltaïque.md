@@ -4,7 +4,7 @@ montage d'un panneau et d'un onduleur pour une alimentation 220 : c'est tout !
 
 ![image](https://user-images.githubusercontent.com/90700891/200879161-260f07f1-c368-4a50-a932-bc409151c144.png)
 
-Branchement de l'onduleur 220V à l’arrière du panneau
+Branchement de l'onduleur 220V à l’arrière du panneau : les 2 fils du panneau (CM4) sont en haut, la sortie de l'onduleur en bas à droite
 
 ![image](https://user-images.githubusercontent.com/90700891/204264835-8120a9a6-64a2-4da8-91cc-a52f91811dd1.png)
 
