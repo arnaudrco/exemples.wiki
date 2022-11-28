@@ -32,6 +32,30 @@ Une boite à outils avec plusieurs calculateurs arduino (8/16 MHz) esp8266 (80/1
 
 ![image](https://user-images.githubusercontent.com/90700891/204379242-efb52ce2-f66b-4090-835f-33b2a4a42583.png)
 
+Nous utilisons les bibliothèques bien fournies disponibles pour arduino
+
+![image](https://user-images.githubusercontent.com/90700891/204380058-4a6473fa-a40f-4255-980e-1528fffca08b.png)
+
+mesure de courant INA 219
+
+centrales inertielles MPU 9250
+
+radar HB 100
+
+capteur de couleur "caméléon"
+
+horloge RTC DS 1307 
+
+Afficheur grand format MAX 7219
+
+Afficheur LCD 1602
+
+Sapin de Noel (NeoPixel)
+
+Servo moteur
+
+Détecteur gestuel 9960 …
+
 
 https://github.com/anumby-source/jouets/wiki
 
