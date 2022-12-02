@@ -26,6 +26,10 @@ Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une lig
 
      flatpak install flathub org.onlyoffice.desktopeditors
 
+# python
+
+De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-python/wiki
+
 # arduino
 
 Une boite à outils avec de gauche à droite plusieurs calculateurs arduino (8/16 MHz) esp8266 (80/160 MHz) esp32 (2x200 MHz) prototypes ou intégrés Modules M5
