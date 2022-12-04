@@ -1,10 +1,10 @@
-# adaptation de puissance par un découpage de la tension PWM
+# adaptation de puissance par un découpage de la tension PWM  (Pulse Width Modulation)
 
-Pour réduire la puissance délivrée, un découpage de la tension PWM 
+Pour réduire la puissance délivrée, un découpage de la tension PWM est réalisé ici
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
 
-Boîtier en cours de montage
+Boîtier en cours de montage avec une LED et un potentiomètre pour controler le rapport cyclique du PWM
 
 ![image](https://user-images.githubusercontent.com/90700891/205485093-ce0ca1ba-9781-4adc-a6d3-4c59d00a811e.png)
 
