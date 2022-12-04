@@ -4,6 +4,16 @@ Pour réduire la puissance délivrée, un découpage de la tension PWM
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
 
+Boîtier en cours de montage
+
+![image](https://user-images.githubusercontent.com/90700891/205485093-ce0ca1ba-9781-4adc-a6d3-4c59d00a811e.png)
+
+
+Avec un arduino nano, j'ai réalisé un module PWM expérimental : Arduino compartiment en haut et étage MOSFET IRF44 en bas . La tension relevée sur le chauffe eau électrique atteint un maximum de 22v sans soleil en variant la valeur du découpage PWM
+
+![image](https://user-images.githubusercontent.com/90700891/205485046-65dbcc18-6b10-4978-8723-5308af8b40c5.png)
+
+
 nous avons choisi un esp8266 qui a une meilleure plage de contrôme du PWM de 1024 pas au lieu de 256 pour arduino
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/pwm-esp
