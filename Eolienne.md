@@ -20,9 +20,15 @@ pale en nylon d'une micro éolienne du commerce
 
 ![image](https://user-images.githubusercontent.com/90700891/204263394-9c1356bb-f289-4cbc-8a1d-8c9d6234650a.png)
 
-Une éolienne horizontale fournit de l'énergie en courant alternatif : les 3 fils rouges sont les sorties de l'alternateur avant d'entrer dans le redresseur [MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
+Une éolienne horizontale fournit de l'énergie en courant alternatif : les 3 fils rouges à l'intérieur un mandrin de 50 mm sont les sorties de l'alternateur avant d'entrer dans le redresseur [MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 
 ![image](https://user-images.githubusercontent.com/90700891/204246897-8320e279-0f18-4177-8758-450670a4f8da.png)
+
+L'éolienne n'est pas fournie avec un mat : j'ai pris une poutre de 70 mm de large avec un évidement de 25 mm pour insérer un tube de 50 mm
+
+
+![image](https://user-images.githubusercontent.com/90700891/205906237-9439b4d6-2a45-48bd-8693-63a3eb133386.png)
+
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
