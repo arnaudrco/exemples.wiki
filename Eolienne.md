@@ -29,6 +29,10 @@ L'éolienne n'est pas fournie avec un mat : j'ai pris une poutre de 70 mm de lar
 
 ![image](https://user-images.githubusercontent.com/90700891/205906237-9439b4d6-2a45-48bd-8693-63a3eb133386.png)
 
+Le tube est tenue par le haut et le bas 
+
+![image](https://user-images.githubusercontent.com/90700891/205907070-018a5e4b-d577-49c6-b263-9fbbea76f3b7.png)
+
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
