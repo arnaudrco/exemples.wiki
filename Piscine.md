@@ -8,7 +8,7 @@ boîtier intégré sur le montage d'origine :
 
 ![image](https://user-images.githubusercontent.com/90700891/206102378-3162d5be-0c66-4c6e-bb4d-859a33db79ba.png)
 
-Le dossier fait par le créateur Chris (un anglais) [ici](https://drive.google.com/drive/folders/0Bw4ZMCSWA3kgOU1CQ2pZNlJnQms)
-La traduction [ici](https://doczz.fr/doc/6522773/new-pool-cover-controller)
+Le dossier fait par le créateur Chris (en anglais) [ici](https://drive.google.com/drive/folders/0Bw4ZMCSWA3kgOU1CQ2pZNlJnQms)
+ traduction [ici](https://doczz.fr/doc/6522773/new-pool-cover-controller)
 
 Le montage a été réalisé par Thierry à St Médard (33)
