@@ -33,6 +33,11 @@ Le tube est tenue par le haut et le bas
 
 ![image](https://user-images.githubusercontent.com/90700891/205907070-018a5e4b-d577-49c6-b263-9fbbea76f3b7.png)
 
+Montage provisoire contre un tronc
+
+![image](https://user-images.githubusercontent.com/90700891/206481741-175b2687-5bc8-4c76-a2be-c7450da2f1d8.png)
+
+
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
