@@ -13,6 +13,10 @@ Avec un arduino nano, j'ai réalisé un module PWM expérimental : Arduino compa
 
 ![image](https://user-images.githubusercontent.com/90700891/205485046-65dbcc18-6b10-4978-8723-5308af8b40c5.png)
 
+Condensateur de filtrage pour lisser la tension du panneau
+
+![image](https://user-images.githubusercontent.com/90700891/206900274-d0f23f10-3cfe-4164-81ee-cb47070662a1.png)
+
 
 nous avons choisi un esp8266 qui a une meilleure plage de contrôme du PWM de 1024 pas au lieu de 256 pour arduino
 
