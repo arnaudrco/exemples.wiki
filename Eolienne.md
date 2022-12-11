@@ -14,6 +14,11 @@ ancien projet réalisé à Bures
 
 ![image](https://user-images.githubusercontent.com/90700891/204214695-82de42ed-2de0-4dec-8449-afe34c19e5ef.png)
 
+Éolienne de bateau
+
+![image](https://user-images.githubusercontent.com/90700891/206911326-86268e64-ff84-4210-b73c-11bcb8c6c224.png)
+
+
 # éolienne horizontale
 
 pale en nylon d'une micro éolienne du commerce 
