@@ -31,10 +31,13 @@ Une éolienne horizontale fournit de l'énergie en courant alternatif : les 3 fi
 
 L'éolienne n'est pas fournie avec un mat : j'ai pris une poutre de 70 mm de large avec un évidement de 25 mm pour insérer un tube de 50 mm
 
-
 ![image](https://user-images.githubusercontent.com/90700891/205906237-9439b4d6-2a45-48bd-8693-63a3eb133386.png)
 
-Le tube est tenue par le haut et le bas 
+Je règle un affleureuse défonceuse à une profondeur de 25 mm pour le mat de 50 mm
+
+![image](https://user-images.githubusercontent.com/90700891/206993735-b83c5bf1-965f-4145-8a94-f5878b429e80.png)
+
+Le tube est tenue par le haut et le bas dans une caissette tenue par des tiges filetés de 100 mm boulonnées à chaque extrémité 
 
 ![image](https://user-images.githubusercontent.com/90700891/205907070-018a5e4b-d577-49c6-b263-9fbbea76f3b7.png)
 
@@ -51,6 +54,6 @@ Montage [Système D](https://www.systemed.fr/electricite/microeolienne-installee
 ![image](https://user-images.githubusercontent.com/90700891/206912529-0e8a9c5d-f074-4b79-a46b-48b797d93ad1.png)
 
 
-
+Électrique
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
