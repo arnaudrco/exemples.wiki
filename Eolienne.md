@@ -8,6 +8,10 @@ Pour 2 générateurs ou avec des panneaux solaires avec des expositions différe
 
 ![image](https://user-images.githubusercontent.com/90700891/204247593-1f3ffb3e-21bb-44d8-adf2-b26cd40bf16f.png)
 
+Les diodes schottky sont plus performantes : elles ont une chute de tension de 0.1 V par diode au lieu de 0.5 environ ; nous branchons les panneaux, l'éolienne ou tout autre générateur en parallèle
+
+![image](https://user-images.githubusercontent.com/90700891/206994563-385f95fb-7dd0-41cb-aa8a-2de31a299852.png)
+
 # éolienne verticale
 
 ancien projet réalisé à Bures
@@ -24,7 +28,7 @@ ancien projet réalisé à Bures
 pale en nylon d'une micro éolienne du commerce 
 
 ![image](https://user-images.githubusercontent.com/90700891/204263394-9c1356bb-f289-4cbc-8a1d-8c9d6234650a.png)
-
+Avec des diodes schottky, nous branchons les panneaux et l'éolienne en
 Une éolienne horizontale fournit de l'énergie en courant alternatif : les 3 fils rouges à l'intérieur un mandrin de 50 mm sont les sorties de l'alternateur avant d'entrer dans le redresseur [MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 
 ![image](https://user-images.githubusercontent.com/90700891/204246897-8320e279-0f18-4177-8758-450670a4f8da.png)
