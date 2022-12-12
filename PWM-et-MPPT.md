@@ -4,7 +4,7 @@ Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu :
 
 ![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
 
-Pour réduire la puissance délivrée, un découpage de la tension PWM est réalisé ici
+Pour réduire la tension délivrée à 30V environ pour un panneau de 36V, un découpage de la tension PWM est réalisé ici
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
 
