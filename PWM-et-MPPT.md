@@ -4,7 +4,11 @@ Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu :
 
 ![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
 
-avec un rhéostat de 220, nous ajustons la résistance
+Amusez vous à tester vos panneaux si la lumière est faible par temps couvert pour trouver ce seuil
+
+![image](https://user-images.githubusercontent.com/90700891/206998218-4025c09a-add5-43e3-8b5a-1d410fcc4885.png)
+
+avec un rhéostat de 220, nous ajustons la résistance en ne réalisant cette expérience qu'un court instant : le rhéostat ou la résistance de charge va chauffer fortement avec la lumière reçue : 250 W pour le panneau Sanyo en plein soleil
 
 ![image](https://user-images.githubusercontent.com/90700891/206998689-a09815f8-46a1-4e03-9442-cdd99e34ce7a.png)
 
@@ -12,8 +16,6 @@ La puissance effective est inversement proportionnelle à la résistance de char
 
 
 # adaptation de puissance par un découpage de la tension PWM  (Pulse Width Modulation)
-
-![image](https://user-images.githubusercontent.com/90700891/206998218-4025c09a-add5-43e3-8b5a-1d410fcc4885.png)
 
 
 Pour réduire la tension délivrée à 30V environ pour un panneau de 36V, un découpage de la tension PWM est réalisé ici
