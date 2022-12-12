@@ -8,17 +8,17 @@ Amusez vous à tester vos panneaux si la lumière est faible par temps couvert p
 
 ![image](https://user-images.githubusercontent.com/90700891/206998218-4025c09a-add5-43e3-8b5a-1d410fcc4885.png)
 
-avec un rhéostat de 220, nous ajustons la résistance en ne réalisant cette expérience qu'un court instant : le rhéostat ou la résistance de charge va chauffer fortement avec la lumière reçue : 250 W pour le panneau Sanyo en plein soleil
+avec un rhéostat de 220 ohms, nous ajustons la résistance en ne réalisant cette expérience qu'un court instant : le rhéostat ou la résistance de charge va chauffer fortement avec la lumière reçue : 250 W pour le panneau Sanyo en plein soleil
 
 ![image](https://user-images.githubusercontent.com/90700891/206998689-a09815f8-46a1-4e03-9442-cdd99e34ce7a.png)
 
-La puissance effective est inversement proportionnelle à la résistance de charge ![image](https://user-images.githubusercontent.com/90700891/206999030-944e3485-aa39-4a20-9ba0-f8ce1b854b58.png)
+La puissance effective est inversement proportionnelle à la résistance de charge 
 
+![image](https://user-images.githubusercontent.com/90700891/206999030-944e3485-aa39-4a20-9ba0-f8ce1b854b58.png)
 
 # adaptation de puissance par un découpage de la tension PWM  (Pulse Width Modulation)
 
-
-Pour réduire la tension délivrée à 30V environ pour un panneau de 36V, un découpage de la tension PWM est réalisé ici
+Pour réduire la tension délivrée à 30V environ pour un panneau de 36V, un découpage de la tension PWM va remplacer notre rhéostat
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
 
