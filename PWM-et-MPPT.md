@@ -1,8 +1,15 @@
-# adaptation de puissance par un rheostat 
+# adaptation de puissance par un rhéostat 
 
 Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
 
 ![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
+
+avec un rhéostat de 220, nous ajustons la résistance
+
+![image](https://user-images.githubusercontent.com/90700891/206998689-a09815f8-46a1-4e03-9442-cdd99e34ce7a.png)
+
+La puissance effective est inversement proportionnelle à la résistance de charge ![image](https://user-images.githubusercontent.com/90700891/206999030-944e3485-aa39-4a20-9ba0-f8ce1b854b58.png)
+
 
 # adaptation de puissance par un découpage de la tension PWM  (Pulse Width Modulation)
 
