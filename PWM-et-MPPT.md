@@ -12,7 +12,7 @@ avec un rhéostat de 220 ohms, nous ajustons la résistance en ne réalisant cet
 
 ![image](https://user-images.githubusercontent.com/90700891/206998689-a09815f8-46a1-4e03-9442-cdd99e34ce7a.png)
 
-La puissance effective est inversement proportionnelle à la résistance de charge 
+La puissance est inversement proportionnelle à la résistance de charge : 30 V avec une résistance de 50 ohms fournit 18 W 
 
 ![image](https://user-images.githubusercontent.com/90700891/206999030-944e3485-aa39-4a20-9ba0-f8ce1b854b58.png)
 
@@ -41,7 +41,7 @@ pour alimenter l'arduino directement à partir du panneau solaire de 30V environ
 
 un esp8266 a une meilleure plage de contrôle du PWM : 1024 pas de numérisation au lieu de 256 pour arduino
 
-https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/pwm-esp
+https://github.com/arnaudrco/exemples/tree/mainest réalisé ici/connaitre-sa-consommation/pwm-esp
 
 ![image](https://user-images.githubusercontent.com/90700891/201928118-e9c45bc9-ebe5-48b5-b17c-db2715e8f798.png)
 
