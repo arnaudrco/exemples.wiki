@@ -1,5 +1,9 @@
 # adaptation de puissance par un découpage de la tension PWM  (Pulse Width Modulation)
 
+Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
+
+![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
+
 Pour réduire la puissance délivrée, un découpage de la tension PWM est réalisé ici
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
@@ -37,8 +41,6 @@ le montage utilise un transistor 2N2222 pour amplifier le signal vers le MOSFET
 L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale https://github.com/aplavins/Arduino-MPPT/blob/master/Arduino-MPPT.ino 
 
 MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
-
-![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
 
 Pour arduino, le programme le plus simple MPPT calcule le maximum localement ( optimum par essai successif perturb/observe P&O )  expliqué https://imperix.com/doc/implementation/maximum-power-point-tracking-mppt avec un code pour arduino [ici](https://github.com/arnaudrco/exemples/blob/main/mppt/mppt.ino)
 
