@@ -17,8 +17,11 @@ Condensateur de filtrage pour lisser la tension du panneau
 
 ![image](https://user-images.githubusercontent.com/90700891/206900274-d0f23f10-3cfe-4164-81ee-cb47070662a1.png)
 
+pour alimenter l'arduino directement à partir du panneau solaire de 30V environ, j'ai choisi un abaisseur de tension à 5V 
 
-nous avons choisi un esp8266 qui a une meilleure plage de contrôme du PWM de 1024 pas au lieu de 256 pour arduino
+![image](https://user-images.githubusercontent.com/90700891/206995848-a34536eb-7f29-445e-b606-d0de1bf803c8.png)
+
+un esp8266 a une meilleure plage de contrôle du PWM : 1024 pas de numérisation au lieu de 256 pour arduino
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/pwm-esp
 
