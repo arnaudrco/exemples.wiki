@@ -33,7 +33,7 @@ Une éolienne horizontale fournit de l'énergie en courant alternatif : les 3 fi
 
 ![image](https://user-images.githubusercontent.com/90700891/204246897-8320e279-0f18-4177-8758-450670a4f8da.png)
 
-L'éolienne n'est pas fournie avec un mat : j'ai pris une poutre de 70 mm de large avec un évidement de 25 mm pour insérer un tube de 50 mm
+L'éolienne n'est pas fournie avec un mat : j'ai pris une poutre de 70 mm de large avec un évidement de 25 mm pour insérer un tube de 50 mm de diamètre
 
 ![image](https://user-images.githubusercontent.com/90700891/205906237-9439b4d6-2a45-48bd-8693-63a3eb133386.png)
 
