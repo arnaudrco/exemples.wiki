@@ -1,8 +1,13 @@
-# adaptation de puissance par un découpage de la tension PWM  (Pulse Width Modulation)
+# adaptation de puissance par un rheostat 
 
 Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
 
 ![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
+
+# adaptation de puissance par un découpage de la tension PWM  (Pulse Width Modulation)
+
+![image](https://user-images.githubusercontent.com/90700891/206998218-4025c09a-add5-43e3-8b5a-1d410fcc4885.png)
+
 
 Pour réduire la tension délivrée à 30V environ pour un panneau de 36V, un découpage de la tension PWM est réalisé ici
 
