@@ -26,3 +26,5 @@ Réalisée à l'aide de Thierry de Verrière le Buisson
 
 - Mon lave-vaisselle était en panne : il se remplissait et se vidangeait en permanence sans jamais lancer un cycle. Le témoin de défaut d’eau s’allumait.
 Après recherche sur les forums, c’est bien ce débitmètre qui était en cause. La réparation est tout à fait accessible pour un bricoleur du dimanche. Je suis très content d’avoir pu réparer mon lave-vaisselle pour 20 €.
+
+https://github.com/arnaudrco/exemples/wiki/Proto-204
