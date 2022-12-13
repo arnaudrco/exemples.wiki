@@ -14,11 +14,15 @@ https://www.repaircafe-orsay.org/reparer-un-four/
 
 # Lave vaisselle
 
+RUBRIQUE EN COURS 
+
+Réalisée à l'aide de Thierry de Verrière le Buisson
+
 - Du jour au lendemain, sans signe annonciateur, notre lave-vaisselle s'est mis à provoquer des coups de bélier, répétitifs, dans les canalisations d'eau et il n'atteint plus la phase de lavage (pastille non libérée).
 
 - L'échange du débitmètre a permis de remédier à la panne du lave vaisselle (remplissage /vidange en continu sans lancement du programme).
 
 - Le lave-vaisselle ne démarrait pas vraiment, bouclant sans fin sur <remplissage puis vidange partiel>. Après avoir cherché sur Internet, j'ai vu que la panne était probablement due à ce débimètre : le lave-vaisselle se remplit, mais ne détecte pas ce remplissage, jusqu'à ce que la sécurité de trop plein le fasse se vider (mais pas stopper le remplissage) donc ça boucle sans fin. Une fois remplacé le débimètre, tout est rentré dans l'ordre.
 
-- Mon lave-vaisselle BOSH de 2008 était en panne : il se remplissait et se vidangeait en permanence sans jamais lancer un cycle. Le témoin de défaut d’eau s’allumait.
+- Mon lave-vaisselle était en panne : il se remplissait et se vidangeait en permanence sans jamais lancer un cycle. Le témoin de défaut d’eau s’allumait.
 Après recherche sur les forums, c’est bien ce débitmètre qui était en cause. La réparation est tout à fait accessible pour un bricoleur du dimanche. Je suis très content d’avoir pu réparer mon lave-vaisselle pour 20 €.
