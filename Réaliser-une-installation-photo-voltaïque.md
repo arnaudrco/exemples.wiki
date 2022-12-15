@@ -104,7 +104,9 @@ Sur ce modèle, le passage de mono à tri phasé est réversible et se fait avec
 
 ![image](https://user-images.githubusercontent.com/90700891/197780493-d1f601fa-8335-4735-97d0-7cbf6596a379.png)
 
-J'ai réalisé une adaptation d'impédance pour attaquer une des résistances du chauffe eau 
+J'ai réalisé une adaptation d'impédance pour attaquer une des résistances du chauffe eau avec une tension plus élevée que celle de la batterie 12V 
+
+![image](https://user-images.githubusercontent.com/90700891/207839744-71c5ab00-e528-45dd-ae5d-7f8ab06e7d43.png)
 
 le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur (booster). Le rendement de l'élévateur est annoncé à 96% pour un module DC-DC  
 
