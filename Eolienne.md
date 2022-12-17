@@ -20,7 +20,7 @@ Pour 2 générateurs ou avec des panneaux solaires avec des expositions différe
 
 ![image](https://user-images.githubusercontent.com/90700891/204247593-1f3ffb3e-21bb-44d8-adf2-b26cd40bf16f.png)
 
-Les diodes schottky sont plus performantes : elles ont une chute de tension de 0.1 V par diode au lieu de 0.5 environ ; nous branchons les panneaux, l'éolienne ou tout autre générateur en parallèle
+Les diodes schottky sont plus performantes : elles ont une chute de tension de 0.2 V par diode au lieu de 0.6 environ ; nous branchons les panneaux, l'éolienne ou tout autre générateur en parallèle
 
 ![image](https://user-images.githubusercontent.com/90700891/206994563-385f95fb-7dd0-41cb-aa8a-2de31a299852.png)
 
