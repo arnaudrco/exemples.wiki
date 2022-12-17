@@ -12,11 +12,11 @@ Sommaire:
 
 # un mix énergétique intéressant
 
-Nous avons de multiples possibilités de générer de l'électricité avec des panneaux solaires, des moulins, ... ou de l'éolien ; si nous avons plusieurs générateurs de basse tension en courant continu, les courants vont s'ajouter en utilisant des diodes de protection si les tensions d'entrées sont trop différentes
+Nous avons de multiples possibilités de générer de l'électricité avec des panneaux solaires, des moulins, ... ou de l'éolien ; si nous avons plusieurs générateurs de basse tension en courant continu, les sources vont s'ajouter en utilisant des diodes de protection si les tensions d'entrées sont trop différentes
 
 ![image](https://user-images.githubusercontent.com/90700891/204245886-edc93113-b266-46c8-b909-b67ca1e03a1e.png)
 
-Pour 2 générateurs ou avec des panneaux solaires avec des expositions différentes, les courants s'ajoutent en utilisant des diodes 
+Pour 2 générateurs ou avec des panneaux solaires avec des expositions différentes, les sources vont s'ajouter en utilisant des diodes 
 
 ![image](https://user-images.githubusercontent.com/90700891/204247593-1f3ffb3e-21bb-44d8-adf2-b26cd40bf16f.png)
 
