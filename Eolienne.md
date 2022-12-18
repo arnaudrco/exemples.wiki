@@ -32,6 +32,10 @@ Les diodes schottky sont plus performantes : elles ont une chute de tension de 0
 
 ![image](https://user-images.githubusercontent.com/90700891/206994563-385f95fb-7dd0-41cb-aa8a-2de31a299852.png)
 
+Nous avons les caractéristiques de chute de tension (Datasheet du fabricant) ici 
+![image](https://user-images.githubusercontent.com/90700891/208291536-5118765e-2a31-4aa3-8385-d8b3a6a684ac.png)
+
+
 # éolienne verticale
 
 ancien projet réalisé à Bures
@@ -78,6 +82,9 @@ Montage [Système D](https://www.systemed.fr/electricite/microeolienne-installee
 ![image](https://user-images.githubusercontent.com/90700891/206912529-0e8a9c5d-f074-4b79-a46b-48b797d93ad1.png)
 
 
-Électrique
+# Mix électrique
+
+la réponse des panneaux est loin d'être homogène comme expliqué [ici](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT) : nous somme typiquement dans un régime non linéaire ; j'utilise un système pour optimiser les tensions (MPPT) : si je veux prendre plus de courant sur un panneau, la tension s'écroule ; par contre, si j’utilise une batterie et je maintiens la tension (typiquement 14V pour un panneau de 18V), le courant est maximal ; pour ajouter une éolienne, j'utilise des diodes Schottky et une batterie : c'est simple et cela marche !
+
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
