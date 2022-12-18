@@ -7,7 +7,13 @@ Sommaire:
 * [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
-
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 ***
