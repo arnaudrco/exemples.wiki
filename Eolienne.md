@@ -84,7 +84,7 @@ Montage [Système D](https://www.systemed.fr/electricite/microeolienne-installee
 
 # Mix électrique
 
-la réponse des panneaux est loin d'être homogène comme expliqué [ici](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT) : nous somme typiquement dans un régime non linéaire ; j'utilise un système pour optimiser les tensions (MPPT) : si je veux prendre plus de courant sur un panneau, la tension s'écroule ; par contre, si j’utilise une batterie et je maintiens la tension (typiquement 14V pour un panneau de 18V), le courant est maximal ; pour ajouter une éolienne, j'utilise des diodes Schottky et une batterie : c'est simple et cela marche !
+la réponse des panneaux est loin d'être homogène comme expliqué [ici](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT) : nous sommes typiquement dans un régime non linéaire ; j'utilise le suivi du point maximal de puissance pour optimiser les tensions (MPPT) : si je veux prendre plus de courant sur un panneau, la tension s'écroule ; par contre, si j’utilise une batterie et je maintiens la tension (typiquement 14V pour un panneau de 18V), le courant est maximal ; pour ajouter une éolienne, j'utilise des diodes Schottky et une batterie : c'est simple et cela marche !
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
