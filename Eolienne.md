@@ -24,7 +24,7 @@ Nous avons de multiples possibilités de générer de l'électricité avec des p
 
 ![image](https://user-images.githubusercontent.com/90700891/204245886-edc93113-b266-46c8-b909-b67ca1e03a1e.png)
 
-Pour 2 générateurs ou avec des panneaux solaires avec des expositions différentes, les sources vont s'ajouter en utilisant des diodes 
+Pour 2 générateurs ou avec des panneaux solaires avec des expositions différentes, les sources vont s'ajouter en utilisant des diodes avec un montage rustique sur une pièce métallique de refroidissement :
 
 ![image](https://user-images.githubusercontent.com/90700891/204247593-1f3ffb3e-21bb-44d8-adf2-b26cd40bf16f.png)
 
@@ -83,7 +83,7 @@ Montage [Système D](https://www.systemed.fr/electricite/microeolienne-installee
 
 
 # Mix électrique
-
+le
 L’adaptation entre un panneau solaire, une éolienne ou un autre appareil est possible avec un logiciel de suivi du point maximal de puissance (MPPT) pour fonctionner à la tension optimale comme expliqué [ici](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT). Une batterie de stockage de l’énergie est utilisée en tampon pour maintenir une tension stable. La réponse des panneaux est loin d'être homogène : nous sommes typiquement dans un régime non linéaire ; j'utilise le suivi du point maximal de puissance pour optimiser les tensions (MPPT) : si je veux prendre plus de courant sur un panneau, la tension s'écroule ; par contre, si j’utilise une batterie et je maintiens la tension (typiquement 14V pour un panneau de 18V), le courant est maximal ; pour ajouter une éolienne, j'utilise des diodes Schottky et une batterie : c'est simple et cela marche !
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
