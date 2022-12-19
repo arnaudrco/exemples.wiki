@@ -81,7 +81,7 @@ Plan de la documentation de Francis
 ## Basse tension 
 Une installation basse tension (12 V avec une batterie de récupération) est très courant pour les camping car. Mais ce n'est pas la seule possibilité. Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour. L'isolation thermique est la première mesure à prendre ; le chauffage de l'eau en permanence peut être réduit à une fois tous les 3 jours ; un panneau solaire va compléter le chauffage pendant les heures ensoleillées ! 
 
-Le schéma électrique est composé d'une batterie 12V (1) du panneau solaire (2) et d'un élevateur de tension pour arriver dans le chauffe eau (3)
+Le schéma électrique est composé d'une batterie 12V (1) du panneau solaire (2) et d'un élevateur de tension pour arriver dans une des résistances du chauffe eau (3)
 
 ![image](https://user-images.githubusercontent.com/90700891/208427462-775c858e-8048-4851-8a34-3ac4fe2f95c1.png)
 
@@ -225,7 +225,7 @@ Ce panneau est doté d'une triple couche amorphe et monocristallin
 ![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
 
 Formulaire de déclaration ENEDIS [ici](https://www.fournisseurs-electricite.com/sites/fournisseurs-electricite.com/files/2021-08/Enedis-FOR-RAC_43E.pdf)
-
+le
 présentation pdf [ici](https://github.com/arnaudrco/exemples/blob/main/pv2022-13.pdf)
 
 https://github.com/arnaudrco/exemples/blob/main/README.md
