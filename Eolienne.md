@@ -83,10 +83,18 @@ Montage [Système D](https://www.systemed.fr/electricite/microeolienne-installee
 
 
 # Mix électrique
-le
+
+L'éolienne fournit un courant tri-phase que je redresse avec un pont de 6 diodes
+
+![image](https://user-images.githubusercontent.com/90700891/208632232-098b3ccc-727c-41f1-a0dc-5f761ee2e507.png)
+
 L’adaptation entre un panneau solaire, une éolienne ou un autre appareil est possible avec un logiciel de suivi du point maximal de puissance (MPPT) pour fonctionner à la tension optimale comme expliqué [ici](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT). Une batterie de stockage de l’énergie est utilisée en tampon pour maintenir une tension stable. La réponse des panneaux est loin d'être homogène : nous sommes typiquement dans un régime non linéaire ; j'utilise le suivi du point maximal de puissance pour optimiser les tensions (MPPT) : si je veux prendre plus de courant sur un panneau, la tension s'écroule ; par contre, si j’utilise une batterie et je maintiens la tension (typiquement 14V pour un panneau de 18V), le courant est maximal ; pour ajouter une éolienne, j'utilise des diodes Schottky et une batterie : c'est simple et cela marche s'il y a du vent
 
 ![image](https://user-images.githubusercontent.com/90700891/208426864-fc3874ac-c1fe-4c2e-a501-69e1735276b2.png)
+
+# Montage en hauteur
+
+Suivant l'emplacement, le montage est autorisé pour une hauteur inférieure à 12 m.
 
 Il reste à monter un socle pour l'installation à partir de morceaux de bois 
 
