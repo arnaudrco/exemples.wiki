@@ -88,6 +88,14 @@ L’adaptation entre un panneau solaire, une éolienne ou un autre appareil est 
 
 ![image](https://user-images.githubusercontent.com/90700891/208426864-fc3874ac-c1fe-4c2e-a501-69e1735276b2.png)
 
+Il reste ) monter un socle pour l'installation à partir de morceaux de bois 
+
+![image](https://user-images.githubusercontent.com/90700891/208630355-1a21aab8-32e5-4ae0-b064-eba4e8bb4e35.png)
+
+le socle est fixé à l'aide de tire-fond
+
+![image](https://user-images.githubusercontent.com/90700891/208630609-49634c98-7fde-4b62-a614-dcabbb873596.png)
+
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
