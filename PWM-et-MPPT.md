@@ -18,15 +18,14 @@ Sommaire:
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme ici avec une éolienne ; nous allons regarder comment cela marche ensemble.
+
+![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
 # adaptation de puissance par un rhéostat 
 
 Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
 
 ![image](https://user-images.githubusercontent.com/90700891/200508111-f8028632-f912-4c6f-adba-7586806d8f88.png)
-
-Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme ici avec une éolienne
-
-![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
 
 
 Amusez vous à tester vos panneaux si la lumière est faible par temps couvert pour trouver ce seuil
