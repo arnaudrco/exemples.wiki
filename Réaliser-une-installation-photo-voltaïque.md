@@ -41,6 +41,11 @@ Le photovoltaïque est un complément. Pensez à l'isolation pour un système de
 
 ![image](https://user-images.githubusercontent.com/90700891/198267083-1164dcc4-eac3-4ba0-b448-7929471b307d.png)
 
+Vous pouvez aussi programmer votre contacteur pour les heures creuses 
+
+![image](https://user-images.githubusercontent.com/90700891/208675913-5cbbf5bb-520a-42f5-a353-fb6316b6dfad.png)
+
+
 # Présentation sur l’exploitation du photovoltaïque.
 Plan de la documentation de Francis
 ## Objectifs visés :
