@@ -90,7 +90,7 @@ L'éolienne fournit un courant tri-phase que je redresse avec un pont de 6 diode
 
 L’adaptation entre un panneau solaire, une éolienne ou un autre appareil est possible avec un logiciel de suivi du point maximal de puissance (MPPT) pour fonctionner à la tension optimale comme expliqué [ici](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT). Une batterie de stockage de l’énergie est utilisée en tampon pour maintenir une tension stable. La réponse des panneaux est loin d'être homogène : nous sommes typiquement dans un régime non linéaire : si je veux prendre plus de courant sur un panneau, la tension s'écroule ; par contre, si j’utilise une batterie et je maintiens la tension (typiquement 14V pour un panneau de 18V), le courant est maximal ; pour ajouter une éolienne, j'utilise des diodes Schottky et une batterie : c'est simple et cela marche s'il y a du vent
 
-![image](https://user-images.githubusercontent.com/90700891/208426864-fc3874ac-c1fe-4c2e-a501-69e1735276b2.png)
+![image](https://user-images.githubusercontent.com/90700891/209178001-9841932f-1eaa-47e1-96af-c72060d2f4c2.png)
 
 # Montage en hauteur
 
