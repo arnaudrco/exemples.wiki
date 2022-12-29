@@ -18,13 +18,13 @@ Nous utilisons un lecteur de carte RFID : à chaque fois qu'il détecte une nouv
 
 ![image](https://user-images.githubusercontent.com/90700891/209951035-87741fa1-bd91-4b51-86c9-b8bd6b2fdbda.png)
 
-Le lecteur se branche sur un esp 8266
+Le lecteur se branche sur un esp 8266 sur le port (D5 D6 et D7 sont fixés par le port SPI de communication) et en choisissant D1 et D2 pour RST et SS
 
- * RST/Reset   D2
- * SPI SS      D1
- * SPI MOSI    D7
- * SPI MISO    D6
- * SPI SCK     D5
+ * RST/Reset   D2 dupond blanc
+ * SPI SS/SDA  D1 dupond noir
+ * SPI MOSI    D7 fil jaune
+ * SPI MISO    D6 fil noir
+ * SPI SCK     D5 fil vert
 
 
 voici le code pour lire le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid/nuid.ino)
