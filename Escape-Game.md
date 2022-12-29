@@ -14,7 +14,7 @@ Avec le protocole MQTT je peux vérifier que 12 objets sont bien placés
 
 ![image](https://user-images.githubusercontent.com/90700891/209951186-15e03d81-cc04-434a-a941-f268226835f3.png)
 
-Nous utilisons un lecteur de carte RFID
+Nous utilisons un lecteur de carte RFID : à chaque fois qu'il détecte une nouvelle carte il affiche son numéro d’identification "nuid"
 
 ![image](https://user-images.githubusercontent.com/90700891/209951035-87741fa1-bd91-4b51-86c9-b8bd6b2fdbda.png)
 
