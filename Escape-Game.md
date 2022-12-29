@@ -1,9 +1,6 @@
 # Préparer un escape game RFID. 
 
-https://user-images.githubusercontent.com/90700891/209952272-8dfb06a0-b46a-41f5-b134-6bbaebf8358a.mp4
-
-
-https://github.com/arnaudrco/exemples/blob/main/escape/nuid.mp4
+https://user-images.githubusercontent.com/90700891/209952272-8dfb06a0-b46a-41f5-b134-6bbaebf8358a.mp4 téléchargeable https://github.com/arnaudrco/exemples/blob/main/escape/nuid.mp4
 
 12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret 
 
