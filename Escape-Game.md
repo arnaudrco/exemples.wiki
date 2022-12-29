@@ -1,4 +1,4 @@
-# Préparer un escape game avec des tags RFID. 
+# Préparer un escape game RFID. 
 
 12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret 
 
