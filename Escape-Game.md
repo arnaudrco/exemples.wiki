@@ -18,4 +18,13 @@ Nous utilisons un lecteur de carte RFID
 
 ![image](https://user-images.githubusercontent.com/90700891/209951035-87741fa1-bd91-4b51-86c9-b8bd6b2fdbda.png)
 
+Le lecteur se branche sur un esp 8266
+
+ * RST/Reset   D2
+ * SPI SS      D1
+ * SPI MOSI    D7
+ * SPI MISO    D6
+ * SPI SCK     D5
+
+
 voici le code pour lire le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid/nuid.ino)
