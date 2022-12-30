@@ -49,7 +49,7 @@ Avec le protocole MQTT je peux vérifier que 12 objets sont bien placés
 
 # lecteur RFID avec MQTT avec Tasmota
 
-Tasmota affiche directement le code nuid et l'envoie sur MQTT !
+je lis à distance le code C353E4CD de ma bouteille sans fil : Tasmota affiche directement le code nuid et l'envoie avec le protocole MQTT si je veux
 
 ![image](https://user-images.githubusercontent.com/90700891/210111418-8c356974-a288-4e4a-9c6e-c00fc4e819b2.png)
 
