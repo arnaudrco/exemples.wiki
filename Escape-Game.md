@@ -26,5 +26,17 @@ Le lecteur se branche sur un esp 8266 sur le port (D5 D6 et D7 sont fixés par l
  * SPI MISO    D6 fil noir
  * SPI SCK     D5 fil vert
 
-
 voici le code pour lire le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid/nuid.ino)
+
+# lecteur RFID avec affichage 
+
+nous utilisons un petit afficheur à 7 segments qui se branche sans soudure 
+
+CLK D3
+DIO D4
+
+display.showNumberHexEx(0xffff);        
+
+
+
+voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
