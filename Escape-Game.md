@@ -56,6 +56,15 @@ https://tasmota.github.io/install/
 
 ![image](https://user-images.githubusercontent.com/90700891/210094839-22e419d3-6c56-42df-b023-f1ea5ce73516.png)
 
+Les deux entrées sont à déclarer 
+
+![image](https://user-images.githubusercontent.com/90700891/210110670-cbf4b481-dcd7-439a-bb55-b90f2951f702.png)
+
+Tasmota affiche le code nuid
+
+![image](https://user-images.githubusercontent.com/90700891/210110599-4e7abcc8-f599-41fe-a8e8-5d3c914cdbcd.png)
+
+
 une version avec le lecteur RFID existe https://esphome.io/components/binary_sensor/rc522.html
 
 voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
