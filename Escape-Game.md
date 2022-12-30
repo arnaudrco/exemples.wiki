@@ -41,8 +41,7 @@ La bibliothèque est [ici](https://github.com/arnaudrco/exemples/blob/main/escap
 
 # lecteur RFID avec MQTT 
 
-
-https://www.hackster.io/270906/mqtt-based-event-management-using-esp8266-and-rfid-678c54
+un logiciel tout prêt est disponible ici https://www.hackster.io/270906/mqtt-based-event-management-using-esp8266-and-rfid-678c54
 
 ![image](https://user-images.githubusercontent.com/90700891/209915644-08ac206f-b7f1-4f9c-b497-90cc9a0868a6.png)
 
@@ -56,7 +55,7 @@ https://tasmota.github.io/install/
 
 ![image](https://user-images.githubusercontent.com/90700891/210094839-22e419d3-6c56-42df-b023-f1ea5ce73516.png)
 
-Pour avoir une version incluant le lecteur RFID, j'ai recompiler le firmware avec les options suivantes 
+Pour avoir une version incluant le lecteur RFID, j'ai recompilé le firmware avec les options suivantes 
 
      #define USE_SPI                         // Hardware SPI using GPIO12(MISO), GPIO13(MOSI) and GPIO14(CLK) in addition to two user selectable GPIOs(CS and DC)
      #define USE_RC522                       // Add support for MFRC522 13.56Mhz Rfid reader (+6k code)
