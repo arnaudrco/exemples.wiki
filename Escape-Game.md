@@ -4,12 +4,6 @@ https://user-images.githubusercontent.com/90700891/209952272-8dfb06a0-b46a-41f5-
 
 12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret 
 
-https://www.hackster.io/270906/mqtt-based-event-management-using-esp8266-and-rfid-678c54
-
-![image](https://user-images.githubusercontent.com/90700891/209915644-08ac206f-b7f1-4f9c-b497-90cc9a0868a6.png)
-
-Avec le protocole MQTT je peux vérifier que 12 objets sont bien placés
-
 # lecteur RFID
 
 ![image](https://user-images.githubusercontent.com/90700891/209951186-15e03d81-cc04-434a-a941-f268226835f3.png)
@@ -36,6 +30,14 @@ CLK sur D3
 
 DIO sur D4
 
-La bibliothèque est [ici](https://github.com/arnaudrco/exemples/blob/main/escape/TM1637-master.zip) : nous utilisons la fonction showNumberHexEx(0xffff) ; elle affiche directement en hexadécimal le nombre FFFF      
+La bibliothèque est [ici](https://github.com/arnaudrco/exemples/blob/main/escape/TM1637-master.zip) : nous utilisons la fonction showNumberHexEx(0xffff) ; elle affiche directement en hexadécimal le nombre FFFF 
+
+# lecteur RFID avec MQTT 
+
+https://www.hackster.io/270906/mqtt-based-event-management-using-esp8266-and-rfid-678c54
+
+![image](https://user-images.githubusercontent.com/90700891/209915644-08ac206f-b7f1-4f9c-b497-90cc9a0868a6.png)
+
+Avec le protocole MQTT je peux vérifier que 12 objets sont bien placés     
 
 voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
