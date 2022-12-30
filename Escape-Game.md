@@ -24,6 +24,9 @@ voici le code pour lire le numéro unique d'identification de la carte NUID [ici
 
 # lecteur RFID avec affichage 
 
+![image](https://user-images.githubusercontent.com/90700891/210053979-192c4a90-a3b2-4023-9475-f56f3646b331.png)
+
+
 Amusons nous à lire les 4 premiers chiffres du code : nous utilisons un petit afficheur à 7 segments qui se branche directement sans soudure  en reliant CLK et DIO 
 
 CLK sur D3
