@@ -72,7 +72,7 @@ Les deux entrées du lecteur (RC522) sont à déclarer dans le menu configuratio
 
 ![image](https://user-images.githubusercontent.com/90700891/210110670-cbf4b481-dcd7-439a-bb55-b90f2951f702.png)
 
-Tasmota affiche le code nuid
+Tasmota affiche le code nuid toutes les secondes sur la console 
 
 ![image](https://user-images.githubusercontent.com/90700891/210110599-4e7abcc8-f599-41fe-a8e8-5d3c914cdbcd.png)
 
