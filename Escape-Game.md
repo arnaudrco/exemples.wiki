@@ -62,7 +62,9 @@ Pour avoir une version incluant le lecteur RFID, j'ai recompilé le firmware ave
      #define USE_RC522_DATA_FUNCTION         // Add support for reading data block content (+0k4 code)
      #define USE_RC522_TYPE_INFORMATION      // Add support for showing card type (+0k4 code)
 
-Les deux entrées sont à déclarer 
+Pour ceux qui veulent le firmware https://github.com/arnaudrco/exemples/blob/main/escape/tasmota.bin
+
+Les deux entrées du lecteur (RC522) sont à déclarer dans le menu configuration
 
 ![image](https://user-images.githubusercontent.com/90700891/210110670-cbf4b481-dcd7-439a-bb55-b90f2951f702.png)
 
