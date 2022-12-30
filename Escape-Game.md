@@ -30,13 +30,12 @@ voici le code pour lire le numéro unique d'identification de la carte NUID [ici
 
 # lecteur RFID avec affichage 
 
-nous utilisons un petit afficheur à 7 segments qui se branche sans soudure 
+Amusons nous à lire les 4 premiers chiffres du code : nous utilisons un petit afficheur à 7 segments qui se branche directement sans soudure  en reliant CLK et DIO 
 
-CLK D3
-DIO D4
+CLK sur D3
 
-display.showNumberHexEx(0xffff);        
+DIO sur D4
 
-
+La bibliothèque est ici : la fonction showNumberHexEx(0xffff) affiche directement en hexadécimal le nombre FFFF      
 
 voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
