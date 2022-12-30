@@ -39,7 +39,14 @@ DIO sur D4
 
 La bibliothèque est [ici](https://github.com/arnaudrco/exemples/blob/main/escape/TM1637-master.zip) : nous utilisons la fonction showNumberHexEx(0xffff) ; elle affiche directement en hexadécimal le nombre FFFF 
 
-# lecteur RFID avec MQTT 
+# lecteur RFID avec MQTT avec Tasmota
+
+amusez vous à installer Tasmota
+
+https://tasmota.github.io/install/
+
+![image](https://user-images.githubusercontent.com/90700891/210094839-22e419d3-6c56-42df-b023-f1ea5ce73516.png)
+
 
 https://www.hackster.io/270906/mqtt-based-event-management-using-esp8266-and-rfid-678c54
 
