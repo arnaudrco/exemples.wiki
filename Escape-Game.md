@@ -2,6 +2,10 @@
 
 https://user-images.githubusercontent.com/90700891/209952272-8dfb06a0-b46a-41f5-b134-6bbaebf8358a.mp4 téléchargeable https://github.com/arnaudrco/exemples/blob/main/escape/nuid.mp4
 
+avec afficheur, je lis les 4 premiers chiffres du code 
+
+https://user-images.githubusercontent.com/90700891/210054100-5fdac388-481e-4cea-9b9a-120b6ab9bbad.mp4
+
 12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret 
 
 # lecteur RFID
