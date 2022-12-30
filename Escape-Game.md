@@ -56,6 +56,13 @@ https://tasmota.github.io/install/
 
 ![image](https://user-images.githubusercontent.com/90700891/210094839-22e419d3-6c56-42df-b023-f1ea5ce73516.png)
 
+Pour avoir une version incluant le lecteur RFID, j'ai recompiler le firmware avec les options suivantes 
+
+#define USE_SPI                         // Hardware SPI using GPIO12(MISO), GPIO13(MOSI) and GPIO14(CLK) in addition to two user selectable GPIOs(CS and DC)
+#define USE_RC522                       // Add support for MFRC522 13.56Mhz Rfid reader (+6k code)
+#define USE_RC522_DATA_FUNCTION         // Add support for reading data block content (+0k4 code)
+#define USE_RC522_TYPE_INFORMATION      // Add support for showing card type (+0k4 code)
+
 Les deux entrées sont à déclarer 
 
 ![image](https://user-images.githubusercontent.com/90700891/210110670-cbf4b481-dcd7-439a-bb55-b90f2951f702.png)
@@ -64,7 +71,8 @@ Tasmota affiche le code nuid
 
 ![image](https://user-images.githubusercontent.com/90700891/210110599-4e7abcc8-f599-41fe-a8e8-5d3c914cdbcd.png)
 
+# lecteur RFID avec MQTT avec Home Assistant
 
-une version avec le lecteur RFID existe https://esphome.io/components/binary_sensor/rc522.html
+avec EspHome, une version avec le lecteur RFID existe https://esphome.io/components/binary_sensor/rc522.html ( pas encore testé )
 
 voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
