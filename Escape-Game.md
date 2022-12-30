@@ -36,6 +36,6 @@ CLK sur D3
 
 DIO sur D4
 
-La bibliothèque est ici : la fonction showNumberHexEx(0xffff) affiche directement en hexadécimal le nombre FFFF      
+La bibliothèque est [ici](https://github.com/arnaudrco/exemples/blob/main/escape/TM1637-master.zip) : nous utilisons la fonction showNumberHexEx(0xffff) ; elle affiche directement en hexadécimal le nombre FFFF      
 
 voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
