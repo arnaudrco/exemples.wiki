@@ -1,4 +1,4 @@
-12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret en résolvant des énigmes ! Comment lire à distance la position des bouteilles sur chaque table ? Pour cela, nous avons placé une puce RFID sur chaque bouteille. La puce RFID est très courante : elle équipe nos cartes bancaires sans contact ou sert d'antivol. Nous nous amusons à réaliser sans soudure, sans programmation un lecteur de puce.
+12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret en résolvant des énigmes ! Comment lire à distance la position des bouteilles sur chaque table ? Pour cela, nous avons placé une puce RFID sur chaque bouteille. La puce RFID est très courante : elle équipe nos cartes bancaires sans contact ou sert d'antivol. Nous nous amusons à réaliser sans soudure et sans programmation un lecteur de puce.
 
 # Préparer un escape game RFID. 
 
