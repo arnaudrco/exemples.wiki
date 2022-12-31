@@ -71,6 +71,8 @@ Pour avoir une version incluant le lecteur RFID, j'ai recompilé le firmware ave
 
 Pour ceux qui veulent le firmware https://github.com/arnaudrco/exemples/blob/main/escape/tasmota.bin
 
+     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 tasmota.bin
+
 Les deux entrées D1 et D2 du lecteur (RC522) sont à déclarer dans le menu configuration ; les 3 autres entrées (SPI) ont été automatiquement remplies sans que je ne fasse rien.
 
 ![image](https://user-images.githubusercontent.com/90700891/210110670-cbf4b481-dcd7-439a-bb55-b90f2951f702.png)
