@@ -44,11 +44,11 @@ La bibliothèque est [ici](https://github.com/arnaudrco/exemples/blob/main/escap
 
 # lecteur RFID avec affichage du numéro de la bouteille
 
-Avec un peu de programmation cette fois, vous devez remplacer les codes nuid des puces posés sur les bouteilles par ceux de vos puces RFID 
+Avec un peu de programmation cette fois, vous devez remplacer les codes nuid des puces posés sur les bouteilles par ceux de vos puces RFID ; j'ai rempli les codes avec 4 chiffres mais vous pouvez remplir les 8 chiffres
 
-     #define BOUTEILLE1 0xC353E4CD
-     #define BOUTEILLE2 0x518A22D5
-     #define BOUTEILLE3 0x51FF22D5
+     #define BOUTEILLE1 0xC353
+     #define BOUTEILLE2 0x518A
+     #define BOUTEILLE3 0x51FF
 
 https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637-record/nuid-tm1637-record.ino
 
