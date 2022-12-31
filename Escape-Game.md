@@ -52,7 +52,7 @@ Avec le protocole [MQTT](https://github.com/arnaudrco/exemples/wiki/R%C3%A9alise
 
 # lecteur RFID avec MQTT avec Tasmota
 
-je lis à distance le code C353E4CD de ma bouteille sans fil et sans écrire une seule ligne de code : Tasmota affiche directement le code nuid et l'envoie avec le protocole MQTT si je veux
+Nous allons maintenant réaliser un lecteur à distance sans programmer ; je lis à distance le code C353E4CD de ma bouteille sans fil et sans écrire une seule ligne de code ; Tasmota affiche directement le code nuid et l'envoie avec le protocole MQTT si je veux
 
 ![image](https://user-images.githubusercontent.com/90700891/210111418-8c356974-a288-4e4a-9c6e-c00fc4e819b2.png)
 
