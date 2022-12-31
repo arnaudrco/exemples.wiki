@@ -77,7 +77,7 @@ Les deux entrées D1 et D2 du lecteur (RC522) sont à déclarer dans le menu con
 
 ![image](https://user-images.githubusercontent.com/90700891/210110670-cbf4b481-dcd7-439a-bb55-b90f2951f702.png)
 
-Tasmota affiche le code nuid toutes les secondes sur la console 
+Tasmota affiche le code nuid toutes les 5 secondes sur la console 
 
 ![image](https://user-images.githubusercontent.com/90700891/210110599-4e7abcc8-f599-41fe-a8e8-5d3c914cdbcd.png)
 
