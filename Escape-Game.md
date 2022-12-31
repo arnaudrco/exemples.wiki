@@ -42,6 +42,16 @@ DIO sur D4
 
 La bibliothèque est [ici](https://github.com/arnaudrco/exemples/blob/main/escape/TM1637-master.zip) : nous utilisons la fonction showNumberHexEx(0xffff) ; elle affiche directement en hexadécimal le nombre FFFF 
 
+# lecteur RFID avec affichage du numéro de la bouteille
+
+Avec un peu de programmation cette fois, vous devez enregistrer les codes nuid des puces posés sur les bouteilles 
+
+#define BOUTEILLE1 0xC353E4CD
+#define BOUTEILLE2 0x518A22D5
+#define BOUTEILLE3 0x51FF22D5
+
+https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637-record/nuid-tm1637-record.ino
+
 # lecteur RFID avec MQTT 
 
 Pour ceux qui aime programmer, un logiciel tout prêt est disponible ici https://www.hackster.io/270906/mqtt-based-event-management-using-esp8266-and-rfid-678c54
