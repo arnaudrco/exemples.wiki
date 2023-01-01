@@ -165,7 +165,7 @@ la fréquence lue par un fréquencemètre sur la sortie C (pin8 correspondant au
 Voici le montage réalisé sans soudure, il ne reste qu'à alimenter le rouge (5V), le moins (0V) en bleu et les entrées/sorties respectivement en haut à gauche et à droite en jaune.
 
 ![image](https://user-images.githubusercontent.com/90700891/188459439-31510bfc-22b2-4f6c-91ca-cfe1d37cf29e.png)
-
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz. 
 
 ![image](https://user-images.githubusercontent.com/90700891/188459622-06f2ea33-e04d-49cb-ab4f-99Poulailler6181d686f7.png)
@@ -180,9 +180,8 @@ https://www.repaircafe-orsay.org/un-nouvel-atelier-electronique-au-proto-204/
 
 Aller plus loin pour [Réaliser des instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures) et tester des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs) faire de la [micro programmation CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-
 Sur Orsay, rue Ampère, à 500 mètres du Proto 204 ( Musée de la Lumière et de la Matière - Sciences ACO ), cette carte de commande pour l'ancien accélérateur contient de nombreux circuits logiques
 
 ![image](https://user-images.githubusercontent.com/90700891/190912633-337c3466-2847-4691-a106-44806f2bde50.png)
 
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
