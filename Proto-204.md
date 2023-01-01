@@ -21,6 +21,7 @@ Sommaire:
 1. [Applications](#Applications)
 1. [Mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Améliorer un fréquencemètre](#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
+1. [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 ***
@@ -112,7 +113,7 @@ https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/555.png)
 
-## compter avec des bascules logiques
+## compter avec des bascules logiquesAméliorer un fréquencemètre
 
 
 Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Pour prendre une image, la bascule D est un appareil photo qui enregistre la donnée D (data) en entrée. Il la recopie sur la sortie à chaque clock de l'horloge. J'inverse la sortie pour la présenter à l'entrée de la bascule. Amusez vous à faire un interrupteur "clap" qui allume puis éteint la lumière à chaque claquement de main !
