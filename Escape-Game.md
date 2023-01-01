@@ -96,3 +96,5 @@ Tasmota affiche le code nuid toutes les 5 secondes environ sur la console
 avec EspHome, une version avec le lecteur RFID existe https://esphome.io/components/binary_sensor/rc522.html ( pas encore testé )
 
 voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
