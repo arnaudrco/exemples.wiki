@@ -91,11 +91,17 @@ Tasmota affiche le code nuid toutes les 5 secondes environ sur la console
 
 ![image](https://user-images.githubusercontent.com/90700891/210110599-4e7abcc8-f599-41fe-a8e8-5d3c914cdbcd.png)
 
-     Client mosqsub|8393-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_552FD8/RC522UID/SENSOR', ... (87 bytes))
+Sur le PC ou le serveur de domotique je lance la commande comme décrit [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT)
+
+     mosquitto_sub -d -t "#" 
 
 Je note l'adresse RC522UID dans la configuration MQTT
 
 ![ttt](https://user-images.githubusercontent.com/90700891/210176475-3a67a34e-b043-467b-b913-05646500a477.png)
+
+le serveur mosquitto envoie alors les informations RFID automatiquement
+
+     Client mosqsub|8393-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_552FD8/RC522UID/SENSOR', ... (87 bytes))
 
 {"Time":"2023-01-01T16:32:13","RC522":{"UID":"C353E4CD","Data":"","Type":"MIFARE 1KB"}}
 
