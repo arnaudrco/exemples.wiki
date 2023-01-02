@@ -91,7 +91,7 @@ Tasmota affiche le code nuid toutes les 5 secondes environ sur la console
 
 ![image](https://user-images.githubusercontent.com/90700891/210110599-4e7abcc8-f599-41fe-a8e8-5d3c914cdbcd.png)
 
-Sur le PC ou le serveur de domotique je lance la commande comme décrit [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT)
+Note : pour les utilisateurs ayant une installation de domotique sur un PC ou un serveur, j'utilise  [MQTT](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT)
 
      mosquitto_sub -d -t "#" 
 
