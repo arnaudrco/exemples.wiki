@@ -103,8 +103,9 @@ le serveur mosquitto envoie alors les informations RFID automatiquement
 
      Client mosqsub|8393-orangepion received PUBLISH (d0, q0, r0, m0, 'tele/tasmota_552FD8/RC522UID/SENSOR', ... (87 bytes))
 
-{"Time":"2023-01-01T16:32:13","RC522":{"UID":"C353E4CD","Data":"","Type":"MIFARE 1KB"}}
+Je reçois alors les informations de la puce "C353E4CD" lorsque je l'approche du lecteur
 
+{"Time":"2023-01-01T16:32:13","RC522":{"UID":"C353E4CD","Data":"","Type":"MIFARE 1KB"}}
 
 # lecteur RFID avec MQTT avec Home Assistant
 
