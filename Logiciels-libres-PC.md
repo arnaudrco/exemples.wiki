@@ -4,33 +4,18 @@ Logiciels libres PC
 
 Nous recommandons la lecture de https://www.april.org/
 
-# montage vidéo
-
-avec un logiciel de gravure DVD sous Linux comme Brasero en déposant les fichiers  sur le répertoire DVD
-
-![image](https://user-images.githubusercontent.com/90700891/203563486-6a13896b-3d98-4516-afe2-1fc3d9af2dac.png)
-
-des montages créés pour l'association  :
-
-https://github.com/arnaudrco/visio/wiki/Video
-
-Pour ajouter des effets comme au cinéma, ShotCut est complexe  des initiations à la Fac au 204 et salle des Muses sont disponibles
-
-https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations
-
-# traitement de texte
-
-Nous apprenons à utiliser des logiciels comme LibreOffice https://framalibre.org/
-
-Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une ligne de commande linux
-
-     flatpak install flathub org.onlyoffice.desktopeditors
-
-# python
-
-De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-python/wiki
-
 # arduino
+
+Pour enregistrer des cartes supplémentaires
+
+![image](https://user-images.githubusercontent.com/90700891/210373856-5871c11d-c342-4feb-8249-fd2c00d9baab.png)
+
+
+     https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json
+     http://arduino.esp8266.com/stable/package_esp8266com_index.json
+     https://raw.githubusercontent.com/dbuezas/lgt8fx/master/package_lgt8fx_index.json
+     http://digistump.com/package_digistump_index.json
+     http://dl.sipeed.com/MAIX/Maixduino/package_Maixduino_k210_dl_cdn_index.json
 
 Une boite à outils avec de gauche à droite plusieurs calculateurs arduino (8/16 MHz) esp8266 (80/160 MHz) esp32 (2x200 MHz) prototypes ou intégrés Modules M5
 
@@ -62,5 +47,33 @@ Détecteur gestuel 9960 …
 
 
 https://github.com/anumby-source/jouets/wiki
+
+
+# montage vidéo
+
+avec un logiciel de gravure DVD sous Linux comme Brasero en déposant les fichiers  sur le répertoire DVD
+
+![image](https://user-images.githubusercontent.com/90700891/203563486-6a13896b-3d98-4516-afe2-1fc3d9af2dac.png)
+
+des montages créés pour l'association  :
+
+https://github.com/arnaudrco/visio/wiki/Video
+
+Pour ajouter des effets comme au cinéma, ShotCut est complexe  des initiations à la Fac au 204 et salle des Muses sont disponibles
+
+https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations
+
+# traitement de texte
+
+Nous apprenons à utiliser des logiciels comme LibreOffice https://framalibre.org/
+
+Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une ligne de commande linux
+
+     flatpak install flathub org.onlyoffice.desktopeditors
+
+# python
+
+De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-python/wiki
+
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
