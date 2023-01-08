@@ -1,9 +1,12 @@
 
 # Téléviseur
 
-l'allumage de l'écran a été réparé 
+Un écran noir, un écran qui clignote ? c'est une panne fréquente ; l'allumage de l'écran a été réparé après démontage, vérification des tensions, nettoyage des connecteurs ... et il est reparti !
 
-https://user-images.githubusercontent.com/90700891/211190307-4c5a53ae-b291-470a-bbc1-5d39c8396f47.mp4
+![image](https://user-images.githubusercontent.com/90700891/211190459-9aa3ceda-45ac-4d67-be19-3580373a665f.png)
+
+
+vidéo ici https://user-images.githubusercontent.com/90700891/211190307-4c5a53ae-b291-470a-bbc1-5d39c8396f47.mp4
 
  De nombreuses pannes sont souvent dues à de simples composants comme un condensateur de démarrage pour un moteur
 
