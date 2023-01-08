@@ -8,6 +8,8 @@ Un écran noir, un écran qui clignote ? c'est une panne fréquente ; l'allumage
 
 vidéo ici https://user-images.githubusercontent.com/90700891/211190307-4c5a53ae-b291-470a-bbc1-5d39c8396f47.mp4
 
+# Moteurs
+
  De nombreuses pannes sont souvent dues à de simples composants comme un condensateur de démarrage pour un moteur
 
 ![image](https://user-images.githubusercontent.com/90700891/206097985-46f4cb8c-18a6-4ac0-a2ad-a562ab60ab2c.png)
