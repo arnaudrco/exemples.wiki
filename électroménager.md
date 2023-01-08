@@ -36,7 +36,6 @@ Réalisée à l'aide de Thierry de Verrière le Buisson
 
 - Le lave-vaisselle ne démarrait pas vraiment, bouclant sans fin sur <remplissage puis vidange partiel>. Après avoir cherché sur Internet, j'ai vu que la panne était probablement due à ce débimètre : le lave-vaisselle se remplit, mais ne détecte pas ce remplissage, jusqu'à ce que la sécurité de trop plein le fasse se vider (mais pas stopper le remplissage) donc ça boucle sans fin. Une fois remplacé le débimètre, tout est rentré dans l'ordre.
 
-- Mon lave-vaisselle était en panne : il se remplissait et se vidangeait en permanence sans jamais lancer un cycle. Le témoin de défaut d’eau s’allumait.
-Après recherche sur les forums, c’est bien ce débitmètre qui était en cause. La réparation est tout à fait accessible pour un bricoleur du dimanche. Je suis très content d’avoir pu réparer mon lave-vaisselle pour 20 €.
+Après démontage, nettoyage des tuyaux et remontage, le lave vaisselle de Thierry est reparti !
 
-https://github.com/arnaudrco/exemples/wiki/Proto-204
+liste des ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
