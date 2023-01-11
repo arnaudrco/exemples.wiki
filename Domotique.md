@@ -50,9 +50,11 @@ esp-easy avec un GPS
 
 ## Tasmota
 
-Tasmota est très pratique pour relier des capteurs et les visualiser. Amusez-vous à connecter la sonde ampèremétrique pzem avec ses broches RX et TX sur une prise USB ou un module connecté
+Tasmota est très pratique pour relier des capteurs et les visualiser. Amusez-vous à connecter la sonde ampèremétrique [pzem](https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM) avec ses broches RX et TX sur une prise USB ou un module connecté
 
-![pzem](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-pzem)
+
+
+
 
 # reseau
 
@@ -166,7 +168,7 @@ Copiez dans le presse papier :
         "active": false,
         "tosidebar": true,
         "console": false,
-        "tostatus": false,
+        "tostatus": false,https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM
         "complete": "payload",
         "x": 510,
         "y": 60,
@@ -201,7 +203,7 @@ Copiez dans le presse papier :
             [
                 "c1e829f1.f8da48"
             ]
-        ]
+        ]https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation
     },
     {
         "id": "b1343d9f.f02ec8",
@@ -211,7 +213,7 @@ Copiez dans le presse papier :
         "group": "a8eec00.2bc294",
         "order": 0,
         "width": 0,
-        "height": 0,
+        "height": 0,https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM
         "gtype": "gage",
         "title": "Température DHT22",
         "label": "ESP Easy - MQTT",
@@ -244,7 +246,7 @@ Copiez dans le presse papier :
         "label": "ESP Easy - MQTT",
         "format": "{{value}}",
         "min": "20",
-        "max": "50",
+        "maxhttps://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation": "50",
         "colors": [
             "#66ccff",
             "#ff8000",
