@@ -52,7 +52,7 @@ esp-easy avec un GPS
 
 Tasmota est très pratique pour relier des capteurs et les visualiser. Amusez-vous à connecter la sonde ampèremétrique pzem avec ses broches RX et TX sur une prise USB ou un module connecté
 
-![pzem](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-pzem.https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTTpng)
+![pzem](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-pzem)
 
 # reseau
 
@@ -286,7 +286,7 @@ Copiez dans le presse papier :
     },
     {
         "id": "a8eec00.2bc294",
-        "type": "ui_group",
+        "type": "ui_group",.https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT
         "name": "Bureau",
         "tab": "4988bdbb.4732e4",
         "order": 1,
