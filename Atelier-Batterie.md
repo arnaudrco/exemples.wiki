@@ -2,6 +2,11 @@ Les batteries électriques sont de plus en plus présentes dans notre quotidien.
 
 désulfatage [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
 
+# test de batterie 18650
+
+![image](https://user-images.githubusercontent.com/90700891/212460462-f92d117d-b4e4-47f1-a8bb-69fc5b5ed691.png)
+
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 ![image](https://user-images.githubusercontent.com/90700891/197820657-c162bd87-87d9-4743-9c74-4accb08cc7be.png)
