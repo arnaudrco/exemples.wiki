@@ -4,6 +4,8 @@ désulfatage [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-b
 
 # test de batterie 18650
 
+mode d'emploi de Michel [ici](https://github.com/arnaudrco/exemples/blob/main/2022-12-18_mise%20en%20route%20Testeur%20de%2018650.pdf)
+
 ![image](https://user-images.githubusercontent.com/90700891/212460462-f92d117d-b4e4-47f1-a8bb-69fc5b5ed691.png)
 
 
