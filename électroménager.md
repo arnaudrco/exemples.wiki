@@ -8,7 +8,7 @@ Les piles restants dans les appareils coulent et abîment les connecteurs. Pour 
 
 ![image](https://user-images.githubusercontent.com/90700891/212870512-b70d239a-9e80-4f86-9a73-1ec30a59bb12.png)
 
-Les boutons poussoirs d'une radio ne fonctionnent plus et on ne peut plus changer de station. C'est génant. Avec une pompe à dessouder, l'interrupteur poussoir a été démonté et changé
+Les boutons poussoirs d'une radio ne fonctionnent plus et on ne peut plus changer de station.  C'est gênant ! Les piles ont coulé à l'intérieur de l'électronique. Avec une pompe à dessouder, cet interrupteur poussoir a été démonté et changé. Il remarche !
 
 # Téléviseur
 
