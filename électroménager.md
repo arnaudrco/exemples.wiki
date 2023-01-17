@@ -1,3 +1,12 @@
+# Petit électroménager 
+
+Radio, pèse personne, appareils à moteur ..
+ 
+![image](https://user-images.githubusercontent.com/90700891/212872339-c8125de9-b869-46c4-ab2b-18477c6f683e.png)
+
+https://www.repaircafe-orsay.org/pese-personne-en-panne/
+
+![image](https://user-images.githubusercontent.com/90700891/212870512-b70d239a-9e80-4f86-9a73-1ec30a59bb12.png)
 
 # Téléviseur
 
