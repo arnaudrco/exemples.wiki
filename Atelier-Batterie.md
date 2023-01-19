@@ -28,6 +28,6 @@ Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 ![image](https://user-images.githubusercontent.com/90700891/197820657-c162bd87-87d9-4743-9c74-4accb08cc7be.png)
 
-aller plus loin avec l'exposé réalisé par l'opération zéro déchet au marché d'Orsay [ici](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+aller plus loin avec l'exposé de l'opération "zéro déchet" réalisée au marché d'Orsay [ici](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 
 
