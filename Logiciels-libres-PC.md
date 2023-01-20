@@ -4,6 +4,14 @@ Logiciels libres PC
 
 Nous recommandons la lecture de https://www.april.org/
 
+# enlever les mots de passe admin Windows
+
+Créer une clé Medicat sur https://lecrabeinfo.net/telecharger/medicat-usb-avec-mini-windows-10
+
+Je l'utilise pour enlever les mots de passe admin Windows
+
+il faut pouvoir démarrer sur la clé,  donc potentiellement accéder aux réglages du bios 
+
 # Disques ou cartes SD abimés
 
 des documents perdus sur un disque ou un carte mémoire ? la récupération est longue mais plusieurs outils sont très pratiques comme PC Inspector File Recovery [ici](https://github.com/arnaudrco/exemples/tree/main/PC%20Inspector%20File%20Recovery)
