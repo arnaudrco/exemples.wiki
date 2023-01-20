@@ -4,6 +4,13 @@ Logiciels libres PC
 
 Nous recommandons la lecture de https://www.april.org/
 
+# Disques ou cartes SD abimées
+
+des documents perdus sur un disque ou un carte mémoire ? la récupération est longue mais plusieurs outils sont très pratiques comme PC Inspector File Recovery
+
+![image](https://user-images.githubusercontent.com/90700891/213652766-f6433541-d70f-45f9-bf9f-39edbe18fcfb.png)
+
+
 # PlatformIO
 
 Je recommande l'installation de https://platformio.org/platformio-ide
