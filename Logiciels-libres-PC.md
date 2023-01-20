@@ -4,7 +4,7 @@ Logiciels libres PC
 
 Nous recommandons la lecture de https://www.april.org/
 
-# Disques ou cartes SD abimées
+# Disques ou cartes SD abimés
 
 des documents perdus sur un disque ou un carte mémoire ? la récupération est longue mais plusieurs outils sont très pratiques comme PC Inspector File Recovery
 
