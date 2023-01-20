@@ -6,9 +6,14 @@ Nous recommandons la lecture de https://www.april.org/
 
 # Disques ou cartes SD abimés
 
-des documents perdus sur un disque ou un carte mémoire ? la récupération est longue mais plusieurs outils sont très pratiques comme PC Inspector File Recovery
+des documents perdus sur un disque ou un carte mémoire ? la récupération est longue mais plusieurs outils sont très pratiques comme PC Inspector File Recovery [ici](https://github.com/arnaudrco/exemples/tree/main/PC%20Inspector%20File%20Recovery)
 
 ![image](https://user-images.githubusercontent.com/90700891/213652766-f6433541-d70f-45f9-bf9f-39edbe18fcfb.png)
+
+sélectionnez le disque abimé et lancer la sauvergarde
+
+![image](https://user-images.githubusercontent.com/90700891/213654358-8c97c995-147a-42e2-94e7-47afdfd59b1e.png)
+
 
 
 # PlatformIO
