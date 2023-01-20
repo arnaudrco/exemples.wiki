@@ -4,7 +4,7 @@ Logiciels libres PC
 
 Nous recommandons la lecture de https://www.april.org/
 
-# enlever les mots de passe admin Windows
+# Enlever les mots de passe admin Windows
 
 Créer une clé Medicat sur https://lecrabeinfo.net/telecharger/medicat-usb-avec-mini-windows-10
 
