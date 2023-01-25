@@ -28,12 +28,12 @@ Pour réparer un PC complètement en panne, je teste la carte mère avec son pro
 
 # Les tours PC  sont de véritables mécanos
 
-Tout se démonte facilement en quelques coups de tournevis !
+Une carte mère est rarement en panne et tous les autres éléments se démonte facilement en quelques coups de tournevis ! 
 
 ![image](https://user-images.githubusercontent.com/90700891/214624516-1ba18ef8-4cad-4131-bbf0-685067e65092.png)
 
 
-La carte mere supporte de nombreuses cartes additionnelles 
+La carte mere supporte de nombreuses cartes additionnelles, il est facile de changer un lecteur de DVD, un disque ou ajouter une carte graphique.
 
 
 
