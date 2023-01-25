@@ -2,7 +2,9 @@ Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons fa
 
 # Les tours PC sont faciles à équiper en logiciels libres
 
-Nous disposons de logiciels libres ou gratuits sur PC https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC
+Nous disposons de logiciels libres ou gratuits sur PC 
+
+https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC
 
 Comme les PC portables, les tours sont faciles à passer sous Linux
 
