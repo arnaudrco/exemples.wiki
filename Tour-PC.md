@@ -2,9 +2,25 @@ Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons fa
 
 # Les tours PC sont faciles à équiper en logiciels libres
 
-# Les tours PC  sont de véritables mécanos
+Nous disposons de logiciels libres ou gratuits sur PC https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC
+
+Comme les PC portables, les tours sont faciles à passer sous Linux
+
+https://www.repaircafe-orsay.org/reparer-ou-renover-des-pc-portables/
 
 # Même un PC qui ne démarre plus est récupérable
+
+Pour réparer un PC complètement en panne, je teste la carte mère, un bloc mémoire et une alimentation uniquement
+
+# Les tours PC  sont de véritables mécanos
+
+Tout se démonte facilement en quelques coups de tournevis !
+
+Sur la carte mere supporte de nombreuses cartes additionnelles 
+
+
+
+
  
 
 
