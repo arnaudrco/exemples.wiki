@@ -18,7 +18,7 @@ Pour réparer un PC complètement en panne, je teste la carte mère, un bloc mé
 
 Tout se démonte facilement en quelques coups de tournevis !
 
-Sur la carte mere supporte de nombreuses cartes additionnelles 
+La carte mere supporte de nombreuses cartes additionnelles 
 
 
 
