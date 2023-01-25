@@ -30,6 +30,9 @@ Pour réparer un PC complètement en panne, je teste la carte mère avec son pro
 
 Tout se démonte facilement en quelques coups de tournevis !
 
+![image](https://user-images.githubusercontent.com/90700891/214624516-1ba18ef8-4cad-4131-bbf0-685067e65092.png)
+
+
 La carte mere supporte de nombreuses cartes additionnelles 
 
 
