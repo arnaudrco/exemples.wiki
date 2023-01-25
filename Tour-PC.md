@@ -12,7 +12,7 @@ https://www.repaircafe-orsay.org/reparer-ou-renover-des-pc-portables/
 
 # Même un PC qui ne démarre plus est récupérable
 
-Pour réparer un PC complètement en panne, je teste la carte mère, un bloc mémoire et une alimentation uniquement
+Pour réparer un PC complètement en panne, je teste la carte mère avec son processeur, un bloc mémoire et une alimentation uniquement
 
 # Les tours PC  sont de véritables mécanos
 
