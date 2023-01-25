@@ -18,6 +18,7 @@ Sommaire:
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
 * [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Tour et PC portables](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 1. [Applications](#Applications)
 1. [Mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Améliorer un fréquencemètre](#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
