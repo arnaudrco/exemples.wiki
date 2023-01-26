@@ -24,7 +24,7 @@ https://www.repaircafe-orsay.org/reparer-ou-renover-des-pc-portables/
 
 ![image](https://user-images.githubusercontent.com/90700891/214623466-084cf1a6-9193-42e3-bfc8-24867eefc7fc.png)
 
-Pour réparer un PC complètement en panne, je teste la carte mère avec son processeur, un bloc mémoire et une alimentation uniquement
+Pour réparer un PC complètement en panne, je teste la carte mère avec son processeur, un bloc mémoire et une alimentation uniquement. Ici, la carte mère en panne a été changée, et le système d'origine windows réinstallé sur une autre carte mère de récupération. C'est possible !
 
 # Les tours PC  sont de véritables mécanos
 
