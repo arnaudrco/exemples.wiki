@@ -10,6 +10,13 @@ Les piles restants dans les appareils coulent et abîment les connecteurs. Pour 
 
 Les boutons poussoirs d'une radio ne fonctionnent plus et on ne peut plus changer de station.  C'est gênant ! Les piles ont coulé à l'intérieur de l'électronique. Avec une pompe à dessouder, cet interrupteur poussoir a été démonté et changé. La radio remarche !
 
+# extracteur de jus
+
+voir le récit de la réparation sur https://www.repaircafe-orsay.org/reparations-reussies-au-proto-204/
+
+![image](https://user-images.githubusercontent.com/90700891/214869531-f6560ea6-968a-4536-b9c0-cf8ce67fcf30.png)
+
+
 # Téléviseur
 
 Un écran noir, un écran qui clignote ? c'est une panne fréquente ; l'allumage de l'écran a été réparé après démontage, vérification des tensions, nettoyage des connecteurs ... et il est reparti !
