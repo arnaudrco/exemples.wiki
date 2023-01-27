@@ -1,5 +1,20 @@
 # Capteur esp Tasmato
 
+Amusez à lire votre consommation avec votre linky et un module du commerce SONOFF très facile à reprogrammer https://www.tutos.eu/6215
+
+![image](https://user-images.githubusercontent.com/90700891/215044942-4b8e03d3-2f58-4474-a95a-4820cf906d65.png)
+
+Voici l'intérieur du module
+
+![image](https://user-images.githubusercontent.com/90700891/215045350-ca409f03-37be-4db5-bcec-be39858ebada.png)
+
+Et le coté soudure
+
+
+
+![image](https://user-images.githubusercontent.com/90700891/215044754-e9d6d04d-20f2-4f3c-9250-26dc78b0bdd8.png)
+
+
 Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32 : nous relions les fils (blanc et rouge) L1 L2 venant du compteur Linky à gauche, l'entrée pin 23 de l'esp32 décode le signal 
 
 ![tele](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-tele.png)
