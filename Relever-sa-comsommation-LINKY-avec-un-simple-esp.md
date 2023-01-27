@@ -10,9 +10,13 @@ Voici l'intérieur du module
 
 Et le coté soudure
 
-
-
 ![image](https://user-images.githubusercontent.com/90700891/215044754-e9d6d04d-20f2-4f3c-9250-26dc78b0bdd8.png)
+
+J'ai programmé le module avec la version Tasmota comprenant la téléinformation https://jason2866.github.io/Tasmota-specials/
+
+Voici mon "programmeur" et une version avec MOSFET d'un opto-coupleur 
+
+![image](https://user-images.githubusercontent.com/90700891/215045835-5e27ec51-ff92-49f7-af5a-34d38a42ca27.png)
 
 
 Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32 : nous relions les fils (blanc et rouge) L1 L2 venant du compteur Linky à gauche, l'entrée pin 23 de l'esp32 décode le signal 
