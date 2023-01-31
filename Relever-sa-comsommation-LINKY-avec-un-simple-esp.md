@@ -1,6 +1,6 @@
 # Capteur esp Tasmato
 
-Amusez à lire votre consommation avec votre linky et un module du commerce SONOFF très facile à reprogrammer https://www.tutos.eu/6215
+Amusez à lire votre consommation avec votre linky et un module du commerce SONOFF 
 
 ![image](https://user-images.githubusercontent.com/90700891/215044942-4b8e03d3-2f58-4474-a95a-4820cf906d65.png)
 
