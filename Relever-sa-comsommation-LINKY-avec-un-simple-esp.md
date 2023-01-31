@@ -1,4 +1,4 @@
-1. [Exemples](#Exemples)
+
 * [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 * [Lampe connectée](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
 * [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
