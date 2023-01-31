@@ -12,7 +12,7 @@ Et le coté soudure
 
 ![image](https://user-images.githubusercontent.com/90700891/215044754-e9d6d04d-20f2-4f3c-9250-26dc78b0bdd8.png)
 
-J'ai programmé le module avec la version Tasmota comprenant la téléinformation https://jason2866.github.io/Tasmota-specials/
+J'ai programmé le module avec la version Tasmota comprenant la téléinformation https://jason2866.github.io/Tasmota-specials/ ou en suivant les instructions https://www.tutos.eu/6215
 
 Voici mon "programmeur" et une version avec MOSFET d'un opto-coupleur 
 
