@@ -18,6 +18,9 @@ Voici mon "programmeur" et une version avec MOSFET d'un opto-coupleur
 
 ![image](https://user-images.githubusercontent.com/90700891/215045835-5e27ec51-ff92-49f7-af5a-34d38a42ca27.png)
 
+SONOFF avec TASMOTA est très pratique pour gérer des programmateurs pour le chauffe eau ou les radiateurs
+
+![image](https://user-images.githubusercontent.com/90700891/215708653-805bff54-63f1-4261-ad7d-93de5f65df1f.png)
 
 Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32 : nous relions les fils (blanc et rouge) L1 L2 venant du compteur Linky à gauche, l'entrée pin 23 de l'esp32 décode le signal 
 
