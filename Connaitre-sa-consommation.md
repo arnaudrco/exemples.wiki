@@ -6,6 +6,9 @@ Sommaire:
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 ***
+Un exemple simple pour mieux contrôler sa consommation : un module sonoff installé sur un vieux radiateur "grille-pain" pour relever sa consommation et contrôler les horaires de mise en marche
+
+![image](https://user-images.githubusercontent.com/90700891/216160159-3aacba8f-7648-4d5f-bc13-d6dafbfe5542.png)
 
 Mieux connaître sa consommation électrique donne l’occasion de savoir comment faire des économies d'énergie!
 
