@@ -6,7 +6,7 @@ Sommaire:
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 ***
-Un exemple simple pour mieux contrôler sa consommation : un module sonoff installé sur un vieux radiateur "grille-pain" pour relever sa consommation et contrôler les horaires de mise en marche
+Un exemple simple pour mieux contrôler sa consommation : un module sonoff installé sur un vieux radiateur "grille-pain" pour relever sa consommation et contrôler les horaires de mise en marche ( en bas à droite de la photo )
 
 ![image](https://user-images.githubusercontent.com/90700891/216160754-cc19adad-bb9b-469f-819b-e3bf630e82f0.png)
 
