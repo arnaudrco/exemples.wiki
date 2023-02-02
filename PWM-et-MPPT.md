@@ -74,6 +74,12 @@ le montage utilise un transistor 2N2222 pour amplifier le signal vers le MOSFET
 
 ![image](https://user-images.githubusercontent.com/90700891/202277779-9ee9a58f-675d-4df2-ba0e-8a6504ecdf72.png)
 
+# adaptation optimisée de tension en entrée par KWM
+
+L'adaptation entre le PV et plusieurs appareils en sortie est réalisée avec plusieurs MOSFET
+
+![image](https://user-images.githubusercontent.com/90700891/216355045-a02bc8db-9aa5-4790-8307-c77ff60cf6e5.png)
+
 
 # adaptation de puissance optimal par MPPT
 
