@@ -82,6 +82,10 @@ L'adaptation entre le PV et plusieurs appareils en sortie est réalisée avec pl
 
 ![image](https://user-images.githubusercontent.com/90700891/216355045-a02bc8db-9aa5-4790-8307-c77ff60cf6e5.png)
 
+Le code pour réguler la tension en 15V est [ici](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/PWM/pwm-15V/pwm-15V.ino)
+
+
+
 
 # adaptation de puissance optimal par MPPT
 
