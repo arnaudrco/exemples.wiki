@@ -80,8 +80,18 @@ Le rendement chute si la charge est trop forte. Un PV de 18V fonctionne de faço
 
 ![image](https://user-images.githubusercontent.com/90700891/216355045-a02bc8db-9aa5-4790-8307-c77ff60cf6e5.png)
 
+Voici le générateur de courant pour simuler le panneau solaire réalisé avec un régulateur de tension 5V (LM7805)
+
+![image](https://user-images.githubusercontent.com/90700891/216666275-7f98d34f-da64-4d6b-8c7c-f38eb042b9d5.png)
+
+
 Le code pour réguler la tension en 15V est [ici](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/PWM/pwm-15V/pwm-15V.ino)
 
+Un pont diviseur par 10 fournit la tension A0 
+
+![image](https://user-images.githubusercontent.com/90700891/216665793-4f8bc240-6a4c-42c2-9bb7-10a5b3a8c0c7.png)
+
+Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie maintenant
 
 
 
