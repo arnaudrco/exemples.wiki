@@ -76,7 +76,7 @@ le montage utilise un transistor 2N2222 pour amplifier le signal vers le MOSFET
 
 # adaptation optimisée de tension en entrée
 
-Le rendement chute si la charge est trop forte. Un PV de 18V fonctionne de façon optimale avec une tension de 15V. L'adaptation entre le PV et plusieurs appareils en sortie est réalisée avec plusieurs MOSFETs. J’utilise un 7805 pour simuler un générateur de courant constant en haut très semblable au fonctionnement d'un PV sur la plaque du haut ; ce qui est sympa c'est que je peux simuler plusieurs courants sur la plaque du bas ( chauffe eau, charge batterie ...)  en ajoutant des MOSFET sur les multiples sorties d'un arduino en bas à droite de la photo.
+Le rendement chute si la charge est trop forte. Un PV de 18V fonctionne de façon optimale avec une tension de 15V. L'adaptation entre le PV et plusieurs appareils en sortie est réalisée avec plusieurs MOSFETs. J’utilise un 7805 pour simuler un générateur de courant constant en haut très semblable au fonctionnement d'un PV sur la plaque du haut ; ce qui est agréable c'est que je peux simuler plusieurs courants sur la plaque du bas ( chauffe eau, charge batterie ...)  en ajoutant des MOSFET sur les multiples sorties d'un arduino en bas à droite de la photo.
 
 ![image](https://user-images.githubusercontent.com/90700891/216355045-a02bc8db-9aa5-4790-8307-c77ff60cf6e5.png)
 
@@ -91,7 +91,7 @@ Un pont diviseur par 10 fournit la tension d'entrée A0 de l'arduino
 
 ![image](https://user-images.githubusercontent.com/90700891/216665793-4f8bc240-6a4c-42c2-9bb7-10a5b3a8c0c7.png)
 
-Un MOSFET contrôle la sortie ; l’entrée G est reliée à la sortie D2 de l'arduino 
+Un MOSFET contrôle la sortie (D) ; la masse (0V) est relié à (S) ; l’entrée (G) est reliée à la sortie D2 de l'arduino 
 
 ![image](https://user-images.githubusercontent.com/90700891/216667372-b785d167-417f-4f5d-a2b3-9208fca4960a.png)
 
