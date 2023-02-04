@@ -26,6 +26,13 @@ Un écran noir, un écran qui clignote ? c'est une panne fréquente ; l'allumage
 
 vidéo ici https://user-images.githubusercontent.com/90700891/211190307-4c5a53ae-b291-470a-bbc1-5d39c8396f47.mp4
 
+# Fer à repasser
+
+Les contacts sont réparables ; avec une brosse métallique ou une lime en papier emery l’oxydation est nettoyée. la soudure ne tient pas à la chaleur : la cosse doit être refermée autour du fil
+
+![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
+
+
 # Moteurs
 
  De nombreuses pannes sont souvent dues à de simples composants comme un condensateur de démarrage pour un moteur
