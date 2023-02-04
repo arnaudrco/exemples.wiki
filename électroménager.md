@@ -14,6 +14,8 @@ Les contacts sont réparables ; avec une brosse métallique ou une lime en papie
 
 ## Grille pain
 
+https://www.repaircafe-orsay.org/il-ny-a-pas-dage-pour-se-lancer/
+
 ![image](https://user-images.githubusercontent.com/90700891/216788617-96def5f2-af1a-4a93-936a-0f915210f614.png)
 
 # Petit électroménager de faible puissance
