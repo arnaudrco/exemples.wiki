@@ -2,6 +2,10 @@
 
 ## Fer à repasser
 
+Après démontage, la panne électrique est très visible
+
+![image](https://user-images.githubusercontent.com/90700891/216788498-a0cc8bac-f194-4b31-a76a-4f28a9556513.png)
+
 Les contacts sont réparables ; avec une brosse métallique ou une lime en papier emery l’oxydation est nettoyée. la soudure ne tient pas à la chaleur : la cosse doit être refermée autour du fil
 
 ![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
