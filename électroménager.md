@@ -1,5 +1,11 @@
 # Petit électroménager 
 
+## Fer à repasser
+
+Les contacts sont réparables ; avec une brosse métallique ou une lime en papier emery l’oxydation est nettoyée. la soudure ne tient pas à la chaleur : la cosse doit être refermée autour du fil
+
+![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
+
 Radio, pèse personne, appareils à moteur sont souvent facilement réparables
  
 ![image](https://user-images.githubusercontent.com/90700891/212872339-c8125de9-b869-46c4-ab2b-18477c6f683e.png)
@@ -10,14 +16,15 @@ Les piles restants dans les appareils coulent et abîment les connecteurs. Pour 
 
 Les boutons poussoirs d'une radio ne fonctionnent plus et on ne peut plus changer de station.  C'est gênant ! Les piles ont coulé à l'intérieur de l'électronique. Avec une pompe à dessouder, cet interrupteur poussoir a été démonté et changé. La radio remarche !
 
-# extracteur de jus
+## extracteur de jus
 
 voir le récit de la réparation sur https://www.repaircafe-orsay.org/reparations-reussies-au-proto-204/
 
 ![image](https://user-images.githubusercontent.com/90700891/214869531-f6560ea6-968a-4536-b9c0-cf8ce67fcf30.png)
 
+# Gros électroménager 
 
-# Téléviseur
+## Téléviseur
 
 Un écran noir, un écran qui clignote ? c'est une panne fréquente ; l'allumage de l'écran a été réparé après démontage, vérification des tensions, nettoyage des connecteurs ... et il est reparti !
 
@@ -26,20 +33,14 @@ Un écran noir, un écran qui clignote ? c'est une panne fréquente ; l'allumage
 
 vidéo ici https://user-images.githubusercontent.com/90700891/211190307-4c5a53ae-b291-470a-bbc1-5d39c8396f47.mp4
 
-# Fer à repasser
 
-Les contacts sont réparables ; avec une brosse métallique ou une lime en papier emery l’oxydation est nettoyée. la soudure ne tient pas à la chaleur : la cosse doit être refermée autour du fil
-
-![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
-
-
-# Moteurs
+## Moteurs
 
  De nombreuses pannes sont souvent dues à de simples composants comme un condensateur de démarrage pour un moteur
 
 ![image](https://user-images.githubusercontent.com/90700891/206097985-46f4cb8c-18a6-4ac0-a2ad-a562ab60ab2c.png)
 
-# micro onde
+## micro onde
 
 ![image](https://user-images.githubusercontent.com/90700891/206099159-cc2facea-7a9c-402b-af17-3ff4133ffe48.png)
 
@@ -49,7 +50,7 @@ Comment réparer du gros électroménager ? le diagnostic est réalisé à dista
 
 https://www.repaircafe-orsay.org/reparer-un-four/
 
-# Lave vaisselle
+## Lave vaisselle
 
 RUBRIQUE EN COURS 
 
