@@ -10,6 +10,8 @@ Les contacts sont réparables ; avec une brosse métallique ou une lime en papie
 
 ![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
 
+## Pèse personne
+
 Radio, pèse personne, appareils à moteur sont souvent facilement réparables
  
 ![image](https://user-images.githubusercontent.com/90700891/212872339-c8125de9-b869-46c4-ab2b-18477c6f683e.png)
