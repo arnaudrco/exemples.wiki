@@ -1,6 +1,8 @@
-# Petit électroménager 
+# Petit électroménager de forte puissance
 
 ## Fer à repasser
+
+Des appareils de forte puissance fonctionnent à haute température 
 
 Après démontage, la panne électrique est très visible
 
@@ -9,6 +11,12 @@ Après démontage, la panne électrique est très visible
 Les contacts sont réparables ; avec une brosse métallique ou une lime en papier emery l’oxydation est nettoyée. la soudure ne tient pas à la chaleur : la cosse doit être refermée autour du fil
 
 ![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
+
+## Grille pain
+
+![image](https://user-images.githubusercontent.com/90700891/216788617-96def5f2-af1a-4a93-936a-0f915210f614.png)
+
+# Petit électroménager de faible puissance
 
 ## Pèse personne
 
