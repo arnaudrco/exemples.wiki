@@ -21,6 +21,10 @@ Sommaire:
 
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
 
+montage d'un panneau à Orsay
+
+![image](https://user-images.githubusercontent.com/90700891/216840879-fbd8ffc9-e8be-4d1e-bd4d-5aa4a53c7903.png)
+
 montage d'un panneau et d'un onduleur pour une alimentation 220 V : c'est tout !
 
 ![image](https://user-images.githubusercontent.com/90700891/200879161-260f07f1-c368-4a50-a932-bc409151c144.png)
