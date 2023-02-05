@@ -7,9 +7,13 @@
 
 # Capteur esp Tasmato
 
+## avec un module esp32
+
 Amusez à lire votre consommation avec votre linky et un module du commerce esp32 
 
 ![image](https://user-images.githubusercontent.com/90700891/216813110-4615a096-0d86-45c9-92c9-67f2f46b4efe.png)
+
+## avec un module SONOFF
 
 Amusez à lire votre consommation avec votre linky et un module du commerce SONOFF 
 
