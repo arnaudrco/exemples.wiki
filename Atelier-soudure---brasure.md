@@ -8,6 +8,15 @@ Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérie
 
 ##  réparation
 
+Table à repasser de la maison de Quartier de Palaiseau en 2 morceaux
+
+![image](https://user-images.githubusercontent.com/90700891/216964577-66a09981-9422-49a9-a676-5c76eb12062f.png)
+
+Voici les 2 pièces ressoudées pour Séverine
+
+![image](https://user-images.githubusercontent.com/90700891/216965033-bd73a144-ac22-4fd2-9c74-606dcc35c96e.png)
+
+
 ![image](https://user-images.githubusercontent.com/90700891/190843249-1f69502e-47c1-41c1-88f7-26366e89130c.png)
 
 Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée !
