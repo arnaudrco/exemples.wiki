@@ -23,7 +23,7 @@ Réaliser une installation photo voltaïque : réaliser son installation tout se
 
 montage d'un panneau à Orsay
 
-![image](https://user-images.githubusercontent.com/90700891/216955371-a4f9afc6-d00e-41f6-ae8a-fe616a09a6ee.png)
+![image](https://user-images.githubusercontent.com/90700891/216955740-01659789-d64b-4b61-a552-9bb4dcecacc3.png)
 
 voici une vue du support avec un tube d'acier de 50 mm réalisé par Arnaud B.
 
