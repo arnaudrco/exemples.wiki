@@ -116,6 +116,9 @@ La méthode de détection de l'algo qui recherche un optimum local est très sen
 
 Pour aller plus loin, nous allons regarder les convertisseurs (Step-down converter ou Buck)
 
+![image](https://user-images.githubusercontent.com/90700891/216953172-c5466d5e-94c0-483b-a64a-31f8c9e43d60.png)
+
+
 ![image](https://user-images.githubusercontent.com/90700891/216913492-3e6680f0-a3d1-4d0d-8e92-01e5cd219734.png)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
