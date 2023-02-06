@@ -23,7 +23,6 @@ Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme 
 
 ![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
 # adaptation de puissance par un rhéostat 
-![image](https://user-images.githubusercontent.com/90700891/216913457-91a65393-b8c0-41dc-b769-1743fba9332a.png)
 
 Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
 
@@ -118,7 +117,5 @@ La méthode de détection de l'algo qui recherche un optimum local est très sen
 Pour aller plus loin, nous allons regarder les convertisseurs (Step-down converter ou Buck)
 
 ![image](https://user-images.githubusercontent.com/90700891/216913492-3e6680f0-a3d1-4d0d-8e92-01e5cd219734.png)
-
-
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
