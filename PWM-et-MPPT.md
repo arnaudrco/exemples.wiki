@@ -23,6 +23,7 @@ Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme 
 
 ![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
 # adaptation de puissance par un rhéostat 
+![image](https://user-images.githubusercontent.com/90700891/216913457-91a65393-b8c0-41dc-b769-1743fba9332a.png)
 
 Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
 
@@ -111,6 +112,13 @@ Pour arduino, le programme le plus simple MPPT calcule le maximum localement ( o
 ![image](https://user-images.githubusercontent.com/90700891/204731949-b76e9819-156a-49d9-b7ca-103d905f5514.png)
 
 La méthode de détection de l'algo qui recherche un optimum local est très sensible à un sous optimum local. Une autre méthode : je définis une plage de recherche de taille quelconque, avec deux seuils 1/3 et 2/3 pour avancer, reculer, ou rester sur le meilleur optimum obtenu. Un autotest a été ajouté pour le faire fonctionner en PMW suivant la valeur d'un potentiomètre mis sur A0  avec un code pour esp [ici](https://github.com/arnaudrco/exemples/blob/main/mppt-esp/mppt-esp.ino)
+
+# Montage avec inductance (Buck)
+
+Pour aller plus loin, nous allons regarder les convertisseurs (Step-down converter ou Buck)
+
+![image](https://user-images.githubusercontent.com/90700891/216913492-3e6680f0-a3d1-4d0d-8e92-01e5cd219734.png)
+
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
