@@ -76,7 +76,7 @@ Nous isolons par un opto-coupleur la sortie L1 L2 venant du compteur
 
 la résistance est optionnelle si vous utilisez le mode PULLUP des entrées esp ; avec une diode LED nous avons un opto-coupleur très simple qui allume la LED en présence du signal L1 L2
 
-![image](https://user-images.githubusercontent.com/90700891/217181632-b0e96946-8f45-4bb2-8945-bd0729121e72.png)
+![image](https://user-images.githubusercontent.com/90700891/217182671-38679142-15ae-42a1-b27f-a4fae8b25ef2.png)
 
 Le montage décrit dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/ utilise un PC814 et 2 résistances
 
