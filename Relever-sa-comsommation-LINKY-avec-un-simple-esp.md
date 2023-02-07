@@ -74,6 +74,11 @@ Nous isolons par un opto-coupleur la sortie L1 L2 venant du compteur
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/opto817.png)
 
+avec une diode LED nous avons un opto-coupleur très simple
+
+![image](https://user-images.githubusercontent.com/90700891/217179614-c17408d4-3c14-4f6b-888c-b7bc5a5b9a82.png)
+
+
 Le montage décrit dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/
 
 ![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-814.png)
