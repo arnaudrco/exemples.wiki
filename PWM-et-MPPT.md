@@ -100,7 +100,7 @@ Le suivi de la tension d'entrée est une première étape. Nous allons programme
 
 
 
-# adaptation de puissance optimal par MPPT
+# adaptation de puissance optimale par MPPT
 
 L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale https://github.com/aplavins/Arduino-MPPT/blob/master/Arduino-MPPT.ino 
 
