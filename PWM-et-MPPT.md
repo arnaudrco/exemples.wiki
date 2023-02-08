@@ -112,6 +112,22 @@ Pour arduino, le programme le plus simple MPPT calcule le maximum localement ( o
 
 La méthode de détection de l'algo qui recherche un optimum local est très sensible à un sous optimum local. Une autre méthode : je définis une plage de recherche de taille quelconque, avec deux seuils 1/3 et 2/3 pour avancer, reculer, ou rester sur le meilleur optimum obtenu. Un autotest a été ajouté pour le faire fonctionner en PMW suivant la valeur d'un potentiomètre mis sur A0  avec un code pour esp [ici](https://github.com/arnaudrco/exemples/blob/main/mppt-esp/mppt-esp.ino)
 
+# Montage mixte 
+
+mise en parallèle d'un MPPT du commerce ( test réalisé avec micro onduleur enphase MP215  et GLI 350) et le PWM avec contrôle de la tension d'entrée réglée à 30 V
+
+## faible ensoleillement ( matin, soir ...) : avantage PWM
+
+le MPPT a du mal a se mettre en route pour fournir de l'énergie ; le PWM arrive à alimenter la résistance
+
+## ensoleillement moyen ( nuages ...) : avantage MPPT
+
+le MPPT fait descendre le voltage sous 30 V, le PWM s'éteint
+
+## fort ensoleillement ( soleil direct ...) : MPPT et PWM travaillent ensemble
+
+le PWM soulage le travail du MPTT avec un rendement de 100 % pour le PWM
+
 # Montage avec inductance (Buck)
 
 Pour aller plus loin, nous allons regarder les convertisseurs (Step-down converter ou Buck)
