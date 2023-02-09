@@ -18,6 +18,11 @@ Couture du revers déchiré d'un manteau
 
 ![image](https://user-images.githubusercontent.com/90700891/217847509-12451585-c302-4b5a-af14-aedc05a0f424.png)
 
+Pièce de tissu pour remettre à neuf un tabouret
+
+![image](https://user-images.githubusercontent.com/90700891/217847975-0afa4d4c-ee06-45a1-9008-5b2f2bb525d0.png)
+
+
 Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 
