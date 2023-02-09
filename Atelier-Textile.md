@@ -26,6 +26,13 @@ Et voici le résultat
 
 ![image](https://user-images.githubusercontent.com/90700891/217847975-0afa4d4c-ee06-45a1-9008-5b2f2bb525d0.png)
 
+Réparations de pièces de vêtement
+
+![image](https://user-images.githubusercontent.com/90700891/217849837-1857150e-90c2-400a-842b-3f722d3d912a.png)
+
+Finies !
+
+![image](https://user-images.githubusercontent.com/90700891/217850040-7f2f5c3f-9b4d-4962-a222-46277d4e4bf7.png)
 
 Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
