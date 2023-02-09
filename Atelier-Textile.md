@@ -20,6 +20,10 @@ Couture du revers déchiré d'un manteau
 
 Pièce de tissu pour remettre à neuf un tabouret
 
+![image](https://user-images.githubusercontent.com/90700891/217848497-fdb17dd4-e0e0-4dcc-b1a7-e9693d06d36a.png)
+
+Et voici le résultat
+
 ![image](https://user-images.githubusercontent.com/90700891/217847975-0afa4d4c-ee06-45a1-9008-5b2f2bb525d0.png)
 
 
