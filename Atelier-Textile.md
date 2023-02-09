@@ -14,6 +14,9 @@ Les machines à coudre sont souvent réparables !
 
 ![image](https://user-images.githubusercontent.com/90700891/217847160-68a22520-b6c2-4729-9eab-d8c6dbb53fee.png)
 
+Couture du revers déchiré d'un manteau 
+
+![image](https://user-images.githubusercontent.com/90700891/217847509-12451585-c302-4b5a-af14-aedc05a0f424.png)
 
 Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
