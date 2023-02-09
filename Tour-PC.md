@@ -35,6 +35,11 @@ Une carte mère est rarement en panne et tous les autres éléments se démonte 
 
 La carte mere supporte de nombreuses cartes additionnelles, il est facile de changer un lecteur de DVD, un disque ou ajouter une carte graphique.
 
+# Portables
+
+![image](https://user-images.githubusercontent.com/90700891/217848948-76d4c42d-6dd6-49b7-a56d-264b0878b1ec.png)
+
+
 
 
 
