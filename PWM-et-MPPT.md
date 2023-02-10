@@ -66,7 +66,7 @@ pour alimenter l'arduino directement à partir du panneau solaire de 30V environ
 
 un esp8266 a une meilleure plage de contrôle du PWM : 1024 pas de numérisation au lieu de 256 pour arduino
 
-https://github.com/arnaudrco/exemples/tree/mainest réalisé ici/connaitre-sa-consommation/pwm-esp
+https://github.com/arnaudrco/exemples/connaitre-sa-consommation/pwm-esp
 
 ![image](https://user-images.githubusercontent.com/90700891/201928118-e9c45bc9-ebe5-48b5-b17c-db2715e8f798.png)
 
