@@ -95,6 +95,10 @@ Un MOSFET contrôle la sortie (D) ; la masse (0V) est relié à (S) ; l’entré
 
 ![image](https://user-images.githubusercontent.com/90700891/216667372-b785d167-417f-4f5d-a2b3-9208fca4960a.png)
 
+Le suivi de la tension d'entrée donne une bonne approximation pour avoir la puissance maximale
+
+![image](https://user-images.githubusercontent.com/90700891/218121061-6b277076-0257-4ffa-ad24-480d3dc4c78f.png)
+
 
 Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie maintenant
 
