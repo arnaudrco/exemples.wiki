@@ -70,7 +70,7 @@ https://github.com/arnaudrco/exemples/connaitre-sa-consommation/pwm-esp
 
 ![image](https://user-images.githubusercontent.com/90700891/201928118-e9c45bc9-ebe5-48b5-b17c-db2715e8f798.png)
 
-le montage utilise un transistor 2N2222 pour amplifier le signal vers le MOSFET 
+le montage utilise un transistor 2N2222 pour amplifier le signal vers le MOSFET, ou allumer une petite ampoule
 
 ![image](https://user-images.githubusercontent.com/90700891/202277779-9ee9a58f-675d-4df2-ba0e-8a6504ecdf72.png)
 
@@ -83,7 +83,6 @@ Le rendement chute si la charge est trop forte. Un PV de 18V fonctionne de faço
 Voici le générateur de courant pour simuler le panneau solaire réalisé avec un régulateur de tension 5V (LM7805)
 
 ![image](https://user-images.githubusercontent.com/90700891/216666275-7f98d34f-da64-4d6b-8c7c-f38eb042b9d5.png)
-
 
 Le code pour réguler la tension en 15V est [ici](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/PWM/pwm-15V/pwm-15V.ino)
 
@@ -106,8 +105,6 @@ J'ai réalisé une modélisation simplifiée en assimilant le panneau à un gén
 Nous traçons sur les abscisses (x) PWM et en ordonnée (y) la puissance normalisée à 1. Le point d'intersection donne le point optimal de fonctionnement. La puissance optimale est obtenue pour P V = r i
 
 Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie maintenant
-
-
 
 # adaptation de puissance optimale par MPPT
 
