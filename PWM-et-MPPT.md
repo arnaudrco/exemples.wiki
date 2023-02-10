@@ -103,7 +103,7 @@ J'ai réalisé une modélisation simplifiée en assimilant le panneau à un gén
 
 ![image](https://user-images.githubusercontent.com/90700891/218126134-2ad3ea9b-33cf-4a26-9f45-37fc09a95838.png)
 
-Le point d'intersection donne le point optimal de fonctionnement
+Nous traçons sur les abscisses (x) PWM et en ordonnée (y) la puissance normalisée à 1. Le point d'intersection donne le point optimal de fonctionnement
 
 Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie maintenant
 
