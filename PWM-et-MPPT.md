@@ -99,6 +99,11 @@ Le suivi de la tension d'entrée donne une bonne approximation pour avoir la pui
 
 ![image](https://user-images.githubusercontent.com/90700891/218121061-6b277076-0257-4ffa-ad24-480d3dc4c78f.png)
 
+J'ai réalisé une modélisation simplifiée en assimilant le panneau à un générateur de courant d'intensité i alimentant la resistance de charge r, PWM le rapport cyclique de modulation (variant de 0 à 100% )  et V son voltage maximal. Nous traçons en rouge la courbe fournissant la puissance P = r i^2 / PWM et en bleu la puissance maximale P = V^2 PWM / r
+
+![image](https://user-images.githubusercontent.com/90700891/218126134-2ad3ea9b-33cf-4a26-9f45-37fc09a95838.png)
+
+Le point d'intersection donne le point optimal de fonctionnement
 
 Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie maintenant
 
@@ -137,15 +142,6 @@ le PWM soulage le travail du MPTT avec un rendement de 100 % pour le PWM
 # Montage mixte MPPT ( algorithme propriétaire ) et MPPT maison
 
 L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie, en travaillant par secteur donc globalement les résultats sont excellents
-
-Prenons r la resistance de charge, PWM le rapport cyclique, i intensité du générateur de courant et V son voltage maximale
-
-Nous traçons en rouge la courbe fournissant la puissance P = r i^2 / PWM et en bleu la puissance maximale P = V^2 PWM / r
-
-![image](https://user-images.githubusercontent.com/90700891/218126134-2ad3ea9b-33cf-4a26-9f45-37fc09a95838.png)
-
-Le point d'intersection donne le point optimal de fonctionnement
-
 
 # Montage avec inductance (Buck)
 
