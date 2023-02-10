@@ -111,7 +111,7 @@ Le suivi de la tension d'entrée est une première étape. Nous allons programme
 
 # adaptation de puissance optimale par MPPT
 
-L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale https://github.com/aplavins/Arduino-MPPT/blob/master/Arduino-MPPT.ino 
+L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale
 
 MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
 
@@ -151,5 +151,9 @@ Pour aller plus loin, nous allons regarder les convertisseurs (Step-down convert
 
 
 ![image](https://user-images.githubusercontent.com/90700891/216913492-3e6680f0-a3d1-4d0d-8e92-01e5cd219734.png)
+
+code pour essayer un PWM : 15V ou 30V https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
+
+code pour essayer un MPPT : la tension optimale est obtenue automatiquement, ne nécessite pas de mesure de courant, le pas de convergence est réglable   https://github.com/arnaudrco/exemples/blob/main/mppt/mppt.ino 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
