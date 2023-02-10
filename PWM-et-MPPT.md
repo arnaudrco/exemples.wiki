@@ -138,6 +138,15 @@ le PWM soulage le travail du MPTT avec un rendement de 100 % pour le PWM
 
 L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie, en travaillant par secteur donc globalement les résultats sont excellents
 
+Prenons r la resistance de charge, PWM le rapport cyclique, i intensité du générateur de courant et V son voltage maximale
+
+Nous traçons en rouge la courbe fournissant la puissance P = r i^2 / PWM et en bleu la puissance maximale P = V^2 PWM / r
+
+![image](https://user-images.githubusercontent.com/90700891/218126134-2ad3ea9b-33cf-4a26-9f45-37fc09a95838.png)
+
+Le point d'intersection donne le point optimal de fonctionnement
+
+
 # Montage avec inductance (Buck)
 
 Pour aller plus loin, nous allons regarder les convertisseurs (Step-down converter ou Buck)
