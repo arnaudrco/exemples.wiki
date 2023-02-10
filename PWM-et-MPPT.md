@@ -116,9 +116,11 @@ Pour arduino, le programme le plus simple MPPT calcule le maximum localement ( o
 
 La méthode de détection de l'algo qui recherche un optimum local est très sensible à un sous optimum local. Une autre méthode : je définis une plage de recherche de taille quelconque, avec deux seuils 1/3 et 2/3 pour avancer, reculer, ou rester sur le meilleur optimum obtenu. Un autotest a été ajouté pour le faire fonctionner en PMW suivant la valeur d'un potentiomètre mis sur A0  avec un code pour esp [ici](https://github.com/arnaudrco/exemples/blob/main/mppt-esp/mppt-esp.ino)
 
-# Montage mixte 
+# Montage mixte MPPT et PWM
 
-mise en parallèle d'un MPPT du commerce ( test réalisé avec micro onduleur enphase MP215  et GLI 350) et le PWM avec contrôle de la tension d'entrée réglée à 30 V
+L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie, en travaillant par secteur donc globalement les résultats sont excellents
+
+J'ai testé la mise en parallèle d'un MPPT du commerce ( test réalisé avec micro onduleur enphase MP215  et GLI 350) et le PWM avec contrôle de la tension d'entrée réglée à 30 V
 
 ## faible ensoleillement ( matin, soir ...) : avantage PWM
 
@@ -131,6 +133,10 @@ le MPPT fait descendre le voltage sous 30 V, le PWM s'éteint
 ## fort ensoleillement ( soleil direct ...) : MPPT et PWM travaillent ensemble
 
 le PWM soulage le travail du MPTT avec un rendement de 100 % pour le PWM
+
+# Montage mixte MPPT ( algorithme propriétaire ) et MPPT maison
+
+L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie, en travaillant par secteur donc globalement les résultats sont excellents
 
 # Montage avec inductance (Buck)
 
