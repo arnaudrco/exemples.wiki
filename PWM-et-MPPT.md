@@ -116,7 +116,7 @@ La méthode de détection de l'algo qui recherche un optimum local est très sen
 
 # Montage mixte MPPT et PWM
 
-L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie, en travaillant par secteur donc globalement les résultats sont excellents
+L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie. L’algorithme proposé travaillant par secteur donc globalement donne de bons résultats
 
 J'ai testé la mise en parallèle d'un MPPT du commerce ( test réalisé avec micro onduleur enphase M215  et GMI 350) et le PWM avec contrôle de la tension d'entrée réglée à 30 V
 
