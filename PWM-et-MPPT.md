@@ -144,6 +144,15 @@ Pour aller plus loin, nous allons regarder les convertisseurs (Step-down convert
 
 ![image](https://user-images.githubusercontent.com/90700891/216953172-c5466d5e-94c0-483b-a64a-31f8c9e43d60.png)
 
+Il existe des circuits pour réaliser des conversions buck
+
+![image](https://user-images.githubusercontent.com/90700891/218255072-b9b3cda7-3cd0-46f9-bd7f-2f7cfb265144.png)
+
+Je simule le circuit LT1243 sous LTSpice
+
+![image](https://user-images.githubusercontent.com/90700891/218255013-c84e126d-390f-4f92-9983-f0995573b7b9.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/90700891/216913492-3e6680f0-a3d1-4d0d-8e92-01e5cd219734.png)
 
