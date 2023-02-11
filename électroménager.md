@@ -18,6 +18,11 @@ https://www.repaircafe-orsay.org/il-ny-a-pas-dage-pour-se-lancer/
 
 ![image](https://user-images.githubusercontent.com/90700891/216788617-96def5f2-af1a-4a93-936a-0f915210f614.png)
 
+La panne était dans la carte de commande de l'électro aimant pour remonter les grilles automatiquement.
+
+![image](https://user-images.githubusercontent.com/90700891/218266507-fecdb7b4-7edd-4d9f-932f-d561dbf3c395.png)
+
+
 # Petit électroménager de faible puissance
 
 ## Pèse personne
