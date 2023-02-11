@@ -37,6 +37,14 @@ La carte mere supporte de nombreuses cartes additionnelles, il est facile de cha
 
 # Portables PC
 
+https://www.repaircafe-orsay.org/pc-portables-en-stock-au-proto-204/
+
+![image](https://user-images.githubusercontent.com/90700891/218245464-ce6b973f-3871-47d9-ad0d-acb520392e3b.png)
+
+redémarrage d’un ultra portable
+
+![image](https://user-images.githubusercontent.com/90700891/218245539-fad3e5cf-9f14-4852-90eb-57962c0b1ec9.png)
+
 Venez réparer ou apportez votre portable au Repair Café pour lui donner une nouvelle vie !
 
 ![image](https://user-images.githubusercontent.com/90700891/217848948-76d4c42d-6dd6-49b7-a56d-264b0878b1ec.png)
