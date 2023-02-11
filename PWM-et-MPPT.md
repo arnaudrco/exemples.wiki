@@ -47,7 +47,7 @@ Pour réduire la tension délivrée à 30V environ pour un panneau de 36V, un d�
 
 https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
 
-Boîtier en cours de montage avec une LED et un potentiomètre pour controler le rapport cyclique du PWM
+Boîtier en cours de montage avec une LED et un potentiomètre pour contrôler le rapport cyclique du PWM
 
 ![image](https://user-images.githubusercontent.com/90700891/205485093-ce0ca1ba-9781-4adc-a6d3-4c59d00a811e.png)
 
@@ -120,7 +120,7 @@ La méthode de détection de l'algo qui recherche un optimum local est très sen
 
 L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie, en travaillant par secteur donc globalement les résultats sont excellents
 
-J'ai testé la mise en parallèle d'un MPPT du commerce ( test réalisé avec micro onduleur enphase MP215  et GLI 350) et le PWM avec contrôle de la tension d'entrée réglée à 30 V
+J'ai testé la mise en parallèle d'un MPPT du commerce ( test réalisé avec micro onduleur enphase M215  et GMI 350) et le PWM avec contrôle de la tension d'entrée réglée à 30 V
 
 ## faible ensoleillement ( matin, soir ...) : avantage PWM
 
