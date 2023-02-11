@@ -96,17 +96,19 @@ Le suivi de la tension d'entrée donne une bonne approximation pour avoir la pui
 
 ![image](https://user-images.githubusercontent.com/90700891/218121061-6b277076-0257-4ffa-ad24-480d3dc4c78f.png)
 
-J'ai réalisé une modélisation simplifiée en assimilant le panneau à un générateur de courant d'intensité i alimentant la resistance de charge r, PWM le rapport cyclique de modulation (variant de 0 à 100% ) . Nous traçons en rouge la courbe fournissant la puissance P = r i^2 / PWM en supposant que le voltage fourni par le  générateur de courant peut être infini. Une forte capacité garde la tension constante.  Notons V est voltage maximal fourni par le panneau : en général 18 ou 36 V. Nous traçons en bleu la puissance maximale P = V^2 PWM / r. Nous traçons sur les abscisses (x) PWM et en ordonnée (y) la puissance normalisée à 1. Le point d'intersection donne le point optimal de fonctionnement. La puissance optimale est obtenue pour P V = r i
 
-![image](https://user-images.githubusercontent.com/90700891/218126134-2ad3ea9b-33cf-4a26-9f45-37fc09a95838.png)
-
-Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie maintenant
 
 # adaptation de puissance optimale par MPPT
 
 L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale
 
 MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
+
+J'ai réalisé une modélisation simplifiée en assimilant le panneau à un générateur de courant d'intensité i alimentant la resistance de charge r, PWM le rapport cyclique de modulation (variant de 0 à 100% ) . Nous traçons en rouge la courbe fournissant la puissance P = r i^2 / PWM en supposant que le voltage fourni par le  générateur de courant peut être infini. Une forte capacité garde la tension constante.  Notons V est voltage maximal fourni par le panneau : en général 18 ou 36 V. Nous traçons en bleu la puissance maximale P = V^2 PWM / r. Nous traçons sur les abscisses (x) PWM et en ordonnée (y) la puissance normalisée à 1. Le point d'intersection donne le point optimal de fonctionnement. La puissance optimale est obtenue pour P V = r i
+
+![image](https://user-images.githubusercontent.com/90700891/218126134-2ad3ea9b-33cf-4a26-9f45-37fc09a95838.png)
+
+Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie maintenant
 
 Pour arduino, le programme le plus simple MPPT calcule le maximum localement ( optimum par essai successif perturb/observe P&O )  expliqué https://imperix.com/doc/implementation/maximum-power-point-tracking-mppt avec un code pour arduino [ici](https://github.com/arnaudrco/exemples/blob/main/mppt/mppt.ino)
 
