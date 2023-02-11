@@ -100,9 +100,7 @@ Le suivi de la tension d'entrée est une première étape. Nous allons programme
 
 # adaptation de puissance optimale par MPPT
 
-L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale
-
-MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
+L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale. MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
 
 J'ai réalisé une modélisation simplifiée en assimilant le panneau à un générateur de courant d'intensité i alimentant la resistance de charge r, PWM le rapport cyclique de modulation (variant de 0 à 100% ) . Nous traçons en rouge la courbe fournissant la puissance P = r i^2 / PWM en supposant que le voltage fourni par le  générateur de courant peut être infini. Une forte capacité garde la tension constante.  Notons V est voltage maximal fourni par le panneau : en général 18 ou 36 V. Nous traçons en bleu la puissance maximale P = V^2 PWM / r. Nous traçons sur les abscisses (x) PWM et en ordonnée (y) la puissance normalisée à 1. Le point d'intersection donne le point optimal de fonctionnement. La puissance optimale est obtenue pour P V = r i
 
@@ -119,6 +117,8 @@ La méthode de détection de l'algo qui recherche un optimum local est très sen
 L'algorithme perturbe et observe PO classique est local il ne fonctionne pas bien lorsqu'il y a plusieurs mppt , il y a compétition et il génère du pompage. Il faudra aussi ajouter un routeur entre autoconsommation et autonomie. L’algorithme proposé travaillant par secteur donc globalement donne de bons résultats
 
 J'ai testé la mise en parallèle d'un MPPT du commerce ( test réalisé avec micro onduleur enphase M215  et GMI 350) et le PWM avec contrôle de la tension d'entrée réglée à 30 V
+
+![image](https://user-images.githubusercontent.com/90700891/218266790-cdb9a334-4aac-4007-a684-d185abe7d7d7.png)
 
 ## faible ensoleillement ( matin, soir ...) : avantage PWM
 
