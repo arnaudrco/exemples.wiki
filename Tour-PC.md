@@ -65,6 +65,9 @@ https://www.repaircafe-orsay.org/reparer-les-ordinateurs/
 
 ![image](https://user-images.githubusercontent.com/90700891/218245679-0db8aafb-28cb-4f35-adfa-6355437dd838.png)
 
+https://www.repaircafe-orsay.org/atelier-numerique-pour-ordinateurs/
+
+![image](https://user-images.githubusercontent.com/90700891/218245948-473ee3c2-8bed-41d6-a4ad-c620734bbc8b.png)
 
 Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
