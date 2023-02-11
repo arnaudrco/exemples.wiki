@@ -49,7 +49,7 @@ Venez réparer ou apportez votre portable au Repair Café pour lui donner une no
 
 ![image](https://user-images.githubusercontent.com/90700891/217848948-76d4c42d-6dd6-49b7-a56d-264b0878b1ec.png)
 
-Nous récupérons aussi des pièces détachés pour les donner
+Nous récupérons aussi des pièces détachées pour les donner
 
 ![image](https://user-images.githubusercontent.com/90700891/218245283-2d7aa6b6-8cc6-4402-b5ef-948d6809b663.png)
 
