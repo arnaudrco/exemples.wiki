@@ -35,9 +35,20 @@ Une carte mère est rarement en panne et tous les autres éléments se démonte 
 
 La carte mere supporte de nombreuses cartes additionnelles, il est facile de changer un lecteur de DVD, un disque ou ajouter une carte graphique.
 
-# Portables
+# Portables PC
+
+Venez réparer ou apportez votre portable au Repair Café pour lui donner une nouvelle vie !
 
 ![image](https://user-images.githubusercontent.com/90700891/217848948-76d4c42d-6dd6-49b7-a56d-264b0878b1ec.png)
+
+Nous avons des pièces détachés comme des disques durs
+
+![image](https://user-images.githubusercontent.com/90700891/218245283-2d7aa6b6-8cc6-4402-b5ef-948d6809b663.png)
+
+Réparer ou installer de nouvelles barrettes de mémoire est facile
+
+![image](https://user-images.githubusercontent.com/90700891/218245204-c87b6736-b69c-4422-86ca-f8cf87abff3e.png)
+
 
 
 
