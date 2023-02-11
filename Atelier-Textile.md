@@ -8,6 +8,11 @@ Les machines à coudre sont souvent réparables !
 
 ![image](https://user-images.githubusercontent.com/90700891/197853172-4464305b-67bf-4e67-b346-18e4c4a642c1.png)
 
+Réparation sous les sapins 2022 https://www.repaircafe-orsay.org/le-repair-cafe-dorsay-sous-les-sapins/
+
+![image](https://user-images.githubusercontent.com/90700891/218245405-8d54b2a6-892b-4438-b915-c2048636b282.png)
+
+
 Élastique fatigué remis en état 
 
 ![image](https://user-images.githubusercontent.com/90700891/217846964-927fcccd-9d33-4572-a7c5-13dc083bac0a.png)
