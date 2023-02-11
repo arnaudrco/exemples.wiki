@@ -49,13 +49,25 @@ Venez réparer ou apportez votre portable au Repair Café pour lui donner une no
 
 ![image](https://user-images.githubusercontent.com/90700891/217848948-76d4c42d-6dd6-49b7-a56d-264b0878b1ec.png)
 
-Nous avons des pièces détachés comme des disques durs
+Nous récupérons aussi des pièces détachés pour les donner
 
 ![image](https://user-images.githubusercontent.com/90700891/218245283-2d7aa6b6-8cc6-4402-b5ef-948d6809b663.png)
 
 Réparer ou installer de nouvelles barrettes de mémoire est facile
 
 ![image](https://user-images.githubusercontent.com/90700891/218245204-c87b6736-b69c-4422-86ca-f8cf87abff3e.png)
+
+Réinstallation du système
+
+![image](https://user-images.githubusercontent.com/90700891/218245632-e64e8ceb-8004-4545-a1f2-dc698e12bbfa.png)
+
+https://www.repaircafe-orsay.org/reparer-les-ordinateurs/
+
+![image](https://user-images.githubusercontent.com/90700891/218245679-0db8aafb-28cb-4f35-adfa-6355437dd838.png)
+
+
+Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
 
 
 
