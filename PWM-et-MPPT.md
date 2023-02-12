@@ -152,6 +152,9 @@ Je simule le circuit LT1243 sous LTSpice
 
 LT1243 se trouve dans la librairie https://github.com/evenator/LTSpice-Libraries et le code LTSpice [ici](https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM/PWM_(Buck))
 
+la difficulté avec les PV est qu'il faut adapter le courant de sortie à l'entrée ; les PV sont complètement dépendants de l'ensoleillement ; je vais commencer par un simple switch piloté par PWM avec une self de récupération
+
+
 ![image](https://user-images.githubusercontent.com/90700891/216913492-3e6680f0-a3d1-4d0d-8e92-01e5cd219734.png)
 
 code pour essayer un PWM : 15V ou 30V https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
