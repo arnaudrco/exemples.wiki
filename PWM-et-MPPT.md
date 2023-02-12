@@ -106,6 +106,10 @@ J'ai réalisé une modélisation simplifiée en assimilant le panneau à un gén
 
 ![image](https://user-images.githubusercontent.com/90700891/218126134-2ad3ea9b-33cf-4a26-9f45-37fc09a95838.png)
 
+La mesure du voltage va se faire sur la résistance de charge. Nous allons cette fois utiliser un MOSFET P
+
+![image](https://user-images.githubusercontent.com/90700891/218298313-6dd17acd-d120-4ecb-8535-a9a0165ba27a.png)
+
 Pour arduino, le programme le plus simple MPPT calcule le maximum localement ( optimum par essai successif perturb/observe P&O )  expliqué https://imperix.com/doc/implementation/maximum-power-point-tracking-mppt avec un code pour arduino [ici](https://github.com/arnaudrco/exemples/blob/main/mppt/mppt.ino)
 
 ![image](https://user-images.githubusercontent.com/90700891/204731949-b76e9819-156a-49d9-b7ca-103d905f5514.png)
