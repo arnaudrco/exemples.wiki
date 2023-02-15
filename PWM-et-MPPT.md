@@ -98,6 +98,11 @@ Le suivi de la tension d'entrée donne une bonne approximation pour avoir la pui
 
 Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie dans le chapitre suivant
 
+J'ai testé le prototype avec un domino
+
+![image](https://user-images.githubusercontent.com/90700891/219068812-fc2fdd8e-2f77-43f9-b1ae-3eed4ccb0a12.png)
+
+
 # adaptation de puissance optimale par MPPT
 
 L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale. MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
