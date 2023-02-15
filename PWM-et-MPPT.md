@@ -98,7 +98,7 @@ Le suivi de la tension d'entrée donne une bonne approximation pour avoir la pui
 
 Le suivi de la tension d'entrée est une première étape. Nous allons programmer un contrôle optimal de la puissance de sortie dans le chapitre suivant
 
-J'ai testé le prototype avec un domino
+J'ai testé le prototype avec un domino, une resistance de charge ; une led clignote pour indiquer la charge sur une période de 5 secondes
 
 ![image](https://user-images.githubusercontent.com/90700891/219068812-fc2fdd8e-2f77-43f9-b1ae-3eed4ccb0a12.png)
 
