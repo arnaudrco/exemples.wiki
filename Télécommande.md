@@ -26,6 +26,8 @@ Nous pouvons faire de même avec une diode infrarouge. Le code d'une télécomma
 
 Pensez à installer la librairie "IRremote" : très utile pour recycler une vieille télécommande d'appareil électronique et commander le déplacement d'un servomoteur en relevant soigneusement les codes émis pour les enregistrer dans votre code
 
+voir une réalisation sur https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR
+
 # par wifi
 
 plein de télécommandes amusantes par wifi pour réaliser des  [jouets](https://github.com/anumby-source/jouets/wiki) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf)
