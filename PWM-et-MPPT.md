@@ -141,8 +141,7 @@ le MPPT fait descendre le voltage sous 30 V, le PWM s'éteint
 
 pour éviter un seuil brutal à 30V j'ai réalisé une adaptation linéaire entre 30 et 25V ; une diode LED clignote sur une période de 5 secondes pour vérifier le niveau PWM [ici](https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM/pwm-30V-led)
 
-![image](https://user-images.githubusercontent.com/90700891/219673562-35817326-3cad-46f9-9d71-ac6412bb0091.png)
-
+![image](https://user-images.githubusercontent.com/90700891/219674248-208eb011-0954-4bc7-8e3e-82a29a6ca0fd.png)
 
 ## fort ensoleillement ( soleil direct ...) : MPPT et PWM travaillent ensemble
 
