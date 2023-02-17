@@ -1,3 +1,11 @@
+Welcome to the exemples wiki!
+
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
+Sommaire:
+1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Exemples](#Exemples)
+
 Jouets à réparer
 
 # télécommande de jouets
@@ -24,3 +32,10 @@ rawData[34]:
  +1000,-1100 +2100,-1050 +2100,-1050 +2100,-1050
  +2100,-1100 +2100,-1050 +1050,-1050 +1050
 Sum: 45350
+
+# ajout d'une télécommande sur un jouet ancien
+
+un ancien tractopelle a été refait pour ajouter une télécommande
+
+![image](https://user-images.githubusercontent.com/90700891/219606784-119ed4e3-eb8e-492f-ab25-80c07f6a8358.png)
+
