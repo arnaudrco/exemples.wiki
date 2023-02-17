@@ -36,7 +36,7 @@ rawData[34]:
  +2100,-1100 +2100,-1050 +1050,-1050 +1050
 Sum: 45350
 
-code disponible dans le répertoire https://github.com/arnaudrco/exemples/upload/main/Telecommande-IR-servomoteur
+Nous avons réussi à lire les télécommandes avec un simple esp ; code disponible dans le [répertoire ](https://github.com/arnaudrco/exemples/upload/main/Telecommande-IR-servomoteur)
 
 # ajout d'une télécommande sur un jouet ancien
 
