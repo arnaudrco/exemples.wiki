@@ -39,5 +39,7 @@ code disponible dans le répertoire https://github.com/arnaudrco/exemples/upload
 
 un ancien tractopelle a été refait pour ajouter une télécommande
 
+il faut relever les codes pour l'adapter à sa propre télécommande ; intégration du récepteur et intégration de 2 télécommandes pour jouer à 2 enfants [ici](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
+
 ![image](https://user-images.githubusercontent.com/90700891/219606784-119ed4e3-eb8e-492f-ab25-80c07f6a8358.png)
 
