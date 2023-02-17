@@ -36,11 +36,14 @@ rawData[34]:
  +2100,-1100 +2100,-1050 +1050,-1050 +1050
 Sum: 45350
 
-Nous avons réussi à lire les télécommandes avec un simple esp ; code disponible dans le [répertoire ](https://github.com/arnaudrco/exemples/upload/main/Telecommande-IR-servomoteur)
+Nous avons réussi à lire les commandes avec un simple esp ; code disponible dans le [répertoire ](https://github.com/arnaudrco/exemples/upload/main/Telecommande-IR-servomoteur)
 
 # ajout d'une télécommande sur un jouet ancien
 
 un ancien tractopelle a été refait pour ajouter une télécommande
+
+![image](https://user-images.githubusercontent.com/90700891/219661382-f9b0b59a-ac05-4efc-9982-6665bdc527df.png)
+
 
 nous avons récupérer une diode IR sur un ancien lecteur TNT obsolete 
 
