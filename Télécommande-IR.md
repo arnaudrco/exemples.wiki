@@ -4,9 +4,12 @@ Welcome to the exemples wiki!
 
 Sommaire:
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
 1. [Exemples](#Exemples)
 
 Jouets à réparer
+
+Avec un jouet ancien qui ne fonctionne plus, une vieille télécommande et une diode réceptrice IR de récupération, j'ai fabriqué un tout nouveau tractopelle 
 
 # télécommande de jouets
 
@@ -38,6 +41,10 @@ code disponible dans le répertoire https://github.com/arnaudrco/exemples/upload
 # ajout d'une télécommande sur un jouet ancien
 
 un ancien tractopelle a été refait pour ajouter une télécommande
+
+nous avons récupérer une diode IR sur un ancien lecteur TNT obsolete 
+
+![image](https://user-images.githubusercontent.com/90700891/219610832-da5627bc-fd03-46a0-8421-5829079ab502.png)
 
 il faut relever les codes pour l'adapter à sa propre télécommande ; intégration du récepteur et intégration de 2 télécommandes pour jouer à 2 enfants [ici](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
 
