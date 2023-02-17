@@ -1,3 +1,5 @@
+https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR
+
 Comment réaliser facilement des télécommandes ou des télémesures ?
 
 # par liaison radio
