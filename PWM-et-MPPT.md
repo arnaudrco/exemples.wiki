@@ -45,7 +45,9 @@ La puissance est inversement proportionnelle à la résistance de charge : 30 V 
 
 Pour réduire la tension délivrée à 30V environ pour un panneau de 36V, un découpage de la tension PWM va remplacer notre rhéostat
 
-https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM
+![image](https://user-images.githubusercontent.com/90700891/219576937-65a7f23f-01ff-4f8e-b0ad-0a552393ef5e.png)
+
+
 
 Boîtier en cours de montage avec une LED et un potentiomètre pour contrôler le rapport cyclique du PWM
 
