@@ -2,7 +2,7 @@
 
 
 Sommaire:
-* [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
+* [Réalisations Énergie renouvelable](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 * [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 * [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
@@ -136,6 +136,8 @@ le MPPT a du mal a se mettre en route pour fournir de l'énergie ; le PWM arrive
 ## ensoleillement moyen ( nuages ...) : avantage MPPT
 
 le MPPT fait descendre le voltage sous 30 V, le PWM s'éteint
+
+pour éviter un seuil brutal à 30V j'ai réalisé une adaptation linéaire entre 30 et 25V ; une diode LED clignote sur une période de 5 secondes pour vérifier le niveau PWM [ici](https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM/pwm-30V-led)
 
 ## fort ensoleillement ( soleil direct ...) : MPPT et PWM travaillent ensemble
 
