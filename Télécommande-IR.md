@@ -46,6 +46,10 @@ nous avons récupérer une diode IR sur un ancien lecteur TNT obsolete
 
 ![image](https://user-images.githubusercontent.com/90700891/219610832-da5627bc-fd03-46a0-8421-5829079ab502.png)
 
+Il existe des modules dans le commerce
+
+![image](https://user-images.githubusercontent.com/90700891/219612617-ac9d3d65-20ab-4579-9423-1c8191d24c12.png)
+
 il faut relever les codes pour l'adapter à sa propre télécommande ; intégration du récepteur et intégration de 2 télécommandes pour jouer à 2 enfants [ici](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
 
 ![image](https://user-images.githubusercontent.com/90700891/219606784-119ed4e3-eb8e-492f-ab25-80c07f6a8358.png)
