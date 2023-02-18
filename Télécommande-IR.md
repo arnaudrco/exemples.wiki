@@ -57,3 +57,8 @@ il faut relever les codes pour l'adapter à sa propre télécommande ; intégrat
 
 ![image](https://user-images.githubusercontent.com/90700891/219606784-119ed4e3-eb8e-492f-ab25-80c07f6a8358.png)
 
+voila le nouveau conducteur installé dans la cabine
+
+![image](https://user-images.githubusercontent.com/90700891/219876455-45dfa085-398c-4d17-b690-7798f3dbb1b1.png)
+
+
