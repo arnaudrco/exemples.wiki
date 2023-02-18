@@ -1,4 +1,8 @@
-https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR
+
+Sommaire:
+1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Télécommandes IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [Exemples](#Exemples)
 
 Comment réaliser facilement des télécommandes ou des télémesures ?
 
