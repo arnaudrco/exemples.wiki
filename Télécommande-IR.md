@@ -9,11 +9,11 @@ Sommaire:
 
 Jouets à réparer
 
-Avec un jouet ancien qui ne fonctionne plus, une vieille télécommande et une diode réceptrice IR de récupération, j'ai fabriqué un tout nouveau tractopelle 
+Avec un jouet ancien qui ne fonctionne plus, une vieille télécommande et une diode réceptrice IR de récupération, j'ai fabriqué un tout nouveau tractopelle. Vous n'avez pas besoin d'acheter beaucoup de matériel et le montage est très économique
 
 # télécommande de jouets
 
-Réparation de télécommandes IR pour jouets et matériel électronique . Le protocole de certains jouets ( train Lidl à droite) n'est pas toujours standard
+Réparation de télécommandes IR pour jouets et matériel électronique . Le protocole de certains jouets ( train Lidl à droite) n'est pas toujours standard.Nous allons trouver une solution
 
 ![image](https://user-images.githubusercontent.com/90700891/216776080-6678df37-c23d-4c21-8be8-da1d113c212a.png)
 
