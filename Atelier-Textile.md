@@ -1,4 +1,4 @@
-objets textiles ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles…) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser… ou créer à partir de vieux tissus ?
+Chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes ! Poche trouée, doublure d'un manteau abîmé, pièce de tissus à coudre, couture de boutons, tabouret à refaire : nous avons fait de tout ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles…) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser… ou créer à partir de vieux tissus ?
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
