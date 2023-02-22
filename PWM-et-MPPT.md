@@ -157,6 +157,11 @@ Pour aller plus loin, nous allons regarder les convertisseurs (Step-down convert
 
 ![image](https://user-images.githubusercontent.com/90700891/216953172-c5466d5e-94c0-483b-a64a-31f8c9e43d60.png)
 
+la tension augmente fortement : 30 V pour la sortie de la self 0.03 mH sur une résistance de 670 ohms sans filtrage de sortie 
+
+![image](https://user-images.githubusercontent.com/90700891/220694352-0247bbb5-2b7f-49e2-b709-857fa983d474.png)
+
+
 Il existe des circuits pour réaliser des conversions buck
 
 ![image](https://user-images.githubusercontent.com/90700891/218255072-b9b3cda7-3cd0-46f9-bd7f-2f7cfb265144.png)
