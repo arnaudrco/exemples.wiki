@@ -22,6 +22,12 @@ Sommaire:
 Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme ici avec une éolienne ; nous allons nous amuser à regarder comment cela marche ensemble.
 
 ![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
+# doubleur de tension
+
+nous réalisons un doubleur de tension en associant 2 MOSFET N et P
+
+![image](https://user-images.githubusercontent.com/90700891/220927905-123e7105-1355-4b26-90eb-3c243959a3e0.png)
+
 # adaptation de puissance par un rhéostat 
 
 Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
