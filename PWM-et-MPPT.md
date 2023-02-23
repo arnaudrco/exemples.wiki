@@ -28,6 +28,11 @@ nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode 
 
 ![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
 
+J'ai utilisé un circuit doubleur avec un pont en H
+
+![image](https://user-images.githubusercontent.com/90700891/220963435-39f4fe84-067d-44b8-aa68-fca0ae4c9d33.png)
+
+
 # adaptation de puissance par un rhéostat 
 
 Les panneaux solaires n'ont pas une réponse linéaire suivant le soleil reçu : la puissance s'écroule lorsque nous avons une charge trop forte : les cellules ne répondent pas à la demande de courant 
