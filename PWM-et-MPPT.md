@@ -119,6 +119,11 @@ le circuit sert pour commander des moteurs, mais il fonctionne très bien avec n
 
 ![image](https://user-images.githubusercontent.com/90700891/220963435-39f4fe84-067d-44b8-aa68-fca0ae4c9d33.png)
 
+Le montage fonctionne à merveille ! nous obtenons une tension de 30 V pour une entrée de 15V très facilement
+
+![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
+
+
 
 # adaptation de puissance optimale par MPPT
 
