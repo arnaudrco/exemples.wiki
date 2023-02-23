@@ -22,20 +22,6 @@ Sommaire:
 Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme ici avec une éolienne ; nous allons nous amuser à regarder comment cela marche ensemble.
 
 ![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
-# doubleur de tension
-
-nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et une capacité 
-
-![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
-
-J'ai utilisé un circuit doubleur avec un pont en H : la capacité se charge avec l'interrupteur S1 et S4 à une tension V, puis se décharge à une tension 2 x V avec les interrupteurs S2 et S3
-
-![image](https://user-images.githubusercontent.com/90700891/220964521-409b8a2e-4f8a-4770-b4dd-94dd7be65e6f.png)
-
-le circuit sert pour commander des moteurs 
-
-![image](https://user-images.githubusercontent.com/90700891/220963435-39f4fe84-067d-44b8-aa68-fca0ae4c9d33.png)
-
 
 # adaptation de puissance par un rhéostat 
 
@@ -118,6 +104,20 @@ Le suivi de la tension d'entrée est une première étape. Nous allons programme
 J'ai testé le prototype avec un domino, une resistance de charge ; une led clignote pour indiquer la charge sur une période de 5 secondes
 
 ![image](https://user-images.githubusercontent.com/90700891/219068812-fc2fdd8e-2f77-43f9-b1ae-3eed4ccb0a12.png)
+
+# doubleur de tension
+
+La tension des panneaux est faible pour notre résistance : nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et une capacité 
+
+![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
+
+J'ai utilisé un circuit doubleur avec un pont en H : la capacité se charge avec l'interrupteur S1 et S4 à une tension V, puis se décharge à une tension 2 x V avec les interrupteurs S2 et S3
+
+![image](https://user-images.githubusercontent.com/90700891/220964521-409b8a2e-4f8a-4770-b4dd-94dd7be65e6f.png)
+
+le circuit sert pour commander des moteurs, mais il fonctionne très bien avec notre PV
+
+![image](https://user-images.githubusercontent.com/90700891/220963435-39f4fe84-067d-44b8-aa68-fca0ae4c9d33.png)
 
 
 # adaptation de puissance optimale par MPPT
