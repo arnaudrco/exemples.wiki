@@ -48,7 +48,7 @@ L'intérieur du jouet filoguide avant remise a neuf : les fils de commande sont 
 
 ![image](https://user-images.githubusercontent.com/90700891/220871887-719893bd-6365-409c-a8d9-3a9da1d97c36.png)
 
-Nous utilisons des amplis pour les moteurs du tractopelle : voici le petit circuit utilisé (l9110) à moins de 1 €
+Nous utilisons des amplis pour les moteurs du tractopelle : voici le circuit utilisé qui peut commander 2 moteurs (l9110) à moins de 1 €. Il est suffisamment petit pour se monter dans les côtés du bloc principal
 
 ![image](https://user-images.githubusercontent.com/90700891/220872418-7c196410-7757-49cc-84e3-3df45f21d039.png)
 
