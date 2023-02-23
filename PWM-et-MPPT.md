@@ -24,9 +24,9 @@ Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme 
 ![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
 # doubleur de tension
 
-nous réalisons un doubleur de tension en associant 2 MOSFET N et P
+nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et une capacité
 
-![image](https://user-images.githubusercontent.com/90700891/220927905-123e7105-1355-4b26-90eb-3c243959a3e0.png)
+![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
 
 # adaptation de puissance par un rhéostat 
 
