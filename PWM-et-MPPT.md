@@ -124,6 +124,8 @@ le circuit sert pour commander des moteurs, mais il fonctionne très bien avec n
 
 Le montage fonctionne à merveille ! nous obtenons très facilement une tension de 30 V pour une entrée de 15V  ; en utilisant le 2° pont en H du circuit, le montage devient un tripleur de tension en ajoutant une autre diode et un condensateur.
 
+![image](https://user-images.githubusercontent.com/90700891/221359982-79710af1-bdbf-4cc2-95a1-f9e9dcc92b0e.png)
+
 ![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
 
 # adaptation de puissance optimale par MPPT
