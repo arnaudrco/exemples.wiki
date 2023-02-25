@@ -106,11 +106,11 @@ J'ai testé le prototype avec un domino, une resistance de charge ; une led clig
 
 # doubleur de tension
 
-La tension des panneaux est faible pour notre résistance : nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C 
+La tension des panneaux est faible pour notre résistance : nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C. Les MOSFETs servent d’interrupteurs : pendant la première phase le MOSFET N conduit, puis pendant la deuxième phase, c'est au tour du MOSFET P 
 
 ![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
 
-Le condensateur est chargé avec une tension V. Avec les interrupteurs le condensateur fournit une tension 2 V
+Le condensateur est chargé avec une tension V pendant la première phase. Avec les interrupteurs, le condensateur est commuté vers le haut ( flèches rouges) pendant la deuxième phase et fournit une tension 2 V
 
 ![image](https://user-images.githubusercontent.com/90700891/221359122-e6115699-9ce5-4cf7-9eb3-91ad51b9a063.png)
 
