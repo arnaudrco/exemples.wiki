@@ -1,7 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-![image](https://user-images.githubusercontent.com/90700891/221358903-1cd80bec-b2b4-402e-b51b-1e70c35e34f9.png)
-
 Sommaire:
 * [Réalisations Énergie renouvelable](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
@@ -108,9 +106,13 @@ J'ai testé le prototype avec un domino, une resistance de charge ; une led clig
 
 # doubleur de tension
 
-La tension des panneaux est faible pour notre résistance : nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et une capacité 
+La tension des panneaux est faible pour notre résistance : nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C 
 
 ![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
+
+Le condensateur est chargé avec une tension V. Avec les interrupteurs le condensateur fournit une tension 2 V
+
+![image](https://user-images.githubusercontent.com/90700891/221359122-e6115699-9ce5-4cf7-9eb3-91ad51b9a063.png)
 
 J'ai utilisé un circuit doubleur avec un pont en H : la capacité se charge avec l'interrupteur S1 et S4 à une tension V, puis se décharge à une tension 2 x V avec les interrupteurs S2 et S3
 
