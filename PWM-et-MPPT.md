@@ -128,6 +128,8 @@ Le montage fonctionne à merveille ! nous obtenons très facilement une tension 
 
 ![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
 
+code utilisant un pont en H L298 [ici](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/PWM/pwm-enable/pwm-enable.ino)
+
 # adaptation de puissance optimale par MPPT
 
 L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale. MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
