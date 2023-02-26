@@ -1,6 +1,8 @@
+Convertisseurs de tension continue vers une autre tension continue  ; la tension des panneaux est faible pour alimenter une forte charge comme la résistance d'un chauffe eau ; il est possible d'augmenter la tension en fonction de l'éclairement.
+
 # doubleur de tension
 
-La tension des panneaux est faible pour notre résistance : nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C. L'entrée est à 1 (+Vdd phase 1) puis à 0 (-Vbb phase 2). Les MOSFETs servent d’interrupteurs : pendant la première phase le MOSFET N conduit le courant, puis pendant la deuxième phase, c'est au tour du MOSFET P 
+ nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C. L'entrée est à 1 (+Vdd phase 1) puis à 0 (-Vbb phase 2). Les MOSFETs servent d’interrupteurs : pendant la première phase le MOSFET N conduit le courant, puis pendant la deuxième phase, c'est au tour du MOSFET P 
 
 ![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
 
