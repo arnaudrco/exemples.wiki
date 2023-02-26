@@ -108,45 +108,6 @@ J'ai testé le prototype avec un domino, une resistance de charge ; une led clig
 
 ![image](https://user-images.githubusercontent.com/90700891/219068812-fc2fdd8e-2f77-43f9-b1ae-3eed4ccb0a12.png)
 
-# doubleur de tension
-
-La tension des panneaux est faible pour notre résistance : nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C. L'entrée est à 1 (+Vdd phase 1) puis à 0 (-Vbb phase 2). Les MOSFETs servent d’interrupteurs : pendant la première phase le MOSFET N conduit le courant, puis pendant la deuxième phase, c'est au tour du MOSFET P 
-
-![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
-
-Le condensateur est chargé avec une tension V pendant la première phase. Avec les interrupteurs, le condensateur est commuté vers le haut ( flèches rouges) pendant la deuxième phase et fournit une tension 2 V
-
-![image](https://user-images.githubusercontent.com/90700891/221359122-e6115699-9ce5-4cf7-9eb3-91ad51b9a063.png)
-
-J'ai utilisé un circuit doubleur avec un pont en H : la capacité se charge avec l'interrupteur S1 et S4 à une tension V, puis se décharge à une tension 2 x V avec les interrupteurs S2 et S3
-
-![image](https://user-images.githubusercontent.com/90700891/220964521-409b8a2e-4f8a-4770-b4dd-94dd7be65e6f.png)
-
-le circuit sert pour commander des moteurs, mais il fonctionne très bien avec notre PV
-
-![image](https://user-images.githubusercontent.com/90700891/220963435-39f4fe84-067d-44b8-aa68-fca0ae4c9d33.png)
-
-Le montage fonctionne à merveille ! nous obtenons très facilement une tension de 30 V pour une entrée de 15V  ; en utilisant le 2° pont en H du circuit, le montage devient un tripleur de tension en ajoutant une autre diode et un condensateur.
-
-![image](https://user-images.githubusercontent.com/90700891/221359982-79710af1-bdbf-4cc2-95a1-f9e9dcc92b0e.png)
-
-![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
-
-code utilisant un pont en H L298 [ici](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/PWM/pwm-enable/pwm-enable.ino)
-
-J'ai également réalisé un doubleur avec deux sorties du L298 M1(out1) et M2(out2) : 
-
-![image](https://user-images.githubusercontent.com/90700891/221396795-24b2cc1a-8d6b-4a0b-885f-5afc5274cb51.png)
-
-
-![image](https://user-images.githubusercontent.com/90700891/221396264-2a36b1b7-31d0-4428-90e4-8215b4c512ad.png)
-
-Si les deux entrées input1 et input2 sont en opposition de phase
-
-![image](https://user-images.githubusercontent.com/90700891/221396631-58482c67-cd46-4699-8207-32849e0366f0.png)
-
-nous obtenons en sortie du pont de diodes une tension double !
-
 # adaptation de puissance optimale par MPPT
 
 L'adaptation entre le PV et un autre appareil est possible avec un logiciel MPPT (suivi du point maximal de puissance) pour fonctionner à la tension optimale pour une puissance de sortie maximale. MPPT suit un algorithme de recherche de puissance maximale https://github.com/viktor-ktorvi/MPPT-Reinforcement
