@@ -1,8 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-![image](https://user-images.githubusercontent.com/90700891/221396264-2a36b1b7-31d0-4428-90e4-8215b4c512ad.png)
-
-
 Sommaire:
 * [Réalisations Énergie renouvelable](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
@@ -136,6 +133,16 @@ Le montage fonctionne à merveille ! nous obtenons très facilement une tension 
 ![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
 
 code utilisant un pont en H L298 [ici](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/PWM/pwm-enable/pwm-enable.ino)
+
+J'ai également réalisé un doubleur avec deux sorties du L298 M1 et M2 : 
+
+![image](https://user-images.githubusercontent.com/90700891/221396264-2a36b1b7-31d0-4428-90e4-8215b4c512ad.png)
+
+les deux sorties M1 et M2 sont en opposition de phase
+
+![image](https://user-images.githubusercontent.com/90700891/221396631-58482c67-cd46-4699-8207-32849e0366f0.png)
+
+Nous obtenons en sortie du pont de diodes une tension double
 
 # adaptation de puissance optimale par MPPT
 
