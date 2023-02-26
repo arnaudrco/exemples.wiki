@@ -134,7 +134,10 @@ Le montage fonctionne à merveille ! nous obtenons très facilement une tension 
 
 code utilisant un pont en H L298 [ici](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/PWM/pwm-enable/pwm-enable.ino)
 
-J'ai également réalisé un doubleur avec deux sorties du L298 M1 et M2 : 
+J'ai également réalisé un doubleur avec deux sorties du L298 M1(out1) et M2(out2) : 
+
+![image](https://user-images.githubusercontent.com/90700891/221396795-24b2cc1a-8d6b-4a0b-885f-5afc5274cb51.png)
+
 
 ![image](https://user-images.githubusercontent.com/90700891/221396264-2a36b1b7-31d0-4428-90e4-8215b4c512ad.png)
 
