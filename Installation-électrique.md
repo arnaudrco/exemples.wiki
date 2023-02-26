@@ -15,15 +15,13 @@ utilisation de connecteurs automatiques
 
 # Guides
 
-voir le guide Legrand assez bien fait pour savoir un peu ce qu’il faut faire.
+voir le guide Legrand assez bien fait pour savoir un peu ce qu’il faut faire. [ici](https://github.com/arnaudrco/exemples/blob/main/infographie-norme-nfc15100-grand-public.pdf)
 
 Après on peut les aider facilement à savoir ce qui est important ou pas et les écarts qu’on peut s’autoriser, en fonction de leur installation.
 
-je dirais qu’il faut commencer par remplacer le tableau si il est ancien, en espérant que les fils soit OK et qu’il y ait une terre.
+je dirais qu’il faut commencer par remplacer le tableau s'il est ancien, en espérant que les fils soit OK et qu’il y ait une terre.
 
-ça me dérange pas de venir voir leur installation et donner au moins un conseil, une liste des choses à faire ou a acheter…
-
-
+venir voir l'installation et donner au moins un conseil, une liste des choses à faire ou a acheter…
 
 # Normes de sécurité pour installation électrique
 
