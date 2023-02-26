@@ -4,7 +4,7 @@ Comment réparer une installation ancienne ?
 
 ## connecteurs automatiques
 
-Installation électrique à refaire. Je ne connaissais pas les connecteurs automatiques wago. Pratiques : le menuisier avait refait le meuble ; les prises ne marchaient plus dans toutes les chambres de l'étage ; l'ancienne installation reprenait les fils à partir ... de l'interrupteur. Les fils sont maintenant regroupés sur des connecteurs automatiques
+Installation électrique à refaire. Je ne connaissais pas les connecteurs automatiques. Pratiques : le menuisier avait refait le meuble ; les prises ne marchaient plus dans toutes les chambres de l'étage ; l'ancienne installation reprenait les fils à partir ... de l'interrupteur. Les fils sont maintenant regroupés sur des connecteurs automatiques
 
 ![image](https://user-images.githubusercontent.com/90700891/221419365-047f0429-5a44-4fb3-976b-3a07162ea06e.png)
 
