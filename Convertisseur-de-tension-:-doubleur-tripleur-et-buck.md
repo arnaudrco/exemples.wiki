@@ -33,7 +33,7 @@ Si les deux entrées input1 et input2 sont en opposition de phase
 
 nous obtenons en sortie du pont de diodes une tension double !
 
-# tripleur
+# tripleur de tension
 
 le montage devient un tripleur de tension en ajoutant une autre diode et un condensateur.
 
