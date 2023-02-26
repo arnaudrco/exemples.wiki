@@ -1,4 +1,4 @@
-# guides
+# Guides
 
 voir le guide Legrand assez bien fait pour savoir un peu ce qu’il faut faire.
 
