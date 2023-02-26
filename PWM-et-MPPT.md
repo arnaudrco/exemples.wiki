@@ -18,7 +18,11 @@ Sommaire:
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
-Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme ici avec une éolienne ; nous allons nous amuser à regarder comment cela marche ensemble.
+Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme ici avec une éolienne ; nous allons nous amuser à regarder comment cela marche ensemble. 
+
+Avec les panneaux solaires ou les éoliennes prises en exemple, nous travaillons avec des tensions faibles donc les expérimentations sont très accessibles. Pour les débutants comme moi sur les alimentations de puissance j'ai ajouté un chapitre sur les capacités commutées pour obtenir des doupleurs/tripleurs de tension avec peu de composants : cela permet ainsi une transition vers les plus fortes tensions et plus de puissance
+
+Un chapitre a aussi été ajouté pour parler des "bucks" : les convertisseurs de tension que l'on peut acheter comme des boîtes noires. Ils sont assez fragiles : montez votre propre convertisseur vous même ou simulez le ! 
 
 ![image](https://user-images.githubusercontent.com/90700891/208627497-ed8a104b-8eb1-4537-a03b-e99aede27905.png)
 
