@@ -1,6 +1,6 @@
 # Réparer une installation ancienne
 
-Comment réparer une installation ancienne ?
+Comment réparer une installation ancienne ? Page en cours de construction
 
 ## connecteurs automatiques
 
@@ -30,3 +30,6 @@ venir voir l'installation et donner au moins un conseil, une liste des choses à
 
 
 https://fr.electrical-installation.org/frwiki/Caract%C3%A9ristiques_des_sch%C3%A9mas_TT,_TN_et_IT
+
+# table isolée électriquement
+
