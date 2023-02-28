@@ -67,6 +67,19 @@ nous obtenons en sortie du pont de diodes une tension double
 ![image](https://user-images.githubusercontent.com/90700891/221638893-4af3046f-c739-4f34-82c0-6872d01d0334.png)
 Module expérimental de puissance pour doubler la tension : le pont de diodes est à droite (pavé carré)
 
+## Réalisation avec des portes logiques
+
+portes logiques 
+
+![image](https://user-images.githubusercontent.com/90700891/221405460-1b409986-519c-436b-9966-f7722e56c233.png)
+
+La porte de Schmitt a une fonction d'hystérésis identique à la réponse à un champ magnétique d'un matériau ferromagnétique
+
+![image](https://user-images.githubusercontent.com/90700891/221867792-b85fa319-a011-42e1-b985-3c9429d744bc.png)
+
+Cela marche très bien ! J'ai réalisé un oscillateur avec des inverseurs et une porte de Schmitt
+
+
 # tripleur de tension
 
 le montage devient un tripleur de tension en ajoutant une autre diode et un condensateur.
@@ -97,13 +110,7 @@ LT1243 se trouve dans la librairie https://github.com/evenator/LTSpice-Libraries
 
 la difficulté avec les PV est qu'il faut adapter le courant de sortie à l'entrée ; les PV sont complètement dépendants de l'ensoleillement ; je vais commencer par un simple switch piloté par PWM avec une self de récupération
 
-
 ![image](https://user-images.githubusercontent.com/90700891/216913492-3e6680f0-a3d1-4d0d-8e92-01e5cd219734.png)
-
-# Réalisation avec des portes logiques
-
-![image](https://user-images.githubusercontent.com/90700891/221405460-1b409986-519c-436b-9966-f7722e56c233.png)
-
 
 Aller plus loin https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT
 
