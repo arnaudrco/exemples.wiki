@@ -15,13 +15,15 @@ Réduire une tension est le cas le plus courant : nous avons un asservissement e
 
 ## Appareils électroniques, lave vaisselle, lave linge 
 
-J'ai eu à réparer un lave vaisselle : plus rien ne marchait. En fait seul un tout petit composant était en panne 
+J'ai eu à réparer un lave vaisselle : plus rien ne marchait. En fait seul un tout petit composant (TNY264 dans ce cas) était en panne 
 
 ![image](https://user-images.githubusercontent.com/90700891/221808125-df1e6a5b-3bd1-4ba6-89bd-025863f7df7e.png)
 
+Le composant a été changé et depuis il fonctionne toujours !
+
 ## Téléviseurs
 
-l'alimentation demande plus de puissance
+l'alimentation demande plus de puissance : le courant est transformé en une tension continue par un pont de diodes puis découpé avec un transistor de forte puissance (MOSFET)
 
 
 # doubleur de tension
