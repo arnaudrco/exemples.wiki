@@ -69,7 +69,7 @@ Module expérimental de puissance pour doubler la tension : le pont de diodes es
 
 ## Réalisation avec des portes logiques
 
-portes logiques 
+Les portes logiques du circuit 74xxx sont pratiques
 
 ![image](https://user-images.githubusercontent.com/90700891/221405460-1b409986-519c-436b-9966-f7722e56c233.png)
 
