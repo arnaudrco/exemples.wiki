@@ -10,6 +10,21 @@
 ***
 Convertisseurs de tension continue vers une autre tension continue  ; la tension des panneaux est faible pour alimenter une forte charge comme la résistance d'un chauffe eau ; il est possible d'augmenter la tension en fonction de l'éclairement.
 
+# Réduire une tension
+
+Réduire une tension est le cas le plus courant : nous avons un asservissement en sortie sur une tension de consigne, et le convertisseur oscille à une fréquence de 125 KHz lorsque la tension de sortie devient trop faible
+
+## Appareils électroniques, lave vaisselle, lave linge 
+
+J'ai eu à réparer un lave vaisselle : plus rien ne marchait. En fait seul un tout petit composant était en panne 
+
+![image](https://user-images.githubusercontent.com/90700891/221808125-df1e6a5b-3bd1-4ba6-89bd-025863f7df7e.png)
+
+## Téléviseurs
+
+l'alimentation demande plus de puissance
+
+
 # doubleur de tension
 
  nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C. L'entrée est à 1 (+Vdd phase 1) puis à 0 (-Vbb phase 2). Les MOSFETs servent d’interrupteurs : pendant la première phase le MOSFET N conduit le courant, puis pendant la deuxième phase, c'est au tour du MOSFET P 
