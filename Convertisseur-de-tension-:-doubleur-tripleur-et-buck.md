@@ -38,7 +38,7 @@ Le condensateur est chargé avec une tension V pendant la première phase. Avec 
 
 ![image](https://user-images.githubusercontent.com/90700891/221359122-e6115699-9ce5-4cf7-9eb3-91ad51b9a063.png)
 
-J'ai utilisé un circuit doubleur avec un pont en H : la capacité se charge avec l'interrupteur S1 et S4 à une tension V, puis se décharge à une tension 2 x V avec les interrupteurs S2 et S3
+J'ai utilisé un circuit doubleur avec un pont en H d'un circuit destiné au modélisme et à la commande de petits moteurs : la capacité se charge avec l'interrupteur S1 et S4 à une tension V, puis se décharge à une tension 2 x V avec les interrupteurs S2 et S3
 
 ![image](https://user-images.githubusercontent.com/90700891/220964521-409b8a2e-4f8a-4770-b4dd-94dd7be65e6f.png)
 
