@@ -8,7 +8,6 @@
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 ***
-Convertisseurs de tension continue vers une autre tension continue  ; la tension des panneaux est faible pour alimenter une forte charge comme la résistance d'un chauffe eau ; il est possible d'augmenter la tension en fonction de l'éclairement.
 
 # Réduire une tension
 
@@ -26,6 +25,8 @@ l'alimentation demande plus de puissance
 
 
 # doubleur de tension
+
+Convertisseurs de tension continue vers une autre tension continue plus forte ; la tension des panneaux solaires est faible pour alimenter une forte charge comme la résistance d'un chauffe eau ; il est possible d'augmenter la tension en fonction de l'éclairement. J'ai réalisé un asservissement en entrée sur la tension de fonctionnement optimale des panneaux solaires
 
  nous réalisons un doubleur de tension en associant 2 MOSFETs N et P, une diode et un condensateur C. L'entrée est à 1 (+Vdd phase 1) puis à 0 (-Vbb phase 2). Les MOSFETs servent d’interrupteurs : pendant la première phase le MOSFET N conduit le courant, puis pendant la deuxième phase, c'est au tour du MOSFET P 
 
