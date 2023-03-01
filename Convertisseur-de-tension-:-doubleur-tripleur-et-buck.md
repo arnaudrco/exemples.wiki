@@ -69,7 +69,7 @@ Module expérimental de puissance pour doubler la tension : le pont de diodes es
 
 ## Réalisation avec des portes logiques
 
-Les portes logiques du circuit 74xxx sont pratiques
+Les portes logiques du circuit 74xx sont pratiques
 
 ![image](https://user-images.githubusercontent.com/90700891/221405460-1b409986-519c-436b-9966-f7722e56c233.png)
 
@@ -77,12 +77,14 @@ La porte de Schmitt a une fonction d'hystérésis identique à la réponse à un
 
 ![image](https://user-images.githubusercontent.com/90700891/221867792-b85fa319-a011-42e1-b985-3c9429d744bc.png)
 
-En prenant deux portes, nous générons un signal "enable"
+En prenant deux portes logiques, nous générons le signal "enable"
 
 ![image](https://user-images.githubusercontent.com/90700891/222078514-acb134d9-7392-4cc4-8d4a-b7d3a21ecbf7.png)
 
 
-Cela marche très bien ! J'ai réalisé un oscillateur avec des inverseurs et une porte de Schmitt
+Cela marche très bien ! J'ai réalisé un oscillateur avec des postes d'un CD4011 très courant et un trigger de Schmitt
+
+![image](https://user-images.githubusercontent.com/90700891/222080016-bae04569-1bda-41f6-b60b-bccda20ec73c.png)
 
 
 # tripleur de tension
