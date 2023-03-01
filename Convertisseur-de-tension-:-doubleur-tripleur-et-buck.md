@@ -85,25 +85,6 @@ En prenant deux portes logiques, nous générons le signal "enable"
 Cela marche très bien ! J'ai réalisé un oscillateur avec des postes d'un CD4011 très courant et un trigger de Schmitt
 
 ![image](https://user-images.githubusercontent.com/90700891/222081784-2636a7b5-ca5b-471b-8ea1-7cb45e2f7e79.png)
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-
-<html>
-<head>
-	
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 6.4.7.2 (Linux)"/>
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
-
-<body>
-
 
 Khz | mA
 5 | 15
@@ -112,12 +93,6 @@ Khz | mA
 30 | 20
 50 | 25
 70 | 30
-
-
-</body>
-
-</html>
-
 
 # tripleur de tension
 
