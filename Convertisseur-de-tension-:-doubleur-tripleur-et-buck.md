@@ -86,13 +86,25 @@ Cela marche très bien ! J'ai réalisé un oscillateur avec des postes d'un CD40
 
 ![image](https://user-images.githubusercontent.com/90700891/222081784-2636a7b5-ca5b-471b-8ea1-7cb45e2f7e79.png)
 
+Avec une capacité de 500 pF pour l'oscillateur, nous obtenons une consommation de courant de 40 mA pour une fréquence f de 80 KHz. La consommation du L298 augmente fortement en fonction de f
+
 Khz | mA
+
 5 | 15
+
 10 | 16
+
 20 | 18
+
 30 | 20
+
 50 | 25
+
 70 | 30
+
+Par contre, la chute de tension DV pour le doubleur diminue : si C est la capacité du condensateur de charge
+
+DV = I / ( 2 C f)
 
 # tripleur de tension
 
