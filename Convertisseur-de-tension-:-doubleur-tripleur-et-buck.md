@@ -77,6 +77,11 @@ La porte de Schmitt a une fonction d'hystérésis identique à la réponse à un
 
 ![image](https://user-images.githubusercontent.com/90700891/221867792-b85fa319-a011-42e1-b985-3c9429d744bc.png)
 
+En prenant deux portes, nous générons un signal "enable"
+
+![image](https://user-images.githubusercontent.com/90700891/222078514-acb134d9-7392-4cc4-8d4a-b7d3a21ecbf7.png)
+
+
 Cela marche très bien ! J'ai réalisé un oscillateur avec des inverseurs et une porte de Schmitt
 
 
