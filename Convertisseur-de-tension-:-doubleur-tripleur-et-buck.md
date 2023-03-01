@@ -106,7 +106,10 @@ Par contre, la chute de tension DV pour le doubleur diminue : si C est la capaci
 
 DV = I / ( 2 C f)
 
-Si nous prenons une petite capacité de charge, nous avons intéret à augmenter la fréquence de découpage, mais nous perdons de la tension 
+Si nous prenons une petite capacité de charge, nous avons intérêt à augmenter la fréquence de découpage, mais nous perdons de la tension. Le montage tient sur une plaquette sans soudure : nous pouvons même réaliser un tripleur de tension avec !
+
+![image](https://user-images.githubusercontent.com/90700891/222170202-6cacf662-9110-4bab-9c5e-6cc545dafa52.png)
+
 
 # tripleur de tension
 
