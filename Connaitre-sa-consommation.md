@@ -6,6 +6,12 @@ Sommaire:
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 ***
+# Relevé Enedis
+
+Une façon rapide de connaître sa consommation est d'activer le relevé Enedis par heure ; nous avons alors une vue globale de la consommation des appareils les plus gourmands : ici, pour cette période de début mars 2023, le chauffage électrique qui s'allume le matin 7h et le soir ; un simple panneau solaire branché sur un onduleur va faire baisser la consommation ; la consommation devient négative à partie de 10h : j'ai ajouté l'allumage du chauffe eau pour reconsommer ; trop de soleil !
+
+![image](https://user-images.githubusercontent.com/90700891/222364118-3ee324e9-aa0a-40b4-b4ff-cd62c0dc301a.png)
+
 Un exemple simple pour mieux contrôler sa consommation : un module sonoff installé sur un vieux radiateur "grille-pain" pour relever sa consommation et contrôler les horaires de mise en marche ( en bas à droite de la photo )
 
 ![image](https://user-images.githubusercontent.com/90700891/216160754-cc19adad-bb9b-469f-819b-e3bf630e82f0.png)
