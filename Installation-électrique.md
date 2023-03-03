@@ -33,6 +33,6 @@ https://fr.electrical-installation.org/frwiki/Caract%C3%A9ristiques_des_sch%C3%A
 
 # table isolée électriquement
 
-Pour tester des appareils suceptibles d'avoir une fuite de courant vers la terre
+Pour tester des appareils susceptibles d'avoir une fuite de courant vers la terre
 
 ![image](https://user-images.githubusercontent.com/90700891/222676623-9bbbd676-7b38-42a2-bec5-11173a4ec0bd.png)
