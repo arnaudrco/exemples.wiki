@@ -14,7 +14,7 @@
 
 # Boite à histoire
 
-Il faut pouvoir ouvrir le jouet. Les petits appareils électroniques ont des pannes souvent très facile à réparer. Le bouton central de cette boite à histoire ne fonctionnait plus
+Il faut pouvoir ouvrir le jouet. Les petits appareils électroniques ont des pannes souvent très facile à réparer. Le bouton central de cette boite à histoire ne fonctionnait plus : Le gros bouton jaune tourne dans le vide.
 
 ![image](https://user-images.githubusercontent.com/90700891/222716088-92d9891c-3e6b-4bff-b952-c60775cf7290.png)
 
