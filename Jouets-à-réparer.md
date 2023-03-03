@@ -8,7 +8,7 @@
 1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
 1. [Jouets à construire pour petits enfants](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 1. [Reparation d'une batterie FESTISOL](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
-1. [Reparation électromémager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+1. [Reparation électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
