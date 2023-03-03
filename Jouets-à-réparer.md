@@ -1,5 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
 1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
@@ -9,6 +10,13 @@
 1. [Reparation d'une batterie FESTISOL](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+# Boite à histoire
+
+Il faut pouvoir ouvrir le jouet. Les petits appareils électroniques ont des pannes souvent très facile à réparer. Le bouton central de cette boite à histoire ne fonctionnait plus
+
+![image](https://user-images.githubusercontent.com/90700891/222716088-92d9891c-3e6b-4bff-b952-c60775cf7290.png)
+
 
 ![image](https://user-images.githubusercontent.com/90700891/222362558-94aed836-5278-4f32-bd31-c7b78ec7c36a.png)
 
