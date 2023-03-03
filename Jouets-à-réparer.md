@@ -23,6 +23,6 @@ Vue du bouton face avant
 
 Il a suffit de ressouder les 8 pattes du rotacteur ( Encodeur rotatif incrémental pour sélectionner les titres) et le jouet fonctionne à nouveau
 
-![image](https://user-images.githubusercontent.com/90700891/222362558-94aed836-5278-4f32-bd31-c7b78ec7c36a.png)
+![image](https://user-images.githubusercontent.com/90700891/222718491-e19fa73b-ac1c-43b5-995b-9dad2c9d5f7e.png)
 
 voir aussi https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager
