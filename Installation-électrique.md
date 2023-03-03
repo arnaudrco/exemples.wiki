@@ -35,4 +35,7 @@ https://fr.electrical-installation.org/frwiki/Caract%C3%A9ristiques_des_sch%C3%A
 
 Pour tester des appareils susceptibles d'avoir une fuite de courant vers la terre
 
+![image](https://user-images.githubusercontent.com/90700891/222676962-d774a2c8-ddde-45b0-af6c-00f5af3b7d17.png)
+
+
 ![image](https://user-images.githubusercontent.com/90700891/222676623-9bbbd676-7b38-42a2-bec5-11173a4ec0bd.png)
