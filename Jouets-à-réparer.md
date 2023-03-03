@@ -17,6 +17,9 @@ Il faut pouvoir ouvrir le jouet. Les petits appareils électroniques ont des pan
 
 ![image](https://user-images.githubusercontent.com/90700891/222716088-92d9891c-3e6b-4bff-b952-c60775cf7290.png)
 
+Vue du bouton face avant
+
+![image](https://user-images.githubusercontent.com/90700891/222716879-e351eca3-4b78-4834-8e73-560ffd973c66.png)
 
 ![image](https://user-images.githubusercontent.com/90700891/222362558-94aed836-5278-4f32-bd31-c7b78ec7c36a.png)
 
