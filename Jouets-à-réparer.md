@@ -26,4 +26,6 @@ Il a suffit de ressouder les 8 pattes du rotacteur ( Encodeur rotatif incrément
 
 ![image](https://user-images.githubusercontent.com/90700891/222718491-e19fa73b-ac1c-43b5-995b-9dad2c9d5f7e.png)
 
-voir aussi https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager
+Réparations des appareils électroménagers [ici](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+
+Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
