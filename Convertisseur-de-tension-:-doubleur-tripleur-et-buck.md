@@ -70,7 +70,7 @@ Si les deux entrées input1 et input2 sont en opposition de phase
 nous obtenons en sortie du pont de diodes une tension double 
 
 
-![image](https://user-images.githubusercontent.com/90700891/221638893-4af3046f-c739-4f34-82c0-6872d01d0334.png)
+![image](https://user-images.githubusercontent.com/90700891/222914908-5ddbca82-2914-4414-aaff-eb148c7db3fa.png)
 Module expérimental de puissance pour doubler la tension : le pont de diodes est à droite (pavé carré)
 
 ## Réalisation avec des portes logiques
