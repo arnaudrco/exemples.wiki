@@ -29,7 +29,7 @@ Le composant a été changé et depuis il fonctionne toujours !
 
 ![image](https://user-images.githubusercontent.com/90700891/222915360-859b9c84-1a85-4d57-bbdf-e6c2b083b20f.png)
 
-en bouclant sur une simple self, le circuit génère des pics de tension de 200 V avec une alimentation de départ de 15 V
+en bouclant sur une simple self, le circuit génère des pics de tension de presque 200 V avec une alimentation de départ de 15 V
 
 ![image](https://user-images.githubusercontent.com/90700891/222929586-01ecf619-7ff0-4fc9-ae01-f36b0ea10875.png)
 
