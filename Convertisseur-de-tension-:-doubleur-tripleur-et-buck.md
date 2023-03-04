@@ -42,7 +42,7 @@ Convertisseurs de tension continue vers une autre tension continue plus forte ; 
 
 ![image](https://user-images.githubusercontent.com/90700891/220939707-1bbed476-5042-461b-8635-a73a8fe618ee.png)
 
-Le condensateur est chargé avec une tension V pendant la première phase. Avec les interrupteurs, le condensateur est commuté vers le haut ( flèches rouges) pendant la deuxième phase et fournit une tension 2 V
+Le condensateur est chargé avec une tension V pendant la première phase. Avec les interrupteurs, le condensateur est commuté vers le haut ( flèches rouges) pendant la deuxième phase et fournit une tension 2 x V
 
 ![image](https://user-images.githubusercontent.com/90700891/221359122-e6115699-9ce5-4cf7-9eb3-91ad51b9a063.png)
 
