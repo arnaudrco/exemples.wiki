@@ -31,7 +31,7 @@ Le composant a été changé et depuis il fonctionne toujours !
 
 en bouclant sur une simple self, le circuit génère des pics de tension de presque 200 V avec une alimentation de départ de 15 V
 
-![image](https://user-images.githubusercontent.com/90700891/222929586-01ecf619-7ff0-4fc9-ae01-f36b0ea10875.png)
+![image](https://user-images.githubusercontent.com/90700891/222929772-c14a4f2f-905a-444f-ac90-0bb01716b05d.png)
 
 
 ## Téléviseurs
