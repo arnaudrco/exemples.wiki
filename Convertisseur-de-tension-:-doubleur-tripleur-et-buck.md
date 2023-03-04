@@ -29,7 +29,7 @@ Le composant a été changé et depuis il fonctionne toujours !
 
 ![image](https://user-images.githubusercontent.com/90700891/222915360-859b9c84-1a85-4d57-bbdf-e6c2b083b20f.png)
 
-en bouclant sur une simple self, le circuit génère des pics de tension de presque 200 V avec une alimentation de départ de 15 V
+Le circuit utilise un transformateur mais en bouclant sur une self, le circuit génère des pics de tension de presque 200 V avec une alimentation de départ de 15 V : c'est le principe du convertisseur "buck" que nous aborderons après 
 
 ![image](https://user-images.githubusercontent.com/90700891/222929772-c14a4f2f-905a-444f-ac90-0bb01716b05d.png)
 
