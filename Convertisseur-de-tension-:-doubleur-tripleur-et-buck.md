@@ -123,6 +123,8 @@ le montage devient un tripleur de tension en ajoutant une autre diode et un cond
 
 ![image](https://user-images.githubusercontent.com/90700891/221359982-79710af1-bdbf-4cc2-95a1-f9e9dcc92b0e.png)
 
+le premier montage réalisé était le plus complet avec à gauche l'émulateur de panneau ( un générateur de courant ) au centre le pont en H, et à droite le module arduino ou les programmes ont été testés avant intégration sur le panneau solaire
+
 ![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
 # Montage avec inductance (Buck)
 
