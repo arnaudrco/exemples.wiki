@@ -12,12 +12,6 @@ Affûtage https://www.repaircafe-orsay.org/affutage-maison-des-muses/
 
 ![image](https://user-images.githubusercontent.com/90700891/190897936-1868f76c-4b8c-4ae5-bd02-c07b52fea6c3.png)
 
-# Bois
-
-Bois [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
-
-![image](https://user-images.githubusercontent.com/90700891/190897996-8de2a2a5-dc9b-4bff-92e6-8ba95ec95914.png)
-
 # Four solaire
 
 Réalisation d'un four solaire : les miroirs en cours de découpage au Proto 204
