@@ -136,7 +136,11 @@ le premier montage réalisé était le plus complet avec à gauche l'émulateur 
 ![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
 # Montage avec inductance (Buck)
 
-Reprenons notre petit switch ( tiny switch ) : dans la documentation constructeur, voici un transformateur de tension
+Reprenons notre petit switch ( tiny switch ) ; amusez vous à faire le montage sur une self
+ 
+![image](https://user-images.githubusercontent.com/90700891/222972600-1f92d0a0-5ec0-4409-a26f-6ada1e0bf4d8.png)
+
+dans la documentation constructeur, voici un transformateur de tension
 
 ![image](https://user-images.githubusercontent.com/90700891/221808125-df1e6a5b-3bd1-4ba6-89bd-025863f7df7e.png)
 
