@@ -9,7 +9,7 @@ Apprentissage : reliure, affûtage, four solaire
 # Affûtage
 
 Affûtage https://www.repaircafe-orsay.org/affutage-maison-des-muses/
-Capture d’écran du 2023-03-05 10-52-15
+
 ![image](https://user-images.githubusercontent.com/90700891/190897936-1868f76c-4b8c-4ae5-bd02-c07b52fea6c3.png)
 
 # Four solaire
