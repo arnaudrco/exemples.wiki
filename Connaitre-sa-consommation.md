@@ -6,6 +6,11 @@ Sommaire:
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 ***
+# Consommation d'une chaudière à gaz
+
+nous pouvons réduire la consommation d'une chaudière à gaz en ajoutant un régulateur de température s'il n'existe pas dans votre appartement en location ou votre maison : Chloé a Chateauroux a constaté une réduction de 25% de sa consommation simplement en ajoutant ce régulateur
+![image](https://user-images.githubusercontent.com/90700891/222953526-ab623b8c-bdf7-48b3-91c1-56512270c89c.png)
+
 # Relevé Enedis
 
 Une façon rapide de connaître sa consommation est d'activer le relevé Enedis par heure ; nous avons alors une vue globale de la consommation des appareils les plus gourmands : ici, pour cette période de début mars 2023, le chauffage électrique qui s'allume le matin 7h et le soir ; un simple panneau solaire branché sur un onduleur va faire baisser la consommation ; la consommation devient négative à partie de 10h : j'ai ajouté l'allumage du chauffe eau pour reconsommer ; trop de soleil !
@@ -93,4 +98,4 @@ la consommation électrique est détaillée
 
 Merci à Frédéric et Julio d'Anumby pour leur aide et les copies d'écran
 
-[Amusez-vous à ajouter une une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
+[Amusez-vous à ajouter une une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3régulateur%A9e-LED-multicolore)
