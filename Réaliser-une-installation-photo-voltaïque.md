@@ -91,10 +91,17 @@ Plan de la documentation de Francis
 - Énergie intermittente nécessitant un stockage.
 (coût du stockage élevé et faible durée de vie des batteries) 
 # Réalisations en cours
-## Basse tension 
+## Basse tension sur onduleur
+
+Acheter une installation toute faite avec un panneau, une batterie et un onduleur n'est pas toujours fiable. Arnaud d'Orsay a du  changer le panneau avec un nouveau panneau plus grand de seconde main, la batterie en prenant une ancienne batterie de voiture restaurée et l'onduleur. AMusez vous à faire votre installation vous même : c'est plus économique et plus fiable !
+
+![image](https://user-images.githubusercontent.com/90700891/222950676-e75ac6eb-8ce3-436e-9f24-e0e0aae99f7e.png)
+
+## Basse tension sur chauffe eau 
+
 Une installation basse tension (12 V avec une batterie de récupération) est très courant pour les camping car. Mais ce n'est pas la seule possibilité. Un chauffe eau consomme  une énergie considérable uniquement pour maintenir une eau à 65° avec une variation maximale de 5°  : pour un 300 litres par exemple, la documentation constructeur indique 2.4 KWh/jour. L'isolation thermique est la première mesure à prendre ; le chauffage de l'eau en permanence peut être réduit à une fois tous les 3 jours ; un panneau solaire va compléter le chauffage pendant les heures ensoleillées ! 
 
-Le schéma électrique est composé d'une batterie 12V (1) du panneau solaire (2) et d'un élevateur de tension pour arriver dans une des résistances du chauffe eau (3)
+Le schéma électrique est composé d'une batterie 12V (1) du panneau solaire (2) et d'un élévateur de tension pour arriver dans une des résistances du chauffe eau (3)
 
 ![image](https://user-images.githubusercontent.com/90700891/208427462-775c858e-8048-4851-8a34-3ac4fe2f95c1.png)
 
