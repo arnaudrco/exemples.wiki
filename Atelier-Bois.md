@@ -1,0 +1,40 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
+1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
+1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
+1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
+1. [Jouets à construire pour petits enfants](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+1. [Reparation d'une batterie FESTISOL](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+1. [Reparation électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+# des fruits en cerisier
+
+![image](https://user-images.githubusercontent.com/90700891/222953662-0fd1ce01-3e02-4ef5-8fda-6d380e25f1e3.png)
+
+
+# Une étagère à épices
+
+Solange a apporté un ancien meuble à CD et DVD pour le transformer en une étagère à épices
+
+Amusez vous à créer une étagère à épices avec une caisse en bois 
+
+![image](https://user-images.githubusercontent.com/90700891/222953335-20c0c0dc-69ff-4308-b23a-bbd1ea2d7fd8.png)
+
+Avec des baguettes en bois j'ai créé de nouvelles étagères
+
+![image](https://user-images.githubusercontent.com/90700891/222953413-2c286c7c-9a69-45fb-88ab-be7f9f6aea38.png)
+
+
+# Bois
+
+Bois [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
+
+![image](https://user-images.githubusercontent.com/90700891/190897996-8de2a2a5-dc9b-4bff-92e6-8ba95ec95914.png)
+
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
