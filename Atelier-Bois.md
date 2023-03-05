@@ -14,8 +14,19 @@
 
 # des fruits en cerisier
 
+Jean a réalisé des fruits avec du bois de cerisier 
+
 ![image](https://user-images.githubusercontent.com/90700891/222953662-0fd1ce01-3e02-4ef5-8fda-6d380e25f1e3.png)
 
+La branche de cerisier en position
+
+![image](https://user-images.githubusercontent.com/90700891/222954279-c0e049f9-2891-4ffc-9434-67cc6c815aa8.png)
+
+Bois de Cerisier d’Orsay en transformation… 
+
+![image](https://user-images.githubusercontent.com/90700891/222954319-4070f7d3-6079-43ae-a6c0-cc3673e7f97a.png)
+
+https://www.repaircafe-orsay.org/travaux-de-vacances/
 
 # Une étagère à épices
 
