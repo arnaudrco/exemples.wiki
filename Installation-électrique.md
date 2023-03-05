@@ -45,7 +45,7 @@ https://fr.electrical-installation.org/frwiki/Caract%C3%A9ristiques_des_sch%C3%A
 
 # table isolée électriquement
 
-Pour tester des appareils susceptibles d'avoir une fuite de courant vers la terre
+Pour tester des appareils susceptibles d'avoir une fuite de courant vers la terre, nous prenons uniquement dans la table isolée électriquement les 2 fils L et N et une simulation de prise de terre pour couper le courant sur la table en cas de fuite. Le disjoncteur différentiel du secteur en amont de la prise de courant à gauche n'est pas perturbé.
 
 ![image](https://user-images.githubusercontent.com/90700891/222676962-d774a2c8-ddde-45b0-af6c-00f5af3b7d17.png)
 
