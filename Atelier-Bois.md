@@ -41,7 +41,7 @@ Avec des baguettes en bois j'ai créé de nouvelles étagères
 ![image](https://user-images.githubusercontent.com/90700891/222953413-2c286c7c-9a69-45fb-88ab-be7f9f6aea38.png)
 
 
-# Bois
+# réparer une chaise en bois
 
 Bois [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
 
