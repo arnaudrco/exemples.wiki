@@ -5,6 +5,7 @@ Welcome to the exemples wiki!
 Sommaire:
 
 1. [Ateliers](#Ateliers)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
 * [Banc électronique](#Banc)
 * [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
