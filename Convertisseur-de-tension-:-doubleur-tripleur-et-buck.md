@@ -23,7 +23,7 @@ Réduire une tension est le cas le plus courant : nous avons un asservissement e
 
 J'ai eu à réparer un lave vaisselle : plus rien ne marchait. En fait seul un tout petit composant (TNY264 dans ce cas) était en panne 
 
-![image](https://user-images.githubusercontent.com/90700891/221808125-df1e6a5b-3bd1-4ba6-89bd-025863f7df7e.png)
+![image](https://user-images.githubusercontent.com/90700891/222945512-a333e758-ac39-4632-8481-9d733a69c1ec.png)
 
 Le composant a été changé et depuis il fonctionne toujours !
 
@@ -134,6 +134,10 @@ le premier montage réalisé était le plus complet avec à gauche l'émulateur 
 
 ![image](https://user-images.githubusercontent.com/90700891/220981095-97972697-ae6c-4745-8e69-fd28e3f2d066.png)
 # Montage avec inductance (Buck)
+
+Reprenons notre petit switch ( tiny switch ) : dans la documentation constructeur, voici un transformateur de tension
+
+![image](https://user-images.githubusercontent.com/90700891/221808125-df1e6a5b-3bd1-4ba6-89bd-025863f7df7e.png)
 
 Pour aller plus loin, nous allons regarder les convertisseurs (Step-down converter ou Buck)
 
