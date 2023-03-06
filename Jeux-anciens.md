@@ -20,9 +20,11 @@ Les anciens jeux PC sous des anciennes versions de windows ne fonctionnent plus 
 
 ## avec un PC sous Linux
 
-le logiciel wine est gratuit
+le logiciel wine est gratuit, il s'installe à partir de la logithèque
 
-Je recommande le site https://wine.htmlvalidator.com/install-wine-on-linux-mint-20.html
+![image](https://user-images.githubusercontent.com/90700891/223090782-33781681-0cf8-485c-9641-bf35bb8a594d.png)
+
+Je recommande le site https://wine.htmlvalidator.com/install-wine-on-linux-mint-20.html pour la dernière version
 
 l'installation est assez longue mais elle réussit même à ajouter les utilitaires .NET
 
