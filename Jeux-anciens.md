@@ -11,6 +11,18 @@
 
 Réparation de jeux anciens
 
+# Jeux sous CD ROM
+
+Les anciens jeux PC sous des anciennes versions de windows ne fonctionnent plus ? comment faire tourner les jeux comme Tom Tom et Nana sur Linux ou Windows ?
+
+## avec un PC sous Linux
+
+le logiciel wine est gratuit
+
+## avec un PC sous windows 
+
+j'ai commencé à regarder les modes de compatibilité
+
 # Kits arduino
 
 Avec l'immense bibliothèque de jeux sous [arduino](https://github.com/arnaudrco/exemples/tree/main/ateliers-arduino) , amusez vous à ajouter des cartes (shield) avec des joysticks, des leds, un buzzer 
