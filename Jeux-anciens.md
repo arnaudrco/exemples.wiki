@@ -16,7 +16,7 @@ Réparation de jeux anciens
 ![image](https://user-images.githubusercontent.com/90700891/223075015-c3aa7da3-9e95-468e-bd7a-996971e7cabf.png)
 
 
-Les anciens jeux PC sous des anciennes versions de windows ne fonctionnent plus ? comment faire tourner les jeux comme Tom Tom et Nana sur Linux ou Windows ?
+Les anciens jeux PC sous des anciennes versions de windows ne fonctionnent plus ? comment faire tourner les jeux comme Tim Tom et Zoé sur Linux ou Windows ?
 
 ## avec un PC sous Linux
 
