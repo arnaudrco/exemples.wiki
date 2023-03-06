@@ -13,6 +13,12 @@ Sommaire:
 
 # projets
 
+ comment faire tourner les jeux anciens comme "Tom Tom et Nana" sur Linux ou Windows ?
+
+restaurer un ancien jouet avec une télécommande IR 
+
+un robot simple commandé par IR https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande
+
 ## wifi
 
 Des points d'accès fantômes avec un simple esp !
