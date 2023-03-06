@@ -18,15 +18,15 @@ Réparation de jeux anciens
 
 Les anciens jeux PC sous des anciennes versions de windows ne fonctionnent plus ? comment faire tourner les jeux comme Tom Tom et Nana sur Linux ou Windows ?
 
+## avec un PC sous Linux
+
+le logiciel wine est gratuit
+
 Je recommande le site https://wine.htmlvalidator.com/install-wine-on-linux-mint-20.html
 
 l'installation est assez longue mais elle réussit même à ajouter les utilitaires .NET
 
      sudo apt install --install-recommends winehq-stable
-
-## avec un PC sous Linux
-
-le logiciel wine est gratuit
 
 ## avec un PC sous windows 
 
