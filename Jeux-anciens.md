@@ -20,7 +20,7 @@ Les anciens jeux PC sous des anciennes versions de windows ne fonctionnent plus 
 
 Je recommande le site https://wine.htmlvalidator.com/install-wine-on-linux-mint-20.html
 
-l'installation est assez longue 
+l'installation est assez longue mais elle réussit même à ajouter les utilitaires .NET
 
      sudo apt install --install-recommends winehq-stable
 
@@ -31,6 +31,9 @@ le logiciel wine est gratuit
 ## avec un PC sous windows 
 
 j'ai commencé à regarder les modes de compatibilité
+
+![image](https://user-images.githubusercontent.com/90700891/223085605-1f48e0ff-ad0d-4ff1-99b2-8c82b4c78b91.png)
+
 
 # Kits arduino
 
