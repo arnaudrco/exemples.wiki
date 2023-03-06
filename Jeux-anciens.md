@@ -13,7 +13,16 @@ Réparation de jeux anciens
 
 # Jeux sous CD ROM
 
+![image](https://user-images.githubusercontent.com/90700891/223075015-c3aa7da3-9e95-468e-bd7a-996971e7cabf.png)
+
+
 Les anciens jeux PC sous des anciennes versions de windows ne fonctionnent plus ? comment faire tourner les jeux comme Tom Tom et Nana sur Linux ou Windows ?
+
+Je recommande le site https://wine.htmlvalidator.com/install-wine-on-linux-mint-20.html
+
+l'installation est assez longue 
+
+     sudo apt install --install-recommends winehq-stable
 
 ## avec un PC sous Linux
 
