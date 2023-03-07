@@ -11,7 +11,7 @@
 ***
 # Augmenter une tension
 
-Pour alimenter un jardin partagé, José a réalisé une installation simple avec un panneau photovoltaique, une batterie et un onduleur ici en test au proto 204
+Pour alimenter un jardin partagé, José a réalisé une installation simple avec un panneau photovoltaïque, une batterie et un onduleur ici en test au proto 204
 
 ![image](https://user-images.githubusercontent.com/90700891/222360449-df7f843f-2ef9-411f-91e0-67cb14c79930.png)
 
@@ -114,7 +114,7 @@ Khz | mA
 
 70 | 30
 
-Par contre, la chute de tension DV pour le doubleur diminue : si C est la capacité du condensateur de charge
+Par contre, la chute de tension DV pour le doubleur diminue ; pendant une 1/2 période un condensateur se charge et l'autre se décharge ; si C est la capacité d'un des 2 condensateurs de charge 
 
 DV = I / ( 2 C f)
 
