@@ -24,8 +24,6 @@ Réduire une tension est le cas le plus courant : nous avons un asservissement e
 
 J'ai eu à réparer un lave vaisselle : plus rien ne marchait. En fait seul un tout petit composant (TNY264 dans ce cas) était en panne 
 
-![image](https://user-images.githubusercontent.com/90700891/222945512-a333e758-ac39-4632-8481-9d733a69c1ec.png)
-
 Le composant a été changé et depuis il fonctionne toujours !
 
 ![image](https://user-images.githubusercontent.com/90700891/222915360-859b9c84-1a85-4d57-bbdf-e6c2b083b20f.png)
@@ -137,6 +135,10 @@ le premier montage réalisé était le plus complet avec à gauche l'émulateur 
 # Montage avec inductance (Buck)
 
 Reprenons notre petit switch ( tiny switch ) ; amusez vous à faire le montage sur une self
+
+![image](https://user-images.githubusercontent.com/90700891/222945512-a333e758-ac39-4632-8481-9d733a69c1ec.png)
+
+le montage a été réalisé sur une plaquette
  
 ![image](https://user-images.githubusercontent.com/90700891/222972600-1f92d0a0-5ec0-4409-a26f-6ada1e0bf4d8.png)
 
