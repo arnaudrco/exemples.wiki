@@ -10,6 +10,12 @@ Sommaire:
 
 Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons facilement des anciennes tours à réparer, cela fournit un équipement informatique de qualité ... et c'est facile à réparer !
 
+# Mac portable
+
+![image](https://user-images.githubusercontent.com/90700891/223722172-e3b1c31f-af09-440d-b095-f014fa94bffc.png)
+
+Les Mac ne sont pas réputés pour être faciles à réparer ; et pourtant c'est possible ! Ici Jérôme a installé elementary OS
+
 # Les tours PC sont faciles à équiper en logiciels libres
 
 Nous disposons de logiciels libres ou gratuits sur PC 
