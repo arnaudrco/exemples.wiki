@@ -55,4 +55,18 @@ les fiches du repair café paris [ici](https://academie.repaircafeparis.fr/index
 
 ![image](https://user-images.githubusercontent.com/90700891/222916467-e6673f36-dff2-4618-ab20-cb108208b91a.png)
 
+# Condensateurs de filtrage
+
+Ces condensateurs sont identifiés comme étant soit de classe X (placé entre phase et neutre), soit de classe Y (placé entre phase et terre), et suivi d'un chiffre qui indique la tension maximum impulsionnelle :
+- X1 supporte une pointe de 4 kV max
+- Y1 supporte une pointe de 8 kV max
+- X2 supporte une pointe de 2,5 kV max (généralement ce sont ceux qui équipent nos machines)
+- Y2 supporte une pointe de 5 kV max
+Ils ont aussi une tension de service, généralement 250 ou 275V. Autant choisir la tension la plus élevée si elle est disponible.
+
+Donc en cas de remplacement, il est essentiel de remplacer ces condensateurs par un composant de même classe X ou Y selon sa position.
+
+Cf les recommandations du site pour les condensateurs de filtrage https://forum.system-cfg.com/viewtopic.php?t=8499
+
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
