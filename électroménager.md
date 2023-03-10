@@ -25,6 +25,11 @@ La panne était dans la carte de commande de l'électro aimant pour remonter les
 
 # Petit électroménager de faible puissance
 
+## petits moteurs 
+
+![image](https://user-images.githubusercontent.com/90700891/224280626-0ab97a69-bd58-4c20-b049-77ff8bd8594e.png)
+
+
 ## Pèse personne
 
 Radio, pèse personne, appareils à moteur sont souvent facilement réparables
