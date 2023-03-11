@@ -12,6 +12,24 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
+
+# Une étagère à épices
+
+Solange a apporté un ancien meuble à CD et DVD pour le transformer en une étagère à épices
+
+![image](https://user-images.githubusercontent.com/90700891/224504765-2330bc80-97ac-4731-aa77-dfa7cfb11718.png)
+
+
+Amusez vous à créer une étagère à épices avec une caisse en bois 
+
+![image](https://user-images.githubusercontent.com/90700891/222953335-20c0c0dc-69ff-4308-b23a-bbd1ea2d7fd8.png)
+
+Avec des baguettes en bois j'ai créé de nouvelles étagères
+
+![image](https://user-images.githubusercontent.com/90700891/222953413-2c286c7c-9a69-45fb-88ab-be7f9f6aea38.png)
+
+
+
 # des fruits en cerisier
 
 Jean a réalisé des fruits avec du bois de cerisier 
@@ -27,19 +45,6 @@ Bois de Cerisier d’Orsay en transformation…
 ![image](https://user-images.githubusercontent.com/90700891/222954319-4070f7d3-6079-43ae-a6c0-cc3673e7f97a.png)
 
 https://www.repaircafe-orsay.org/travaux-de-vacances/
-
-# Une étagère à épices
-
-Solange a apporté un ancien meuble à CD et DVD pour le transformer en une étagère à épices
-
-Amusez vous à créer une étagère à épices avec une caisse en bois 
-
-![image](https://user-images.githubusercontent.com/90700891/222953335-20c0c0dc-69ff-4308-b23a-bbd1ea2d7fd8.png)
-
-Avec des baguettes en bois j'ai créé de nouvelles étagères
-
-![image](https://user-images.githubusercontent.com/90700891/222953413-2c286c7c-9a69-45fb-88ab-be7f9f6aea38.png)
-
 
 # réparer une chaise en bois
 
