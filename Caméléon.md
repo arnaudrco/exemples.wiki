@@ -1,5 +1,7 @@
 # Le capteur du Caméléon
 
+le code est [ici](https://github.com/arnaudrco/exemples/tree/main/cameleon)
+
 ![image](https://user-images.githubusercontent.com/90700891/224770667-7d181406-6d98-4a02-af75-57499dcfe32d.png)
 
 Je réalise une sortie directe des données RGB fournie par le capteur sur une LED multicolore
