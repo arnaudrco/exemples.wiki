@@ -9,9 +9,13 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
+![image](https://user-images.githubusercontent.com/90700891/224644323-82bbd23d-2855-4608-9e14-377acee3c761.png)
+
 Les jouets même anciens sont nombreux et souvent facilement réparables. Projet d'une ludothèque pour échanger des anciens jouets 
 
 ![image](https://user-images.githubusercontent.com/90700891/197532097-61d0acce-93a6-406b-973b-e0c77ed6a780.png)
+
+https://www.repaircafe-orsay.org/blog/
 
 Belle construction avec des aimants
 
