@@ -6,7 +6,7 @@ Sortie directe des données RGB sur LED
 
 ![image](https://user-images.githubusercontent.com/90700891/224771317-b89e6d59-30d8-4501-b16a-8747a1c04e4a.png)
 
-3 méthodes pour trier les couleurs
+# 3 méthodes pour trier les couleurs
 
 ![image](https://user-images.githubusercontent.com/90700891/224771580-754c34c5-f320-457c-b3e3-fb247bd742d5.png)
 
