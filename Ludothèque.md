@@ -21,4 +21,9 @@ Belle construction avec des aimants
 
 ![image](https://user-images.githubusercontent.com/90700891/197532222-118d30eb-df08-4968-b53a-607845cdb6d5.png)
 
+Anumby a aussi des robots commerciaux ou fait soi même pour la ludothèque de Bures
+
+![image](https://user-images.githubusercontent.com/90700891/224647614-aa7a970d-d393-401b-b212-9ce86008a59e.png)
+
+
 Allez plus loin construire-pour-tout-petit [ici](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
