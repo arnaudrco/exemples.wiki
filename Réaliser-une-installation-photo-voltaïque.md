@@ -19,7 +19,7 @@ Sommaire:
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 
-Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester, le branchement des connecteurs CM4 et autres
+Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4 
 
 montage d'un panneau à Orsay
 
@@ -44,7 +44,9 @@ montage basse tension pour une alimentation 12V
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
-Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une installation autonome en 12V, très pratique si nous disposons d'une batterie, avec onduleur simple pour une installation autonome en 220 V et avec onduleur intelligent pour une installation reliée au secteur d'autoconsommation en 220V
+Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! 
+# 3 installations simples
+Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une installation autonome en 12V, très pratique si nous disposons d'une batterie, avec onduleur simple pour une installation autonome en 220 V et avec onduleur intelligent pour une installation reliée au secteur d'autoconsommation en 220V
 
 
 ![image](https://user-images.githubusercontent.com/90700891/198267083-1164dcc4-eac3-4ba0-b448-7929471b307d.png)
