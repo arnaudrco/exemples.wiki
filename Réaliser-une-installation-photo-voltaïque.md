@@ -45,7 +45,7 @@ montage basse tension pour une alimentation 12V
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! 
-# 3 installations simples
+# 3 installations différentes
 Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une **installation autonome en 12V**, très pratique si nous disposons d'une batterie, avec onduleur simple pour une **installation autonome en 220V** et avec onduleur intelligent pour une **installation reliée au secteur** 220V pour alléger sa consommation électrique (autoconsommation)  
 
 
