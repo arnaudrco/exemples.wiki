@@ -46,7 +46,7 @@ Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! 
 # 3 installations simples
-Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une **installation autonome en 12V**, très pratique si nous disposons d'une batterie, avec onduleur simple pour une **installation autonome en 220 **V et avec onduleur intelligent pour une **installation reliée au secteur** 220V pour alléger sa consommation électrique (autoconsommation)  
+Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une **installation autonome en 12V**, très pratique si nous disposons d'une batterie, avec onduleur simple pour une **installation autonome en 220V** et avec onduleur intelligent pour une **installation reliée au secteur** 220V pour alléger sa consommation électrique (autoconsommation)  
 
 
 ![image](https://user-images.githubusercontent.com/90700891/198267083-1164dcc4-eac3-4ba0-b448-7929471b307d.png)
