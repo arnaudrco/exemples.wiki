@@ -32,6 +32,8 @@ Dans le proto 204 la partie garage pour le travail du bois avec Corinne, Adja et
 
 ![image](https://user-images.githubusercontent.com/90700891/225347885-490badee-0af0-477d-8ad7-5518688bdd61.png)
 
+L'affiche à l'entrée du Proto 204
+
 ![image](https://user-images.githubusercontent.com/90700891/189484797-8dfc72bd-afca-4fe2-b746-b5dbc6412581.png)
 
 # Ateliers
