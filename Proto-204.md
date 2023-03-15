@@ -2,8 +2,6 @@ Welcome to the exemples wiki!
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Sommaire:
-
 1. [Ateliers](#Ateliers)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
@@ -29,9 +27,12 @@ Sommaire:
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 ***
+
+Dans le proto 204 la partie garage pour le travail du bois avec Corinne, Adja et Jean-Marc
+
+![image](https://user-images.githubusercontent.com/90700891/225347885-490badee-0af0-477d-8ad7-5518688bdd61.png)
+
 ![image](https://user-images.githubusercontent.com/90700891/189484797-8dfc72bd-afca-4fe2-b746-b5dbc6412581.png)
-
-
 
 # Ateliers
 
