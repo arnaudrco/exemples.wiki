@@ -16,6 +16,24 @@ Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons fa
 
 Les Mac ne sont pas réputés pour être faciles à réparer ; et pourtant c'est possible ! Ici Jérôme a installé elementary OS https://elementary.io/fr/
 
+Il faudrait le tester avec un linux, par exemple elmentaryos installé sur un SSD 128Go.
+
+démarrer dessus avec la touche alt enfoncée et maintenue lors du démarrage, jusqu'à voir la pomme.
+Parfois il faut recommencer 2 ou 3 fois.
+
+lorsque ça fonctionner, tu verras de manière graphique les différents disques bootable.
+Le disque Linux sera marqué normalement avec une icône orange, et l'indication "boot EFI".
+
+lorsque tu auras pu démarrer le linux, voir si le meme problème est présent.
+
+Cela peut être je pense de l'oxydation au niveau du clavier (demander si du liquide est tombé accidentellement dessus).
+
+regarder aussi dans les préférences systèmes du  Mac, les différents  interfaces de saisies possible. verifier qu'elle est bien en Français (ou Français numérique).
+
+Chez Apple ils ne réparent pas les appareils de plus de 5 ans, au delà de 5 ans c'est considéré comme vintage, et ils n'ont plus les pièces.
+
+Mais il est possible de réparer avec d'autres circuits que Apple. Un mac de 2012 reste un très bon appareil !
+
 # Les tours PC sont faciles à équiper en logiciels libres 
 
 Nous disposons de logiciels libres ou gratuits sur PC 
