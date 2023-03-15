@@ -6,7 +6,6 @@ Welcome to the exemples wiki!
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
 * [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
-* [Banc électronique](#Banc)
 * [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
 * [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 * [Smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
