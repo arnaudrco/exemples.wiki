@@ -52,7 +52,9 @@ Pour tester des appareils susceptibles d'avoir une fuite de courant vers la terr
 
 ![image](https://user-images.githubusercontent.com/90700891/222676962-d774a2c8-ddde-45b0-af6c-00f5af3b7d17.png)
 
-# risques d'électrisationCapture d’écran du 2023-03-17 09-59-42
+Documentation [ici](https://github.com/arnaudrco/exemples/blob/main/PROTO/Leakage%20220V.pdf)
+
+# risques d'électrisation
 
 les fiches du repair café paris [ici](https://academie.repaircafeparis.fr/index.php/comprendre/les-risques/171-rce-02-le-risque-d-electrisation-par-un-outil-de-test)
 
