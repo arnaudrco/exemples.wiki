@@ -8,22 +8,22 @@ réparation. Les buts du projet sont :
 - pédagogique (encouragement des particuliers à ne pas jeter les objets mais également apprentissage de la
 réparation) ;
 - limitation des déchets en réparant des objets réparables.
+
 Les besoins du RCO vis-à-vis du SIOM pour mettre en œuvre ce projet :
-1. publicité autour de ce projet ;
-2. récupération par le RCO des objets à réparer parmi les objets déposés par les particuliers ;
-3. retour au SIOM des objets non utilisables (ceux qui ne sont pas réparables ou sur lesquels les pièces détachées
-utiles à la réparation d’autres objets auront été prélevées).
-1. Publicité autour du projet
+
+## publicité autour de ce projet 
 Indispensable pour que les particuliers sachent qu’ils peuvent ne pas jeter les objets. Il nous faut définir conjointement
 la forme de la publicité (communication du SIOM sur son site Internet / dans sa lettre mensuelle ? banderole fournie
 par le RCO à placer à la plateforme de Villejust ?)
-2. Récupération des objets à réparer
+## récupération par le RCO des objets à réparer parmi les objets déposés par les particuliers 
 Incontournable pour réparer les objets. Nécessite un contenant (armoire à étagère, par exemple, pour éviter que les
 objets soient dégradés en les jetant dans un bac) fermé ou abrité de la pluie. Le contenant doit être dimensionné pour
 la quantité d’objets à recevoir (flux à estimer, sachant que le RCO devra monter en puissance dans un premier temps).
 La quantité d’objets réparés et donc le dimensionnement sera vraisemblablement à faire évoluer avec la montée en
 puissance du projet.
-3. Retour au SIOM
+## retour au SIOM des objets non utilisables (ceux qui ne sont pas réparables ou sur lesquels les pièces détachées
+utiles à la réparation d’autres objets auront été prélevées).
+
 Tous les objets ne pourront pas être réparés. Certains seront réparés en prélevant des pièces détachées sur d’autres
 qui deviendront de facto irréparables. Ces restes de réparation devront être retournés au SIOM selon des modalités à
 définir. Ces modalités devront vraisemblablement évoluer avec la montée en puissance du projet, en parallèle de la
