@@ -12,7 +12,10 @@
 
 # Réparer une installation ancienne
 
-Comment réparer une installation ancienne ? Page en cours de construction
+Comment réparer une installation ancienne ? Page en cours de construction. Avant de faire de gros travaux vérifiez que l'eau ne s'infiltre pas dans votre installation !
+
+![image](https://user-images.githubusercontent.com/90700891/225859424-9724f388-e189-47b3-a624-de8e0b31bc3c.png)
+
 
 ## connecteurs automatiques
 
@@ -49,7 +52,7 @@ Pour tester des appareils susceptibles d'avoir une fuite de courant vers la terr
 
 ![image](https://user-images.githubusercontent.com/90700891/222676962-d774a2c8-ddde-45b0-af6c-00f5af3b7d17.png)
 
-# risques d'électrisation
+# risques d'électrisationCapture d’écran du 2023-03-17 09-59-42
 
 les fiches du repair café paris [ici](https://academie.repaircafeparis.fr/index.php/comprendre/les-risques/171-rce-02-le-risque-d-electrisation-par-un-outil-de-test)
 
