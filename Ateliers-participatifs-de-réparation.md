@@ -2,7 +2,7 @@
 
 https://www.repaircafe-orsay.org/nouvel-atelier-pour-le-prix-siom/
 
-Ateliers participatifs de réparation
+# Projet en cours des ateliers participatifs de réparation
 Le Repair Café d’Orsay (RCO) est lauréat de l’appel à projets 2022 du SIOM avec le projet d’ateliers participatifs de
 réparation. Les buts du projet sont :
 - pédagogique (encouragement des particuliers à ne pas jeter les objets mais également apprentissage de la
