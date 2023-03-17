@@ -1,5 +1,7 @@
 # Prix SIOM
 
+![image](https://user-images.githubusercontent.com/90700891/225836568-8d664449-0bb2-4782-998f-233c96bdedaa.png)
+
 https://www.repaircafe-orsay.org/nouvel-atelier-pour-le-prix-siom/
 
 # Projet en cours des ateliers participatifs de réparation
