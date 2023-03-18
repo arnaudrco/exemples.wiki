@@ -1,6 +1,6 @@
-# Prix SIOM
+Le bâtiment 204 à la faculté le long de l'Yvette ou "Proto 204" habite de nombreux ateliers du Repair Café Orsay
 
-![image](https://user-images.githubusercontent.com/90700891/225836568-8d664449-0bb2-4782-998f-233c96bdedaa.png)
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
@@ -20,6 +20,10 @@
 * [Tour et PC portables](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
 * [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+
+# Prix SIOM
+
+![image](https://user-images.githubusercontent.com/90700891/225836568-8d664449-0bb2-4782-998f-233c96bdedaa.png)
 
 https://www.repaircafe-orsay.org/nouvel-atelier-pour-le-prix-siom/
 
