@@ -91,7 +91,7 @@ https://www.repaircafe-orsay.org/reparer-un-four/
 
 ## Lave vaisselle
 
-![image](https://user-images.githubusercontent.com/90700891/226207123-b5adeba8-c2ed-4bc7-9ad3-8c185f3cecf4.png) 
+![image](https://user-images.githubusercontent.com/90700891/226207181-30329919-b71c-480e-8183-fe75a0c21595.png)
 
 Réalisée à l'aide de Thierry de Verrière le Buisson
 
