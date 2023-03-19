@@ -4,7 +4,7 @@ Le Repair Café Orsay dans la salle des Muses avenue St Laurent (Orsay)
 
 ![image](https://user-images.githubusercontent.com/90700891/226113182-017fd1d6-5a2c-4bd4-bdbc-94846e49120f.png)
 
-Le bâtiment 204 à la faculté le long de l'Yvette ou "Proto 204" habite de nombreux ateliers du Repair Café Orsay
+Le bâtiment 204 à la faculté le long de l'Yvette ou "Proto 204" abrite de nombreux ateliers du Repair Café Orsay
 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
