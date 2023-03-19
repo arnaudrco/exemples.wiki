@@ -34,7 +34,7 @@ Chez Apple ils ne réparent pas les appareils de plus de 5 ans, au delà de 5 an
 
 Mais il est possible de réparer avec d'autres circuits que Apple. Un mac de 2012 reste un très bon appareil !
 
-# Les tours PC sont faciles à équiper en logiciels libres 
+# Les tours PC sont faciles à équiper  
 
 Nous disposons de logiciels libres ou gratuits sur PC 
 
