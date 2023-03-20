@@ -35,6 +35,17 @@ Utilisez des quaternions pour modéliser les mouvements de votre capteur dans l'
 ![image](https://user-images.githubusercontent.com/90700891/226362008-05041786-d7ac-4458-80f5-543581e532e5.png)
 
 
+
+× | 1 | i | j | k
+-- | -- | -- | -- | --
+1 | i | j | k
+i | −1 | k | −j
+j | −k | −1 | i
+k | j | −i | −1
+
+
+
+
 Amusez vous à monter un servomoteur avec votre accéléromètre
 
 https://github.com/arnaudrco/exemples/blob/main/de-accelerometre/6050/6050.ino
