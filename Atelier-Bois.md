@@ -1,8 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-![image](https://user-images.githubusercontent.com/90700891/226319076-c8a178dd-e0e5-426d-9a05-0de730530e2e.png)
-
-
 1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
 1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
@@ -15,6 +12,17 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
+# affûtage
+
+apprenez à affûter vos outils de jardinage
+
+![image](https://user-images.githubusercontent.com/90700891/226319076-c8a178dd-e0e5-426d-9a05-0de730530e2e.png)
+
+une fois affûtée avec une lime queue de rat de 3 mm, une tronçonneuse découpe plus facilement 
+
+![image](https://user-images.githubusercontent.com/90700891/226320409-6f91b570-0dc7-4516-9c78-f3c99a3f97db.png)
+
+https://www.repaircafe-orsay.org/affutage-maison-des-muses/
 
 # Une étagère à épices
 
