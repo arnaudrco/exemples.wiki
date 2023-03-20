@@ -12,7 +12,7 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
-exemples sur le blog https://www.repaircafe-orsay.org/reparer-les-jouets/
+Ne jetez plus les jouets et les peluches ; ils se réparent ou se recousent facilement ; de nombreux exemples sur le blog https://www.repaircafe-orsay.org/reparer-les-jouets/
 
 ![image](https://user-images.githubusercontent.com/90700891/226273681-7430b59f-6236-4557-a10e-cf4fe1813ba6.png)
 
