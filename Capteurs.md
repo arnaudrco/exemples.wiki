@@ -30,6 +30,11 @@ ce sont des composants très répandus, économiques et efficaces
 
 [utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression
 
+Utilisez des quaternions pour modéliser les mouvements de votre capteur dans l'espace
+
+![image](https://user-images.githubusercontent.com/90700891/226362008-05041786-d7ac-4458-80f5-543581e532e5.png)
+
+
 Amusez vous à monter un servomoteur avec votre accéléromètre
 
 https://github.com/arnaudrco/exemples/blob/main/de-accelerometre/6050/6050.ino
