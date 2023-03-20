@@ -12,6 +12,8 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
+exemples sur le blog https://www.repaircafe-orsay.org/reparer-les-jouets/
+
 # Boite à histoire
 
 Il faut pouvoir ouvrir le jouet. Les petits appareils électroniques ont des pannes souvent très facile à réparer. Le bouton central de cette boite à histoire ne fonctionnait plus : Le gros bouton jaune tourne dans le vide.
