@@ -68,4 +68,6 @@ voila le nouveau conducteur installé dans la cabine ; les 2 modules et un esp n
 
 ![image](https://user-images.githubusercontent.com/90700891/219876455-45dfa085-398c-4d17-b690-7798f3dbb1b1.png)
 
+Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
 
