@@ -18,7 +18,7 @@ apprenez à affûter vos outils de jardinage
 
 ![image](https://user-images.githubusercontent.com/90700891/226319076-c8a178dd-e0e5-426d-9a05-0de730530e2e.png)
 
-une fois affûtée , une tronçonneuse découpe plus facilement. Une lime queue de rat de 3 ou 4 mm suffit en respectant la bonne orientation
+une fois affûtée , une tronçonneuse découpe plus facilement. Une lime queue de rat de 3 ou 4 mm suffit en respectant la bonne inclinaison
 
 ![image](https://user-images.githubusercontent.com/90700891/226320409-6f91b570-0dc7-4516-9c78-f3c99a3f97db.png)
 
