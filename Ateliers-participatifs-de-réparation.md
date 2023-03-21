@@ -56,3 +56,19 @@ qui deviendront de facto irréparables. Ces restes de réparation devront être 
 définir. Ces modalités devront vraisemblablement évoluer avec la montée en puissance du projet, en parallèle de la
 quantité d’objets récupérés.
 
+
+# Distribution 
+
+comment faire pour aider efficacement les étudiants ? comment faire pour aider efficacement les personnes en difficulté ? 
+
+la médiathèque de Palaiseau m'a conseillé  le PAN https://www.ville-palaiseau.fr/information-transversale/actualites/points-daccueil-numeriques-3371
+
+des pistes pour la distribution de PC sont à lister
+
+Paris-Saclay ( voir comment les sensibiliser )
+
+associations autour d'Orsay ( SNL, Secours Populaire Orsay...) , structures sociales Mairie
+
+associations autour de Palaiseau : Secours Populaire Palaiseau, PAN ...
+
+EMMAUS ( les Ulis )
