@@ -17,7 +17,7 @@ Les appareils portatifs ont des batteries souvent en panne ; elles sont souvent 
 
 ![image](https://user-images.githubusercontent.com/90700891/226549248-64311ab8-fd4e-4340-8b22-ef59c3cceaa0.png)
 
-J'ai installé une batterie de démarrage de voiture reliée sur soudeuse à point réglable par train d'impulsions 
+J'ai installé une batterie de démarrage de voiture reliée sur soudeuse à point réglable par train d'impulsions ; elle est dans le carton emballage de la batterie étiqueté  
 
 ![image](https://user-images.githubusercontent.com/90700891/226548287-62580d3d-6328-4e79-a80c-949fe089ba56.png)
 
