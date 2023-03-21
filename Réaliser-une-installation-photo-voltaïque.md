@@ -25,6 +25,10 @@ montage d'un panneau de petite taille sur un avant toit à Orsay. Les joints her
 
 ![image](https://user-images.githubusercontent.com/90700891/226349068-13907bd8-fc19-4874-b190-6cf85c84a6c6.png)
 
+le petit panneau est accroché côté ouest par un fil de fer de jardinage 
+
+![image](https://user-images.githubusercontent.com/90700891/226546542-a7124024-5379-45d6-ba61-0c0ec4ffe7d8.png)
+
 montage d'un panneau de 2 m2 à Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/216955740-01659789-d64b-4b61-a552-9bb4dcecacc3.png)
@@ -127,7 +131,7 @@ La batterie, le régulateur et le booster ( en rouge à droite ) qu'il reste à 
 Vue de l'installation avec un boitier (ouvert)
 
 ![image](https://user-images.githubusercontent.com/90700891/203560585-88838462-b16b-4478-8f58-12db99b2fbe9.png)
-
+Capture d’écran du 2023-03-21 08-56-11
 L'électronique existante du chauffe eau  est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
 
 ![image](https://user-images.githubusercontent.com/90700891/197400214-f4ceacad-5fa6-406b-b752-9142e7449779.png)
@@ -147,7 +151,7 @@ J'ai réalisé une adaptation d'impédance pour attaquer une des résistances du
 le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur (booster). Le rendement de l'élévateur est annoncé à 96% pour un module DC-DC  
 
 ![image](https://user-images.githubusercontent.com/90700891/200559792-ee3598c5-2fc8-42e9-b1d3-85e88213c9be.png)
-
+Capture d’écran du 2023-03-21 08-56-11
 
 L'alimentation d'un chauffe eau avec une seule phase est pratique pour stoker du surplus d’énergie solaire. Pour le 300 litres, le constructeur indique 5 heures de chauffe avec 3 résistances : nous stockons de l'énergie pendant 15 heures avec un surplus de 1000W
 
@@ -210,7 +214,7 @@ Aller plus loin avec l'Anumby pour optimiser votre installation et utiliser un P
 
 Si le signal de commutation heure pleine heure creuse HC/HP n'est pas activé, nous utilisons le PVrouteur pour envoyer l'excédent d'énergie dans le ballon d'eau chaude Capture d’écran du 2022-11-25 15-29-10
 
-Fred utilise le contacteur hc/hp pour alCapture d’écran du 2022-11-25 15-29-10lumer son chauffe-eau, le contacteur est commandé par le logiciel libre domoticz. 
+Fred utilise le contacteur hc/hp pour alCapture d’écran du 2022-11-25 15-29-10lumer son chauffe-eau, le contacteur est commandé par le logiciel libre domoticz. Capture d’écran du 2023-03-21 08-56-11
 
 ## Maison intelligente
 
@@ -257,5 +261,5 @@ présentation pdf [ici](https://github.com/arnaudrco/exemples/blob/main/pv2022-1
 https://github.com/arnaudrco/exemples/blob/main/README.md
 ![image](https://user-images.githubusercontent.com/90700891/207047954-8c5a1053-abfb-46d8-8914-d9b8ec940924.png)
 
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)Capture d’écran du 2023-03-21 08-56-11
 
