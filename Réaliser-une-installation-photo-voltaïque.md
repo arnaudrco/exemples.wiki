@@ -29,9 +29,6 @@ le petit panneau est accroché côté ouest par un fil de fer de jardinage
 
 ![image](https://user-images.githubusercontent.com/90700891/226546542-a7124024-5379-45d6-ba61-0c0ec4ffe7d8.png)
 
-![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
-
-
 montage d'un panneau de 2 m2 à Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/216955740-01659789-d64b-4b61-a552-9bb4dcecacc3.png)
@@ -203,6 +200,7 @@ Exemple d'une installation faite à Orsay en autoconsommation avec un panneau d'
 
 ![image](https://user-images.githubusercontent.com/90700891/202686647-467c810d-2207-41ff-ad7d-e14d5380692b.png)
 
+![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
 Les connecteurs ne sont pas tous normalisés, en montant un connecteur CM4, j'ai transformé les prises
 ![image](https://user-images.githubusercontent.com/90700891/202744250-929f2f54-0705-4e32-9423-241bd3a9cc47.png)
 
@@ -227,6 +225,7 @@ Démonstrateur pédagogique de maison solaire de Philippe J
 
 
 
+![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
  
 pour l'orientation EST OUEST En France en Moyenne sur l'Année https://www.objetsolaire.com/que-penser-d-une-exposition-est-ouest-pour-une-installation-photovoltaique.html
@@ -255,6 +254,7 @@ Fiche technique d'un panneau installé à Bures donnée constructeur  http://www
 
 Ce panneau est doté d'une triple couche amorphe et monocristallin
 
+![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
 ![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
 
 Formulaire de déclaration ENEDIS [ici](https://www.fournisseurs-electricite.com/sites/fournisseurs-electricite.com/files/2021-08/Enedis-FOR-RAC_43E.pdf)
