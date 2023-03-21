@@ -29,6 +29,9 @@ le petit panneau est accroché côté ouest par un fil de fer de jardinage
 
 ![image](https://user-images.githubusercontent.com/90700891/226546542-a7124024-5379-45d6-ba61-0c0ec4ffe7d8.png)
 
+![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
+
+
 montage d'un panneau de 2 m2 à Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/216955740-01659789-d64b-4b61-a552-9bb4dcecacc3.png)
