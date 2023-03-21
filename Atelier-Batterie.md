@@ -10,6 +10,21 @@ Sommaire:
 
 Les batteries électriques sont de plus en plus présentes dans notre quotidien. Nous avions déjà commencé lors de la journée zéro déchet à faire de la récupération pour les éléments non endommagés et à réparer l’électronique de commande. Nous avons 2 soudeuses à point pour assembler des éléments au lithium. Il est déjà possible de recharger des piles alcalines classiques avec des chargeurs à impulsion ( [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) comme pour les batteries au plomb). Pour les éléments au lithium rechargeables qui sont endommagés, cela marche aussi !
 
+
+# SOUDEUSE à POINT réglable par impulsions
+
+Les appareils portatifs ont des batteries souvent en panne ; elles sont souvent constitués d'éléments standards ; on peut les réparer 
+
+![image](https://user-images.githubusercontent.com/90700891/226549248-64311ab8-fd4e-4340-8b22-ef59c3cceaa0.png)
+
+J'ai installé une batterie de démarrage de voiture reliée sur soudeuse à point réglable par train d'impulsions 
+
+![image](https://user-images.githubusercontent.com/90700891/226548287-62580d3d-6328-4e79-a80c-949fe089ba56.png)
+
+voir la vidéo
+
+https://github.com/arnaudrco/exemples/blob/main/PROTO/soudure.mp4
+
 # trottinette électrique
 
 La trottinette électrique utilise un pack  d'éléments standards assembles dans un boîtier étanche. Le montage n'est pas facile mais nous avons une soudeuse spéciale (soudure par point) pour les fixer qui fait des étincelles ! 
