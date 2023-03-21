@@ -1,10 +1,5 @@
 # Robot à réseau de neurones
 
-le robot peut reconnaître des panneaux
-
-![image](https://user-images.githubusercontent.com/90700891/226553077-8552ba7d-3cc9-4fed-9d02-302aa362ebb3.png)
-# Robot à réseau de neurones
-
 ## réseau de neurones
 
 Le code du programme de reconnaissance de formes du Robot Service Jeunesse 2023 est [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py)
@@ -30,8 +25,24 @@ Orange Pi AI Stick Lite Lightspeeur NPU
 **2.8 TOPS**
 
 
+
+# applications
+
+les applis sont bluffantes pour un matériel très économique 
+
+
 Documentation Sipeed Maix M1s [ici](https://wiki.sipeed.com/hardware/en/maix/m1s/other/start.html)
 ![image](https://user-images.githubusercontent.com/90700891/225840590-3b1a0640-b95a-4407-8eb1-91449aa9591a.png)
 
+https://maixhub.com/welcome
+
+les cartes MAIX ( K210 ) fournissent des réseaux (nn) ; une application panneaux de signalisation : le robot peut reconnaître des panneaux
+
+![image](https://user-images.githubusercontent.com/90700891/226553077-8552ba7d-3cc9-4fed-9d02-302aa362ebb3.png)
+# Robot à réseau de neurones
+
+reconnaissance de caractères manuscripts
+
+https://dl.sipeed.com/shareURL/MAIX/M1s/M1s_Dock/7_Firmware/demo_bin/tinymaix_mnist_demo
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
