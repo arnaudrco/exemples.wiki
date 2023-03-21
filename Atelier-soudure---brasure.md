@@ -2,6 +2,7 @@ Atelier soudure brasure avec réalisations et réparations
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
+voir aussi soudeuse-à-point-réglable-par-impulsions [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie#soudeuse-%C3%A0-point-r%C3%A9glable-par-impulsions)
 
 # Réalisations
 
