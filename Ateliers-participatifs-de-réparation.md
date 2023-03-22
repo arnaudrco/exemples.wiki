@@ -73,10 +73,10 @@ associations autour de Palaiseau : Secours Populaire Palaiseau, PAN ...
 
 EMMAUS ( les Ulis )
 
-# Travaux universitaire
+# Travaux universitaires
 
-Nous avons  de plus en plus la présence de repair café au sein des universités ou des associations extérieures qui collaborent avec  pour favoriser le recyclage  ou la réparation de ces matériels.
+"Nous avons  de plus en plus la présence de repair café au sein des universités ou des associations extérieures qui collaborent avec  pour favoriser le recyclage  ou la réparation de ces matériels".
 
-Mémoire d'Adja (analyse sociologique et cas pratique à finir) [ici](https://github.com/arnaudrco/exemples/blob/main/PROTO/R%C3%A9daction%20m%C3%A9moire.docx)
+Extrait du mémoire d'Adja (analyse sociologique et cas pratique à finir) [ici](https://github.com/arnaudrco/exemples/blob/main/PROTO/R%C3%A9daction%20m%C3%A9moire.docx)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
