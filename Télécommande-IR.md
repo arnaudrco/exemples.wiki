@@ -64,7 +64,7 @@ il faut relever les codes pour l'adapter à sa propre télécommande ; intégrat
 
 ![image](https://user-images.githubusercontent.com/90700891/219606784-119ed4e3-eb8e-492f-ab25-80c07f6a8358.png)
 
-voila le nouveau conducteur installé dans la cabine ; les 2 modules et un esp n'ont coûté que quelques euros
+voila le nouveau conducteur installé dans la cabine ; les 2 modules et un esp ( esp8266 mini D1) n'ont coûté que quelques euros
 
 ![image](https://user-images.githubusercontent.com/90700891/219876455-45dfa085-398c-4d17-b690-7798f3dbb1b1.png)
 
