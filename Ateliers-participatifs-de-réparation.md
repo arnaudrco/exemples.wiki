@@ -79,7 +79,7 @@ EMMAUS ( les Ulis )
 
 ## logistique
 
-l'atelier avec ses nouvelles armoires 
+l'atelier avec ses nouvelles armoires à droite et à gauche les stocks de nouvelles pièces détachées
 
 ![image](https://user-images.githubusercontent.com/90700891/227163423-22bf86ce-61e9-4856-b7af-297aed1af3a1.png)
 
