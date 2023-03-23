@@ -73,7 +73,30 @@ associations autour de Palaiseau : Secours Populaire Palaiseau, PAN ...
 
 EMMAUS ( les Ulis )
 
-# Travaux universitaires
+# recyclable PC
+
+en reprenant le cycle proposé par Bertrand et en l'adaptant pour le recyclable PC je propose de faire 3 stades différents de traitement
+
+- des PC en cours de réparation >> ATELIER dans des sacs avec le plus d'accessoires possibles
+
+- des pièces détachées >> ATELIER dans des armoires
+
+- des sacoches de PC  fonctionnellement opérationnels >> GARAGE pour David et tous ceux qui en ont besoin
+
+le stade 1 est celui des PC que nous recevons
+
+le stade 2 sera de la récupération pour tous les éléments manquants ( sacoches, alimentations portables... ) 
+
+le stade 3 est celui des PC que nous donnons, le but est de passer le plus vite possible à ce stade, même si certaines fonctionnalités non essentielles manquent ( batterie à plat, écran avec quelques lignes mortes : à définir et à faire évoluer suivant expérience acquise )
+
+Nous avons reçu des péniches d'opticiens par Jean Marc pour les toutes petites pièces
+
+Nous avons aussi reçu d'une personne travaillant à côté ( réception matériel fac ) des pièces détachées
+
+Il va manquer des pièces comme des SSD modernes ( 15€ environ ), des barrettes mémoires modernes ( DDR3 ou DDR4 à 10€ pour la tour PC d'Ulrich ), des touches ou des autocollants pour refaire des touches ( stock à la maison que j'ai apporté pour Jérôme et ses Mac ) : je propose d'acheter les pièces en de demander aux bénéficiaires de donner dans la boite à dons qui seront centralisés pour Bertrand
+
+
+## Travaux universitaires
 
 "Nous avons  de plus en plus la présence de repair café au sein des universités ou des associations extérieures qui collaborent avec  pour favoriser le recyclage  ou la réparation de ces matériels".
 
