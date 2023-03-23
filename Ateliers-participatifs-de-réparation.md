@@ -77,6 +77,12 @@ associations autour de Palaiseau : Secours Populaire Palaiseau, PAN ...
 
 EMMAUS ( les Ulis )
 
+## logistique
+
+l'atelier avec ses nouvelles armoires 
+
+![image](https://user-images.githubusercontent.com/90700891/227163423-22bf86ce-61e9-4856-b7af-297aed1af3a1.png)
+
 https://www.repaircafe-orsay.org/recyclage-au-proto/
 
 en reprenant le cycle proposé par Bertrand et en l'adaptant pour le recyclable PC je propose de faire 3 stades différents de traitement
