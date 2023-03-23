@@ -22,6 +22,8 @@ Une installation de soudeuse à point réglable par impulsions à également ét
 
 # soudeuse à point réglable par impulsions
 
+![image](https://user-images.githubusercontent.com/90700891/227153222-f37ec97b-5c9d-422e-8c10-60a2b5db2028.png)
+
 Les appareils portatifs ont des batteries souvent en panne ; elles sont souvent constitués d'éléments standards ; on peut les réparer 
 
 ![image](https://user-images.githubusercontent.com/90700891/226549248-64311ab8-fd4e-4340-8b22-ef59c3cceaa0.png)
