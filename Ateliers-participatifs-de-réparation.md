@@ -75,6 +75,8 @@ EMMAUS ( les Ulis )
 
 # recyclable PC
 
+https://www.repaircafe-orsay.org/recyclage-au-proto/
+
 en reprenant le cycle proposé par Bertrand et en l'adaptant pour le recyclable PC je propose de faire 3 stades différents de traitement
 
 - des PC en cours de réparation >> ATELIER dans des sacs avec le plus d'accessoires possibles
@@ -93,7 +95,7 @@ Nous avons reçu des péniches d'opticiens par Jean Marc pour les toutes petites
 
 Nous avons aussi reçu d'une personne travaillant à côté ( réception matériel fac ) des pièces détachées
 
-Il va manquer des pièces comme des SSD modernes ( 15€ environ ), des barrettes mémoires modernes ( DDR3 ou DDR4 à 10€ pour la tour PC d'Ulrich ), des touches ou des autocollants pour refaire des touches ( stock à la maison que j'ai apporté pour Jérôme et ses Mac ) : je propose d'acheter les pièces en de demander aux bénéficiaires de donner dans la boite à dons qui seront centralisés pour Bertrand
+Il va manquer des pièces comme des SSD modernes ( 15€ environ ), des barrettes mémoires modernes ( DDR3 ou DDR4 à 10€ pour la tour PC d'Ulrich ), des touches ou des autocollants pour refaire des touches ( stock à la maison que j'ai apporté pour Jérôme et ses Mac ) : je propose d'acheter les pièces en de demander aux bénéficiaires de donner dans la boite les dons qui seront centralisés pour Bertrand
 
 
 ## Travaux universitaires
