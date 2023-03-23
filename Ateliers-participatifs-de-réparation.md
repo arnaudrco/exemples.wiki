@@ -57,7 +57,11 @@ définir. Ces modalités devront vraisemblablement évoluer avec la montée en p
 quantité d’objets récupérés.
 
 
-# Distribution 
+
+
+# Recyclable PC
+
+## Distribution 
 
 comment faire pour aider efficacement les étudiants ? comment faire pour aider efficacement les personnes en difficulté ? 
 
@@ -72,8 +76,6 @@ associations autour d'Orsay ( SNL, Secours Populaire Orsay...) , structures soci
 associations autour de Palaiseau : Secours Populaire Palaiseau, PAN ...
 
 EMMAUS ( les Ulis )
-
-# recyclable PC
 
 https://www.repaircafe-orsay.org/recyclage-au-proto/
 
