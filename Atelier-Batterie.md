@@ -42,7 +42,7 @@ https://github.com/arnaudrco/exemples/blob/main/PROTO/soudure.mp4
 mode d'emploi de Michel [ici](https://github.com/arnaudrco/exemples/blob/main/2022-12-18_mise%20en%20route%20Testeur%20de%2018650.pdf)
 
 ![image](https://user-images.githubusercontent.com/90700891/212460462-f92d117d-b4e4-47f1-a8bb-69fc5b5ed691.png)
-Les batteries sous forme de bloc des powerbank peuvent aussi revivre
+Les batteries sous forme de bloc des powerbanks peuvent aussi revivre
 
 ![image](https://user-images.githubusercontent.com/90700891/227504481-7d3b4007-8ebf-4ad4-9bb0-3e1c197bc04b.png)
 
