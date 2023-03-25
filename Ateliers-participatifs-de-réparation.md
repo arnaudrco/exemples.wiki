@@ -31,6 +31,10 @@ Le bâtiment 204 à la faculté le long de l'Yvette ou "Proto 204" abrite de nom
 
 https://www.repaircafe-orsay.org/nouvel-atelier-pour-le-prix-siom/
 
+Prix SIOM [ici](https://github.com/arnaudrco/exemples/wiki/SIOM)
+
+![image](https://user-images.githubusercontent.com/90700891/227706207-a1d32490-4477-4449-ab98-bc2dc87d7f8e.png)
+
 # Projet en cours des ateliers participatifs de réparation
 Le Repair Café d’Orsay (RCO) est lauréat de l’appel à projets 2022 du SIOM avec le projet d’ateliers participatifs de
 réparation. Les buts du projet sont :
@@ -98,6 +102,9 @@ le stade 1 est celui des PC que nous recevons
 le stade 2 sera de la récupération pour tous les éléments manquants ( sacoches, alimentations portables... ) 
 
 le stade 3 est celui des PC que nous donnons, le but est de passer le plus vite possible à ce stade, même si certaines fonctionnalités non essentielles manquent ( batterie à plat, écran avec quelques lignes mortes : à définir et à faire évoluer suivant expérience acquise )
+
+![image](https://user-images.githubusercontent.com/90700891/227706137-80aaffe1-efa1-4ce0-b0b7-b3051a53ff8d.png)
+
 
 Nous avons reçu des péniches d'opticiens par Jean Marc pour les toutes petites pièces
 
