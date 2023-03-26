@@ -71,10 +71,6 @@ http://www.siom.fr/appel-a-projets-participatifs/
 
 ![image](https://user-images.githubusercontent.com/90700891/198252728-cfb8d2d3-c960-4439-bdb5-7689ccb1a792.png)
 
-Pour ajouter des ajouter des articles ou ou des pages wiki
-
-https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles
-
 Atelier batterie ( Maxime )
 
 ![image](https://user-images.githubusercontent.com/90700891/198523861-ffee6f81-1d6e-445f-982d-e91c13f8b7ba.png)
@@ -83,5 +79,5 @@ Elements 18650 assemblés
 
 ![image](https://user-images.githubusercontent.com/90700891/198523994-25b4ad7d-2528-44b9-b8b7-c34d36f26e70.png)
 
-
+Le site est participatif ; pour ajouter des ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
