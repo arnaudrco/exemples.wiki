@@ -119,4 +119,6 @@ Il va manquer des pièces comme des SSD modernes ( 15€ environ ), des barrette
 
 Extrait du mémoire d'Adja (analyse sociologique et cas pratique à finir) [ici](https://github.com/arnaudrco/exemples/blob/main/PROTO/R%C3%A9daction%20m%C3%A9moire.docx)
 
+Le site est participatif ; pour ajouter des ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
