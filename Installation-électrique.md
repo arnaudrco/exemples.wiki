@@ -9,6 +9,11 @@
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 * [Convertisseur de tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 ***
+# Obsolescence des installations
+
+une nouvelle télévision et les anciens appareils ne fonctionnent plus : ne les jetez pas. Avec un adaptateur Peritel , un ancien lecteur de DVD est connecté à une nouvelle télévision 
+
+![image](https://user-images.githubusercontent.com/90700891/228756161-d62eb70e-2e07-4e95-b7d8-5926c9272c5a.png)
 
 # Réparer une installation ancienne
 
