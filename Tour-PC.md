@@ -12,9 +12,11 @@ Sommaire:
 Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons facilement des anciennes tours à réparer, cela fournit un équipement informatique de qualité ... et c'est facile à réparer !
 
 
+# Anciens PC
 
+![image](https://user-images.githubusercontent.com/90700891/228758540-5e3db43a-7ab6-42c1-b0c9-360279e866e8.png)
 
-
+Témoignage reçu : "Merci au RepairCafé , MonEpiceRit à Palaiseau aura , enfin, un portable sous Linux, ram 2Go intel core i3 pour les distributions déportées".
 
 # Mac portable
 
