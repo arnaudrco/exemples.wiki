@@ -12,6 +12,24 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
+# Un tour à bois 
+
+![image](https://user-images.githubusercontent.com/90700891/228755215-68101296-6a78-419a-b3b6-b1fd29945a65.png)
+
+Premières réflexions d'un membre du RCO :
+Magnifique proposition.
+1: sur le fond, cela éloigné le RC de sa vocation et le rapproche encore un peu plus du FabLab. Ce n'est pas incompatible, je dirai même que c'est la vocation compte tenu de la typologie des membres du RC d'aller vers ce type de structure.
+2: sur la forme et de mon expérience au HATLAB: ce type de machine pose beaucoup de question sur l'org1nisation:
+Qui a le droit de s'en servir, qui fait la formation et comment suit-on le fait que la personne formée reste competente?
+Qu'à t'ont le droit de faire dessus
+Qui a la responsabilité de maintenir la machine en route?
+
+De plus, le type de tour que l'on trouve dans les fablab sont souvent des tours à bois, avec usage de gouge manuelle.
+
+Ici, on est sur un petit tour industriel... mais industriel quand même. Ainsi, la mise au norme en terme de protection de l'utilisateur (mise en place de carénage) reste à faire.
+
+
+
 # affûtage
 
 apprenez à affûter vos outils de jardinage
