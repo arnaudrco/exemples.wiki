@@ -50,9 +50,13 @@ Intel Neural Stick 2 Intel Movidius Myriad X 16 SHAVE cores
 Orange Pi AI Stick Lite Lightspeeur NPU
 **2.8 TOPS**
 
-Le traitement neuronal est effectué par un processeur (KPU) spécifique
+Le traitement neuronal est effectué par un processeur (KPU) spécifique traitant par tranches (layer) le calcul tensorflow
 
 ![image](https://user-images.githubusercontent.com/90700891/229030408-319c46aa-c8b5-4215-a599-2ebcbb892fd6.png)
+
+l'architecture complète
+
+![image](https://user-images.githubusercontent.com/90700891/229032085-a86799f0-e7e8-4340-bc83-7a8377a02a0a.png)
 
 # applications
 
