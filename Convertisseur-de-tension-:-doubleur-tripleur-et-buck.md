@@ -178,9 +178,13 @@ Le courant ne passe que si la tension du panneau est supérieure à une tension 
 
 ![image](https://user-images.githubusercontent.com/90700891/229269588-bdb60671-6146-41c2-b50a-64f534ae4167.png)
 
-En ajoutant une boucle positive de réaction entre la sortie et l'entrée avec une résistance (89 Kohms) , les oscillations PWM commencent à apparaître ; voici le montage réalisé 
+En ajoutant une boucle positive de réaction entre la sortie et l'entrée avec une résistance (89 Kohms) , les oscillations PWM commencent à apparaître ; en utilisant une LED sur la sortie du comparateur je vois les oscillations apparaître avec la résistance ajustable de 2 Kohms
 
 ![image](https://user-images.githubusercontent.com/90700891/229269237-a52c8d13-b012-48a2-aed7-db8d5b31d9d8.png)
+
+voici le montage du switch réalisé sur une petite plaque d’époxy ; le circuit LM741 est caché sous les 2 resistances ; avec un boost j'ai réalisé un convertisseur pour mes panneaux solaires quelques euros !
+
+![image](https://user-images.githubusercontent.com/90700891/229289302-4cc45221-2570-4260-9226-b07aa63347ae.png)
 
 
 Aller plus loin https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT
