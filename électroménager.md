@@ -67,11 +67,15 @@ voir le récit de la réparation sur https://www.repaircafe-orsay.org/reparation
 
 ## radiateur électrique
 
+Sous tension, l'afficheur clignote et affiche 16.02. Le problème est connu. Résolu par le remplacement d'un condensateur 470 nF, écartement des pattes de 22,5 mm (ex : 0,47 µF Wima mkp x2 305V). 
+
 ![image](https://user-images.githubusercontent.com/90700891/229291440-84ec69dd-0644-4d4b-ba5a-de075d4b8e00.png)
 
 un simple condensateur à l'intérieur du radiateur à changer et il remarche !
 
 ![image](https://user-images.githubusercontent.com/90700891/229291227-502d31bf-9b07-4b76-b59f-4e10f2475019.png)
+
+Le condensateur (cercle rouge) est plus résistant (450 V) mais plus gros : il a été soudé sur l'autre face du contrôleur électronique
 
 
 ## Téléviseur
