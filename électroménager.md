@@ -65,6 +65,15 @@ voir le récit de la réparation sur https://www.repaircafe-orsay.org/reparation
 
 # Gros électroménager 
 
+## radiateur électrique
+
+![image](https://user-images.githubusercontent.com/90700891/229291069-5f88a22d-980b-4cd0-b951-0b4fba493216.png)
+
+un simple condensateur à l'intérieur du radiateur à changer et il remarche !
+
+![image](https://user-images.githubusercontent.com/90700891/229291227-502d31bf-9b07-4b76-b59f-4e10f2475019.png)
+
+
 ## Téléviseur
 
 Un écran noir, un écran qui clignote ? c'est une panne fréquente ; l'allumage de l'écran a été réparé après démontage, vérification des tensions, nettoyage des connecteurs ... et il est reparti !
