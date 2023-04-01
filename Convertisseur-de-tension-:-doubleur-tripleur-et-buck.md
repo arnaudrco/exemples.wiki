@@ -174,7 +174,11 @@ Un circuit comparateur comme le LM 741 est très utile pour créer des impulsion
 
 ![image](https://user-images.githubusercontent.com/90700891/229269278-d6b1057f-3d7a-4dc5-950d-5bd49cf27940.png)
 
-voici le montage réalisé 
+Le courant ne passe que si la tension du panneau est supérieure à une tension de référence : pour un panneau de 18V, j'ai choisi 15 V pour bloquer la sortie du convertisseur "boost"
+
+![image](https://user-images.githubusercontent.com/90700891/229269588-bdb60671-6146-41c2-b50a-64f534ae4167.png)
+
+En ajoutant une boucle positive de réaction entre la sortie et l'entrée avec une résistance (89 Kohms) , les oscillations PWM commencent à apparaître ; voici le montage réalisé 
 
 ![image](https://user-images.githubusercontent.com/90700891/229269237-a52c8d13-b012-48a2-aed7-db8d5b31d9d8.png)
 
