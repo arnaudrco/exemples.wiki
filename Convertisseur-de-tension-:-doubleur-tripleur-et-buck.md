@@ -168,6 +168,17 @@ Je simule le circuit LT1243 sous LTSpice
 
 LT1243 se trouve dans la librairie https://github.com/evenator/LTSpice-Libraries et le code LTSpice [ici](https://github.com/arnaudrco/exemples/tree/main/connaitre-sa-consommation/PWM/PWM_(Buck))
 
+# Montage avec inductance et PWM
+
+Un circuit comparateur comme le LM 741 est très utile pour créer des impulsions PMW 
+
+![image](https://user-images.githubusercontent.com/90700891/229269278-d6b1057f-3d7a-4dc5-950d-5bd49cf27940.png)
+
+voici le montage réalisé 
+
+![image](https://user-images.githubusercontent.com/90700891/229269237-a52c8d13-b012-48a2-aed7-db8d5b31d9d8.png)
+
+
 Aller plus loin https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
