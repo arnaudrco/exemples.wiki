@@ -156,7 +156,7 @@ Pour aller plus loin, nous allons regarder les convertisseurs (Step-down convert
 la tension augmente fortement : 30 V pour la sortie de la self 0.03 mH sur une résistance de 670 ohms sans filtrage de sortie 
 
 ![image](https://user-images.githubusercontent.com/90700891/220694352-0247bbb5-2b7f-49e2-b709-857fa983d474.png)
-
+une
 
 Il existe des circuits pour réaliser des conversions buck
 
@@ -174,7 +174,7 @@ Un circuit comparateur comme le LM 741 est très utile pour créer des impulsion
 
 ![image](https://user-images.githubusercontent.com/90700891/229269278-d6b1057f-3d7a-4dc5-950d-5bd49cf27940.png)
 
-Le courant ne passe que si la tension du panneau est supérieure à une tension de référence : pour un panneau de 18V, j'ai choisi 15 V pour bloquer la sortie du convertisseur "boost"
+Le courant ne passe que si la tension du panneau est supérieure à une tension de référence : pour un panneau de 18V, j'ai choisi 15 V pour bloquer la sortie du convertisseur "boost" à l'aide d'un transistor MOSFET N.
 
 ![image](https://user-images.githubusercontent.com/90700891/229269588-bdb60671-6146-41c2-b50a-64f534ae4167.png)
 
