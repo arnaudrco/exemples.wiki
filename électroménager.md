@@ -67,7 +67,7 @@ voir le récit de la réparation sur https://www.repaircafe-orsay.org/reparation
 
 ## radiateur électrique
 
-![image](https://user-images.githubusercontent.com/90700891/229291069-5f88a22d-980b-4cd0-b951-0b4fba493216.png)
+![image](https://user-images.githubusercontent.com/90700891/229291440-84ec69dd-0644-4d4b-ba5a-de075d4b8e00.png)
 
 un simple condensateur à l'intérieur du radiateur à changer et il remarche !
 
