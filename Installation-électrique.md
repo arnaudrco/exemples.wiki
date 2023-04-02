@@ -65,4 +65,8 @@ les fiches du repair café paris [ici](https://academie.repaircafeparis.fr/index
 
 ![image](https://user-images.githubusercontent.com/90700891/222916467-e6673f36-dff2-4618-ab20-cb108208b91a.png)
 
+# Protection pour la salle des Muses à Orsay
+
+Un disjoncteur spécial a été installé au fond de notre placard. Le premier sur la droite en rentrant dans la salle. Sous ce disjoncteur, toujours au fond du placard, se trouvent 2 prises de courant, toujours au fond du placard. Nous utiliserons ces 2 prises pour toute opération risquant de provoquer une disjonction. Toutes les autres prises de la salle ne doivent être utilisées que pour des opérations sans risque. Par exemple pour un téléphone, un ordinateur ou un fer à souder. Mais surtout pas d'appareil risquant de provoquer une disjonction.
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
