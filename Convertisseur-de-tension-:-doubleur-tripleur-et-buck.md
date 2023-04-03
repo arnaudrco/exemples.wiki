@@ -170,7 +170,7 @@ LT1243 se trouve dans la librairie https://github.com/evenator/LTSpice-Libraries
 
 # Montage avec inductance et PWM
 
-Un circuit comparateur comme le LM 741 est très utile pour créer des impulsions PMW 
+Un circuit comparateur comme le LM 741 est très utile pour créer des impulsions PWM 
 
 ![image](https://user-images.githubusercontent.com/90700891/229269278-d6b1057f-3d7a-4dc5-950d-5bd49cf27940.png)
 
@@ -192,6 +192,6 @@ https://user-images.githubusercontent.com/90700891/229443352-5fa2b8bf-28d5-43d4-
 
 
 
-Aller plus loin https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT
+Aller plus loin avec les convertisseurs optimisés [MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
