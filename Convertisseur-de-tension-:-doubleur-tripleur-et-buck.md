@@ -186,7 +186,7 @@ voici le montage du switch réalisé sur une petite plaque d’époxy ; le circu
 
 ![image](https://user-images.githubusercontent.com/90700891/229289302-4cc45221-2570-4260-9226-b07aa63347ae.png)
 
-Le régulateur est monté sur une résistance de test : la diode LED indique la sortie de la tension sur la résistance
+Le régulateur est monté sur une résistance de test ; la diode LED indique la sortie de la tension sur la résistance ; elle s'allume lorsque la tension d'entrée est suffisante et s'éteint dès que la tension est inférieure au seuil réglable par le potentiomètre ( 2 Kohms )
 
 https://user-images.githubusercontent.com/90700891/229443352-5fa2b8bf-28d5-43d4-a368-5fac88e03915.mp4
 
