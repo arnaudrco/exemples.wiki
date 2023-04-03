@@ -186,6 +186,9 @@ voici le montage du switch réalisé sur une petite plaque d’époxy ; le circu
 
 ![image](https://user-images.githubusercontent.com/90700891/229289302-4cc45221-2570-4260-9226-b07aa63347ae.png)
 
+https://user-images.githubusercontent.com/90700891/229443352-5fa2b8bf-28d5-43d4-a368-5fac88e03915.mp4
+
+
 
 Aller plus loin https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT
 
