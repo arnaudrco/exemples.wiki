@@ -77,7 +77,9 @@ https://dl.sipeed.com/shareURL/MAIX/M1s/M1s_Dock/7_Firmware/demo_bin/tinymaix_mn
 
 ## installation Python
 
-Test de l'installation de maixpy3
+Test de l'installation de maixpy3 https://github.com/sipeed/MaixPy3
+
+![image](https://user-images.githubusercontent.com/90700891/229555749-36197f77-0004-400c-8f6c-1717dbfd73be.png)
 
 sudo apt update && sudo apt install libjpeg-dev gcc libopencv-dev -qq -y && wget http://mirrors.kernel.org/ubuntu/pool/main/libf/libffi/libffi6_3.2.1-8_amd64.deb && sudo apt install ./libffi6_3.2.1-8_amd64.deb -qq -y
 
@@ -86,6 +88,8 @@ pip install pybind11
 python3 -m pip install pybind11 
 
 python3 -m pip install maixpy3
+
+Il reste des réglages à faire mais c'est renversant !
 
 ![image](https://user-images.githubusercontent.com/90700891/229554339-e6d566fb-f1ee-4b40-a0e6-f521b746c72f.png)
 
