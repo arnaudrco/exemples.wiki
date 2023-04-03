@@ -75,4 +75,19 @@ reconnaissance de caractères manuscripts
 
 https://dl.sipeed.com/shareURL/MAIX/M1s/M1s_Dock/7_Firmware/demo_bin/tinymaix_mnist_demo
 
+## installation Python
+
+Test de l'installation de maixpy3
+
+sudo apt update && sudo apt install libjpeg-dev gcc libopencv-dev -qq -y && wget http://mirrors.kernel.org/ubuntu/pool/main/libf/libffi/libffi6_3.2.1-8_amd64.deb && sudo apt install ./libffi6_3.2.1-8_amd64.deb -qq -y
+
+pip install pybind11
+
+python3 -m pip install pybind11 
+
+python3 -m pip install maixpy3
+
+![image](https://user-images.githubusercontent.com/90700891/229554339-e6d566fb-f1ee-4b40-a0e6-f521b746c72f.png)
+
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
