@@ -172,7 +172,7 @@ LT1243 se trouve dans la librairie https://github.com/evenator/LTSpice-Libraries
 
 # Montage avec inductance et PWM
 
-Un circuit comparateur comme le LM 741 est très utile pour créer des impulsions PWM 
+Un circuit comparateur comme le LM 741 est très utile pour créer des impulsions [PWM](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT) 
 
 ![image](https://user-images.githubusercontent.com/90700891/229269278-d6b1057f-3d7a-4dc5-950d-5bd49cf27940.png)
 
@@ -180,7 +180,7 @@ Le courant ne passe que si la tension du panneau est supérieure à une tension 
 
 ![image](https://user-images.githubusercontent.com/90700891/229269588-bdb60671-6146-41c2-b50a-64f534ae4167.png)
 
-En ajoutant une boucle positive de réaction entre la sortie et l'entrée avec une résistance (89 K ohms) qui arrive sur le diviseur de tension ( résistance 4,7 K ohms et potentiomètre de 2 K ohms), les oscillations PWM commencent à apparaître ; en utilisant une LED sur la sortie du comparateur je vois les oscillations apparaître en ajustant le potentiomètre.
+En ajoutant une boucle positive de réaction entre la sortie et l'entrée avec une résistance (89 K ohms) qui arrive sur le diviseur de tension ( résistance 4,7 K ohms et potentiomètre de 2 K ohms), les oscillations [PWM](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT) commencent à apparaître ; en utilisant une LED sur la sortie du comparateur je vois les oscillations apparaître en ajustant le potentiomètre.
 
 ![image](https://user-images.githubusercontent.com/90700891/229269237-a52c8d13-b012-48a2-aed7-db8d5b31d9d8.png)
 
