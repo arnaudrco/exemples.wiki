@@ -11,7 +11,7 @@
 ***
 # Augmenter une tension
 
-Pour des panneaux solaires, les courants peuvent être intenses et augmenter la tension va rendre l'installation plus simple ; doubler ou tripler la tension de sortie multiplie respectivement par 4 et par 9 la puissance transporter ; avec une tension plus importante, la puissance atteinte permet de maintenir en température une bouilloire ou chauffe eau en partie.
+Pour des panneaux solaires, les courants peuvent être intenses et augmenter la tension va rendre l'installation plus simple ; doubler ou tripler la tension de sortie multiplie respectivement par 4 et par 9 la puissance transportée sans avoir de trop gros cables électriques ; avec une tension plus importante, la puissance transmise permet de maintenir en température une bouilloire ou en partie pour un chauffe eau.
 
 Pour alimenter un jardin partagé, José a réalisé une installation simple avec un panneau photovoltaïque, une batterie et un onduleur ici en test au proto 204
 
