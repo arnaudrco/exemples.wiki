@@ -84,6 +84,15 @@ DIODES
 
 # Applications
 ## chargeur solaire avec un régulateur de tension
+
+Il vous faut
+
+* un petit panneau solaire de 5 V
+* régulateur de tension ( j'ai choisi le TP4056 )
+* une pile bouton rechargeable
+
+l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage !
+
 Les piles boutons jetables envahissent nos appareils pour les jouets, les stations météos ou même les vélos électriques qui n'en ont pourtant pas besoin ! nous pouvons les remplacer par des batteries rechargeables. Réaliser un chargeur solaire pour batterie  en remplacement des piles boutons jetables avec un régulateur de tension TP4056 qui limite la tension de charge et une cellule solaire. Une après midi ensoleillée suffit pour recharger les 2 piles de lampe de vélo et ne plus les jeter.
 ![image](https://user-images.githubusercontent.com/90700891/190843474-a19d7799-1776-4636-a38f-d879db5a81be.png)
 ## faire de la musique avec un ne555
@@ -93,7 +102,7 @@ https://user-images.githubusercontent.com/90700891/182446104-b206a357-cf1d-429e-
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/555.png)
 
-## compter avec des bascules logiquesAméliorer un fréquencemètre
+## compter avec des bascules logiques pour améliorer un fréquencemètre
 
 
 Les diviseurs de fréquence sont faciles à fabriquer avec une bascule D. Pour prendre une image, la bascule D est un appareil photo qui enregistre la donnée D (data) en entrée. Il la recopie sur la sortie à chaque clock de l'horloge. J'inverse la sortie pour la présenter à l'entrée de la bascule. Amusez vous à faire un interrupteur "clap" qui allume puis éteint la lumière à chaque claquement de main !
@@ -152,7 +161,7 @@ Notre oscillateur est réglé sur 13 MHz, le fréquencemètre lit bien 1,3 MHz.
 
 Le circuit 74LS90 travaille à plus de 40 MHz. Pour obtenir des fréquences plus basses en sortie, nous pouvons aussi ajouter ou remplacer le 74LS90 par des diviseurs par 2 en cascade. Le 74LS90 est composé de 4 diviseurs par 2 réalisés avec des bascules 
 
-![image](https://user-images.githubusercontent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
+![image](https://user-images.githubusercoAppareil a smoothie alimentation solaire pour mjc Orsayntent.com/90700891/188664591-6131d898-71f3-46b6-a068-799e0305fdd2.png)
 
 En savoir plus sur le blog
 
