@@ -1,31 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# Petit électroménager de forte puissance
-
-## Fer à repasser
-
-Des appareils de forte puissance fonctionnent à haute température 
-
-Après démontage, la panne électrique est très visible
-
-![image](https://user-images.githubusercontent.com/90700891/216788498-a0cc8bac-f194-4b31-a76a-4f28a9556513.png)
-
-Les contacts sont réparables ; avec une brosse métallique ou une lime en papier emery l’oxydation est nettoyée. la soudure ne tient pas à la chaleur : la cosse doit être refermée autour du fil
-
-![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
-
-## Grille pain
-
-https://www.repaircafe-orsay.org/il-ny-a-pas-dage-pour-se-lancer/
-
-![image](https://user-images.githubusercontent.com/90700891/216788617-96def5f2-af1a-4a93-936a-0f915210f614.png)
-
-La panne était dans la carte de commande de l'électro aimant pour remonter les grilles automatiquement.
-
-![image](https://user-images.githubusercontent.com/90700891/218266507-fecdb7b4-7edd-4d9f-932f-d561dbf3c395.png)
-
 
 # Petit électroménager de faible puissance
+
+## Blender
+
+Réparation d'un blender : il a fallu sortir l'axe avec un arrache moyeux, dézinguer les restes de roulements et du joint, prendre les côtes , commander les pièces et voilà le résultat
+
+![image](https://user-images.githubusercontent.com/90700891/230425515-f65e781b-6836-4808-a84a-0989ef556dea.png)
+
 
 ## petits moteurs
 
@@ -62,6 +45,32 @@ Les boutons poussoirs d'une radio ne fonctionnent plus et on ne peut plus change
 voir le récit de la réparation sur https://www.repaircafe-orsay.org/reparations-reussies-au-proto-204/
 
 ![image](https://user-images.githubusercontent.com/90700891/214869531-f6560ea6-968a-4536-b9c0-cf8ce67fcf30.png)
+
+# Petit électroménager de forte puissance
+
+## Fer à repasser
+
+Des appareils de forte puissance fonctionnent à haute température 
+
+Après démontage, la panne électrique est très visible
+
+![image](https://user-images.githubusercontent.com/90700891/216788498-a0cc8bac-f194-4b31-a76a-4f28a9556513.png)
+
+Les contacts sont réparables ; avec une brosse métallique ou une lime en papier emery l’oxydation est nettoyée. la soudure ne tient pas à la chaleur : la cosse doit être refermée autour du fil
+
+![image](https://user-images.githubusercontent.com/90700891/216769839-d0c5f01a-1d8e-48cc-b8d4-2c6435f7d378.png)
+
+## Grille pain
+
+https://www.repaircafe-orsay.org/il-ny-a-pas-dage-pour-se-lancer/
+
+![image](https://user-images.githubusercontent.com/90700891/216788617-96def5f2-af1a-4a93-936a-0f915210f614.png)
+
+La panne était dans la carte de commande de l'électro aimant pour remonter les grilles automatiquement.
+
+![image](https://user-images.githubusercontent.com/90700891/218266507-fecdb7b4-7edd-4d9f-932f-d561dbf3c395.png)
+
+
 
 # Gros électroménager 
 
@@ -118,6 +127,6 @@ Réalisée à l'aide de Thierry de Verrière le Buisson
 
 Après démontage, nettoyage des tuyaux et remontage, le lave vaisselle de Thierry est reparti !
 
-https://www.repaircafe-orsay.org/des-reparations-faciles-et-rapides/
+https://www.repaircafe-orsay.org/des-reparations-faciles-et-rapides/"suffit" de
 
 liste des ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
