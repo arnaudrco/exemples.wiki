@@ -1,9 +1,16 @@
-8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+électroménager [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+Les objets réparés sont répertoriés dans notre application libre kawapp : les appareils électroménagers arrivent en tête ! 
+
+![image](https://user-images.githubusercontent.com/90700891/230577466-baf0453d-b84e-482e-968a-e0ac81e26ac6.png)
 
 # Petit électroménager de faible puissance
 
 ## Blender
+
+dans l'application libre fabriqué par le Repair Café d'Orsay (kawapp) les pièces détachées à commander sont toutes répertoriées et c'est une mine de renseignements 
+
+![image](https://user-images.githubusercontent.com/90700891/230578070-fb918d15-6aa8-4e10-9b1a-30d4989a74bf.png)
 
 Réparation d'un blender : il a fallu sortir l'axe avec un arrache moyeux, dézinguer les restes de roulements et du joint, prendre les côtes , commander les pièces et voilà le résultat
 
