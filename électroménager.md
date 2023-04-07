@@ -20,7 +20,7 @@ voilà le résultat
 
 ![image](https://user-images.githubusercontent.com/90700891/230425515-f65e781b-6836-4808-a84a-0989ef556dea.png)
 
-article dans le blog [ici](https://www.repaircafe-orsay.org/1360-2/
+article dans le blog [ici](https://www.repaircafe-orsay.org/1360-2/)
 
 ## petits moteurs
 
