@@ -12,10 +12,13 @@ dans l'application libre fabriqué par le Repair Café d'Orsay (kawapp) les piè
 
 ![image](https://user-images.githubusercontent.com/90700891/230578070-fb918d15-6aa8-4e10-9b1a-30d4989a74bf.png)
 
-Réparation d'un blender : il a fallu sortir l'axe avec un arrache moyeux, dézinguer les restes de roulements et du joint, prendre les côtes , commander les pièces et voilà le résultat
+Réparation d'un blender : il a fallu sortir l'axe avec un arrache moyeux, dézinguer les restes de roulements et du joint, prendre les côtes , commander les pièces 
+
+![image](https://user-images.githubusercontent.com/90700891/230579035-485bda3a-4258-4cf5-87ad-d71c18e150a8.png)
+
+voilà le résultat
 
 ![image](https://user-images.githubusercontent.com/90700891/230425515-f65e781b-6836-4808-a84a-0989ef556dea.png)
-
 
 ## petits moteurs
 
