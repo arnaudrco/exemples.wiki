@@ -139,6 +139,6 @@ Réalisée à l'aide de Thierry de Verrière le Buisson
 
 Après démontage, nettoyage des tuyaux et remontage, le lave vaisselle de Thierry est reparti !
 
-https://www.repaircafe-orsay.org/des-reparations-faciles-et-rapides/"suffit" de
+https://www.repaircafe-orsay.org/des-reparations-faciles-et-rapides/
 
 liste des ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
