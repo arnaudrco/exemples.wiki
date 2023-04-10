@@ -44,6 +44,10 @@ https://www.repaircafe-orsay.org/affutage-maison-des-muses/
 
 # Une étagère à épices
 
+Ne jetez plus les objets en bois. Même une simple caisse de vin en bois peut servir à faire une étagère à épices 
+
+![image](https://user-images.githubusercontent.com/90700891/230739701-8a1cf2ed-1c36-4ddc-b5e6-e225b3c55374.png)
+
 Solange a apporté un ancien meuble à CD et DVD pour le transformer en une étagère à épices
 
 ![image](https://user-images.githubusercontent.com/90700891/224504765-2330bc80-97ac-4731-aa77-dfa7cfb11718.png)
@@ -57,9 +61,6 @@ Avec des baguettes en bois j'ai créé de nouvelles étagères
 
 ![image](https://user-images.githubusercontent.com/90700891/222953413-2c286c7c-9a69-45fb-88ab-be7f9f6aea38.png)
 
-Voici l'armoire installée 
-
-![image](https://user-images.githubusercontent.com/90700891/230739701-8a1cf2ed-1c36-4ddc-b5e6-e225b3c55374.png)
 
 # des fruits en cerisier
 
