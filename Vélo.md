@@ -14,7 +14,7 @@ une journée repair vélo est en préparation avec la Mairie d'Orsay, MDB et Ors
 
 Journée spéciale vélo a la salle Audiberti 
 
-nous nous sommes retroussés les manches pour une session spéciale vélos.
+nous nous sommes retroussés les manches pour une session spéciale pour les vélos.
 Au programme les réparations principales restent les freins, quelques réglages de dérailleurs et gonflage de pneus, pour des cyclistes de 7 a 77ans. Au sujet des freins, il est important de les vérifier de temps en temps, et de ne pas attendre qu’il n’y en aient plus pour agir. L’opération est toute simple pour les réglages, une petite molette juste derrière la poignée de frein permet de compenser l’usure des patins de frein au fur et a mesure de leurs usures.
 Pour les freins à disques cela se fait tout seul, mais il reste à surveiller l’état des plaquettes pour éviter de se retrouver sans frein et d’abîmer les disques. Voila, tout le monde est reparti en pédalant joyeusement
 
