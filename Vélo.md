@@ -1,5 +1,41 @@
 Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# batterie de vélo électrique
+
+ Une batterie c'est un assemblage de cellules d'accumulateurs. 
+Il suffit qu'une des cellules soit usée ou abîmée pour que la batterie ne fonctionne plus. 
+Sur les batteries Lithium Ion récentes on trouve un module électronique de surveillance (BMS) des courant, tension et température. 
+A vérifier aussi: s'il est HS la batterie devient inutilisable.
+
+Si toutes les cellules ont la même tension, c'est bon signe. 
+Elles se chargent et se déchargent bien ensemble. 
+On peut vérifier le BMS dans ce cas, et aussi les soudures entre les cellules. 
+Avec un voltmètre aux bornes de la batterie, avant le BMS on doit lire 3. 64 V x ( nombre de cellules en série). 
+Si c'est le BMS qui bloque, on doit trouver presque rien à la sortie (qui s'appelle souvent P-) en mesurant par rapport au + batterie (fil rouge).
+
+ne pas recharger la batterie, pour mieux voir les différences de tension entre cellules à l'usage
+séquence : 
+ * démontage batterie, 
+ * mesure des cellules 
+ * remplacement total ou partiel après analyse.  Partiel est souvent suffisant
+
+Le BMS se comporte come un interrupteur sur la sortie négative (-) de la batterie. 
+Il surveille les courants d'entrée et sortie de la batterie. 
+Et les tensions de chaque cellule, aussi la température par une ou plusieurs sondes. 
+Donc c'est un fonctionnement normal de couper le circuit (via des MOSFET de puissance) en cas de courant trop élevé. 
+Même chose si la tension baisse en-dessous du seuil pendant un appel de courant. 
+A la coupure de courant la tension en sortie de batterie doit remonter. 
+Le fonctionnement décrit s'explique peut-être par une cellule abîmée, 
+qui se charge et se décharge à des valeurs inférieures aux normales (qui sont programmées dans le BMS selon la chimie des cellules, Lithium-Ion, LiFePo4). 
+A vérifier si c'est faisable les 16 tensions aux bornes de chaque bloc de 6 cellules parallèles. Par exemple sur les arrivées des 17 fils fins du BMS.
+
+
+pour reprendre l'ensemble dans l'ordre:
+- vérifier chargeur : pour 10S (10 cellules en série) , il doit fournir une tension de 42V minimum, y compris (surtout) en charge
+- vérifier BMS: bon câblage de toutes les équipotentielles, et des soudures sur les points "chauds" ( P-, B-)
+- batterie: avant de tout casser c'est sûrement plus simple de faire débiter du courant à la batterie et mesurer pendant la décharge chaque étage de la série:
+* il y a probablement une ou "quelques" cellules qui vont voir chuter leur tension avant les autres, pas besoin de démonter les autres...
+
 # Journée repair vélo 
 
 dimanche 28 mai 2023 au stade municipal d'Orsay
