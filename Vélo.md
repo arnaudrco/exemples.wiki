@@ -10,7 +10,7 @@ A vérifier aussi: s'il est HS la batterie devient inutilisable.
 Si toutes les cellules ont la même tension, c'est bon signe. 
 Elles se chargent et se déchargent bien ensemble. 
 On peut vérifier le BMS dans ce cas, et aussi les soudures entre les cellules. 
-Avec un voltmètre aux bornes de la batterie, avant le BMS on doit lire 3. 64 V x ( nombre de cellules en série). 
+Avec un voltmètre aux bornes de la batterie, avant le BMS on doit lire entre 3.4 V à 4.2 V x ( nombre de cellules en série). 
 Si c'est le BMS qui bloque, on doit trouver presque rien à la sortie (qui s'appelle souvent P-) en mesurant par rapport au + batterie (fil rouge).
 
 ne pas recharger la batterie, pour mieux voir les différences de tension entre cellules à l'usage
