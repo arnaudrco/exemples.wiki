@@ -21,7 +21,7 @@ Sommaire:
 
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4 
 
-Avec un simple panneau de récupération, il est possible de réduire sa consommation en journée pour ne plus consommer d'énergie même avec un réfrigérateur ou des appareils en veille 
+Avec un simple panneau de récupération, il est possible de réduire sa consommation en journée pour ne plus consommer d'énergie même avec un réfrigérateur, un ventilateur de VMC ou des appareils en veille 
 
 ![image](https://user-images.githubusercontent.com/90700891/234210717-5b6f5959-4a94-4fc5-b290-5d7fcddb1635.png)
 
