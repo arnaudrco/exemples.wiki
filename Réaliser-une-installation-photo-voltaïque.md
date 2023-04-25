@@ -156,7 +156,10 @@ J'ai réalisé une adaptation d'impédance pour attaquer une des résistances du
 le cas d'application proposé avec Francis est de réaliser une alimentation d'une des phases avec un panneau. Pour un panneau de 200 W, la tension d'alimentation d'une résistance de 1000 W serait de 98 Volts. Nous prenons 4 panneaux de 100 W mis en série pour élever la tension. Pour un panneau unique, nous augmentons la tension de sortie avec un convertisseur de tension élévateur (booster). Le rendement de l'élévateur est annoncé à 96% pour un module DC-DC  
 
 ![image](https://user-images.githubusercontent.com/90700891/200559792-ee3598c5-2fc8-42e9-b1d3-85e88213c9be.png)
-Capture d’écran du 2023-03-21 08-56-11
+
+Un modèle plus simple mais plus stable a été choisi pour tripler la tension de 12 à 36 Volts :
+
+![image](https://user-images.githubusercontent.com/90700891/234284208-515d00a9-ca43-4106-bec5-3415b8cd7818.png)
 
 L'alimentation d'un chauffe eau avec une seule phase est pratique pour stoker du surplus d’énergie solaire. Pour le 300 litres, le constructeur indique 5 heures de chauffe avec 3 résistances : nous stockons de l'énergie pendant 15 heures avec un surplus de 1000W
 
