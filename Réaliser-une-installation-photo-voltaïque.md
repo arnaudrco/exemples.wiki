@@ -263,10 +263,9 @@ Fiche technique d'un panneau installé à Bures donnée constructeur  http://www
 Ce panneau est doté d'une triple couche amorphe et monocristallin
 
 ![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
-![image](https://user-images.githubusercontent.com/90700891/204005873-7676e569-2cf0-46b9-acdd-3243e9ea0e17.png)
 
 Formulaire de déclaration ENEDIS [ici](https://www.fournisseurs-electricite.com/sites/fournisseurs-electricite.com/files/2021-08/Enedis-FOR-RAC_43E.pdf)
-le
+
 présentation pdf [ici](https://github.com/arnaudrco/exemples/blob/main/pv2022-13.pdf)
 
 https://github.com/arnaudrco/exemples/blob/main/README.md
