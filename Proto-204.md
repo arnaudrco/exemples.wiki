@@ -30,7 +30,7 @@ Le bâtiment 204 à la faculté le long de l'Yvette ou "Proto 204" habite de nom
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 ***
 
-Dans le proto 204 la partie garage pour le travail du bois avec Corinne, Adja et Jean-Marc
+Dans le proto 204 la partie garage pour le travail du bois et le stockage de matériel informatique à donner avec Corinne, Adja et Jean-Marc
 
 ![image](https://user-images.githubusercontent.com/90700891/225347885-490badee-0af0-477d-8ad7-5518688bdd61.png)
 
