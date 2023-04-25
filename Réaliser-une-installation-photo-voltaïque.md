@@ -231,9 +231,6 @@ Démonstrateur pédagogique de maison solaire de Philippe J
 
 ![image](https://user-images.githubusercontent.com/90700891/197852049-76912b3d-741d-4d45-8f2a-29990e4f94d8.png)
 
-
-
-![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
  
 pour l'orientation EST OUEST En France en Moyenne sur l'Année https://www.objetsolaire.com/que-penser-d-une-exposition-est-ouest-pour-une-installation-photovoltaique.html
@@ -269,7 +266,6 @@ Formulaire de déclaration ENEDIS [ici](https://www.fournisseurs-electricite.com
 présentation pdf [ici](https://github.com/arnaudrco/exemples/blob/main/pv2022-13.pdf)
 
 https://github.com/arnaudrco/exemples/blob/main/README.md
-![image](https://user-images.githubusercontent.com/90700891/207047954-8c5a1053-abfb-46d8-8914-d9b8ec940924.png)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)Capture d’écran du 2023-03-21 08-56-11
 
