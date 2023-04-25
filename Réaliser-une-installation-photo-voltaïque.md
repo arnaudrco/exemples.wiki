@@ -21,6 +21,9 @@ Sommaire:
 
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4 
 
+![image](https://user-images.githubusercontent.com/90700891/234209501-a1e4948b-6fae-4be4-b2d5-bf5783e6d0f0.png)
+
+
 montage d'un panneau de petite taille sur un avant toit à Orsay. Les joints hermétiques sont cachés dans la gouttière. 
 
 ![image](https://user-images.githubusercontent.com/90700891/226349068-13907bd8-fc19-4874-b190-6cf85c84a6c6.png)
