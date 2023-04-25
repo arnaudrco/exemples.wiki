@@ -208,7 +208,6 @@ Exemple d'une installation faite à Orsay en autoconsommation avec un panneau d'
 
 ![image](https://user-images.githubusercontent.com/90700891/202686647-467c810d-2207-41ff-ad7d-e14d5380692b.png)
 
-![image](https://user-images.githubusercontent.com/90700891/226546772-9de0b948-8a3b-44d8-95bd-c5d2cc65993e.png)
 Les connecteurs ne sont pas tous normalisés, en montant un connecteur CM4, j'ai transformé les prises
 ![image](https://user-images.githubusercontent.com/90700891/202744250-929f2f54-0705-4e32-9423-241bd3a9cc47.png)
 
