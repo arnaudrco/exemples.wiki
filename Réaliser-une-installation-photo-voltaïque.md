@@ -19,7 +19,11 @@ Sommaire:
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 
-Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4 
+Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4. 
+
+Un petit panneau solaire monté dans un jardin pour avoir une installation électrique autonome
+
+![image](https://user-images.githubusercontent.com/90700891/234829516-8dfca15a-e421-4d69-a4f7-dca442bde0a2.png)
 
 Avec un simple panneau de récupération, il est possible de réduire sa consommation en journée pour ne plus consommer d'énergie même avec un réfrigérateur, un ventilateur de VMC ou des appareils en veille. Le relevé est en KW pour une journée d'avril. 
 
