@@ -7,6 +7,12 @@ Sommaire:
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 
+# Le photo voltaïque expliqué aux enfants
+
+![image](https://user-images.githubusercontent.com/90700891/235086789-12c17c37-3f62-47ff-a63e-742467b83d05.png)
+
+Les enfants aiment poser des questions, c'est bien connu. Ce n'est pas toujours facile d'y répondre. Qu'est-ce que l’électricité ? Comment on fabrique l'électricité ? C'est avec des petits montages simples que j'ai tenté d'y répondre [ici](https://github.com/arnaudrco/festisol)/wiki/Animation-Panneaux-solaires
+
 Un petit panneau solaire monté dans un jardin pour avoir une installation électrique autonome
 
 ![image](https://user-images.githubusercontent.com/90700891/234829516-8dfca15a-e421-4d69-a4f7-dca442bde0a2.png)
