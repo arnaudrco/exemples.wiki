@@ -17,6 +17,11 @@ Pour alimenter un jardin partagé, José a réalisé une installation simple ave
 
 ![image](https://user-images.githubusercontent.com/90700891/222360449-df7f843f-2ef9-411f-91e0-67cb14c79930.png)
 
+Il est possible d'utiliser des convertisseurs pour augmenter la tension d'un panneau solaire s'il possède une limitation de la tension d'entrée 
+
+![image](https://user-images.githubusercontent.com/90700891/236670359-aefacea3-0f8b-4845-94bc-6df8eadf75c2.png)
+
+
 
 # Réduire une tension
 
