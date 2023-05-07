@@ -11,8 +11,9 @@ Sommaire:
 
 Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons facilement des anciennes tours à réparer, cela fournit un équipement informatique de qualité ... et c'est facile à réparer !
 
-![image](https://user-images.githubusercontent.com/90700891/236678453-55078b5e-5b22-463f-9d89-6692766d7e06.png)
+équipements informatiques d'une entreprise d'Orsay pour le Repair Café Orsay
 
+![image](https://user-images.githubusercontent.com/90700891/236678453-55078b5e-5b22-463f-9d89-6692766d7e06.png)
 
 
 # Anciens PC
