@@ -6,7 +6,7 @@ Sommaire:
 * [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
-
+* [Le photo voltaïque expliqué aux enfants](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 
 
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4. 
