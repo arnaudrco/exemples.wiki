@@ -17,11 +17,7 @@ Pour alimenter un jardin partagé, José a réalisé une installation simple ave
 
 ![image](https://user-images.githubusercontent.com/90700891/222360449-df7f843f-2ef9-411f-91e0-67cb14c79930.png)
 
-Il est possible d'utiliser des convertisseurs pour augmenter la tension d'un panneau solaire s'il possède une limitation de la tension d'entrée 
-
-![image](https://user-images.githubusercontent.com/90700891/236670359-aefacea3-0f8b-4845-94bc-6df8eadf75c2.png)
-
-Tourner la vis à droite pour le réglage de la tension d'entrée minimale à 15 V ou 30 V pour un panneau 18 ou 36 V
+Il est possible d'utiliser des convertisseurs pour augmenter la tension d'un panneau solaire s'il possède une limitation de la tension d'entrée. Tourner la vis à droite pour le réglage de la tension d'entrée minimale à 15 V ou 30 V pour un panneau 18 ou 36 V
 
 ![image](https://user-images.githubusercontent.com/90700891/237063678-4de62c0a-83e6-4ceb-84fe-fb0c43ec6f8b.png)
 
