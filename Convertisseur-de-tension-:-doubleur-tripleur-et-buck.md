@@ -21,6 +21,8 @@ Il est possible d'utiliser des convertisseurs pour augmenter la tension d'un pan
 
 ![image](https://user-images.githubusercontent.com/90700891/237063678-4de62c0a-83e6-4ceb-84fe-fb0c43ec6f8b.png)
 
+Le convertisseur s’allume puis s'éteint dès que la tension d'entrée devient trop faible. Le rendement d'un tel convertisseur n'est pas excellent ; un test réalisé avec une luminosité moyenne donne avec un rendement de moins de 50% ;  d'autres solutions sont possibles avec des doubleurs ou tripleurs réalisés avec de simples capacités. 
+
 # Réduire une tension
 
 Réduire une tension est le cas le plus courant : nous avons un asservissement en sortie sur une tension de consigne, et le convertisseur oscille à une fréquence de 125 KHz lorsque la tension de sortie devient trop faible
