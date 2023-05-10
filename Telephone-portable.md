@@ -55,9 +55,8 @@ Bonne réparation
 
 # Faire son téléphone
 
-Un téléphone construit soi même 
-
-https://github.com/evanman83/OURS-project/
+Un téléphone construit soi même est aussi possible avec le projet [OURS](https://github.com/evanman83/OURS-project/)  Open-source, Upgradable, Repairable Smartphone
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/56d58bcf-a8b9-4813-a955-951b0a749e94)
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
