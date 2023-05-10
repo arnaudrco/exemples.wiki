@@ -53,4 +53,11 @@ Avec les photos prises au démontage, remettre toutes les vis et reposer les con
 
 Bonne réparation  
 
+# Faire son téléphone
+
+Un téléphone construit soi même 
+
+https://github.com/evanman83/OURS-project/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/56d58bcf-a8b9-4813-a955-951b0a749e94)
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
