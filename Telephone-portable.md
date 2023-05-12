@@ -53,7 +53,7 @@ Avec les photos prises au démontage, remettre toutes les vis et reposer les con
 
 Bonne réparation  
 
-# Faire son téléphone
+# Comprendre son téléphone
 
 ## note de réparabilité
 
