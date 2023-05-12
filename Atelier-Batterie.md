@@ -3,6 +3,7 @@
 Sommaire:
 *  [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 *  [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
+*  [BMS pour batterie de vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 ***
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
