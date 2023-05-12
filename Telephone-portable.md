@@ -55,7 +55,17 @@ Bonne réparation
 
 # Faire son téléphone
 
-Un téléphone construit soi même est aussi possible avec le projet [OURS](https://github.com/evanman83/OURS-project/)  Open-source, Upgradable, Repairable Smartphone
+## note de réparabilité
+
+Certains téléphones sont construits de façon modulaire : la réparabilité est bien meilleure. L'indice de réparabilité est un score compris entre 0 et 10 qui indique la capacité d'un smartphone à être réparé par son propriétaire ou par un prestataire
+ 
+## panne logicielle
+
+Quelle est la cause de la panne en cas d'extinctions intempestives d'écran de téléphone ? Changer l'écran n'est pas toujours nécessaire si la cause est due au logiciel : une remise à zéro du système  peut suffire sans rien changer !
+
+## projet Raspberry Pi
+
+Un téléphone construit soi même est possible avec le projet [OURS](https://github.com/evanman83/OURS-project/)  Open-source, Upgradable, Repairable Smartphone
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/56d58bcf-a8b9-4813-a955-951b0a749e94)
 
