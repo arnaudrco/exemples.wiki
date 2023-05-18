@@ -12,6 +12,16 @@ Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérie
 
 ##  réparation
 
+###  pièces en inox
+
+La louche est bien abimée 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a2983797-5dc8-4bf0-912e-4b146f841e8a)
+
+après brasure à l'argent
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/474adb6a-beeb-4ec1-9241-486662bb1814)
+
 Table à repasser de la maison de Quartier de Palaiseau en 2 morceaux
 
 ![image](https://user-images.githubusercontent.com/90700891/216964577-66a09981-9422-49a9-a676-5c76eb12062f.png)
