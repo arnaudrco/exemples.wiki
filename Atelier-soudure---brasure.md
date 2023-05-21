@@ -116,9 +116,7 @@ Il y aura donc quasiment autant de solutions de soudure ou brasure que de condit
     • Resistance de l’assemblage (souple ou rigide en fonction des contrainte mécaniques futures)
     • Limites de températures (Aluminium 660deg, Acier 1450deg, Tungstène 2400deg, carbure de tantale 3983deg…)
 
-Il existe aussi bien d’autres méthodes de ‘soudure’. Par laser, par friction, par plasma, par vague, par induction, à froid, etc.) Elles restent pour la plupart réservés à des usages industriels du fait de leurs couts et du matér
-![image](https://user-images.githubusercontent.com/90700891/227153570-294a46f2-d3c7-4e00-b8a6-f631e43220f7.png)
-iel de mise en œuvre, même si la démocratisation de certaines techniques se fait de plus en plus présente (brasage par induction ou soudure à froid  par exemple).
+Il existe aussi bien d’autres méthodes de ‘soudure’. Par laser, par friction, par plasma, par vague, par induction, à froid, etc.) Elles restent pour la plupart réservés à des usages industriels du fait de leurs couts et du matériel de mise en œuvre, même si la démocratisation de certaines techniques se fait de plus en plus présente (brasage par induction ou soudure à froid  par exemple).
 
 Il reste un point qui lui ne change pas, c’est que la soudure/brasure demande du temps et de l’entrainement pour en avoir une bonne maitrise, et il est souvent nécessaire de faire des essais sur des pièces sacrificielles afin de trouver les bons réglages (températures, courant, intensité, débit de gaz…) avant de se lancer.
 
