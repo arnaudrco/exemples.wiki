@@ -10,6 +10,13 @@ voir aussi soudeuse-à-point-réglable-par-impulsions [ici](https://github.com/a
 
 Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
 
+## création
+
+réalisation de barbecue avec des pièces de récupération
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/61cca02d-97ae-414d-adc1-ab565b20afa3)
+
+
 ##  réparation
 
 ###  pièces en inox
