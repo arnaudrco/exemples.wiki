@@ -12,14 +12,13 @@ Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérie
 
 ## création
 
-réalisation de barbecue avec des pièces de récupération
+réalisation de barbecue Par Marc avec des pièces de récupération
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/20602555-6ddf-4f3f-bc9c-c35e878e7104)
 
-ou ce modèle avec une ancienne jante
+ou ce modèle d'Arnaud B. avec une ancienne jante
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cca02d-97ae-414d-adc1-ab565b20afa3)
-
 
 ##  réparation
 
