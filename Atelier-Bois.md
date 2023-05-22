@@ -12,6 +12,11 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2355750e-bc89-4729-b7f9-411c15ba8662)
+
+
+Réalisation de Jean du Repair Café d’Orsay avec des lattes de lit
+
 # Un tour à bois 
 
 ![image](https://user-images.githubusercontent.com/90700891/228755215-68101296-6a78-419a-b3b6-b1fd29945a65.png)
