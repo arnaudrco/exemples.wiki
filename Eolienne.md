@@ -41,7 +41,7 @@ Nous avons les caractéristiques de chute de tension (Datasheet du fabricant) ic
 # éolienne verticale
 
 
-Découpage des pâles de l'éolienne au fil chaud : j'ai pris un fil d'acier : un bout fil de pêche relié à un transformateur basse tension
+Découpage des pâles de l'éolienne au fil chaud : j'ai pris un fil d'acier : un bout fil de pêche relié à un transformateur basse tension pour découper un tuyau de 160 mm de diamètre de récupération.
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ec311b86-52d3-4cb8-9b90-f1355149f7c2)
 
