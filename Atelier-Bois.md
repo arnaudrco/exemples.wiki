@@ -18,7 +18,7 @@ Réalisation de Jean du Repair Café d’Orsay avec des lattes de lit
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ac621807-ba63-4f7f-b1e5-ceab789e32be)
 
-Préparation du collage du mille feuille de lattes de 7 cm et de placage en bois de noyer
+Préparation du collage du mille feuilles de lattes de 7 cm et de placage en bois de noyer
 
 # Un tour à bois 
 
