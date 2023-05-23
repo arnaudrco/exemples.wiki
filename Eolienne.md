@@ -57,6 +57,11 @@ ancien projet réalisé à Bures
 
 # éolienne horizontale
 
+les éoliennes horizontales sont très répandues ; le mat est fixé le long d'un mur ; le bruit n'est pas perceptible
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e08f3b15-48e9-44ff-9104-f3222309272d)
+
+
 pale en nylon d'une micro éolienne du commerce 
 
 ![image](https://user-images.githubusercontent.com/90700891/204263394-9c1356bb-f289-4cbc-8a1d-8c9d6234650a.png)
