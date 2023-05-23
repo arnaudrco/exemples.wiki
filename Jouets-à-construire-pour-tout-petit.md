@@ -11,7 +11,11 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
-Certains enfants adorent jouer avec de vrais fils électriques et cela peut commencer très tôt ! Les kits de blocs electroniques commerciaux sont nombreux. Comment construire son propre jouet ? Avec une imprimante 3D je monte mes blocs.
+Certains enfants adorent jouer avec de vrais fils électriques et cela peut commencer très tôt ! Avec une boite en carton voici un boîtier de batterie pour alimenter des moteurs 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/697eeb01-759e-42ab-8159-7bc7c5d40546)
+
+Les kits de blocs électroniques commerciaux sont nombreux. Comment construire son propre jouet ? Avec une imprimante 3D je monte mes blocs.
 
 ![kit](https://github.com/arnaudrco/exemples/blob/main/kit.png)
 
