@@ -40,6 +40,12 @@ Nous avons les caractéristiques de chute de tension (Datasheet du fabricant) ic
 
 # éolienne verticale
 
+
+Découpage des pâles de l'éolienne au fil chaud : j'ai pris un fil d'acier : un bout fil de pêche relié à un transformateur basse tension
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ec311b86-52d3-4cb8-9b90-f1355149f7c2)
+
+
 ancien projet réalisé à Bures
 
 ![image](https://user-images.githubusercontent.com/90700891/204214695-82de42ed-2de0-4dec-8449-afe34c19e5ef.png)
