@@ -4,7 +4,7 @@ Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 # Projet de Lucas
 
-Le premier boîtier qui contiendra l’arduino sera fixée au toit du poulailler à côté de la porte je métrais donc un deuxième boîtier qui contiendra le moteur pas à pas et son diver qui commandera la porte en pont-levis et enfin un troisième boîtier devant le poulailler qui contiendra les LED, le capteurs de présence et le mini au parleur pour éloigner le prédateur et si j’aurais le temps je mètrerai un esp-cam qui photographiera le prédateur et permettra de supprimer le premier boîtier qui contient l’arduino. Le tout sera branché au panneaux solaires et à la batterie qui sera plus loin pour mieux capter le soleil
+Le premier boîtier qui contiendra l’arduino sera fixée au toit du poulailler à côté de la porte je métrais donc un deuxième boîtier qui contiendra le moteur pas à pas et son diver qui commandera la porte en pont-levis et enfin un troisième boîtier devant le poulailler qui contiendra les LED, le capteurs de présence et le mini au parleur pour éloigner le prédateur et si possible un esp-cam qui photographiera le prédateur et permettra de supprimer le premier boîtier qui contient l’arduino. Le tout sera branché au panneaux solaires et à la batterie qui sera plus loin pour mieux capter le soleil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b9dd19f3-9409-4cfc-a8bf-8ca8b8d5165d)
 
@@ -13,7 +13,7 @@ vue de l'intérieur
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/bb3066bf-c72d-4c8a-8906-82c914af6ad0)
 
 
-# conception du poulailler de Nathan
+# Conception du poulailler de Nathan
 
 Pour la construction, acheter des montants de 38x60x3000 (les deux premières valeurs peuvent changer de quelques millimètres) en bois traité. 
 
