@@ -1,7 +1,5 @@
 
 
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-
 # Projet de Lucas
 
 Le premier boîtier qui contiendra l’arduino sera fixée au toit du poulailler à côté de la porte je métrais donc un deuxième boîtier qui contiendra le moteur pas à pas et son diver qui commandera la porte en pont-levis et enfin un troisième boîtier devant le poulailler qui contiendra les LED, le capteurs de présence et le mini au parleur pour éloigner le prédateur et si possible un esp-cam qui photographiera le prédateur et permettra de supprimer le premier boîtier qui contient l’arduino. Le tout sera branché au panneau solaire et à la batterie qui sera plus loin pour mieux capter le soleil
@@ -35,3 +33,5 @@ A ce jour, Nathan a réalisé des plans du poulailler et nous avons commencé à
 Le programme "cocotmatic" permet d’ouvrir et de fermer la porte en fonction des heures de lever et de coucher du soleil, avec un décalage paramétrable https://apresdemain28.wixsite.com/website/cocotmatic
 
 ![image](https://user-images.githubusercontent.com/90700891/198817840-9737f029-82f8-4055-a418-41524830ed1a.png)
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
