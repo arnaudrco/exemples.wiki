@@ -6,6 +6,16 @@ Les objets réparés sont répertoriés dans notre application libre kawapp : le
 
 # Petit électroménager de faible puissance
 
+## aspirateurs
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3ac19bbd-467e-4953-87cf-25b1faee6a27)
+
+Voici un aspirateur arrivé au repair café en panne ; après démontage, il était vraiment sale à l'intérieur :
+j'avais tout nettoyé, sauf un élément, l'axe de la brosse.
+la rotation de la brosse était freinée par des cheveux, nombreux, mais cachés, et le moteur d'entraînement n'arrivait probablement pas à actionner la brosse. 
+une sécurité devait entrer en fonction, coupant l'alimentation de l'aspirateur.
+maintenant, cela fonctionne, 
+
 ## Blender
 
 dans l'application libre fabriqué par le Repair Café d'Orsay (kawapp) les pièces détachées à commander sont toutes répertoriées et c'est une mine de renseignements 
