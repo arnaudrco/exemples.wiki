@@ -16,7 +16,7 @@ voici le schéma arduino
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9d4b700b-a107-4297-ba7b-9ebaf987cf86)
 
-Pour réaliser ce câblage on a besoin:
+Pour réaliser ce câblage on a besoin de :
 * une planche à pain 
 * un capteur infrarouge 
 * un buzzer
