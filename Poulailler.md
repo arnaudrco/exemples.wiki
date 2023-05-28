@@ -10,6 +10,18 @@ vue de l'intérieur
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/bb3066bf-c72d-4c8a-8906-82c914af6ad0)
 
+voici le schéma arduino
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9d4b700b-a107-4297-ba7b-9ebaf987cf86)
+
+Pour réaliser ce câblage on a besoin:
+une planche à pain 
+un capteur infrarouge 
+un buzzer
+une led avec une résistance
+un Arduino uno
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d14b56b0-c21e-41be-bb9c-043ae2f67ad2)
 
 # Conception du poulailler de Nathan
 
