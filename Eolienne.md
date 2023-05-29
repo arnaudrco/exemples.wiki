@@ -46,6 +46,11 @@ Découpage des pâles de l'éolienne au fil chaud : j'ai pris un fil d'acier : u
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ec311b86-52d3-4cb8-9b90-f1355149f7c2)
 
 
+réalisation avec 4 pales
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6e5d722c-2ee5-448d-ad26-2608547edffa)
+
+
 ancien projet réalisé à Bures
 
 ![image](https://user-images.githubusercontent.com/90700891/204214695-82de42ed-2de0-4dec-8449-afe34c19e5ef.png)
