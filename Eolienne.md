@@ -27,6 +27,9 @@ Réalisation d’une éolienne urbaine en matériaux de récupération de l'arti
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/52d40926-a3f4-415d-954f-3c7b31beb81c)
 
+Découpage des tronçons d'un tube de récupération à la scie égoine
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/056f2db4-4348-4ea6-b0bb-640da5aaf8db)
 
 Découpage des pâles de l'éolienne au fil chaud : j'ai pris un fil d'acier : un bout fil de pêche relié à un transformateur basse tension pour découper un tuyau de 160 mm de diamètre de récupération.
 
