@@ -21,26 +21,6 @@ Sommaire:
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5ccccaab-3c20-4289-83d4-e43c16336d30)
 
-# un mix énergétique intéressant
-
-vidéo de la charge par MPPT ici https://user-images.githubusercontent.com/90700891/210064203-14057376-75d9-4610-a054-b826d4c690e1.mp4
-
-Nous avons de multiples possibilités de générer de l'électricité avec des panneaux solaires, des turbines ou de l'éolien ; si nous avons plusieurs générateurs de basse tension en courant continu, les sources vont s'ajouter en utilisant des diodes de protection si les tensions d'entrées sont trop différentes
-
-![image](https://user-images.githubusercontent.com/90700891/204245886-edc93113-b266-46c8-b909-b67ca1e03a1e.png)
-
-Pour 2 générateurs ou avec des panneaux solaires avec des expositions différentes, les sources vont s'ajouter en utilisant des diodes avec un montage rustique sur une pièce métallique de refroidissement :
-
-![image](https://user-images.githubusercontent.com/90700891/204247593-1f3ffb3e-21bb-44d8-adf2-b26cd40bf16f.png)
-
-Les diodes schottky sont plus performantes : elles ont une chute de tension de 0.2 V par diode au lieu de 0.6 environ ; nous branchons les panneaux, l'éolienne ou tout autre générateur en parallèle
-
-![image](https://user-images.githubusercontent.com/90700891/206994563-385f95fb-7dd0-41cb-aa8a-2de31a299852.png)
-
-Nous avons les caractéristiques de chute de tension (Datasheet du fabricant) ici 
-![image](https://user-images.githubusercontent.com/90700891/208291536-5118765e-2a31-4aa3-8385-d8b3a6a684ac.png)
-
-
 # éolienne verticale
 
 Réalisation d’une éolienne urbaine en matériaux de récupération de l'article de  Marie Blondeau, Aline De Greef, Pierre-Alexis Douxchamps, Benjamin Genêt, Marc Haelterman, Cyrille Lenders, Erwan Leroy, Pasquale Nardone, Vincent Raman, Aliénor Richard et Frédéric Robert ULB Avenue F.D. Roosevelt 50, B-1050 Bruxelles (Belgique)
@@ -128,6 +108,27 @@ Il reste à monter un socle pour l'installation à partir de morceaux de bois
 le socle est fixé à l'aide de tire-fond
 
 ![image](https://user-images.githubusercontent.com/90700891/208630609-49634c98-7fde-4b62-a614-dcabbb873596.png)
+
+
+# un mix énergétique intéressant
+
+vidéo de la charge par MPPT ici https://user-images.githubusercontent.com/90700891/210064203-14057376-75d9-4610-a054-b826d4c690e1.mp4
+
+Nous avons de multiples possibilités de générer de l'électricité avec des panneaux solaires, des turbines ou de l'éolien ; si nous avons plusieurs générateurs de basse tension en courant continu, les sources vont s'ajouter en utilisant des diodes de protection si les tensions d'entrées sont trop différentes
+
+![image](https://user-images.githubusercontent.com/90700891/204245886-edc93113-b266-46c8-b909-b67ca1e03a1e.png)
+
+Pour 2 générateurs ou avec des panneaux solaires avec des expositions différentes, les sources vont s'ajouter en utilisant des diodes avec un montage rustique sur une pièce métallique de refroidissement :
+
+![image](https://user-images.githubusercontent.com/90700891/204247593-1f3ffb3e-21bb-44d8-adf2-b26cd40bf16f.png)
+
+Les diodes schottky sont plus performantes : elles ont une chute de tension de 0.2 V par diode au lieu de 0.6 environ ; nous branchons les panneaux, l'éolienne ou tout autre générateur en parallèle
+
+![image](https://user-images.githubusercontent.com/90700891/206994563-385f95fb-7dd0-41cb-aa8a-2de31a299852.png)
+
+Nous avons les caractéristiques de chute de tension (Datasheet du fabricant) ici 
+![image](https://user-images.githubusercontent.com/90700891/208291536-5118765e-2a31-4aa3-8385-d8b3a6a684ac.png)
+
 
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
