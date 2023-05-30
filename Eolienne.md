@@ -18,6 +18,9 @@ Sommaire:
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/5ccccaab-3c20-4289-83d4-e43c16336d30)
+
 # un mix énergétique intéressant
 
 vidéo de la charge par MPPT ici https://user-images.githubusercontent.com/90700891/210064203-14057376-75d9-4610-a054-b826d4c690e1.mp4
