@@ -132,7 +132,12 @@ Les diodes schottky sont plus performantes : elles ont une chute de tension de 0
 Nous avons les caractéristiques de chute de tension (Datasheet du fabricant) ici 
 ![image](https://user-images.githubusercontent.com/90700891/208291536-5118765e-2a31-4aa3-8385-d8b3a6a684ac.png)
 
-Note sur l'éolienne verticale. La Savonius est basée sur le principe de traînée différentielle avec deux forces opposées appliquées sur deux demi-cylindres en opposition. La Darrieus se base sur la variation de la portance et de la traînée d’un profil dont l’angle d’incidence change avec le vent 
+# Savonius et Darrieus
+
+Note sur l'éolienne verticale. La Savonius est basée sur le principe de traînée différentielle avec deux forces opposées appliquées sur deux demi-cylindres en opposition. La Darrieus se base sur la variation de la portance et de la traînée d’un profil dont l’angle d’incidence change avec le vent https://enerlice.fr/2017/04/06/savoir-leolienne-darrieus/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e9607a52-c763-43f5-8108-537f897ea5fd)
+
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
