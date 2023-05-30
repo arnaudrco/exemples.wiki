@@ -45,6 +45,10 @@ ancien projet réalisé à Bures
 
 ![image](https://user-images.githubusercontent.com/90700891/204214695-82de42ed-2de0-4dec-8449-afe34c19e5ef.png)
 
+modélisation des 3 pales
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c7f216b8-6201-4f03-97cb-951f0213166d)
+
+
 Éolienne de bateau
 
 ![image](https://user-images.githubusercontent.com/90700891/206911326-86268e64-ff84-4210-b73c-11bcb8c6c224.png)
