@@ -40,6 +40,10 @@ Nous avons les caractéristiques de chute de tension (Datasheet du fabricant) ic
 
 # éolienne verticale
 
+Réalisation d’une éolienne urbaine en matériaux de récupération de l'article de  Marie Blondeau, Aline De Greef, Pierre-Alexis Douxchamps, Benjamin Genêt, Marc Haelterman, Cyrille Lenders, Erwan Leroy, Pasquale Nardone, Vincent Raman, Aliénor Richard et Frédéric Robert ULB Avenue F.D. Roosevelt 50, B-1050 Bruxelles (Belgique)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/52d40926-a3f4-415d-954f-3c7b31beb81c)
+
 
 Découpage des pâles de l'éolienne au fil chaud : j'ai pris un fil d'acier : un bout fil de pêche relié à un transformateur basse tension pour découper un tuyau de 160 mm de diamètre de récupération.
 
