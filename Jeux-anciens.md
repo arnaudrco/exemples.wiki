@@ -85,6 +85,14 @@ https://github.com/mattbrailsford/DiyGamer
 
 Pour les cartes esp, enregistrer sous le gestionnaire de carte  https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 
+# Edison
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3c549147-8409-4121-a15a-88d112e164fd)
+
+Récupération d'anciens robots sans mode d'emploi : il faut charger un programme en imprimant un code barre ou aussi en scratch et en python en chargeant par le biais du port audio sur le site de l'éditeur https://meetedison.com/edcreate/
+
+https://github.com/arnaudrco/exemples/blob/main/DIY-gamer/Edison-robot-barcodes.pdf
+
 
 Pour aller plus projet de [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 
