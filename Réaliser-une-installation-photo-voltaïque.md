@@ -48,6 +48,18 @@ montage basse tension pour une alimentation 12V
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
+panneaux monocristallins 
+
+# monocristallins ou polycristallins ? 
+
+la recherche de l'efficacité maximale est clairement pour les monocristallins de dernière génération. Cela explique la mise au rebut des anciens panneaux de moindre rendement
+
+J'ai fait une petite expérience avec une chaise pliante. Elle faisait un peu d'ombre au panneau. Simplement en la décalant la puissance est passée de 60 a 180 W. l'ombre d'une main suffit pour faire baisser le rendement
+
+Il est intéressant quand on a suffisamment de surface d'avoir plusieurs panneaux pour répartir la puissance récupérée
+
+Pour de l'autoconsommation j'ai besoin de peu de puissance mais de façon régulière. Les panneaux modernes de 2 m2 font 400 W en plein soleil. Écologiquement réutiliser d'anciens panneaux est plus intéressant🥳
+
 Le photovoltaïque est un complément. Pensez à l'isolation pour un système de chauffage ! 
 # 3 installations différentes
 Nous regardons des réalisations peu coûteuses : sans convertisseur (onduleur) pour une **installation autonome en 12V**, très pratique si nous disposons d'une batterie, avec onduleur simple pour une **installation autonome en 220V** et avec onduleur intelligent pour une **installation reliée au secteur** 220V pour alléger sa consommation électrique (autoconsommation)  
@@ -101,7 +113,17 @@ Plan de la documentation de Francis
 
 Acheter une installation toute faite avec un panneau, une batterie et un onduleur n'est pas toujours fiable. Arnaud d'Orsay a du  changer le panneau avec un nouveau panneau plus grand de seconde main, la batterie en prenant une ancienne batterie de voiture restaurée et l'onduleur. AMusez vous à faire votre installation vous même : c'est plus économique et plus fiable !
 
-![image](https://user-images.githubusercontent.com/90700891/222950676-e75ac6eb-8ce3-436e-9f24-e0e0aae99f7e.png)
+![image](https://user-images.githubusercontent.com/90700891/222950676-e75ac6eb-8ce3-436e-9f24-e0e0aae99f7e.png)panneaux monocristallins 
+
+monocristallins ou polycristallins ? 
+
+la recherche de l'efficacité maximale est clairement pour les monocristallins de dernière génération. Cela explique la mise au rebut des anciens panneaux de moindre rendement
+
+J'ai fait une petite expérience avec une chaise pliante. Elle faisait un peu d'ombre au panneau. Simplement en la décalant la puissance est passée de 60 a 180 W. l'ombre d'une main suffit pour faire baisser le rendement
+
+Il est intéressant quand on a suffisamment de surface d'avoir plusieurs panneaux pour répartir la puissance récupérée
+
+Pour de l'autoconsommation j'ai besoin de peu de puissance mais de façon régulière. Les panneaux modernes de 2 m2 font 400 W en plein soleil. Écologiquement réutiliser d'anciens panneaux est plus intéressant🥳
 
 ## Basse tension sur chauffe eau 
 
