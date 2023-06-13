@@ -7,12 +7,12 @@ n'hésitez pas à venir les apporter au Repair café Orsay
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/25b752e6-f54f-4dac-8128-6ce3aed7e04d)
 
 
-1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
-1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+1. [Jouets à construire](https://github.com/anumby-source/jouets/wiki)
+1. [Jeux anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
 1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
+1. [Jouets électroniques](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
 1. [Jouets à construire pour petits enfants](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 1. [Reparation d'une batterie FESTISOL](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 1. [Reparation électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
