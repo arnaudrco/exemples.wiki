@@ -23,6 +23,10 @@ Sommaire:
 
 # éolienne verticale
 
+Réalisation d’une éolienne urbaine pour un coin de maison ou d'immeuble en matériaux de récupération à Orsay
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ade0c57b-3d05-4090-943b-a9b8d9854b7b)
+
 Réalisation d’une éolienne urbaine en matériaux de récupération de l'article de  Marie Blondeau, Aline De Greef, Pierre-Alexis Douxchamps, Benjamin Genêt, Marc Haelterman, Cyrille Lenders, Erwan Leroy, Pasquale Nardone, Vincent Raman, Aliénor Richard et Frédéric Robert ULB Avenue F.D. Roosevelt 50, B-1050 Bruxelles (Belgique)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/52d40926-a3f4-415d-954f-3c7b31beb81c)
