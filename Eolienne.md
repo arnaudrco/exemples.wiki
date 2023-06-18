@@ -45,7 +45,7 @@ réalisation avec 4 pales
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6e5d722c-2ee5-448d-ad26-2608547edffa)
 
 
-ancien projet réalisé à Bures
+ancien projet Savonius réalisé à Bures
 
 ![image](https://user-images.githubusercontent.com/90700891/204214695-82de42ed-2de0-4dec-8449-afe34c19e5ef.png)
 
