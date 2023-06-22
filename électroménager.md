@@ -12,7 +12,7 @@ Les aspirateurs sont souvent difficiles à ouvrir ; avec un simple tournevis, en
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c04a50bd-d561-48cd-99b1-dea7debbda60)
 
-D'autres cas sont plus difficile pour accéder au moteur ; ici nous avons eu centre la pièce en cuivre qui alimente en électricité la pièce mobile du moteur ( rotor )
+D'autres cas sont plus difficiles ; pour accéder au moteur en dépannage à distance nous échangeons des photos ; ici nous avons au centre la pièce en cuivre qui alimente en électricité la pièce mobile du moteur ( rotor ).
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/dff5b383-52d3-4ad3-ae0c-345f3a900897)
 
