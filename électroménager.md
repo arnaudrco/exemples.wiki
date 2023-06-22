@@ -8,6 +8,16 @@ Les objets réparés sont répertoriés dans notre application libre kawapp : le
 
 ## aspirateurs
 
+Les aspirateurs sont souvent difficiles à ouvrir ; avec un simple tournevis, en démontant la brosse, j'ai pu réajuster le collier pour remettre en place le tuyau
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c04a50bd-d561-48cd-99b1-dea7debbda60)
+
+D'autres cas sont plus difficile pour accéder au moteur ; ici nous avons eu centre la pièce en cuivre qui allimente la pièce mobile du moteur ( rotor )
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/dff5b383-52d3-4ad3-ae0c-345f3a900897)
+
+
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3ac19bbd-467e-4953-87cf-25b1faee6a27)
 
 Voici un aspirateur arrivé au repair café en panne ; après démontage, il était vraiment sale à l'intérieur :
