@@ -23,6 +23,11 @@ Il est possible d'utiliser des convertisseurs pour augmenter la tension d'un pan
 
 Le convertisseur s’allume puis s'éteint dès que la tension d'entrée devient trop faible. Le rendement d'un tel convertisseur n'est pas excellent ; un test réalisé avec une luminosité moyenne donne avec un rendement de moins de 50% ;  d'autres solutions sont possibles avec des doubleurs ou tripleurs réalisés avec de simples capacités. 
 
+Avec notre booster, la tension d'entrée peut monter jusqu'à 100 V ( 200 W de puissance avec le chauffe eau )
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/5786d75a-86b7-490b-880d-77d53329c8b5)
+
+
 # Réduire une tension
 
 Réduire une tension est le cas le plus courant : nous avons un asservissement en sortie sur une tension de consigne, et le convertisseur oscille à une fréquence de 125 KHz lorsque la tension de sortie devient trop faible
