@@ -162,4 +162,6 @@ code un PWM réglable de 30V à 25V avec une led de contrôle [ici](https://gith
 
 code pour essayer un MPPT : la tension optimale est obtenue automatiquement, ne nécessite pas de mesure de courant, le pas de convergence est réglable   [ici](https://github.com/arnaudrco/exemples/blob/main/mppt/mppt.ino)
 
+Réalisez un convertisseur-de-tension [ici](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
