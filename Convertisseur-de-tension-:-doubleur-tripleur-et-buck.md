@@ -21,9 +21,9 @@ Il est possible d'utiliser des convertisseurs pour augmenter la tension d'un pan
 
 ![image](https://user-images.githubusercontent.com/90700891/237063678-4de62c0a-83e6-4ceb-84fe-fb0c43ec6f8b.png)
 
-Le convertisseur s’allume puis s'éteint dès que la tension d'entrée devient trop faible. Le rendement d'un tel convertisseur n'est pas excellent ; un test réalisé avec une luminosité moyenne donne avec un rendement de moins de 50% ;  d'autres solutions sont possibles avec des doubleurs ou tripleurs réalisés avec de simples capacités. 
+Le convertisseur s’allume puis s'éteint dès que la tension d'entrée devient trop faible. Le rendement d'un tel convertisseur n'est pas excellent ; un test réalisé avec une luminosité moyenne donne avec un rendement de 50% si le booster oscille trop vite et la tension est en "dent de scie";  d'autres solutions sont possibles avec des doubleurs ou tripleurs réalisés avec de simples capacités. 
 
-Avec notre booster, la tension d'entrée peut monter jusqu'à 100 V ( 200 W de puissance avec le chauffe eau )
+Avec notre booster, la tension d'entrée ici de 39V peut  monter jusqu'à 100 V ( 200 W de puissance avec le chauffe eau )
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5786d75a-86b7-490b-880d-77d53329c8b5)
 
