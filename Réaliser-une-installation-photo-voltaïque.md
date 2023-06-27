@@ -52,6 +52,11 @@ panneaux monocristallins
 
 # monocristallins ou polycristallins ? 
 
+Plusieurs panneaux associés donnent une exposition plus longue et sont faciles à assembler en basse tension 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/edb71bff-7fc8-4afd-b190-4fdaac55aee2)
+
+
 la recherche de l'efficacité maximale milite clairement pour les monocristallins de dernière génération. Cela explique la mise au rebut des anciens panneaux de moindre rendement
 
 J'ai fait une petite expérience avec une chaise pliante. Elle faisait un peu d'ombre au panneau. Simplement en la décalant la puissance est passée de 60 a 180 W. l'ombre d'une main suffit pour faire baisser le rendement
