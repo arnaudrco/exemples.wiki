@@ -37,6 +37,31 @@ Prix SIOM [ici](https://github.com/arnaudrco/exemples/wiki/SIOM)
 
 Présentation du projet [ici](https://github.com/arnaudrco/exemples/blob/main/Pr%C3%A9sentation-Projet.pptx)
 
+* Depuis 2020, le Repair Café Orsay propose aux habitants d’Orsay et des villes alentours des ateliers collaboratifs de Réparation
+* L’année scolaire 2021-2022 – le Repair Café Orsay a géré plus de 300 objets dont 75% ont été réparés
+* Les réparateurs ont consacré plus de 1800h sur l’année dans des ateliers de réparation !
+
+Objectifs
+* Sensibiliser plus d’utilisateurs à la réparation et à une consommation plus responsable
+* Mettre en avant les marques réparables
+* Permettre aux utilisateurs de savoir que leurs objets peuvent être réparés
+* Attirer et former toujours plus de réparateurs engagés à la réduction des déchets
+* Récupérer des pièces détachées précieuses sur des objets non réparables
+* Remettre en circulation des objets fonctionnels, permettant une réduction globale de la consommation d’objets neufs
+
+Certaines catégories d’objets sont quasiment toujours réparables
+Aspirateurs, Mixeurs, Grille-Pains ...
+
+Les freins à la réparation:
+* La mise en avant du  « recyclage » qui incite les gens à se débarrasser d’objets plutôt que d’essayer de les réparer (*)
+* Les connaissances nécessaires pour réparer – et les pièces détachées qui ne sont pas proposées par les constructeurs
+* Le fait que certaines marquent empêchent leurs utilisateurs de démonter des objets
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/37423966-cc93-4630-b90b-a606b3777654)
+
+Sur la catégorie des objets « Réparables » - ne proposer le recyclage qu’en dernier recours
+
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f2d5c0df-e6f3-47fe-8255-a6094ba6fad3)
 
 # Projet en cours des ateliers participatifs de réparation
