@@ -52,7 +52,7 @@ Nous utilisons des amplis pour les moteurs du tractopelle : voici le circuit uti
 
 ![image](https://user-images.githubusercontent.com/90700891/220872418-7c196410-7757-49cc-84e3-3df45f21d039.png)
 
-nous avons récupérer une diode IR sur un ancien lecteur TNT obsolete 
+nous avons récupéré une diode IR sur un ancien lecteur TNT obsolete 
 
 ![image](https://user-images.githubusercontent.com/90700891/219610832-da5627bc-fd03-46a0-8421-5829079ab502.png)
 
