@@ -12,6 +12,9 @@
 
 Comment réaliser facilement des télécommandes ou des télémesures ?
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2179cfae-5996-4850-a264-d5107d8a8043)
+
+
 # par liaison radio
 
 avec un afficheur dédié arduino, nous dessinons un [écran](https://github.com/arnaudrco/exemples/tree/main/tft-bateau-servo) avec 5 pavés directionnels : en appuyant sur un pavé, il apparaît en bas de l'écran et la commande est envoyée 
