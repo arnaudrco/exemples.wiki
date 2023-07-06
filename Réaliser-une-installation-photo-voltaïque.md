@@ -16,7 +16,7 @@ Avec un simple panneau de récupération, il est possible de réduire sa consomm
 
 ![image](https://user-images.githubusercontent.com/90700891/234210717-5b6f5959-4a94-4fc5-b290-5d7fcddb1635.png)
 
-Essai d'un panneau 230 W à Orsay avec un micro onduleur branché sur une rallonge
+Essai d'un panneau 230 W de Christophe à Orsay avec un micro onduleur branché sur une rallonge
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4d265311-21b5-4e4d-9d99-ade39464c309)
 
