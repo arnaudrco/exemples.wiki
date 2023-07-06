@@ -14,14 +14,11 @@ Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d0306f6f-56d6-4ed2-b2b3-08f94aa3f56c)
 
-
 # par liaison radio
 
 avec un afficheur dédié arduino, nous dessinons un [écran](https://github.com/arnaudrco/exemples/tree/main/tft-bateau-servo) avec 5 pavés directionnels : en appuyant sur un pavé, il apparaît en bas de l'écran et la commande est envoyée 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/tft-bateau-servo/ecran.png)
-
-
 
 Pensez à installer la librairie "RCSwitch" : elle peut aussi servir pour tout un ensemble de matériels comme des prises télécommandées : elle est très bien faite. Voici une vue de l'intérieur du boitier arduino : l'emetteur est branché sur le connecteur en bas (ISCP)
 
