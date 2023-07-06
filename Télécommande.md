@@ -12,7 +12,7 @@
 
 Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet n'a plus de télécommande ? Fabriquez une nouvelle télécommande avec peu de matériel
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/e6c4a282-38c6-4c38-a5e8-e1dda7915383)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d0306f6f-56d6-4ed2-b2b3-08f94aa3f56c)
 
 
 # par liaison radio
