@@ -16,6 +16,9 @@ Avec un simple panneau de récupération, il est possible de réduire sa consomm
 
 ![image](https://user-images.githubusercontent.com/90700891/234210717-5b6f5959-4a94-4fc5-b290-5d7fcddb1635.png)
 
+Essai d'un panneau à Orsay avec un simple micro onduleur
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/4d265311-21b5-4e4d-9d99-ade39464c309)
 
 montage d'un panneau de petite taille sur un avant toit à Orsay. Les joints hermétiques sont cachés dans la gouttière. 
 
