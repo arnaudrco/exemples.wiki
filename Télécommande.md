@@ -10,7 +10,7 @@
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 
-Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet n'a plus de télécommande ? Fabriquez une nouvelle télécommande avec peu de matériel
+Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet n'a plus de télécommande ? Fabriquez une nouvelle télécommande avec peu de matériel [ici](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0cfe6aad-5167-4da5-9055-d276adfc37be)
 
