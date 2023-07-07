@@ -279,6 +279,9 @@ Fiche technique d'un panneau installé à Bures donnée constructeur  http://www
 
 Ce panneau est doté d'une triple couche amorphe et monocristallin
 
+Panneau polycristallin de Christophe
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f5eeb10a-0739-4334-b474-fae1ad3613a7)
 
 
 Formulaire de déclaration ENEDIS [ici](https://www.fournisseurs-electricite.com/sites/fournisseurs-electricite.com/files/2021-08/Enedis-FOR-RAC_43E.pdf)
