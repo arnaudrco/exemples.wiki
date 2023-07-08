@@ -1,6 +1,15 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
 Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de 2 panneaux solaires avec des diodes sans micro onduleur et un simple booster à moins de 15€ : ça marche !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/97ad7826-b2fb-4b64-a9b4-f46029fdb3f7)
+
+Le "mix" énergétique est possible avec plusieurs sources d'énergie comme des éoliennes et de panneaux en utilisant des diodes pour éviter les retours de courant traité [ici](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8ae75fff-0920-4361-944a-9e36fdf30303)
+
+
+
 
 
 avec des panneaux mono et poly les tensions sont différentes : 40 V et 35 V respectivement en tension crête ; une diode évite le retour de courant du poly vers le mono 
