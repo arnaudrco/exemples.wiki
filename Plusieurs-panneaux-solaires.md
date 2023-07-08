@@ -11,4 +11,8 @@ En entrée, la tension des 2 panneaux varient fortement avec une amplitude de 16
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/84a73d48-f8ee-4a53-85e9-e1bc2593c459)
 
+pour aller plus loin lire l'article 
+
+https://www.anumby.org/mix-energetique-a-lanumby/
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
