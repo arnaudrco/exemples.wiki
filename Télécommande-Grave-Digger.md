@@ -1,3 +1,5 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
 Réparation d'une voiture sans télécommande HF
 
 Voici le jouet Grave Digger en cours de reconstruction
@@ -9,7 +11,12 @@ Installation d'une carte d'amplification pour les moteurs l9110
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/96a5c5d2-35e0-453a-8084-93949585c9d8)
 
 
+code   [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/board-IR-digger-count.ino)
 
 
+* Le digger a un moteur pour les roues et une commande de direction pour tourner à droite ou à gauche
+* le programme active le moteur ou les roues suivant une durée countM (moteur) ou count D (direction)
+
+Amusez vous à monter des jouets ! Vous trouverez dans [jouets](https://github.com/anumby-source/jouets/wiki) les fichiers pdf avec des explications sur les montages et les [codes](https://github.com/arnaudrco/exemples)
 
 
