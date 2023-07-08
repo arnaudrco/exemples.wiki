@@ -6,11 +6,7 @@ Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de
 
 Le "mix" énergétique est possible avec plusieurs sources d'énergie comme des éoliennes et de panneaux en utilisant des diodes pour éviter les retours de courant traité [ici](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/8ae75fff-0920-4361-944a-9e36fdf30303)
-
-
-
-
+![image](https://github.com/arnaudrco/exemples/assets/90700891/345ec858-be2a-468e-8246-e6e56a9ec9ea)
 
 avec des panneaux mono et poly les tensions sont différentes : 40 V et 35 V respectivement en tension crête ; une diode évite le retour de courant du poly vers le mono 
 
