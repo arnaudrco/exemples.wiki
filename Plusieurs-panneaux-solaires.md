@@ -1,4 +1,4 @@
-Il est possible d'avoir plusieurs panneaux solaires 
+Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de 2 panneaux solaires avec des diodes sans micro onduleur et un simple booster à moins de 15€ : ça marche !
 
 avec des panneaux mono et poly
 
