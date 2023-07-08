@@ -12,7 +12,7 @@ avec des panneaux mono et poly les tensions sont différentes : 40 V et 35 V res
 
 le convertisseur délivre des impulsions de forte tension en sortie : nous pouvons le régler jusqu'à 100 V pour ce modèle 
 
-En entrée, la tension des 2 panneaux varient fortement avec une amplitude de 16 V ; le maximum de tension est de 30 V environ 
+En entrée, la tension des 2 panneaux varient fortement avec une amplitude de 16 V ; le maximum de tension est de 30 V environ : c'est phénomène de pompage de la tension. Une forte capacité ajoutée en entrée de chaque source réduit l'amplitude de cette modulation parasite
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/84a73d48-f8ee-4a53-85e9-e1bc2593c459)
 
