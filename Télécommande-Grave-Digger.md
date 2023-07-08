@@ -6,6 +6,8 @@ Voici le jouet Grave Digger en cours de reconstruction
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/04afefdd-31fe-439c-981d-eec1c6331f2d)
 
+Pas facile d'accéder à l'ampli moteur d'origine, le circuit intégré réalisant un pont en H ; j'ai préféré refaire une carte séparée en soudant les 2 fils d'alimentation et les 4 fils de commande moteur+ direction en gris 
+
 Installation d'une carte d'amplification pour les moteurs l9110
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/96a5c5d2-35e0-453a-8084-93949585c9d8)
