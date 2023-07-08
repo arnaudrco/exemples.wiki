@@ -7,6 +7,7 @@ Sommaire:
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 * [Le photo voltaïque expliqué aux enfants](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
 
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4. 
@@ -300,6 +301,8 @@ https://github.com/arnaudrco/exemples/blob/main/README.md
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+Lire aussi sur anumby https://www.anumby.org/mix-energetique-a-lanumby/
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
