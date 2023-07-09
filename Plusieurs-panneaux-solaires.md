@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+La consommation électrique d'une maison est composée de nombreux appareils dont un petit nombre consomme l'essentiel. Ici j'ai relevé sur une journée d'été une forte consommation à 18H pour l'allumage du chauffe eau et d'un lave vaisselle. Avec plusieurs panneaux solaires, je peux chauffer l'eau pendant la journée et stocker de l'énergie très facilement pour réduire le pic de consommation !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/aab80b11-4918-407e-9a34-74396ec27302)
+
+
 Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de 2 panneaux solaires avec des diodes sans micro onduleur et un simple booster à moins de 15€ : ça marche !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/97ad7826-b2fb-4b64-a9b4-f46029fdb3f7)
