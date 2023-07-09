@@ -11,4 +11,9 @@ l'ancienne batterie au plomb 6V a été remplacée par 2 blocs 18650
 
 https://github.com/arnaudrco/exemples/assets/90700891/db9d8ed4-2263-44c3-b2fa-cdc4ac4da5d1
 
+Voici le boitier qui remplace la batterie au plomb
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e0ff9ccd-748e-457b-9692-763c32fd192f)
+
+
 Elle remarche !
