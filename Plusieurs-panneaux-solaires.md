@@ -21,7 +21,7 @@ En entrée, la tension des 2 panneaux varient fortement avec une amplitude de 16
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/84a73d48-f8ee-4a53-85e9-e1bc2593c459)
 
-Une forte capacité ajoutée avant la diode en entrée de chaque source réduit l'amplitude de cette modulation parasite
+Le pompage peut être réduit. Une forte capacité ajoutée avant la diode en entrée de chaque source réduit l'amplitude de cette modulation parasite. Un condensateur de 1000 micro Farad donne de bons résultats
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7a8b34bd-128e-4c29-ba37-0efe8af7e698)
 
