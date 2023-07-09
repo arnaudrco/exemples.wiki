@@ -101,6 +101,11 @@ Montage [Système D](https://www.systemed.fr/electricite/microeolienne-installee
 
 # Mix électrique
 
+le rendement d'un panneau chute fortement avec la température : la production est meilleure en hiver. C'est intéressant de mixer des sources d'énergie 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d1cc3d33-1b2a-42d2-b2e8-faef85136b51)
+
+
 L'éolienne fournit un courant tri-phase que je redresse avec un pont de 6 diodes
 
 ![image](https://user-images.githubusercontent.com/90700891/208632232-098b3ccc-727c-41f1-a0dc-5f761ee2e507.png)
