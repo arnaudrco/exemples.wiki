@@ -42,3 +42,4 @@ voir une réalisation sur https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3
 
 plein de télécommandes amusantes par wifi pour réaliser des  [jouets](https://github.com/anumby-source/jouets/wiki) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf)
 
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
