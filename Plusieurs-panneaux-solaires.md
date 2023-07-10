@@ -4,12 +4,15 @@ La consommation électrique d'une maison est composée de nombreux appareils don
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/aab80b11-4918-407e-9a34-74396ec27302)
 
+Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de 2 panneaux solaires ( polycristallin et monocristallin) avec des diodes sans micro onduleur et un simple booster à moins de 15€ : ça marche !
 
-Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de 2 panneaux solaires avec des diodes sans micro onduleur et un simple booster à moins de 15€ : ça marche !
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a0934d2d-854a-42f8-b1a9-5d1419b959c6)
+
+Le polycristallin a un rendement moindre mais une empreinte carbone plus faible et une durée de vie plus [longue](https://1stsunflower.com/fr/Panneau-solaire-poly-VS-panneau-solaire-mono-id48963487.html )
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/97ad7826-b2fb-4b64-a9b4-f46029fdb3f7)
 
-Le "mix" énergétique est possible avec plusieurs sources d'énergie comme des éoliennes et de panneaux en utilisant des diodes pour éviter les retours de courant traité [ici](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+Le "mix" énergétique est aussi possible avec plusieurs sources d'énergie comme des éoliennes et de panneaux en utilisant des diodes pour éviter les retours de courant traité [ici](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/345ec858-be2a-468e-8246-e6e56a9ec9ea)
 
