@@ -55,6 +55,8 @@ Comme autrefois, nous construisons des carrioles à vélo avec 2 roues récupér
 
 # Principe
 
+Dossier réalisé par Maxime
+
 La soudure / Brasure
 
     1- Définitions
