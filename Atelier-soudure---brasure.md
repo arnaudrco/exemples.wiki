@@ -26,11 +26,11 @@ ou ce modèle d'Arnaud B. avec une ancienne jante
 
 ###  pièces en inox
 
-La louche est bien abimée 
+La louche est bien abîmée 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a2983797-5dc8-4bf0-912e-4b146f841e8a)
 
-après brasure à l'argent
+après brasure à l'argent par José
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/474adb6a-beeb-4ec1-9241-486662bb1814)
 
@@ -38,18 +38,18 @@ Table à repasser de la maison de Quartier de Palaiseau en 2 morceaux
 
 ![image](https://user-images.githubusercontent.com/90700891/216964577-66a09981-9422-49a9-a676-5c76eb12062f.png)
 
-Voici les 2 pièces ressoudées pour Séverine
+Voici les 2 pièces ressoudées pour Séverine par Maxime.
 
 ![image](https://user-images.githubusercontent.com/90700891/216965033-bd73a144-ac22-4fd2-9c74-606dcc35c96e.png)
 
 
 ![image](https://user-images.githubusercontent.com/90700891/190843249-1f69502e-47c1-41c1-88f7-26366e89130c.png)
 
-Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée !
+Soudage d'une pièce métallique. Même une poussette en aluminium a été réparée par Jean !
 
 ##  carriole
 
-Comme autrefois, nous construisons des carrioles à vélo avec 2 roues récupérées de vélo enfant [ rédaction en cours ]
+Comme autrefois, nous construisons des carrioles à vélo avec 2 roues récupérées de vélo enfant (proposition de Jean)
 
 ![image](https://user-images.githubusercontent.com/90700891/198818327-0097bc55-9b72-49ff-aad4-504a5614989b.png)
 
