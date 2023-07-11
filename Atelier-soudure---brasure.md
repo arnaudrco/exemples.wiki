@@ -1,11 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Atelier soudure brasure avec réalisations et réparations
-
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+Atelier soudure brasure avec réalisations et réparations dans le garage du Proto 204 dans le cadre des activités de la Diagonale Paris-Saclay
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2b65a3e7-678b-4d52-ada5-6639424aa30e)
-
 
 voir aussi soudeuse-à-point-réglable-par-impulsions [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie#soudeuse-%C3%A0-point-r%C3%A9glable-par-impulsions)
 
