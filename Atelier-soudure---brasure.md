@@ -1,6 +1,11 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
 Atelier soudure brasure avec réalisations et réparations
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2b65a3e7-678b-4d52-ada5-6639424aa30e)
+
 
 voir aussi soudeuse-à-point-réglable-par-impulsions [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie#soudeuse-%C3%A0-point-r%C3%A9glable-par-impulsions)
 
@@ -112,13 +117,13 @@ Il faudra aussi veiller à l’environnement de travail (matières ou matériaux
     6- Conclusion
 Il y aura donc quasiment autant de solutions de soudure ou brasure que de conditions d’assemblages. 
     • Matériaux à assembler (identiques, différents, ferreux ou non)
-    • Epaisseur des pièces à joindre (faible épaisseur ou différences d’épaisseurs)
+    • Épaisseur des pièces à joindre (faible épaisseur ou différences d’épaisseurs)
     • Resistance de l’assemblage (souple ou rigide en fonction des contrainte mécaniques futures)
     • Limites de températures (Aluminium 660deg, Acier 1450deg, Tungstène 2400deg, carbure de tantale 3983deg…)
 
-Il existe aussi bien d’autres méthodes de ‘soudure’. Par laser, par friction, par plasma, par vague, par induction, à froid, etc.) Elles restent pour la plupart réservés à des usages industriels du fait de leurs couts et du matériel de mise en œuvre, même si la démocratisation de certaines techniques se fait de plus en plus présente (brasage par induction ou soudure à froid  par exemple).
+Il existe aussi bien d’autres méthodes de ‘soudure’. Par laser, par friction, par plasma, par vague, par induction, à froid, etc.) Elles restent pour la plupart réservés à des usages industriels du fait de leurs coûts et du matériel de mise en œuvre, même si la démocratisation de certaines techniques se fait de plus en plus présente (brasage par induction ou soudure à froid  par exemple).
 
-Il reste un point qui lui ne change pas, c’est que la soudure/brasure demande du temps et de l’entrainement pour en avoir une bonne maitrise, et il est souvent nécessaire de faire des essais sur des pièces sacrificielles afin de trouver les bons réglages (températures, courant, intensité, débit de gaz…) avant de se lancer.
+Il reste un point qui lui ne change pas, c’est que la soudure/brasure demande du temps et de l’entraînement pour en avoir une bonne maîtrise, et il est souvent nécessaire de faire des essais sur des pièces sacrificielles afin de trouver les bons réglages (températures, courant, intensité, débit de gaz…) avant de se lancer.
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
