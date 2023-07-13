@@ -15,6 +15,13 @@ Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons fa
 
 ![image](https://user-images.githubusercontent.com/90700891/236678453-55078b5e-5b22-463f-9d89-6692766d7e06.png)
 
+# Clavier portable
+
+Les claviers de PC portable sont fragiles ; avec un peu d'aide et un bon tuto Gaelle a retrouvé un nouveau PC !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e5631f88-d0f9-41a1-84d9-aa16395eec38)
+
+
 
 # Anciens PC
 
