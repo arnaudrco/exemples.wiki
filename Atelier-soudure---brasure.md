@@ -4,6 +4,10 @@ Atelier soudure brasure avec réalisations et réparations dans le garage du Pro
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2b65a3e7-678b-4d52-ada5-6639424aa30e)
 
+Vous avez un jouet à réparer et à ressouder ? Apportez la Cadillac qui dormait dans votre cave au Proto !
+
+![cadillac](https://github.com/arnaudrco/exemples/assets/90700891/1162dab6-e573-4c49-afac-9cc7cb10b984)
+
 La soudeuse-à-point-réglable-par-impulsions pour les éléments rechargeables au lithium est décrite [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie#soudeuse-%C3%A0-point-r%C3%A9glable-par-impulsions)
 
 ![image](https://user-images.githubusercontent.com/90700891/227153532-f5c1a6b7-20ef-41bb-af2c-01b09fa43d62.png)
