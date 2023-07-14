@@ -34,9 +34,6 @@ Plusieurs panneaux solaires vont aussi bénéficier de différentes expositions 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/48a6f5ea-2030-4c41-a4c2-edbf520c62b1)
 
+pour aller plus loin lire l'article https://www.anumby.org/vous-avez-dit-low-tech/ ou https://www.anumby.org/mix-energetique-a-lanumby/
 
-pour aller plus loin lire l'article 
-
-https://www.anumby.org/mix-energetique-a-lanumby/
-
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204) et le wiki lowtech en préparation [ici](https://github.com/arnaudrco/visio/wiki/Low-Tech)
