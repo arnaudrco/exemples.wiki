@@ -30,7 +30,7 @@ Le pompage peut être réduit. Une forte capacité ajoutée avant la diode en en
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7a8b34bd-128e-4c29-ba37-0efe8af7e698)
 
-Plusieurs panneaux solaires vont aussi bénéficier de différentes expositions : un panneau exposé mal exposé à l'ouest le matin va compléter le soir la production d'énergie en [autoconsommation](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+Plusieurs panneaux solaires vont aussi bénéficier de différentes expositions : un panneau mal exposé à l'ouest le matin va compléter le soir la production d'énergie en [autoconsommation](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/48a6f5ea-2030-4c41-a4c2-edbf520c62b1)
 
