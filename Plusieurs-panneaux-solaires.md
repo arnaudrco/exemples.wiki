@@ -34,6 +34,10 @@ Plusieurs panneaux solaires vont aussi bénéficier de différentes expositions 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/48a6f5ea-2030-4c41-a4c2-edbf520c62b1)
 
+le rendement d'un panneau chute fortement avec la température : la production est meilleure en hiver. C'est intéressant de mixer des sources d'énergie et d'avoir plusieurs expositions sensibles à la chaleur. En mouillant les panneaux pour les laver la puissance qui plafonnait à 100 W a augmente de 50 W avec la baisse de température de l'évaporation de l'eau ! 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d1cc3d33-1b2a-42d2-b2e8-faef85136b51)
+
 pour aller plus loin lire l'article https://www.anumby.org/vous-avez-dit-low-tech/ ou https://www.anumby.org/mix-energetique-a-lanumby/
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204) et le wiki lowtech en préparation [ici](https://github.com/arnaudrco/visio/wiki/Low-Tech)
