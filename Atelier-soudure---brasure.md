@@ -8,7 +8,7 @@ Vous avez un jouet à réparer et à ressouder ? Apportez la Cadillac qui dormai
 
 ![cadillac](https://github.com/arnaudrco/exemples/assets/90700891/1162dab6-e573-4c49-afac-9cc7cb10b984)
 
-La soudeuse-à-point-réglable-par-impulsions pour les éléments rechargeables au lithium est décrite [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie#soudeuse-%C3%A0-point-r%C3%A9glable-par-impulsions)
+Certains éléments demande un soudage très fin. Le maniement est précis mais assez simple. La soudeuse-à-point-réglable-par-impulsions pour les éléments rechargeables au lithium est décrite [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie#soudeuse-%C3%A0-point-r%C3%A9glable-par-impulsions)
 
 ![image](https://user-images.githubusercontent.com/90700891/227153532-f5c1a6b7-20ef-41bb-af2c-01b09fa43d62.png)
 
