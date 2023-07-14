@@ -12,10 +12,9 @@ Installation d'une carte d'amplification pour les moteurs l9110
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/96a5c5d2-35e0-453a-8084-93949585c9d8)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/ac0c75ed-073c-43c5-9aaa-3eef35d71fa3)
-
-
 code à 4 boutons avec les flèches de direction [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/board-IR-digger-count.ino) qui mémorise le nombre de boutons appuyés. Après les essais de Maxence 5 ans, j'ai ajouté à sa demande un code à 6 boutons OK pour arrêter le moteur et marche arrêt pour économiser les piles [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/digger-sleep/digger-sleep.ino)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ac0c75ed-073c-43c5-9aaa-3eef35d71fa3)
 
 * Le digger a un moteur pour les roues et une commande de direction pour tourner à droite ou à gauche
 * le programme active le moteur ou les roues suivant une durée countM (moteur) ou count D (direction)
