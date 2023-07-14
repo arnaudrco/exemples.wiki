@@ -46,6 +46,12 @@ Francis à Bures n'a pas fait de mesures rigoureuses sur son installation car le
 * 90Ah en plomb
 Le tout sous une tension de 24 à 28v selon le niveau de charge.
 
+## retour d'expérience de Fred 
+Ballon coupé du secteur pendant 1 semaine, mais avec PV routeur et un beau soleil toute la semaine.
+J'estime que le PV routeur a renvoyé environ 500 à 700wh par jour.
+En rentrant l'eau du robinet était très chaude.
+Au bout de 7 jours, j'ai mis le ballon d'eau chaude en chauffe sur secteur et il a consommé 1.2KWh seulement pour remettre les 100L à 55°C. Autant qu'après 24h sans chauffe alors que je ne le chauffe qu'une fois toutes les 48h normalement.
+Donc très content du PV routeur et de sa dérivation vers le le ballon d'eau chaude.
 
 pour aller plus loin lire l'article https://www.anumby.org/vous-avez-dit-low-tech/ ou https://www.anumby.org/mix-energetique-a-lanumby/
 
