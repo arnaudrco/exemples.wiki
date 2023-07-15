@@ -2,6 +2,9 @@
 
 Réparation d'une voiture sans télécommande sans fil
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e6220737-0ff5-4744-99db-adecd962cb2d)
+
+
 Voici le jouet Grave Digger en cours de reconstruction
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/04afefdd-31fe-439c-981d-eec1c6331f2d)
