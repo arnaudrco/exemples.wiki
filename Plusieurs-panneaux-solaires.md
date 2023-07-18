@@ -27,10 +27,8 @@ avec des panneaux mono et poly les tensions sont différentes : 40 V et 35 V res
 
 le convertisseur délivre des impulsions de forte tension en sortie : nous pouvons le régler jusqu'à 100 V pour ce modèle 
 
-En entrée, la tension des 2 panneaux varient fortement avec une amplitude de 16 V ; le maximum de tension est de 30 V environ : c'est un phénomène de pompage de la tension. 
-
+En entrée, la tension des 2 panneaux varient fortement avec une amplitude de 16 V ; le maximum de tension est de 30 V environ : c'est un phénomène de pompage de la tension. J'ai placé le convertisseur dans une boîte en fer
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/84a73d48-f8ee-4a53-85e9-e1bc2593c459)
-
 Le pompage peut être réduit. Une forte capacité ajoutée avant la diode en entrée de chaque source réduit l'amplitude de cette modulation parasite. Un condensateur de 1000 micro Farad donne de bons résultats. Sur l'oscillo le pompage est d'amplitude 16V avec un panneau lorsque le buck (100V max) s'arrête puis repart et l'efficacité chute  ; un deuxième panneau 30V est relie via une diode anti-retour de courant vert le mono 40 V et le pompage est fortement réduit ; l'installation est un peu plus lourde mais en mettant 3 panneaux dont deux souples monos ( un mixte 12V +15 V dont les courants nominaux de fonctionnement de 3A sont très proches ) et 2 petits bucks (50V max réglés pour chacun à 30V et 37V) je maîtrise le rendement sur la journée 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7a8b34bd-128e-4c29-ba37-0efe8af7e698)
