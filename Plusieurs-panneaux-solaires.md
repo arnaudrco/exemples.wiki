@@ -14,9 +14,7 @@ Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de
 Le polycristallin a un rendement moindre mais une empreinte carbone plus faible et une durée de vie plus [longue](https://1stsunflower.com/fr/Panneau-solaire-poly-VS-panneau-solaire-mono-id48963487.html ). 
 
 Pas besoin de micro onduleur : avec une diode et un simple convertisseur de tension [buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck) à moins de 15€ : ça marche !
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/87d9a45e-ae5d-4d12-9d7b-192891e8766e)
-
+![image](https://github.com/arnaudrco/exemples/assets/90700891/427e7580-c4dc-40c0-b92a-24126d7caf34)
 Le panneau solaire (PV) fournit une tension de 30V environ qui sort vers une résistance du chauffe-eau (BECS) à 90V environ après le convertisseur de tension
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/97ad7826-b2fb-4b64-a9b4-f46029fdb3f7)
