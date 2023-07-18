@@ -11,9 +11,11 @@ Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a0934d2d-854a-42f8-b1a9-5d1419b959c6)
 
-Le polycristallin a un rendement moindre mais une empreinte carbone plus faible et une durée de vie plus [longue](https://1stsunflower.com/fr/Panneau-solaire-poly-VS-panneau-solaire-mono-id48963487.html ). Pas besoin de micro onduleur : avec une diode et un simple convertisseur de tension [buck booster](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck) à moins de 15€ : ça marche !
+Le polycristallin a un rendement moindre mais une empreinte carbone plus faible et une durée de vie plus [longue](https://1stsunflower.com/fr/Panneau-solaire-poly-VS-panneau-solaire-mono-id48963487.html ). 
 
+Pas besoin de micro onduleur : avec une diode et un simple convertisseur de tension [buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck) à moins de 15€ : ça marche !
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/faab91ea-d185-4ddc-935d-96d365955623)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/97ad7826-b2fb-4b64-a9b4-f46029fdb3f7)
 
