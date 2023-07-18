@@ -15,7 +15,9 @@ Le polycristallin a un rendement moindre mais une empreinte carbone plus faible 
 
 Pas besoin de micro onduleur : avec une diode et un simple convertisseur de tension [buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck) à moins de 15€ : ça marche !
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/faab91ea-d185-4ddc-935d-96d365955623)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/87d9a45e-ae5d-4d12-9d7b-192891e8766e)
+
+Le panneau solaire (PV) fournit une tension de 30V environ qui sort vers une résistance du chauffe-eau (BECS) à 90V environ après le convertisseur de tension
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/97ad7826-b2fb-4b64-a9b4-f46029fdb3f7)
 
@@ -42,8 +44,6 @@ Plusieurs panneaux solaires vont aussi bénéficier de différentes expositions 
 le rendement d'un panneau chute fortement avec la température : la production est meilleure en hiver. C'est intéressant de mixer des sources d'énergie et d'avoir plusieurs expositions sensibles à la chaleur. En mouillant les panneaux pour les laver la puissance qui plafonnait à 100 W a augmente de 50 W avec la baisse de température de l'évaporation de l'eau ! 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d1cc3d33-1b2a-42d2-b2e8-faef85136b51)
-
- En mouillant les panneaux pour les laver la puissance a augmente de 50 W avec la baisse de température ! 
 
 Francis à Bures n'a pas fait de mesures rigoureuses sur son installation car le matériel tuya utilisé a un fonctionnement très aléatoire : Je peux seulement mentionner qu'en hiver, je renvoie 1 à 1,5kwh par jour. En été je suis autour de 2kwh par jour qui correspond au max que je souhaite réinjecter : c'est ma consommation talon journalière. L'excédent est stocké et sert les jours nuageux. J'ai 14 panneaux de 200w à 250w disposés au niveau du sol dans diverses orientations et reliés en parallèle avec des diodes. En été cela représente de l'ordre de 10% de ma consommation journalière J'ai à peu près 4,5 kwh de stockage avec des batteries en fin de vie. 
 * 60Ah en lithium/phosphate de fer
