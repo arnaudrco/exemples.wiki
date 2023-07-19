@@ -39,14 +39,14 @@ L'ensemble socle-cuve étant relativement lourd, il est pratique de pouvoir les 
 - Ajouter une poignée pour accrocher les outils
 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/38502888-29a0-4017-bda1-70af11fb3745)
-
 Montage du socle
 
 montage des profilés en T : former 2 carrés de 40 cm de coté
 
 montage des profilés en L reliant les 2 carrés T 
 
-Réalisation par Marc
+Réalisation par Marc https://www.repaircafe-orsay.org/distribution-de-banderoles/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2fa62b5b-a08c-47b7-8fe4-9ae46ed045c4)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
