@@ -4,6 +4,9 @@ Réparation d'une voiture sans télécommande sans fil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e6220737-0ff5-4744-99db-adecd962cb2d)
 
+Comment ensuite passer d'un creuseur de tombe à une tortue programmable ?
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6a712b48-c0b2-4aec-a137-be171fd42e0f)
 
 Voici le jouet Grave Digger en cours de reconstruction
 
@@ -22,6 +25,10 @@ code à 4 boutons avec les flèches de direction [ici](https://github.com/arnaud
 Maxence a joué avec un ancien jeu "mon robot". Comment faire la même chose sans fil ?
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b32497da-238f-4b06-ae6b-93d3b86adb4a)
+
+J'ai commencé à refaire un programme avec geotortue https://rpibor.marelle.org/2023/04/24/geotortue/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/14276fe1-423d-4580-b090-5119a1cc6c71)
 
 
 modèle PROGRAMMABLE [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/digger-2-telecommandes-programme/digger-2-telecommandes-programme.ino)
