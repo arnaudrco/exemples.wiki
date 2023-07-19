@@ -3,7 +3,7 @@
 # Plan de montage BBQ
 
 ## Matériaux:
-- Plaque acier d'environ 2mm d'épaisseur 75cm par 75cm environ (en l'occurrence extrait d'une vielle porte)
+- Plaque acier d'environ 2mm d'épaisseur 75cm par 75cm environ (en l'occurrence extrait d'une vieille porte)
 - Profilés en acier en L environ 2mm d'épaisseur 8 fois 40cm de long (en l'occurrence les montants de la porte précédente)
 - Profilés en acier en T environ 2mm d'épaisseur 8 fois 40cm de long (en l’occurrence d'anciens piquets de clôture)
 - fer à béton environ 5mm d'épaisseur 4 fois 30cm de long et 4 fois 15cm de long
@@ -17,7 +17,7 @@
 - montage des profilés en T : former 2 carrés de 40 cm de coté
 - montage des profilés en L:
     - 4 reliant les 2 carrés T afin de former un cube d'environ 40cm de coté
-    - 4 sont disposer pour former les pieds, avec un angle d'environ 22° par rapport au cube précédement réalisé
+    - 4 sont disposer pour former les pieds, avec un angle d'environ 22° par rapport au cube précédemment réalisé
 
 ### Montage de la cuve:
 - Découper la plaque d'acier suivant le patron ci-dessus puis souder les 4 pans ensembles après les avoirs pliés à 45°
