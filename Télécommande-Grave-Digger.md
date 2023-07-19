@@ -15,7 +15,16 @@ Installation d'une carte d'amplification pour les moteurs l9110
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/96a5c5d2-35e0-453a-8084-93949585c9d8)
 
-code à 4 boutons avec les flèches de direction [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/board-IR-digger-count.ino) qui mémorise le nombre de boutons appuyés. Après les essais de Maxence 5 ans, j'ai ajouté à sa demande un code à 6 boutons OK pour arrêter le moteur et marche arrêt pour économiser les piles [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/digger-sleep/digger-sleep.ino) modèle PROGRAMMABLE [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/digger-2-telecommandes-programme/digger-2-telecommandes-programme.ino)
+code à 4 boutons avec les flèches de direction [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/board-IR-digger-count.ino) qui mémorise le nombre de boutons appuyés. Après les essais de Maxence 5 ans, j'ai ajouté à sa demande un code à 6 boutons OK pour arrêter le moteur et marche arrêt pour économiser les piles [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/digger-sleep/digger-sleep.ino) 
+
+# modèle programmable
+
+Maxence a joué avec un ancien jeu "mon robot". Comment faire la même chose sans fil ?
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b32497da-238f-4b06-ae6b-93d3b86adb4a)
+
+
+modèle PROGRAMMABLE [ici](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/digger-2-telecommandes-programme/digger-2-telecommandes-programme.ino)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/779f374e-7df6-478a-a541-6c6fa86d5bf8)
 
