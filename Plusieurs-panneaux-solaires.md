@@ -57,4 +57,11 @@ Donc très content du PV routeur et de sa dérivation vers le le ballon d'eau ch
 
 pour aller plus loin lire l'article https://www.anumby.org/vous-avez-dit-low-tech/ ou https://www.anumby.org/mix-energetique-a-lanumby/
 
+* [Réalisations à Bures](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
+* [Photovoltaïque : 3 installations à Orsay](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
+* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204) et le wiki lowtech en préparation [ici](https://github.com/arnaudrco/visio/wiki/Low-Tech)
