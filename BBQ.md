@@ -44,7 +44,7 @@ montage des profilés en L reliant les 2 carrés T
 
 Réalisation par Marc et Arnaud https://www.repaircafe-orsay.org/distribution-de-banderoles/
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/2fa62b5b-a08c-47b7-8fe4-9ae46ed045c4)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0586e6ad-68a1-4975-908d-53f22b38015c)
 
 Atelier-soudure-brasure [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
 
