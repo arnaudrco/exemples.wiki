@@ -1,18 +1,15 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Atelier-soudure-brasure [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
-
-
 # Plan de montage BBQ
 
-## Materiaux:
-- Plaque acier d'environ 2mm d'épaisseur 75cm par 75cm environ (en l'occurance extrait d'une vielle porte)
-- Profilés en acier en L environ 2mm d'épaisseur 8 fois 40cm de long (en l'occurance les montants de la porte précédente)
-- Profilés en acier en T environ 2mm d'épaisseur 8 fois 40cm de long (en l'occurance d'anciens piquets de cloture)
+## Matériaux:
+- Plaque acier d'environ 2mm d'épaisseur 75cm par 75cm environ (en l'occurrence extrait d'une vielle porte)
+- Profilés en acier en L environ 2mm d'épaisseur 8 fois 40cm de long (en l'occurrence les montants de la porte précédente)
+- Profilés en acier en T environ 2mm d'épaisseur 8 fois 40cm de long (en l’occurrence d'anciens piquets de clôture)
 - fer à béton environ 5mm d'épaisseur 4 fois 30cm de long et 4 fois 15cm de long
 - soudure (ici des baguette pour soudure à l'arc)
 
-**Attention le plan n'est pas à l'echelle**
+**Attention le plan n'est pas à l’échelle**
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/38502888-29a0-4017-bda1-70af11fb3745)
 
 ## Informations de montage
@@ -29,12 +26,12 @@ Atelier-soudure-brasure [ici](https://github.com/arnaudrco/exemples/wiki/Atelier
 - Former un carré de 30cm de coté avec les fers à béton
 - Ajouter les fer de 15cm de manière a former les pieds
 
-La cuve se pose directement sur le socle de manière a pouvoir être aisement déplaçable et changée en cas de besoin.
-L'ensemble socle-cuve étant relativement lourd, il est pratique de pouvoir les déplacer individuellements
+La cuve se pose directement sur le socle de manière a pouvoir être aisément déplaçable et changée en cas de besoin.
+L'ensemble socle-cuve étant relativement lourd, il est pratique de pouvoir les déplacer individuellement
 
 ## Pistes d'améliorations
 - Percer des trous dans la cuve et ajouter un récupérateur de cendres
-- Ajouter une souflerie sous la cuve: le feu se maintien mais il est parfoi difficile à faire partir
+- Ajouter une soufflerie sous la cuve: le feu se maintien mais il est parfois difficile à faire partir
 - Ajouter des roulettes pour faciliter le déplacement
 - Ajouter une poignée pour accrocher les outils
 
@@ -45,8 +42,10 @@ montage des profilés en T : former 2 carrés de 40 cm de coté
 
 montage des profilés en L reliant les 2 carrés T 
 
-Réalisation par Marc https://www.repaircafe-orsay.org/distribution-de-banderoles/
+Réalisation par Marc et Arnaud https://www.repaircafe-orsay.org/distribution-de-banderoles/
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2fa62b5b-a08c-47b7-8fe4-9ae46ed045c4)
+
+Atelier-soudure-brasure [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
