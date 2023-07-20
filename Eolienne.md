@@ -1,26 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-
-Sommaire:
-* [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
-* [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
-* [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
-* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
-* [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
-* [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
-* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
-***
-1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
-1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
-1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
-1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
-1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
-1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/5ccccaab-3c20-4289-83d4-e43c16336d30)
+https://github.com/arnaudrco/exemples/assets/90700891/4458936e-e0e3-4fc1-950a-b6d14a297a11
 
 # éolienne verticale
 
@@ -148,6 +128,29 @@ Note sur l'éolienne verticale. La Savonius est basée sur le principe de traîn
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e9607a52-c763-43f5-8108-537f897ea5fd)
 
+modèle ancien
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/5ccccaab-3c20-4289-83d4-e43c16336d30)
+
+
+Pages connexes:
+* [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
+* [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
+* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+***
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
