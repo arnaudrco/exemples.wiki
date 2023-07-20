@@ -16,7 +16,7 @@ Le polycristallin a un rendement moindre mais une empreinte carbone plus faible 
 Pas besoin de micro onduleur : avec une diode et un simple convertisseur de tension [buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck) à moins de 15€ : ça marche ! Le montage est rudimentaire, il n'y a pas de stockage par batterie, pas de régulateur PV, pas d'onduleur : c'était le but. Le ballon d'eau chaude consomme 2.4 KWh par jour soit une puissance continue de 100W ; le réglage de la tension maximale est prévu pour ne pas dépasser ce seuil : 90V donne 160 W qui évidemment ne sont pas atteints toute la journée ; l'objectif atteint est d'avoir le plus de production pour auto produire le plus longtemps avec plusieurs expositions. 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/427e7580-c4dc-40c0-b92a-24126d7caf34)
-Le panneau solaire (PV) fournit une tension de 30V environ qui sort vers une résistance du chauffe-eau (BECS) à 90V environ après le convertisseur de tension. Le convertisseur est placé dans une simple boite en fer :
+Le panneau solaire (PV) fournit une tension de 30V environ qui sort vers une résistance du chauffe-eau (BECS) à 90V environ après le convertisseur de tension. Le convertisseur placé dans une simple boite en fer :
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/97ad7826-b2fb-4b64-a9b4-f46029fdb3f7)
 
