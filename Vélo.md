@@ -56,6 +56,25 @@ Pour les freins à disques cela se fait tout seul, mais il reste à surveiller l
 
 https://www.repaircafe-orsay.org/paques-aux-muses-et-palaiseau/
 
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Ateliers SIOM](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [Micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
+* [Photovoltaique](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Apprentissage : reliure bois affûtage](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
+* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Tour et PC portables](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+* [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+* [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+
 Pour aller plus loin les ateliers [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 
