@@ -144,6 +144,10 @@ Il va manquer des pièces comme des SSD modernes ( 15€ environ ), des barrette
 
 ## Travaux universitaires
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/69d1c27c-79d8-467f-8a22-0d63425272fe)
+
+Adja étudiante en sociologie en service civique en pleine préparation d’un ordinateur à donner
+
 "Nous avons  de plus en plus la présence de repair café au sein des universités ou des associations extérieures qui collaborent avec  pour favoriser le recyclage  ou la réparation de ces matériels".
 
 Extrait du mémoire d'Adja (analyse sociologique et cas pratique à finir) [ici](https://github.com/arnaudrco/exemples/blob/main/PROTO/R%C3%A9daction%20m%C3%A9moire.docx)
