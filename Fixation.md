@@ -2,6 +2,8 @@
 
 # Fixation de panneaux solaires
 
+## panneaux solaires rigides
+
 Le panneau en verre a  perdu de son efficacité 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/821091a2-237e-4b4d-bd77-1e37aee51034)
@@ -9,6 +11,17 @@ Le panneau en verre a  perdu de son efficacité
 Pour fixer des panneaux au sol, j'utilise 2 crémaillères double perforation : les trous sont espacés et je règle la hauteur
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8daa1635-6dcb-441c-bd4d-74dea0edbf14)
+
+voir le panneau monté [ici](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/012b4372-4bfa-4a0f-9382-40a8b180f66c)
+
+## panneaux solaires souples
+
+J'utilise du fil de fer de jardinage pour le panneau souple [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/07ccaa84-2321-40ea-acee-c4fb118682fe)
 
 
 Pages connexes :
