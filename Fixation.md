@@ -4,7 +4,11 @@
 
 ## panneaux solaires rigides
 
-Le panneau en verre a  perdu de son efficacité 
+Il existe des solutions commerciales
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e89f0eaf-e9f3-4a0a-b614-4f4621e48a8c)
+
+Le panneau en verre a  perdu de son efficacité, mais je peux faire des fixations solides avec de la récupération
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/821091a2-237e-4b4d-bd77-1e37aee51034)
 
@@ -15,6 +19,9 @@ Pour fixer des panneaux au sol, j'utilise 2 crémaillères double perforation : 
 voir le panneau monté [ici](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/012b4372-4bfa-4a0f-9382-40a8b180f66c)
+
+
+
 
 ## panneaux solaires souples
 
