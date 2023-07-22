@@ -6,7 +6,7 @@
 
 Il existe des solutions commerciales
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/e89f0eaf-e9f3-4a0a-b614-4f4621e48a8c)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/513f9b7c-89f9-4e21-b01a-b8231097cc3a)
 
 Le panneau en verre a  perdu de son efficacité, mais je peux faire des fixations solides avec de la récupération
 
