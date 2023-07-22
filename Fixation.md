@@ -24,6 +24,9 @@ pose panneau solaire sur ardoise
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4a09c189-95a4-49cc-94a2-e18a0a88bc2c)
 
+à faire sans monter sur le toit pour un non professionnel comme moi
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/259b8a96-8ad3-4b65-b725-ca69b8fa7cc8)
 
 ## panneaux solaires souples
 
