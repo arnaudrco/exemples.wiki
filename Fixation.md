@@ -20,7 +20,9 @@ voir le panneau monté [ici](https://github.com/arnaudrco/exemples/wiki/Plusieur
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/012b4372-4bfa-4a0f-9382-40a8b180f66c)
 
+pose panneau solaire sur ardoise
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/4a09c189-95a4-49cc-94a2-e18a0a88bc2c)
 
 
 ## panneaux solaires souples
