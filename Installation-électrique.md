@@ -21,7 +21,7 @@ Si on peut les garder separement, voici le tableau que j'ai assemblé pour le cu
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b7a30d38-74cc-4a99-bb3b-bbb36be2a6fd)
 
 
-# Obsolescence des installations
+# Obsolescence des appareils 
 
 une nouvelle télévision et les anciens appareils ne fonctionnent plus : ne les jetez pas. Avec un adaptateur Peritel , un ancien lecteur de DVD est connecté à une nouvelle télévision 
 
