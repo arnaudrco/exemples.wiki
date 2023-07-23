@@ -15,6 +15,12 @@ Il y a trois installations électriques très anciennes à refaire chez Olena. I
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9b1891cf-4c77-4981-934f-42d33369c83a)
 
+Dans notre maison il y a 3 tableau électriques. Est-ce que ils doivent être fusionnés en un seul?
+Si on peut les garder separement, voici le tableau que j'ai assemblé pour le cuisine, séjour, salle de bain, 2 chambres et bureau.
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b7a30d38-74cc-4a99-bb3b-bbb36be2a6fd)
+
+
 # Obsolescence des installations
 
 une nouvelle télévision et les anciens appareils ne fonctionnent plus : ne les jetez pas. Avec un adaptateur Peritel , un ancien lecteur de DVD est connecté à une nouvelle télévision 
