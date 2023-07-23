@@ -38,6 +38,7 @@ J'utilise du fil de fer de jardinage pour le panneau souple [ici](https://github
 
 Pages connexes :
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Exemples](#Exemples)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
