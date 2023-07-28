@@ -4,6 +4,10 @@
 
 https://github.com/arnaudrco/exemples/assets/90700891/4458936e-e0e3-4fc1-950a-b6d14a297a11
 
+Montage avec un mat en fibre de carbone de planche à voile de 5 m et une rallonge de mat de 2 m
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/839b21e1-f45f-46f3-b2a3-c71e1b6e78a0)
+
 # éolienne verticale
 
 Réalisation d’une éolienne urbaine pour un coin de maison ou d'immeuble en matériaux de récupération à Orsay
