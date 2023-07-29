@@ -8,8 +8,9 @@ Générateurs et mesures de toutes sortes : les instruments de mesure profession
 
 # gravitation
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/935cbdff-b81b-4cb1-a921-bc809ae83ba8)
+Les capteurs sont dans [Accéléromètres](https://github.com/arnaudrco/exemples/wiki/Capteurs#acc%C3%A9l%C3%A9rom%C3%A8tres). 
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/935cbdff-b81b-4cb1-a921-bc809ae83ba8)
 
 # champ magnétique
 
