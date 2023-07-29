@@ -11,8 +11,6 @@ Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes
 
 une cellule solaire est très pratique : avec une cellule, la voiture robot de festisol va suivre une [ligne-blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee), en prenant deux cellules, la [voiture-festisol](https://github.com/arnaudrco/festisol/tree/main/voiture) va suivre les rayons de soleil 
 
-
-
 # capteurs  avec un fil de commande
 
 capteur de température et d'humidité DHT 11
@@ -26,9 +24,11 @@ capteur de temperature ds18b20
 # capteurs  avec deux fils de commande
 
 
-## utilisation d'accéléromètres 
+## Accéléromètres 
 
 ce sont des composants très répandus, économiques et efficaces 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cdecb9de-b32f-4ae2-9c76-6e060dce88ae)
 
 [utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression
 
