@@ -138,6 +138,11 @@ modèle ancien
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5ccccaab-3c20-4289-83d4-e43c16336d30)
 
+# Fixation
+
+## moteur pour éolienne
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/327f2ee0-4b68-466d-85b6-0a1a41a7ff7b)
 
 Pages connexes:
 * [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
