@@ -6,7 +6,14 @@ Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](htt
 
 Générateurs et mesures de toutes sortes : les instruments de mesure professionnels sont souvent volumineux et peu accessibles. Amusez vous a construire vos propres instruments ! Il existe des kits ou des modules de type arduino très économiques. En associant ces éléments équipez vous facilement ou monter un projet pour chasser les trésors
 
+# gravitation
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/935cbdff-b81b-4cb1-a921-bc809ae83ba8)
+
+
 # champ magnétique
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/335a00ae-1d27-4bde-a7a0-fa2ce6a9a014)
 
 ## décalage de fréquence
 
