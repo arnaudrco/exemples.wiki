@@ -12,6 +12,17 @@ Les capteurs sont dans [Accéléromètres](https://github.com/arnaudrco/exemples
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/935cbdff-b81b-4cb1-a921-bc809ae83ba8)
 
+Pour la modélisation j'utilise les quaternions 
+
+Sur le pont de Broom [source](https://fr.m.wikipedia.org/wiki/Quaternion#)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f00f4efc-5550-4148-9ff2-a5281f8d6b00)
+
+Comme les nombres imaginaires pour le plan, les matrices i j k  donne une représentation de l'espace
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/df0ae50c-d28a-4a8c-b14b-fd5764482e2e)
+
+
 # champ magnétique
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/335a00ae-1d27-4bde-a7a0-fa2ce6a9a014)
