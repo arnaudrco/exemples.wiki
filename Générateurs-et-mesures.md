@@ -25,6 +25,9 @@ Comme les nombres imaginaires pour le plan, les matrices i j k  donne une repré
 
 # champ magnétique
 
+Le capteur de champ de gravité n'est pas précis et dérive sur le plan horizontal : il n'a pas de possibilité de se recaler automatiquement. Il est associé à une boussole magnétique 
+
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/335a00ae-1d27-4bde-a7a0-fa2ce6a9a014)
 
 ## décalage de fréquence
