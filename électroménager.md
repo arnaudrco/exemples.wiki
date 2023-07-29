@@ -192,4 +192,17 @@ Après démontage, nettoyage des tuyaux et remontage, le lave vaisselle de Thier
 
 https://www.repaircafe-orsay.org/des-reparations-faciles-et-rapides/
 
+# Tutos sur internet
+
+Les liens pour trouver des pièces 
+
+https://www.repaircafe-orsay.org/ressources/
+
+Vous en connaissez d’autres ? N’hésitez-pas à nous le faire savoir…
+
+Fiche   [spareka]https://www.spareka.fr)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bdfc70b4-5886-4411-8ff4-3095272d3d81)
+
+
 liste des ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
