@@ -210,6 +210,7 @@ Pages connexes
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
