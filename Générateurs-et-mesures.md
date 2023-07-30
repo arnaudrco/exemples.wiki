@@ -6,7 +6,7 @@ Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](htt
 
 # Sans soudure
 
-Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4f04b61a-bf75-431d-b73f-8df2e165b976)
 
