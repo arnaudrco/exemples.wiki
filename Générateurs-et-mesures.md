@@ -48,6 +48,10 @@ Associé au champ magnétique et l'accélération soient 10 degrés de liberté 
 
 Notre centrale inertielle est très sensible aux erreurs de mesure. En intégrant l'accélération deux fois, les erreurs sont amplifiées. Un recalage est possible à l'arrêt ; avec un couplage faible entre les 3 capteurs et en utilisant la gravité, le champ magnétique terrestre et la variation de pression suivant l'altitude nos mesures deviennent meilleures
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9a892543-4d79-4ca7-97cb-4550b75da88b)
+
+Code [ici](https://github.com/anumby-source/jouets/tree/main/board_5110_9250)
+
 ## décalage de fréquence
 
 Un capteur de champ magnétique existe tout intégré dans la rubrique sur les capteurs [ici](https://github.com/arnaudrco/exemples/wiki/Capteurs). Mais je peux le faire aussi avec un simple circuit logique. Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors. Le détecteur émet un son plus ou moins aigu en fonction des objets métalliques qui passent devant lui.
