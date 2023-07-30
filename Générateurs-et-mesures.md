@@ -18,7 +18,7 @@ Ils donnent l'accélération sur les 3 axes de rotation et les 3 ordonnées soie
 
 Pour la modélisation j'utilise les quaternions 
 
-Sur le pont de Broom [source](https://fr.m.wikipedia.org/wiki/Quaternion#)
+Photo prise sur le pont de Broom à Dublin [source](https://fr.m.wikipedia.org/wiki/Quaternion#)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f00f4efc-5550-4148-9ff2-a5281f8d6b00)
 
