@@ -32,7 +32,11 @@ C'est magique : avec les nombres complexes nous traitons tous les vecteurs dans 
 
 # champ magnétique
 
-Ils donnent le champ magnétique sur les 3 axes soient 3 degrés de liberté
+Ils donnent le champ magnétique sur les 3 axes soient 3 degrés de liberté. En prenant un petit  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) de Nokia recyclé, sans aucune soudure sur une planche de contact, j'ai réalisé un appareil de mesure 
+
+
+
+
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/335a00ae-1d27-4bde-a7a0-fa2ce6a9a014)
 
@@ -194,6 +198,10 @@ une alimentation de PC de récupération et voici notre générateur de tension 
 
 
 Pages connexes
+
+1 [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
+1 [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
