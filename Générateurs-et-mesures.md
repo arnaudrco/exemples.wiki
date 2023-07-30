@@ -199,9 +199,8 @@ une alimentation de PC de récupération et voici notre générateur de tension 
 
 Pages connexes
 
-1 [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
-1 [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
-
+* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
