@@ -6,7 +6,7 @@ Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](htt
 
 # Sans soudure
 
-Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) sont réalisés en quelques clics en ajoutant un processeur un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) 
+Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4f04b61a-bf75-431d-b73f-8df2e165b976)
 
@@ -205,8 +205,12 @@ une alimentation de PC de récupération et voici notre générateur de tension 
 
 Pages connexes
 
-* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
-* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
