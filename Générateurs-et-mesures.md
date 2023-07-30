@@ -12,6 +12,8 @@ Les capteurs sont dans [Accéléromètres](https://github.com/arnaudrco/exemples
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f5f1b446-0fe4-4f24-9540-874dfe9282d5)
 
+Code [ici](https://github.com/anumby-source/jouets/tree/main/board_5110_5883)
+
 Ils donnent l'accélération sur les 3 axes de rotation et les 3 ordonnées soient 6 degrés de liberte
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/935cbdff-b81b-4cb1-a921-bc809ae83ba8)
@@ -41,6 +43,8 @@ Le capteur de champ de gravité n'est pas précis et dérive sur le plan horizon
 Le capteur de pression est très précis pour fournir l'altitude.
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d8f93372-7b04-48c1-ae04-975d7baae083)
+
+Code [ici](https://github.com/anumby-source/jouets/tree/main/board_5110_bmp180)
 
 Associé au champ magnétique et l'accélération soient 10 degrés de liberté il équipe les drones ou les avions ! Nous avons une centrale inertielle miniaturisée 
 
