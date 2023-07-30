@@ -8,6 +8,14 @@ Montage avec un mat en fibre de carbone de planche à voile de 5 m et une rallon
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/839b21e1-f45f-46f3-b2a3-c71e1b6e78a0)
 
+Serrage de l'écrou central. Il est indispensable de ne pas laisser de jeu sur le pas de vis !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b0fdfc8e-fc3f-400a-b745-778d620eb830)
+
+Pour allonger l'empennage, j'ai testé un couvercle de caisse en bois
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6738cbf7-b521-48f9-9083-697a73709f43)
+
 # éolienne verticale
 
 Réalisation d’une éolienne urbaine pour un coin de maison ou d'immeuble en matériaux de récupération à Orsay
