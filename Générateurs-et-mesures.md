@@ -6,6 +6,8 @@ Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](htt
 
 # Sans soudure
 
+Les [Montages](https://github.com/anumby-source/jouets/wiki/Montages) sont réalisés en quelques clics en ajoutant un processeur un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) 
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4f04b61a-bf75-431d-b73f-8df2e165b976)
 
 Générateurs et mesures de toutes sortes : les instruments de mesure professionnels sont souvent volumineux et peu accessibles. Amusez vous a construire vos propres instruments ! Il existe des kits ou des modules de type arduino très économiques. En associant ces éléments équipez vous facilement ou monter un projet pour chasser les trésors
