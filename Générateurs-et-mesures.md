@@ -10,6 +10,10 @@ Générateurs et mesures de toutes sortes : les instruments de mesure profession
 
 Les capteurs sont dans [Accéléromètres](https://github.com/arnaudrco/exemples/wiki/Capteurs#acc%C3%A9l%C3%A9rom%C3%A8tres). 
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f5f1b446-0fe4-4f24-9540-874dfe9282d5)
+
+Ils donnent l'accélération sur les 3 axes de rotation et les 3 ordonnées soient 6 degrés de liberte
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/935cbdff-b81b-4cb1-a921-bc809ae83ba8)
 
 Pour la modélisation j'utilise les quaternions 
@@ -25,10 +29,19 @@ Comme les nombres imaginaires pour le plan, les matrices i j k  donne une repré
 
 # champ magnétique
 
-Le capteur de champ de gravité n'est pas précis et dérive sur le plan horizontal : il n'a pas de possibilité de se recaler automatiquement. Il est associé à une boussole magnétique 
-
+Ils donnent le champ magnétique sur les 3 axes soient 3 degrés de liberté
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/335a00ae-1d27-4bde-a7a0-fa2ce6a9a014)
+
+Le capteur de champ de gravité n'est pas précis et dérive sur le plan horizontal : il n'a pas de possibilité de se recaler automatiquement. Il est associé à une boussole magnétique soient 9 degrés de liberté
+
+# pression
+
+Le capteur de pression est très précis pour fournir l'altitude.
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d8f93372-7b04-48c1-ae04-975d7baae083)
+
+Associé au champ magnétique et l'accélération soient 10 degrés de liberté il équipe les drones !
 
 ## décalage de fréquence
 
