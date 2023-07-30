@@ -1,3 +1,5 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
 Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Heureusement, la documentation est abondante. Nous proposons des montages simples pour les tester ou les utiliser dans des [exemples-ludiques](https://github.com/arnaudrco/exemples) ou en choisissant dans le chapitre ses [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 # afficheurs dédiés arduino
@@ -81,3 +83,19 @@ https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf
 ## bibliothèque SSD1306
 
 Des démonstrations de menu avec cette bibliothèque qui gère d'autres écrans comme l'[écran TFT_ili9341_demo ](https://github.com/arnaudrco/exemples/tree/main/TFT_ili9341_demo)
+
+* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
