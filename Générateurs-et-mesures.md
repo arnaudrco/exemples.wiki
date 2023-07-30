@@ -26,6 +26,7 @@ Comme les nombres imaginaires pour le plan, les matrices i j k  donne une repré
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/df0ae50c-d28a-4a8c-b14b-fd5764482e2e)
 
+C'est magique : avec les nombres complexes nous traitons tous les vecteurs dans un plan, avec les quaternions nous allons jouer avec les 3 dimensions pour réaliser une centrale inertielle. En intégrant l'accélération, elle me donne les vitesses. En intégrant les vitesses, j'ai le déplacement dans l'espace. 
 
 # champ magnétique
 
@@ -41,7 +42,11 @@ Le capteur de pression est très précis pour fournir l'altitude.
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d8f93372-7b04-48c1-ae04-975d7baae083)
 
-Associé au champ magnétique et l'accélération soient 10 degrés de liberté il équipe les drones !
+Associé au champ magnétique et l'accélération soient 10 degrés de liberté il équipe les drones ou les avions ! Nous avons une centrale inertielle miniaturisée 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/4745aad3-e392-45cc-b52e-f8403b14882d)
+
+Notre centrale inertielle est très sensible aux erreurs de mesure. En intégrant l'accélération deux fois, les erreurs sont amplifiées. Un recalage est possible à l'arrêt ; avec un couplage faible entre les 3 capteurs et en utilisant la gravité, le champ magnétique terrestre et la variation de pression suivant l'altitude nos mesures deviennent meilleures
 
 ## décalage de fréquence
 
