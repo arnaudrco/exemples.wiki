@@ -4,9 +4,13 @@ Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](htt
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c49388d7-ad09-40ca-b89e-2e3d6265a311)
 
+# Sans soudure
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/4f04b61a-bf75-431d-b73f-8df2e165b976)
+
 Générateurs et mesures de toutes sortes : les instruments de mesure professionnels sont souvent volumineux et peu accessibles. Amusez vous a construire vos propres instruments ! Il existe des kits ou des modules de type arduino très économiques. En associant ces éléments équipez vous facilement ou monter un projet pour chasser les trésors
 
-# gravitation
+## gravitation
 
 Les capteurs sont dans [Accéléromètres](https://github.com/arnaudrco/exemples/wiki/Capteurs#acc%C3%A9l%C3%A9rom%C3%A8tres). 
 
@@ -30,19 +34,17 @@ Comme les nombres imaginaires pour le plan, les matrices i j k  donne une repré
 
 C'est magique : avec les nombres complexes nous traitons tous les vecteurs dans un plan, avec les quaternions nous allons jouer avec les 3 dimensions pour réaliser une centrale inertielle. En intégrant l'accélération, elle me donne les vitesses. En intégrant les vitesses, j'ai le déplacement dans l'espace. 
 
-# champ magnétique
+## champ magnétique
 
 Ils donnent le champ magnétique sur les 3 axes soient 3 degrés de liberté. En prenant un petit  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) de Nokia recyclé, sans aucune soudure sur une planche de contact, j'ai réalisé un appareil de mesure 
 
-
-
-
+Code [ici](https://github.com/anumby-source/jouets/blob/main/board_5883_champ_magnetique/board_5883_champ_magnetique.ino)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/335a00ae-1d27-4bde-a7a0-fa2ce6a9a014)
 
 Le capteur de champ de gravité n'est pas précis et dérive sur le plan horizontal : il n'a pas de possibilité de se recaler automatiquement. Il est associé à une boussole magnétique soient 9 degrés de liberté
 
-# pression
+## pression
 
 Le capteur de pression est très précis pour fournir l'altitude.
 
@@ -59,6 +61,8 @@ Notre centrale inertielle est très sensible aux erreurs de mesure. En intégran
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9a892543-4d79-4ca7-97cb-4550b75da88b)
 
 Code [ici](https://github.com/anumby-source/jouets/tree/main/board_5110_9250)
+
+# Montage sur epoxy
 
 ## décalage de fréquence
 
