@@ -97,3 +97,19 @@ Amusez vous a assembler des capteurs et un afficheur pour comprendre leur foncti
 https://github.com/arnaudrco/exemples/tree/main/clique-et-test
 
 https://github.com/anumby-source/jouets/wiki
+
+* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
