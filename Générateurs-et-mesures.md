@@ -202,6 +202,13 @@ une alimentation de PC de récupération et voici notre générateur de tension 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/alimentation.png)
 
+# Moyens de contrôle des Muses et du Proto
+
+oscillo de récupération
+
+oscillo de voyage
+
+oscillo fixe pour les Muses
 
 Pages connexes
 
