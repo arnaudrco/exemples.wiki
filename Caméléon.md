@@ -2,6 +2,13 @@
 
 Un robot Caméléon prend toutes les couleurs suivant l'endroit où je me pose ! Il peut même suivre un parcours en reconnaissant les couleurs
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2daef0d9-9dca-4919-afff-40ab69bc32a7)
+
+Un petit train utilise des codes de couleurs pour programmer des actions simples
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/03f29aa2-5bb2-4187-b3e7-98b48a5f71f6)
+
+
 # Le capteur du Caméléon
 
 le code est [ici](https://github.com/arnaudrco/exemples/tree/main/cameleon)
