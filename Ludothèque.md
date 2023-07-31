@@ -2,7 +2,7 @@
 
 # Des jouets anciens peuvent encore servir
 
-Un jeu de piles rechargeables et notre jeu de robot sert encore 
+Merci Pierre pour les dons de jouets donnés avant de déménager dans le Gard. Un jeu de piles rechargeables et notre jeu de robot sert encore 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cc368caf-537c-4559-af7b-ba416c18d62f)
 
