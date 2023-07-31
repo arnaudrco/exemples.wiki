@@ -67,13 +67,11 @@ Code [ici](https://github.com/anumby-source/jouets/tree/main/board_5110_9250)
 # Montage sur epoxy
 
 Je peux construire mon oscillo avec un arduino ou un esp [source]( https://circuitdigest.com/microcontroller-projects/diy-esp32-oscilloscope) !
-
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d13d143d-b7c7-424e-a786-734e7c8cc9db)
 
 Avec un rasberry pico 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/4df9c9d0-ead8-41e3-8abb-d604185ec462)
-
+https://github.com/arnaudrco/exemples/assets/90700891/5ccf9408-5b1a-47bc-aaac-029b51142d61
 
 ## décalage de fréquence
 
