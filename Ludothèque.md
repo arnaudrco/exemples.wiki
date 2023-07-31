@@ -6,6 +6,10 @@ Un jeu de piles rechargeables et notre jeu de robot sert encore
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cc368caf-537c-4559-af7b-ba416c18d62f)
 
+Avec un capteur ultrason, il évite les obstacles. Les boutons poussoirs sont petits mais il est aussi programmable 
+
+https://github.com/arnaudrco/exemples/assets/90700891/35253f79-2d09-40f5-a667-dd06960d2103
+
 Je peux même faire une tortue avec un   [creuseur de tombe](
 https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ou réparer [un scooter](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb). Ne jetez plus, réparez et donnez !
 
