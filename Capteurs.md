@@ -44,7 +44,9 @@ Amusez vous à monter un servomoteur avec votre accéléromètre
 
 https://github.com/arnaudrco/exemples/blob/main/de-accelerometre/6050/6050.ino
 
-## caméléon
+## capteur de couleur pour caméléon
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1769d6da-3a85-4ee3-a9f7-5f278adfb92d)
 
 Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur de température ou un algorithme de plus proche voisin pour afficher de meilleures couleurs [un caméléon avec 3 méthodes de colorimétrie](https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf) ou le très amusant arduino [caméleon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on)
 
