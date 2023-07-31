@@ -204,11 +204,22 @@ une alimentation de PC de récupération et voici notre générateur de tension 
 
 # Moyens de contrôle des Muses et du Proto
 
-oscillo de récupération
+## oscillo de récupération
 
-oscillo de voyage
+[Etienne/Sylvain] étudier réparation de l’oscilloscope qui est au local
 
-oscillo fixe pour les Muses
+## oscillo de voyage
+
+Pour emporter dans un sac à dos
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6e115b0b-3877-428c-bf8c-905c92d3cb1a)
+
+## oscillo fixe pour les Muses
+
+modèle avec générateur incorporé 2x100 MHz
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/36bc73eb-4cca-4e64-8d59-c401c0e8fff5)
+
 
 Pages connexes
 
