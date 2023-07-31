@@ -52,13 +52,13 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/206a3eb9-a6b9-4cf3-aae4-6bb611e187c6)
 
+## capteur optique gestuelle
+
 Nous pouvons aussi utiliser un ancien capteur très amusant de gestuelle adps9960
 
 ![adps9960](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
 
-## capteur optique gestuelle
-
-[Affichage](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#adps9960) du capteur de couleur adps9960
+Avec un [Affichage](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#adps9960) du capteur de couleur adps9960
 
 ## proximètre
 
