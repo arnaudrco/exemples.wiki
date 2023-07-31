@@ -5,7 +5,7 @@
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cc368caf-537c-4559-af7b-ba416c18d62f)
 
 Je peux même faire une tortue avec un   [creuseur de tombe](
-https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ou [un scooter](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb). Ne jetez plus, réparez et donnez !
+https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ou réparer [un scooter](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb). Ne jetez plus, réparez et donnez !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/64b11b22-ad2e-4f9a-9f9d-a4c1e1405ed4)
 
