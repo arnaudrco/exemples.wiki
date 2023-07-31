@@ -8,7 +8,7 @@ Un petit train utilise des codes de couleurs pour programmer des actions simples
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/03f29aa2-5bb2-4187-b3e7-98b48a5f71f6)
 
-Pour compléter notre [Ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que) ou pour ajouter des couleurs à un jouet essayer le caméléon avec un arduino branché sur un capteur de couleur 
+Pour compléter notre [Ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que) ou pour ajouter des couleurs à un jouet : essayez le caméléon avec un arduino branché sur un capteur de couleur [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 
 # Le capteur du Caméléon
