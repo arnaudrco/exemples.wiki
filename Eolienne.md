@@ -12,7 +12,7 @@ Serrage de l'écrou central. Il est indispensable de ne pas laisser de jeu sur l
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b0fdfc8e-fc3f-400a-b745-778d620eb830)
 
-Pour allonger l'empennage, j'ai testé un couvercle de caisse en bois
+Pour allonger l'empennage, j'ai testé un couvercle de caisse en bois. Sans doute à améliorer mais simple et efficace pour éviter les rotations intempestives même avec un vent régulier comme celui du matin et du soir en bord de mer !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6738cbf7-b521-48f9-9083-697a73709f43)
 
