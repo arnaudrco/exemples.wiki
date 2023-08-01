@@ -15,6 +15,9 @@ https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/64b11b22-ad2e-4f9a-9f9d-a4c1e1405ed4)
 
+Le jouet sans télécommande a retrouvé une nouvelle vie
+
+https://github.com/arnaudrco/exemples/assets/90700891/fc18fd63-1c05-43eb-834f-09a9d817976e
 
 # Jouets de l'atelier
 
@@ -34,6 +37,9 @@ Anumby a aussi un robot Woki pour la ludothèque de Bures : il suit le parcours 
  comme pour le [caméléon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on)
 
 ![image](https://user-images.githubusercontent.com/90700891/224647614-aa7a970d-d393-401b-b212-9ce86008a59e.png)
+
+
+
 
 
 Allez plus loin construire-pour-tout-petit [ici](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
