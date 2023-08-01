@@ -157,14 +157,15 @@ modèle ancien
 
 # Références
 
-
-
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/91e585dc-ea8f-47ee-bbb6-0389d1f3dcab)
 
 "bricolsec" recommande les éolienne à pales au modèle Savonius dans une étude expérimentale remarquable [source](http://bricolsec.canalblog.com/archives/2018/09/28/36742312.html)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/495d0e12-e789-418f-b455-8f34bbd5e940)
 
+Commentaire de Michel :Très bien cet article. C'est le premier de cette personne que je lis, j'aime sa façon de réfléchir, utiliser que qui existe, penser à pas mal de choses, partager tout ça etc. Après,   j'aurais tendance à dire que pour récupérer peut-être 100W les jours où il y a pas mal de vent,  c'est un peu compliqué,  au vu de tout ce qu'il semble devoir mettre en œuvre pour assurer la sécurité du matériel et de l'environnement (comprendre les personnes). 
+Au fait,  l'idée de mettre l'éolienne sous le vent n'est pas forcément idiote mais intuitivement on pourrait croire qu'une éolienne avec un empennage se positionnera mieux dans vent ... ou pas.
+Bref, si l'idée d'une éolienne est séduisante cela confirme que tirer facilement une grosse puissance est illusoire. L'emplacement adéquat semble être délicat aussi ... et je ne m'imaginais pas que le vent pouvait être aussi changeant.
 
 Pages connexes:
 * [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
