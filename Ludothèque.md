@@ -10,12 +10,13 @@ Avec un capteur ultrason, il évite les obstacles. Les boutons poussoirs sont pe
 
 https://github.com/arnaudrco/exemples/assets/90700891/35253f79-2d09-40f5-a667-dd06960d2103
 
-Je peux même faire une tortue avec un   [creuseur de tombe](
-https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ou réparer [un scooter](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb). Ne jetez plus, réparez et donnez !
+Je peux même transformer le jouet sans télécommande "grave digger monster truck"  [creuseur de tombe](
+https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) en une tortue . Ne jetez plus, réparez et donnez !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/64b11b22-ad2e-4f9a-9f9d-a4c1e1405ed4)
 
-Le jouet sans télécommande a retrouvé une nouvelle vie
+Le jouet sans télécommande "grave digger monster truck" [creuseur de tombe](
+https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ou réparer [un scooter](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) a retrouvé une nouvelle vie
 
 https://github.com/arnaudrco/exemples/assets/90700891/fc18fd63-1c05-43eb-834f-09a9d817976e
 
