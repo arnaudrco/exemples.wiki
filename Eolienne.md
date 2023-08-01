@@ -157,9 +157,13 @@ modèle ancien
 
 # Références
 
-http://bricolsec.canalblog.com/archives/2018/09/28/36742312.html
+
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/91e585dc-ea8f-47ee-bbb6-0389d1f3dcab)
+
+"bricolsec" recommande les éolienne à pales au modèle Savonius dans une étude expérimentale remarquable [source](http://bricolsec.canalblog.com/archives/2018/09/28/36742312.html)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/495d0e12-e789-418f-b455-8f34bbd5e940)
 
 
 Pages connexes:
