@@ -1,3 +1,5 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
 Chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes ! Poche trouée, doublure d'un manteau abîmé, pièce de tissus à coudre, couture de boutons, tabouret à refaire : nous avons fait de tout ! Nous pouvons même réparer les machines à coudre ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles…) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser… ou créer à partir de vieux tissus ?
 
 ![image](https://user-images.githubusercontent.com/90700891/222719583-feae9cf7-f5bd-402e-9667-62b4240c10c4.png)
@@ -41,8 +43,24 @@ Finies !
 
 ![image](https://user-images.githubusercontent.com/90700891/217850040-7f2f5c3f-9b4d-4962-a222-46277d4e4bf7.png)
 
+
+Pages connexes :
+1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Exemples](#Exemples)
+* [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
+* [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
+* [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+* [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+
 Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-
-
-
-Allez plus loin avec d'autres [exemples](https://github.com/arnaudrco/exemples/wiki)
