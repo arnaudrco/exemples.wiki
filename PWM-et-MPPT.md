@@ -1,23 +1,5 @@
 PWM et MPPT [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-* [Convertisseur de tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
-* [Réalisations Énergie renouvelable](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
-* [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
-* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
-* [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
-* [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
-* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
-***
-1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
-1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
-1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
-1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
-1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
-1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-
 Il existe des contrôleurs tout fait pour optimiser la puissance fournie, comme ici avec une éolienne ; nous allons nous amuser à regarder comment cela marche ensemble. 
 
 Avec les panneaux solaires ou les éoliennes prises en exemple, nous travaillons avec des tensions faibles donc les expérimentations sont très accessibles. Pour les débutants comme moi sur les alimentations de puissance j'ai ajouté un chapitre sur les capacités commutées pour obtenir des doupleurs/tripleurs de tension avec peu de composants : cela permet ainsi une transition vers les plus fortes tensions et plus de puissance
@@ -162,6 +144,22 @@ code un PWM réglable de 30V à 25V avec une led de contrôle [ici](https://gith
 
 code pour essayer un MPPT : la tension optimale est obtenue automatiquement, ne nécessite pas de mesure de courant, le pas de convergence est réglable   [ici](https://github.com/arnaudrco/exemples/blob/main/mppt/mppt.ino)
 
-Réalisez un convertisseur-de-tension [ici](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
+* [Convertisseur de tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
+* [Réalisations Énergie renouvelable](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
+* [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
+* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
