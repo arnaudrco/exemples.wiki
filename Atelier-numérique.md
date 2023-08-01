@@ -159,6 +159,7 @@ Pages connexes :
 1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
 
+* [ Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
@@ -194,9 +195,3 @@ Pages connexes :
 * [Tour et PC portables](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
 * [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
-1. [Applications](#Applications)
-1. [Mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-1. [Améliorer un fréquencemètre](#am%C3%A9liorer-un-fr%C3%A9quencem%C3%A8tre)
-1. [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
