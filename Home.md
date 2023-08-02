@@ -2,6 +2,10 @@
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 
+Découvrez le [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204), l'[Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)...
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
+
 L’art de la réparation
 
 Quoi de plus noble que de vouloir prolonger la vie de notre grille pain préféré ou de comprendre pourquoi le jouet du petit dernier ne fonctionne plus. Qu’elle frustration d’avoir cet ordinateur qui refuse de rester allumé sans être constamment branché à une prise électrique. Et bien voila une réponse a tout cela : LA REPARATION. 
