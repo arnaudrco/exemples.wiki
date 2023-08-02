@@ -169,6 +169,11 @@ Commentaire de Michel :Très bien cet article. C'est le premier de cette personn
 Au fait,  l'idée de mettre l'éolienne sous le vent n'est pas forcément idiote mais intuitivement on pourrait croire qu'une éolienne avec un empennage se positionnera mieux dans vent ... ou pas.
 Bref, si l'idée d'une éolienne est séduisante cela confirme que tirer facilement une grosse puissance est illusoire. L'emplacement adéquat semble être délicat aussi ... et je ne m'imaginais pas que le vent pouvait être aussi changeant.
 
+Pas besoin d'anémomètre compliqué pour mesurer le vent : amusez vous bien !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/11235a41-9c00-4d33-a197-13838bc9c4aa)
+
+
 Pages connexes:
 * [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
