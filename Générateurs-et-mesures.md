@@ -81,6 +81,10 @@ Une entreprise bulgare propose un convertisseur numérique analogique ( ADC ) tr
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/45161f04-a07b-44b5-9a20-cedabb25ab47)
 
+Et voila un nouvel oscillo tout neuf [source](https://forum.lvgl.io/t/100-mhz-oscilloscope-with-raspberry-pi-pico-lvgl-v8-and-micropython/5669)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8b587169-c1b7-4469-b5db-1cee641d6d8f)
+
 ## décalage de fréquence
 
 Un capteur de champ magnétique existe tout intégré dans la rubrique sur les capteurs [ici](https://github.com/arnaudrco/exemples/wiki/Capteurs). Mais je peux le faire aussi avec un simple circuit logique. Touche pas à ma canette ? Amusez vous à réaliser avec du matériel de récupération un détecteur de canettes métalliques  pour faire une poêle à dépolluer. Il faut une boite en carton, du fil de téléphone, une self ajustable et quelques composants récupérés sur un vieux poste de radio à transistors. Le détecteur émet un son plus ou moins aigu en fonction des objets métalliques qui passent devant lui.
