@@ -66,12 +66,20 @@ Code [ici](https://github.com/anumby-source/jouets/tree/main/board_5110_9250)
 
 # Montage sur epoxy
 
+## avec un esp
+
 Je peux construire mon oscillo avec un arduino ou un esp [source]( https://circuitdigest.com/microcontroller-projects/diy-esp32-oscilloscope) !
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d13d143d-b7c7-424e-a786-734e7c8cc9db)
 
-Avec un rasberry pico 
+## avec un rasberry pico 
 
 https://github.com/arnaudrco/exemples/assets/90700891/5ccf9408-5b1a-47bc-aaac-029b51142d61
+
+## avec un convertisseur numérique rapide
+
+Une entreprise bulgare propose un convertisseur numérique analogique ( ADC ) travaillant à 100 MHz
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/45161f04-a07b-44b5-9a20-cedabb25ab47)
 
 ## décalage de fréquence
 
