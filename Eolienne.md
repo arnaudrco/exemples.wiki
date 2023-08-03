@@ -173,7 +173,7 @@ Bref, si l'idée d'une éolienne est séduisante cela confirme que tirer facilem
 
 Ce n'est pas si facile mais cela ressemble à un moteur d'aspirateur 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/30368a1c-b7b9-460e-b5c4-c20b43cf11c5)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1e8afd66-795f-4430-ab95-78fc34614c2e)
 
 C'est comme windows ou pour éteindre il fallait utiliser le menu démarrer : il faut une pince spéciale "circlips" pour serrer le clips pour l'ouvrir. 
 
