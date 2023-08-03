@@ -177,7 +177,7 @@ Ce n'est pas si facile mais cela ressemble à un moteur d'aspirateur
 
 C'est comme windows ou pour éteindre il fallait utiliser le menu démarrer : il faut une pince spéciale "circlips" pour serrer le clips pour l'ouvrir. 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/fc915ada-6732-434e-b50c-d03eafe677bd)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8bc8c219-9bb9-4214-9540-e9cbb87e96ad)
 
 Par contre, pas besoin d'anémomètre compliqué pour mesurer le vent : amusez vous bien !
 
