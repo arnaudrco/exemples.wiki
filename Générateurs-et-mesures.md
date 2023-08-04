@@ -84,13 +84,17 @@ Une entreprise bulgare propose un convertisseur numérique analogique ( ADC ) tr
 
 Et voila un nouvel oscillo tout neuf [source](https://forum.lvgl.io/t/100-mhz-oscilloscope-with-raspberry-pi-pico-lvgl-v8-and-micropython/5669)
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8b587169-c1b7-4469-b5db-1cee641d6d8f)
+
 ## avec un raspberry pi
 
 Un petit chapeau pour un raspberry pi
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/45c98743-c079-49b6-b122-1f40d0ed3181)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/8b587169-c1b7-4469-b5db-1cee641d6d8f)
+une fois monté
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f63e5456-7ad7-4712-8c00-cc94f856dbcd)
 
 ## décalage de fréquence
 
