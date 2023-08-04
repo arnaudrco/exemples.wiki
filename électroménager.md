@@ -1,5 +1,28 @@
 électroménager [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Réparer l'irréparable
+
+Il y a un an, ce lave linge était tombé en panne. Le propriétaire fait appel à un professionnel qui se déplace, démonte la machine et la laisse en plan, facture son déplacement et annonce qu'il reviendra parce qu'il faut changer la pièce. Il n'est jamais revenu
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b3e412c3-ee43-475e-80bf-64c7a1fac67e)
+
+Le programmateur du lave linge
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1432e8fc-6a2a-426a-9f8d-6f58172eed6d)
+
+sur les sites de réparation, la pièce coûte plus de 150 euros
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/fd68e579-532c-4e7d-893c-93f10797e046)
+
+En fait, le programmateur est réparable. La panne est trouvée !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/91601f81-e69c-4b32-a931-898f631963d5)
+
+Montant de la prime réparation électroménager
+Le bonus réparation équivaut à 20% du coût total de la réparation. Il prend ainsi la forme d'une aide financière, dont le montant oscille entre 10 et 45 euros selon le type d'appareil à réparer. loi AGEC 
+
+# Une application bien pratique
+
 Les objets réparés sont répertoriés dans notre application libre kawapp : les appareils électroménagers arrivent en tête ! 
 
 ![image](https://user-images.githubusercontent.com/90700891/230577466-baf0453d-b84e-482e-968a-e0ac81e26ac6.png)
