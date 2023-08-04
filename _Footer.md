@@ -1,5 +1,5 @@
 
-Découvrez le [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204), l'[Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)...
+Découvrez le [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204), l'[Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)...  Le repair café d'Orsay est un café propice aux échanges. Les montages ne cherchent pas l'originalité et je n'ai pas donné d'explications complètes mais les sources sont données le plus possible ou des renvois sur les excellents tutos qui existent sur internet ; ce sont tous des montages qui ont été réalisés : venez partager avec nous vos projets  !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ab90db44-c593-4a00-9281-b332c3a2fe52)
 
