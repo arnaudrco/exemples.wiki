@@ -46,6 +46,14 @@ Réalisation par Marc et Arnaud https://www.repaircafe-orsay.org/distribution-de
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0586e6ad-68a1-4975-908d-53f22b38015c)
 
+# références 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/58b72d58-412e-45be-a43f-c01154e9891f)
+
+fabriquer-un-cuiseur-solaire
+
+![ici](https://www.solarbrother.com/creation/fabriquer-un-cuiseur-solaire/#ae1)
+
 Atelier-soudure-brasure [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
 
 Pages connexes :
