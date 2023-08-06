@@ -2,7 +2,7 @@ Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemple
 
 # donner la priorité aux voitures 
 
-Je pensais qu'il fallait donner la priorité à la voie cyclable le long de l'Yvette. J'ai protesté mais le passage piéton a été coupé à Villebon et déplacé dans une zone dangereuse au profit des voitures ; l'association mdb a protesté ; la mobilité des vélos est une priorité et j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
+Je pensais qu'il fallait donner la priorité à la voie cyclable le long de l'Yvette ; j'ai protesté ; le passage piéton a été coupé à Villebon et déplacé dans une zone dangereuse au profit des voitures "pour notre sécurité" annonce les pancartes ; l'association mdb a protesté ; la mobilité des vélos est une priorité ; j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a1613ce9-6097-436f-a768-81763bc86dd8)
 
