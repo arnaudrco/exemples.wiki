@@ -1,5 +1,13 @@
 Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# donner la priorité aux voitures 
+
+Je pensais qu'il fallait donner la priorité à la voie cyclable le long de l'Yvette. J'ai protesté mais le passage piéton a été coupé à Villebon et déplacé dans une zone dangereuse au profit des voitures ; l'association mdb a protesté ; la mobilité des vélos est une priorité et j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a1613ce9-6097-436f-a768-81763bc86dd8)
+
+"Suite à la pose des barrières bloquant l’ancienne traversée, sur laquelle aucun accident grave ne s’était jamais produit, malgré nos multiples courriers aux maires successifs de Villebon, au président du conseil départemental, à ses services et à l’agglomération, malgré nos propositions d’aménagement, malgré vos 1000 signatures sur la pétition, malgré une grosse centaine de personnes il y a un an pour protester contre cet aménagement, malgré une rencontre sur le terrain avec les différents acteurs en juin 2022, rien n’a bougé" [source](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
+
 # Batterie de vélo électrique
 
  Une batterie c'est un assemblage de cellules d'accumulateurs. 
@@ -55,14 +63,6 @@ Au programme les réparations principales restent les freins, quelques réglages
 Pour les freins à disques cela se fait tout seul, mais il reste à surveiller l’état des plaquettes pour éviter de se retrouver sans frein et d’abîmer les disques. Voila, tout le monde est reparti en pédalant joyeusement
 
 https://www.repaircafe-orsay.org/paques-aux-muses-et-palaiseau/
-
-# donner la priorité aux voitures 
-
-Je pensais qu'il fallait donner la priorité à la voie cyclable le long de l'Yvette. J'ai protesté mais le passage piéton a été coupé à Villebon et déplacé dans une zone dangereuse au profit des voitures ; l'association mdb a protesté ; la mobilité des vélos est une priorité et j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/a1613ce9-6097-436f-a768-81763bc86dd8)
-
-"Suite à la pose des barrières bloquant l’ancienne traversée, sur laquelle aucun accident grave ne s’était jamais produit, malgré nos multiples courriers aux maires successifs de Villebon, au président du conseil départemental, à ses services et à l’agglomération, malgré nos propositions d’aménagement, malgré vos 1000 signatures sur la pétition, malgré une grosse centaine de personnes il y a un an pour protester contre cet aménagement, malgré une rencontre sur le terrain avec les différents acteurs en juin 2022, rien n’a bougé" [source](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
