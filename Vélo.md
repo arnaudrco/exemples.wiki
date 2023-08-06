@@ -56,13 +56,13 @@ Pour les freins à disques cela se fait tout seul, mais il reste à surveiller l
 
 https://www.repaircafe-orsay.org/paques-aux-muses-et-palaiseau/
 
-# Changer les usages
+# donner la priorité aux voitures 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/ada54d97-27cd-4dce-8a65-c091fe26a378)
+Le passage des vélos a été coupé à Villebon au profit des voitures ; l'association mdb a protesté ; il faut [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 
-Parce qu’il aurait pu s’agir de chacun d’entre nous, piétons comme cyclistes, ce sera un moment silencieux pour lui rendre hommage et dénoncer l’inaction des collectivités sur cette zone dont on sait depuis des années qu’elle est dangereuse. Les collectivités n’ont pourtant rien fait pour protéger les usagers. Suite à la pose des barrières bloquant l’ancienne traversée, sur laquelle aucun accident grave ne s’était jamais produit, malgré nos multiples courriers aux maires successifs de Villebon, au président du conseil départemental, à ses services et à l’agglomération, malgré nos propositions d’aménagement, malgré vos 1000 signatures sur la pétition, malgré une grosse centaine de personnes il y a un an pour protester contre cet aménagement, malgré une rencontre sur le terrain avec les différents acteurs en juin 2022, rien n’a bougé.
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a1613ce9-6097-436f-a768-81763bc86dd8)
 
-Dès notre premier courrier au maire, nous dénoncions, entre autres le risque de faire traverser à l’endroit le plus large de la voie, là où « la traversée de la route départementale au niveau du feu est difficile aux heures de pointe, car les automobilistes s’engagent dans le carrefour sans qu’il soit dégagé et bloquent le passage piéton, [et qu’] ll faut donc se faufiler entre les parechocs ». [source](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
+Suite à la pose des barrières bloquant l’ancienne traversée, sur laquelle aucun accident grave ne s’était jamais produit, malgré nos multiples courriers aux maires successifs de Villebon, au président du conseil départemental, à ses services et à l’agglomération, malgré nos propositions d’aménagement, malgré vos 1000 signatures sur la pétition, malgré une grosse centaine de personnes il y a un an pour protester contre cet aménagement, malgré une rencontre sur le terrain avec les différents acteurs en juin 2022, rien n’a bougé.[source](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
