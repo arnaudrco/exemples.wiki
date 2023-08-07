@@ -1,5 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+
+# planter des arbres 
+
+Mirabelle de Lorraine à Orsay. L'arbre a été planté il y a 2 ans 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/84e0fb6e-33e3-473c-8f95-0debc74f2cb0)
+
+lisez la [charte-de-l'arbre](https://www.saint-medard-en-jalles.fr/page/participer/agir-pour-lenvironnement/charte-de-larbre)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/43cea382-be44-4ca3-a55b-4a74114c00b4)
+
+Vous avez le droit de voter ? Vous avez la chance de pouvoir vous exprimer ? alors faites le ! Une branche était cassée. Des bûcherons indélicats coupent au mépris de la loi des arbres centenaires dans un espace protégé. C'est pour votre sécurité me répond on. Je pensais qu'il fallait donner la priorité aux arbres ; j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
+
+
+
+
 # récupérer des palettes
 
 ne pas jetez : récupérez les palettes ! Ici un carré aux plantes aromatiques
@@ -29,14 +45,6 @@ Réalisation de Jean du Repair Café d’Orsay avec des lattes de lit
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ac621807-ba63-4f7f-b1e5-ceab789e32be)
 
 Préparation du collage du mille feuilles de lattes de 7 cm et de placage en bois de noyer
-
-# planter des arbres 
-
-lisez la [charte-de-l'arbre](https://www.saint-medard-en-jalles.fr/page/participer/agir-pour-lenvironnement/charte-de-larbre)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/43cea382-be44-4ca3-a55b-4a74114c00b4)
-
-Vous avez le droit de voter ? Vous avez la chance de pouvoir vous exprimer ? alors faites le ! Une branche était cassée. Des bûcherons indélicats coupent au mépris de la loi des arbres centenaires dans un espace protégé. C'est pour votre sécurité me répond on. Je pensais qu'il fallait donner la priorité aux arbres ; j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 
 # Un tour à bois 
 
