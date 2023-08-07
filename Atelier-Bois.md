@@ -2,9 +2,13 @@
 
 # récupérer des palettes
 
-ne pas jetez : récupérez les palettes !
+ne pas jetez : récupérez les palettes ! Ici un carré aux plantes aromatiques
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2dd6c7e7-40de-47ff-873e-786ecf421792)
+
+ou une barrière efficace contre une tortue très gourmande
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/73df7184-363f-4bfb-98c7-0b501e92c993)
 
 Avec des palettes [conception-du-poulailler Blaise Pascal](https://github.com/arnaudrco/exemples/wiki/Poulailler#conception-du-poulailler-de-nathan)
 
