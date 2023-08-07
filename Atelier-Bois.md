@@ -14,6 +14,14 @@ Réalisation de Jean du Repair Café d’Orsay avec des lattes de lit
 
 Préparation du collage du mille feuilles de lattes de 7 cm et de placage en bois de noyer
 
+# planter des arbres 
+
+lisez la [charte-de-l'arbre](https://www.saint-medard-en-jalles.fr/page/participer/agir-pour-lenvironnement/charte-de-larbre)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/43cea382-be44-4ca3-a55b-4a74114c00b4)
+
+Vous avez le droit de voter ? Vous avez la chance de pouvoir vous exprimer ? alors faites le ! Une branche était cassée. Des bûcherons indélicats coupent au mépris de la loi des arbres centenaires dans un espace protégé. C'est pour votre sécurité me répond on. Je pensais qu'il fallait donner la priorité aux arbres ; j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
+
 # Un tour à bois 
 
 ![image](https://user-images.githubusercontent.com/90700891/228755215-68101296-6a78-419a-b3b6-b1fd29945a65.png)
@@ -29,8 +37,6 @@ Qui a la responsabilité de maintenir la machine en route?
 De plus, le type de tour que l'on trouve dans les fablab sont souvent des tours à bois, avec usage de gouge manuelle.
 
 Ici, on est sur un petit tour industriel... mais industriel quand même. Ainsi, la mise au norme en terme de protection de l'utilisateur (mise en place de carénage) reste à faire.
-
-
 
 # affûtage
 
