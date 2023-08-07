@@ -1,10 +1,22 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-construire une carriole
+# récupérer des palettes
+
+ne pas jetez : récupérez les palettes !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2dd6c7e7-40de-47ff-873e-786ecf421792)
+
+Avec des palettes [conception-du-poulailler Blaise Pascal](https://github.com/arnaudrco/exemples/wiki/Poulailler#conception-du-poulailler-de-nathan)
+
+# construire une carriole
+
+projet en cours avec Clément
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b170c3be-16c9-4f30-9990-b532f0a3129f)
 
-tourner du bois
+# tourner du bois
+
+Jean est un génie du bois 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2355750e-bc89-4729-b7f9-411c15ba8662)
 
