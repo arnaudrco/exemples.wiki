@@ -42,7 +42,7 @@ le rendement d'un panneau chute fortement avec la température : la production e
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d1cc3d33-1b2a-42d2-b2e8-faef85136b51)
 
-Je mesure la puissance produite 200 mA sous 33 V. Le panneau solaire poly est a l'ombre mais l'après midi il se rattrape !
+Je mesure la puissance produite 200 mA sous 31 V soit 6 Watts ajoutés aux autres. Le panneau solaire poly est a l'ombre mais l'après midi il se rattrape !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/389a5d19-e4e6-4131-ba73-e04c1bce2e33)
 
