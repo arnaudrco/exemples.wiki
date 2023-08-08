@@ -5,9 +5,18 @@
 
 Test comparatif entre monocristallin en support plastique et en support rigide : j'ai testé les deux ! Ils étaient équivalent s en plein soleil au début de la mesure : le rendement est très sensible à la chaleur. Les deux panneaux donnent 300 mA sur un ampèremètre pour le rigide et 100 mA pour le support plastique qui devient chaud
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6912bc23-9ef8-49fe-ab4a-29afde8a80d9)
+
 # stockage d'énergie
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/6912bc23-9ef8-49fe-ab4a-29afde8a80d9)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/37ba894a-0c75-47df-9c43-00ff0cb50c88)
+
+
+Commentaire de Fred : une batterie de 14 kWh me paraît intéressante : en prenant un tarif tempo vous divisez par deux vos factures car les batteries ne seront chargées que la nuit au tarif de 50 %. 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c4cf1a93-ec3f-42c8-b6ff-63b8d22c7a11)
+
+# sans stockage d'énergie
 
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
