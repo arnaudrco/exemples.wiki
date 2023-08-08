@@ -7,21 +7,6 @@ La mode était au "tout minéral" pour les maisons individuelles. Cela désole m
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/84e0fb6e-33e3-473c-8f95-0debc74f2cb0)
 
-lisez la [charte-de-l'arbre](https://www.saint-medard-en-jalles.fr/page/participer/agir-pour-lenvironnement/charte-de-larbre)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/43cea382-be44-4ca3-a55b-4a74114c00b4)
-
-Vous avez le droit de voter ? Vous avez la chance de pouvoir vous exprimer ? alors faites le ! Une branche était cassée. Des bûcherons indélicats coupent au mépris de la loi des arbres centenaires dans un espace protégé. C'est pour votre sécurité me répond on. Je pensais qu'il fallait donner la priorité aux arbres ; j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
-
-J'ai apprécié la clarté des  [fiches techniques](https://www.saint-medard-en-jalles.fr/storage/attachments/uploads/fiches%20techniques-charte-de-l-arbre.pdf)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/def5e09a-1ee5-4983-8fdb-9b737c61ea16)
-
-Les références datent un peu (2016) ; la liste d'ouvrages est impressionnante ; travail remarquable
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/5581128e-149d-46d7-803e-ad5a5252b16d)
-
-
 # récupérer des palettes
 
 ne pas jetez : récupérez les palettes ! Ici un carré aux plantes aromatiques
