@@ -81,17 +81,9 @@ Claude BOURGUIGNON – Éditions Sang de la Terre
 L’élagage et la taille des arbres d’ornement
 Emmanuel MICHAU – Éditions IDF
 
-
 1. [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
 1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
-1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
-1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
-1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
-1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
-1. [Jouets à construire pour petits enfants](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-1. [Reparation d'une batterie FESTISOL](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 1. [Reparation électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
