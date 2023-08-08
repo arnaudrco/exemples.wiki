@@ -2,6 +2,10 @@
 
 # montages
 
+Vous avez des projets ? Vous avez réalisé un montage comme des panneaux solaires pour jardins partages, des automates pour l'arrosage automatique, des poulaillers ? Envoyez des photos ou contactez [nous](https://github.com/arnaudrco/visio/wiki/Organigramme)
+
+. Tous ces projets sont à découvrir sur le wiki !
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/68c8aba5-42a1-48c4-a611-8d539f88c95c)
 
 ## panneaux solaires pour jardins partages
