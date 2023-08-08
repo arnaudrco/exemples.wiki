@@ -1,6 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9fe219b5-04a5-4bde-abf5-a62ec75a7aa5)
 
+# panneau souple ou panneau rigide
+
+Test comparatif entre monocristallin en support plastique et en support rigide : j'ai testé les deux ! Ils étaient équivalent s en plein soleil au début de la mesure : le rendement est très sensible à la chaleur. Les deux panneaux donnent 300 mA sur un ampèremètre pour le rigide et 100 mA pour le support plastique qui devient chaud
+
+# stockage d'énergie
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6912bc23-9ef8-49fe-ab4a-29afde8a80d9)
+
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
 La consommation électrique d'une maison est composée de nombreux appareils dont un petit nombre consomme l'essentiel. Ici j'ai relevé sur une journée d'été une forte consommation à 18H pour l'allumage du chauffe eau et d'un lave vaisselle. L'unité est en KWh sur le graphique. Avec plusieurs panneaux solaires, je peux chauffer l'eau pendant la journée et stocker de l'énergie très facilement pour réduire le nombre de barres à droite !
