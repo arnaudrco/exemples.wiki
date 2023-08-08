@@ -7,16 +7,9 @@ Test comparatif entre monocristallin en support plastique et en support rigide :
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6912bc23-9ef8-49fe-ab4a-29afde8a80d9)
 
-# stockage d'énergie
+# analyser sa consommation électrique 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/37ba894a-0c75-47df-9c43-00ff0cb50c88)
-
-
-Commentaire de Fred : une batterie de 14 kWh me paraît intéressante : en prenant un tarif tempo vous divisez par deux vos factures car les batteries ne seront chargées que la nuit au tarif de 50 %. 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/c4cf1a93-ec3f-42c8-b6ff-63b8d22c7a11)
-
-# sans stockage d'énergie
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a045b994-1e5c-433b-bc13-4dded17058a5)
 
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
