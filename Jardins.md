@@ -22,6 +22,58 @@ Les références datent un peu (2016) ; la liste d'ouvrages est impressionnante 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5581128e-149d-46d7-803e-ad5a5252b16d)
 
+1001 mots de l’environnement et du développement durable
+Collectif – Éditions Récyconsult
+Appréciation de la fertilité du sol
+G. LÉVY – Éditions Revue Forestière Française
+Champignons et mycorhizes en forêt
+Collectif – Éditions Revue Forestière Française
+Des soins pour les très vieux arbres – Principes
+et pratique Robert BOURDU – Éditions Ulmer
+Dictionnaire visuel de botanique
+Maurice REILLE – Éditions Ulmer
+Du bon usage des arbres – Un plaidoyer à l’attention
+des élus et des énarques
+Francis HALLÉ – Éditions Actes Sud
+Écologie – De l’écosystème à la biosphère
+Christian LÉVÊQUE– Éditions Dunod
+Écologie forestière
+Hans-Jürgen OTTO – Éditions IDF
+Élagage et taille de formation des arbres forestiers
+Michel HUBERT et René COURRAUD – Éditions IDF
+Éloge de la plante Francis HALLÉ – Éditions Le Seuil
+Évaluation financière des arbres d’agrément et de production
+en ville, à la campagne, en forêt Anne BARY-LENGER
+et Jean-Paul NEBOUT – Éditions TEC & DOC
+Flore forestière française – 1: Plaines et collines
+Collectif sous la direction de J-C Rameau – Éditions IDF
+Guide Delachaux des arbres d’Europe Owen JOHNSON
+et David MORE – Éditions Delachaux et Niestlé
+Guide pratique des champignons
+Francis MASSART – Éditions Sud-Ouest
+Guide Vigot des champignons Collectif sous
+la direction de Ewald GERHARDT – Éditions Vigot
+Insectes et champignons du bois
+Collectif – Éditions CTBA
+Insectes ravageurs et maladies des forêts du sud
+de l’Europe Collectif – Éditions IEFC
+Introduction à la science du sol
+Philippe DUCHAUFFOUR – Éditions Dunod
+La biologie végétale Jean–Louis BONNEMAIN
+et Christian DUMAS – Coll. Que sais-je ? – Éditions PUF
+La haine de l’arbre n’est pas une fatalité
+Alain BARATON – Éditions Actes Sud
+La santé des forêts Collectif – Éditions DSF
+La taille des arbres d’ornement – Du pourquoi au comment
+Christophe DRÉNOU – Éditions IDF
+Le monde secret du sol – De la roche-mère à l’humus
+Patricia TOUYRE – Éditions Delachaux et Niestlé
+Le sol, la terre et les champs
+Claude BOURGUIGNON – Éditions Sang de la Terre
+L’élagage et la taille des arbres d’ornement
+Emmanuel MICHAU – Éditions IDF
+
+
 1. [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
 1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
