@@ -1,3 +1,28 @@
-pour ceux d'entre vous qui consomment plus de 1500 € d'électricité par an, cette batterie de 14 kWh à 4000 € me paraît intéressante : en prenant un tarif tempo vous divisez par deux vos factures car les batteries ne seront chargées que la nuit au tarif de 50 %. Avec un onduleur hybride, les batteries sont chargées au
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/a045b994-1e5c-433b-bc13-4dded17058a5)
+# stockage d'énergie
+
+https://www.lemoult-e.fr/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/37ba894a-0c75-47df-9c43-00ff0cb50c88)
+
+
+Commentaire de Fred : une batterie de 14 kWh me paraît intéressante : en prenant un tarif tempo vous divisez par deux vos factures car les batteries ne seront chargées que la nuit au tarif de 50 %. 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c4cf1a93-ec3f-42c8-b6ff-63b8d22c7a11)
+
+# sans stockage d'énergie électrique
+
+J'utilise mon balon d'eau chaude en le chauffant avec [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+
+pour aller plus loin lire l'article https://www.anumby.org/vous-avez-dit-low-tech/ ou https://www.anumby.org/mix-energetique-a-lanumby/
+
+* [Réalisations à Bures](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
+* [Photovoltaïque : 3 installations à Orsay](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
+* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204) et le wiki lowtech en préparation [ici](https://github.com/arnaudrco/visio/wiki/Low-Tech)
