@@ -54,6 +54,15 @@ Je mesure la puissance produite 200 mA sous 31 V soit 6 Watts ajoutés aux autre
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/389a5d19-e4e6-4131-ba73-e04c1bce2e33)
 
+# panneau polycristallin sur un micro onduleur
+
+Les deux panneaux ont des tensions très différentes. Pour ajouter un panneau polycristallin et panneau souple sur un micro onduleur je reprends un convertisseur réglé sur le panneau ayant la plus forte tension (panneau souple de 40 V).
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cf88bcb1-83de-428c-8e9e-149da8505805)
+
+
+
+
 
 Francis à Bures n'a pas fait de mesures rigoureuses sur son installation car le matériel tuya utilisé a un fonctionnement très aléatoire : Je peux seulement mentionner qu'en hiver, je renvoie 1 à 1,5kwh par jour. En été je suis autour de 2kwh par jour qui correspond au max que je souhaite réinjecter : c'est ma consommation talon journalière. L'excédent est stocké et sert les jours nuageux. J'ai 14 panneaux de 200w à 250w disposés au niveau du sol dans diverses orientations et reliés en parallèle avec des diodes. En été cela représente de l'ordre de 10% de ma consommation journalière J'ai à peu près 4,5 kwh de stockage avec des batteries en fin de vie. 
 * 60Ah en lithium/phosphate de fer
