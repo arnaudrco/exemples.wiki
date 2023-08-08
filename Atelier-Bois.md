@@ -3,7 +3,7 @@
 
 # planter des arbres 
 
-La mode était au "tout minéral" pour les maisons individuelles. Cela désole mon voisin jardinier qui donne des formations pour les jeunes enfants :  plantez des arbres, mieux des arbres fruitiers ! Mirabelle de Lorraine à Orsay. L'arbre a été planté il y a 2 ans 
+La mode était au "tout minéral" pour les maisons individuelles. Cela désole mon voisin jardinier qui donne des formations pour les jeunes enfants :  plantez des arbres dans votre [Jardin](https://github.com/arnaudrco/exemples/wiki/Jardins), mieux des arbres fruitiers ! Mirabelle de Lorraine à Orsay. L'arbre a été planté il y a 2 ans 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/84e0fb6e-33e3-473c-8f95-0debc74f2cb0)
 
