@@ -9,7 +9,11 @@ Vous avez des projets ? Vous avez réalisé un montage comme des panneaux solair
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/68c8aba5-42a1-48c4-a611-8d539f88c95c)
 
 ## panneaux solaires pour jardins partages
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cd7e0f15-b83d-45aa-9fc1-8f84682b9688)
+
 ## hydroponie
+
 ## poulaillers
 
 # les lianes
