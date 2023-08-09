@@ -4,6 +4,14 @@
 
 ## panneaux solaires rigides
 
+Support en bois pour éviter les escargots qui montent : j'utilise deux baguettes en bois vissées par l'extérieur
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/68548d21-1982-4358-9ad8-8e2951f99bee)
+
+Pas besoin de perçage, les trous sont déjà positionnés. Pas de problèmes d'étanchéité : le support laisse couler l'eau. Les écrous sont en aluminium 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/03e95ad3-32a1-4169-b010-14af254b8e6f)
+
 Il existe des solutions commerciales
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/513f9b7c-89f9-4e21-b01a-b8231097cc3a)
