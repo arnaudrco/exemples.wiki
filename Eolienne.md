@@ -158,6 +158,10 @@ J'ai toujours du mal avec la mécanique pour trouver les bonnes pièces détach�
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/28da8669-9a7e-43f3-80ad-7cfe5637a156)
 
+Le manchon est en fait une pièce d'imprimante 3D : il est souple pour des ajouter des rallonges flexibles
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e73fd964-af71-42df-b50f-4f963597a309)
+
 # Références
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/91e585dc-ea8f-47ee-bbb6-0389d1f3dcab)
