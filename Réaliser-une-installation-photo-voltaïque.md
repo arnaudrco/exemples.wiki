@@ -280,6 +280,11 @@ présentation pdf [ici](https://github.com/arnaudrco/exemples/blob/main/pv2022-1
 
 https://github.com/arnaudrco/exemples/blob/main/README.md
 
+pour savoir comment j'ai ajouté [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires) :
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e407dba5-bb10-44f4-ba51-58e0236694fe)
+
+
 
 Pages connexes:
 
