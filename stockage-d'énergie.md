@@ -2,6 +2,20 @@
 
 # stockage d'énergie
 
+Le stockage est compliqué ; Fred de Bures à réalisé son propre prototype ; il a récupéré un ancien bloc autonome d'éclairage de sécurité (BAES) d'un immeuble 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0c8a30b9-887e-4653-bdc2-35a4e2222b9b)
+
+Partie batterie protégée dans le bac
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/55f755d3-06df-486a-a3ff-56abbd405ed6)
+
+Batterie terminée, 500 Wh qui peut monter à 650wh. Bien solide avec des rails métalliques en bas et son bac plastique construit à partir du reste du BAES ; voici le montage 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/88a43d88-0cc5-4583-a726-6582b429e870)
+
+# stockage d'énergie version commerciale
+
 https://www.lemoult-e.fr/
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/37ba894a-0c75-47df-9c43-00ff0cb50c88)
