@@ -23,6 +23,9 @@ si je branche les deux bobinages en série (sortie jaune), la tension est plus �
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cda67f0e-2258-4aa4-9664-68adea2c24fd)
 
+Pour le montage, j'utilise une planche support en bois et 2 équerres d'étagère ; le générateur est monté dans un renfoncement réalisé avec une défonceuse pour rester parfaitement en place  
+
+
 # essai d'une Éolienne à 5 pales
 
 Éolienne montée sur un mât de planche à voile avec essais en bord de mer. Un empennage de 20 cm a été ajoute sur le kit d'origine avec un morceau de clayette en bois léger pour favoriser le régime laminaire. La stabilisation est grandement améliorée
