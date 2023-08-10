@@ -1,6 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# essai du générateur
+# essai d'un générateur
+
+
+https://github.com/arnaudrco/exemples/assets/90700891/6b625982-fd10-495d-9df9-a56656a8581c
+
+
 
 générateur avec un moteur pas à pas d'imprimante 
 
@@ -12,7 +17,7 @@ si je branche les deux bobinages en série (sortie jaune), la tension est plus �
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cda67f0e-2258-4aa4-9664-68adea2c24fd)
 
-
+# essai d'une Éolienne à 5 pales
 
 Éolienne montée sur un mât de planche à voile avec essais en bord de mer. Un empennage de 20 cm a été ajoute sur le kit d'origine avec un morceau de clayette en bois léger pour favoriser le régime laminaire. La stabilisation est grandement améliorée
 
