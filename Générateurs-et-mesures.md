@@ -6,7 +6,7 @@ avec un esp je réalise une transformée de Fourier (FFT )
 
 https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aab9dafae7b9
 
-# réalisez votre oscilloscope !
+# réalisez votre oscilloscope sans soudure !
 
 code [ici](https://github.com/anumby-source/jouets/tree/main/oscillo)
 
