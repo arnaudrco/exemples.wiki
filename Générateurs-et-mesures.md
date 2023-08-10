@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpemenrcot-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# analyseur de son
+
+avec un esp je réalise une transformée de Fourier (FFT )
+
+https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aab9dafae7b9
+
 # réalisez votre oscilloscope !
 
 code [ici](https://github.com/anumby-source/jouets/tree/main/oscillo)
