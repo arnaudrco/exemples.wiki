@@ -4,6 +4,12 @@ Logiciels libres PC
 
 Nous recommandons la lecture de https://www.april.org/
 
+# Musique
+
+[Sonic_Pi](https://fr.wikipedia.org/wiki/Sonic_Pi) pour programmer le Bolero sous forme [Mathématique](https://github.com/anumby-source/jouets/wiki/Math#musique)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/dab6592b-70b5-419f-8427-7600aea1eecd)
+
 # Enlever les mots de passe admin Windows
 
 Créer une clé Medicat sur https://lecrabeinfo.net/telecharger/medicat-usb-avec-mini-windows-10
