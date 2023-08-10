@@ -107,7 +107,7 @@ Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une lig
 
 De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-python/wiki
 
-* [Math](https://github.com/anumby-source/jouets/wiki/Math)
+* [Math](https://github.com/anumby-source/jouets/wiki/Mathh#musique)
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
