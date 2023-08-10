@@ -19,7 +19,7 @@ les deux bobinages du générateur avec un moteur pas à pas d'imprimante donnen
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c549a0a1-f2cc-4442-b57c-0cdfc6aadd80)
 
-si je branche les deux bobinages en série (sortie jaune), la tension est plus élevée 50 V ( +25 -25 V )
+si je branche les deux bobinages en série (sortie jaune), la tension est plus élevée  nous avons 50 V ( +25 -25 V ) crête à crête pour notre petit Nema 17 d'imprimante et j'allume une ampoule
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cda67f0e-2258-4aa4-9664-68adea2c24fd)
 
