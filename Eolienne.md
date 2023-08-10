@@ -2,12 +2,18 @@
 
 # essai d'un générateur
 
+Éolienne verticale en fonctionnement 
 
 https://github.com/arnaudrco/exemples/assets/90700891/6b625982-fd10-495d-9df9-a56656a8581c
 
+A vitesse réduite, le signal devient trop faible pour les deux leds
 
+https://github.com/arnaudrco/exemples/assets/90700891/d620fbe4-201c-461b-9d0c-a163a1105f16
 
-générateur avec un moteur pas à pas d'imprimante 
+j'utilise un moteur pas à pas d'imprimante 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0d47a38f-c053-4e08-a1ac-039529de444d)
+
 
 les deux bobinages du générateur avec un moteur pas à pas d'imprimante donnent une tension déphasée sur la sortie jaune et la sortie bleue 
 
