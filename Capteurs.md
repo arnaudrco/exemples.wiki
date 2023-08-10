@@ -100,6 +100,7 @@ https://github.com/arnaudrco/exemples/tree/main/clique-et-test
 
 https://github.com/anumby-source/jouets/wiki
 
+* [Math](https://github.com/anumby-source/jouets/wiki/Math)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
