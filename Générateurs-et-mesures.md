@@ -256,7 +256,7 @@ modèle avec générateur incorporé 2x100 MHz
 
 
 Pages connexes
-
+1. [Math](https://github.com/anumby-source/jouets/wiki/Math)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
