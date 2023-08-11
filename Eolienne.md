@@ -166,10 +166,6 @@ Le manchon est en fait une pièce d'imprimante 3D : il est souple pour des ajout
 
 # essai du générateur fait maison
 
-le générateur de l'éolienne du commerce est imposant
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/bbb9d2c5-0057-492b-9039-5ab655861643)
-
 Éolienne verticale en fonctionnement : j'ai fait un essai d'un générateur fait maison
 
 https://github.com/arnaudrco/exemples/assets/90700891/6b625982-fd10-495d-9df9-a56656a8581c
@@ -217,6 +213,10 @@ Ce n'est pas si facile mais cela ressemble à un moteur d'aspirateur
 C'est comme windows ou pour éteindre il fallait utiliser le menu démarrer : il faut une pince spéciale "circlips" pour serrer le clips pour l'ouvrir. 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8bc8c219-9bb9-4214-9540-e9cbb87e96ad)
+
+le générateur de l'éolienne du commerce est imposant une fois ouvert
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bbb9d2c5-0057-492b-9039-5ab655861643)
 
 Par contre, pas besoin d'anémomètre compliqué pour mesurer le vent : amusez vous bien !
 
