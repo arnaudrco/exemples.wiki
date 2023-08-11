@@ -152,8 +152,6 @@ modèle ancien
 
 ## moteur pour éolienne
 
- site très complet et intéressant, avec un article sur éolienne et moteur d'overboard [source](http://bricolsec.canalblog.com/archives/2018/09/28/36742312.html)
-
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/327f2ee0-4b68-466d-85b6-0a1a41a7ff7b)
 
 J'ai toujours du mal avec la mécanique pour trouver les bonnes pièces détachées. Ce manchon de 5 mm est un adaptateur avec plein de vis de réglage pour relier le moteur pas à pas à l'éolienne. Ça tourne parfaitement !
@@ -195,6 +193,8 @@ Le générateur est installé dans son évidemement. Il ne bouge pas
 
 
 # Références
+
+voir ce site très complet et intéressant, avec un article sur éolienne et moteur d'overboard [source](http://bricolsec.canalblog.com/archives/2018/09/28/36742312.html)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/91e585dc-ea8f-47ee-bbb6-0389d1f3dcab)
 
