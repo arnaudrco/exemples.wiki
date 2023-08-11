@@ -1,31 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# essai d'un générateur
-
-Éolienne verticale en fonctionnement 
-
-https://github.com/arnaudrco/exemples/assets/90700891/6b625982-fd10-495d-9df9-a56656a8581c
-
-A vitesse réduite, le signal devient trop faible pour les deux leds
-
-https://github.com/arnaudrco/exemples/assets/90700891/d620fbe4-201c-461b-9d0c-a163a1105f16
-
-j'utilise un moteur pas à pas d'imprimante 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/0d47a38f-c053-4e08-a1ac-039529de444d)
-
-
-les deux bobinages du générateur avec un moteur pas à pas d'imprimante donnent une tension déphasée sur la sortie jaune et la sortie bleue 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/c549a0a1-f2cc-4442-b57c-0cdfc6aadd80)
-
-si je branche les deux bobinages en série (sortie jaune), la tension est plus élevée  nous avons 50 V ( +25 -25 V ) crête à crête pour notre petit Nema 17 d'imprimante et j'allume une ampoule
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/cda67f0e-2258-4aa4-9664-68adea2c24fd)
-
-Pour le montage, j'utilise une planche support en bois et 2 équerres d'étagère ; le générateur est monté dans un renfoncement réalisé avec une défonceuse pour rester parfaitement en place  
-
-
 # essai d'une Éolienne à 5 pales
 
 Éolienne montée sur un mât de planche à voile avec essais en bord de mer. Un empennage de 20 cm a été ajoute sur le kit d'origine avec un morceau de clayette en bois léger pour favoriser le régime laminaire. La stabilisation est grandement améliorée
@@ -189,6 +163,36 @@ J'ai toujours du mal avec la mécanique pour trouver les bonnes pièces détach�
 Le manchon est en fait une pièce d'imprimante 3D : il est souple pour des ajouter des rallonges flexibles
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e73fd964-af71-42df-b50f-4f963597a309)
+
+# essai du générateur fait maison
+
+le générateur de l'éolienne du commerce est imposant
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bbb9d2c5-0057-492b-9039-5ab655861643)
+
+Éolienne verticale en fonctionnement : j'ai fait un essai d'un générateur fait maison
+
+https://github.com/arnaudrco/exemples/assets/90700891/6b625982-fd10-495d-9df9-a56656a8581c
+
+A vitesse réduite, le signal devient trop faible pour les deux leds
+
+https://github.com/arnaudrco/exemples/assets/90700891/d620fbe4-201c-461b-9d0c-a163a1105f16
+
+j'utilise un moteur pas à pas d'imprimante 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0d47a38f-c053-4e08-a1ac-039529de444d)
+
+
+les deux bobinages du générateur avec un moteur pas à pas d'imprimante donnent une tension déphasée sur la sortie jaune et la sortie bleue 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c549a0a1-f2cc-4442-b57c-0cdfc6aadd80)
+
+si je branche les deux bobinages en série (sortie jaune), la tension est plus élevée  nous avons 50 V ( +25 -25 V ) crête à crête pour notre petit Nema 17 d'imprimante et j'allume une ampoule
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cda67f0e-2258-4aa4-9664-68adea2c24fd)
+
+Pour le montage, j'utilise une planche support en bois et 2 équerres d'étagère ; le générateur est monté dans un renfoncement réalisé avec une défonceuse pour rester parfaitement en place  
+
 
 # Références
 
