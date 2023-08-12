@@ -37,9 +37,13 @@ Pour allonger l'empennage, j'ai testé un couvercle de caisse en bois. Sans dout
 
 # éolienne verticale
 
-Comment mesurer l'efficacité de cette éolienne faite avec de la récupération ? Avec un ventilateur !
+Comment mesurer l'efficacité de cette éolienne faite avec de la récupération ? 
 
 https://github.com/arnaudrco/exemples/assets/90700891/02d3cc30-fdb3-45c2-af90-480fde0aa2f4
+
+Avec un ventilateur !
+
+https://github.com/arnaudrco/exemples/assets/90700891/77354f48-b1ab-4bfa-8796-abfa36b147c1
 
 
 l'éolienne est prête. Une fois la poterne démontée l'éolienne tient dans une sacoche de vélo pour l'apporter à l'association low tech pour le festival du 3 septembre !
