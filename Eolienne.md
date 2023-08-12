@@ -20,13 +20,14 @@ Pour allonger l'empennage, j'ai testé un couvercle de caisse en bois. Sans dout
 
 # éolienne verticale
 
+l'éolienne est prête. Une fois la poterne démontée l'éolienne tient dans une sacoche de vélo pour l'apporter à l'association low tech pour le festival du 3 septembre !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/14896438-e2e3-4690-bed5-7f5844b85b66)
+
 Réalisation d’une éolienne urbaine pour un coin de maison ou d'immeuble en matériaux de récupération à Orsay
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ade0c57b-3d05-4090-943b-a9b8d9854b7b)
 
-Réalisation d’une éolienne urbaine en matériaux de récupération de l'article de  Marie Blondeau, Aline De Greef, Pierre-Alexis Douxchamps, Benjamin Genêt, Marc Haelterman, Cyrille Lenders, Erwan Leroy, Pasquale Nardone, Vincent Raman, Aliénor Richard et Frédéric Robert ULB Avenue F.D. Roosevelt 50, B-1050 Bruxelles (Belgique)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/52d40926-a3f4-415d-954f-3c7b31beb81c)
 
 Découpage des tronçons d'un tube de récupération à la scie égoine
 
@@ -193,6 +194,10 @@ Le générateur est installé dans son évidemement. Il ne bouge pas
 
 
 # Références
+
+Réalisation d’une éolienne urbaine en matériaux de récupération de l'article de  Marie Blondeau, Aline De Greef, Pierre-Alexis Douxchamps, Benjamin Genêt, Marc Haelterman, Cyrille Lenders, Erwan Leroy, Pasquale Nardone, Vincent Raman, Aliénor Richard et Frédéric Robert ULB Avenue F.D. Roosevelt 50, B-1050 Bruxelles (Belgique)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/52d40926-a3f4-415d-954f-3c7b31beb81c)
 
 voir ce site très complet et intéressant, avec un article sur éolienne et moteur d'overboard [source](http://bricolsec.canalblog.com/archives/2018/09/28/36742312.html)
 
