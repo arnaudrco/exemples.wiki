@@ -25,6 +25,15 @@ projet en cours avec Clément
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b170c3be-16c9-4f30-9990-b532f0a3129f)
 
+voici la carriole vue du dessous
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/30f81526-5cd9-4f57-8841-abde99136070)
+
+montage des roues
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/924aadc5-d8fe-41cc-8c5a-70e04855696c)
+
+
 # tourner du bois
 
 Jean est un génie du bois 
