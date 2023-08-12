@@ -41,11 +41,6 @@ Comment mesurer l'efficacité de cette éolienne faite avec de la récupération
 
 https://github.com/arnaudrco/exemples/assets/90700891/02d3cc30-fdb3-45c2-af90-480fde0aa2f4
 
-Avec un ventilateur !
-
-https://github.com/arnaudrco/exemples/assets/90700891/77354f48-b1ab-4bfa-8796-abfa36b147c1
-
-
 l'éolienne est prête. Une fois la poterne démontée l'éolienne tient dans une sacoche de vélo pour l'apporter à l'association low tech pour le festival du 3 septembre !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/14896438-e2e3-4690-bed5-7f5844b85b66)
