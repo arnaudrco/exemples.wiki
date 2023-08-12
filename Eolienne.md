@@ -14,6 +14,23 @@ Serrage de l'écrou central. Il est indispensable de ne pas laisser de jeu sur l
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b0fdfc8e-fc3f-400a-b745-778d620eb830)
 
+
+## ouverture du moteur
+
+Ce n'est pas si facile mais cela ressemble à un moteur d'aspirateur 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1e8afd66-795f-4430-ab95-78fc34614c2e)
+
+C'est comme windows ou pour éteindre il fallait utiliser le menu démarrer : il faut une pince spéciale "circlips" pour serrer le clips pour l'ouvrir. 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8bc8c219-9bb9-4214-9540-e9cbb87e96ad)
+
+le générateur de l'éolienne du commerce est imposant une fois ouvert
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bbb9d2c5-0057-492b-9039-5ab655861643)
+
+## empennage
+
 Pour allonger l'empennage, j'ai testé un couvercle de caisse en bois. Sans doute à améliorer mais simple et efficace pour éviter les rotations intempestives même avec un vent régulier comme celui du matin et du soir en bord de mer !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6738cbf7-b521-48f9-9083-697a73709f43)
@@ -49,11 +66,6 @@ ancien projet Savonius réalisé à Bures
 
 modélisation des 3 pales
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c7f216b8-6201-4f03-97cb-951f0213166d)
-
-
-Éolienne de bateau
-
-![image](https://user-images.githubusercontent.com/90700891/206911326-86268e64-ff84-4210-b73c-11bcb8c6c224.png)
 
 
 # éolienne horizontale
@@ -190,10 +202,14 @@ Pour le montage, j'utilise une planche support en bois et 2 équerres d'étagèr
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a79466e5-2f42-49d8-981f-1f48ab0928f4)
 
-Le générateur est installé dans son évidemement. Il ne bouge pas   
+Le générateur est installé dans son évidement. Il ne bouge pas   
 
 
 # Références
+
+Éolienne de bateau commerciale
+
+![image](https://user-images.githubusercontent.com/90700891/206911326-86268e64-ff84-4210-b73c-11bcb8c6c224.png)
 
 Réalisation d’une éolienne urbaine en matériaux de récupération de l'article de  Marie Blondeau, Aline De Greef, Pierre-Alexis Douxchamps, Benjamin Genêt, Marc Haelterman, Cyrille Lenders, Erwan Leroy, Pasquale Nardone, Vincent Raman, Aliénor Richard et Frédéric Robert ULB Avenue F.D. Roosevelt 50, B-1050 Bruxelles (Belgique)
 
@@ -212,20 +228,6 @@ Ajout d'un capteur à effet Hall sur le moteur pour augmenter l'efficacité
 Commentaire de Michel :Très bien cet article. C'est le premier de cette personne que je lis, j'aime sa façon de réfléchir, utiliser que qui existe, penser à pas mal de choses, partager tout ça etc. Après,   j'aurais tendance à dire que pour récupérer peut-être 100W les jours où il y a pas mal de vent,  c'est un peu compliqué,  au vu de tout ce qu'il semble devoir mettre en œuvre pour assurer la sécurité du matériel et de l'environnement (comprendre les personnes). 
 Au fait,  l'idée de mettre l'éolienne sous le vent n'est pas forcément idiote mais intuitivement on pourrait croire qu'une éolienne avec un empennage se positionnera mieux dans vent ... ou pas.
 Bref, si l'idée d'une éolienne est séduisante cela confirme que tirer facilement une grosse puissance est illusoire. L'emplacement adéquat semble être délicat aussi ... et je ne m'imaginais pas que le vent pouvait être aussi changeant.
-
-## ouverture du moteur
-
-Ce n'est pas si facile mais cela ressemble à un moteur d'aspirateur 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/1e8afd66-795f-4430-ab95-78fc34614c2e)
-
-C'est comme windows ou pour éteindre il fallait utiliser le menu démarrer : il faut une pince spéciale "circlips" pour serrer le clips pour l'ouvrir. 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/8bc8c219-9bb9-4214-9540-e9cbb87e96ad)
-
-le générateur de l'éolienne du commerce est imposant une fois ouvert
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/bbb9d2c5-0057-492b-9039-5ab655861643)
 
 Par contre, pas besoin d'anémomètre compliqué pour mesurer le vent : amusez vous bien !
 
