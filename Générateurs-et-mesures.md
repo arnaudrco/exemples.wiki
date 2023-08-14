@@ -16,6 +16,9 @@ Avec un esp32 code [ici](https://github.com/TheAmadeus25/Oscilloscope32/tree/mas
 
 Avec un esp 8266 [montages](https://github.com/anumby-source/jouets/wiki/Montages) sans soudure en clipsant un afficheur oled ( pin GND esp sur pin GND esp ) code [ici](https://github.com/anumby-source/jouets/blob/main/oscillo/oscillo-ssd1306/oscillo-ssd1306.ino)
 
+* TRIGGER_ENABLE_PIN       6  >>  pour valider l'acquisition d'une trame ( trigger )
+* SCREEN_UPDATE_ENABLE_PIN 7  >> pour figer l'écran
+
 # un oscillo pour Gometz
 
 Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL). J'ai aussi refait mes propres instruments !
