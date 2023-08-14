@@ -19,9 +19,9 @@ Avec un esp 8266 [montages](https://github.com/anumby-source/jouets/wiki/Montage
 * TRIGGER_ENABLE_PIN       6  >>  pour valider l'acquisition d'une trame ( trigger )
 * SCREEN_UPDATE_ENABLE_PIN 7  >> pour figer l'écran
 
-J'utilise les librairies graphiques toutes faites (GFX)
+J'utilise les librairies graphiques toutes faites (GFX) ; cliquez sur installer
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/f6503c08-b658-4cd0-a481-f827cb9ff863)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/373c043f-b073-4ad1-8924-e378e42a49a2)
 
 
 # un oscillo pour Gometz
