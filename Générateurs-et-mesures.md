@@ -8,14 +8,15 @@ https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aa
 
 # réalisez votre oscilloscope 
 
-Avec un esp32 code [ici](https://github.com/TheAmadeus25/Oscilloscope32/tree/master
+Avec un esp32 code [ici](https://github.com/TheAmadeus25/Oscilloscope32/tree/master)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e1f51ec2-75f4-4f9d-ae43-017fb7fce7c4)
 
 # réalisez votre oscilloscope sans soudure !
 
-code [ici](https://github.com/anumby-source/jouets/tree/main/oscillo)
+Avec un esp 8266 [montages](https://github.com/anumby-source/jouets/wiki/Montages) sans soudure en clipsant un afficheur oled ( pin GND esp sur pin GND esp ) code [ici](https://github.com/anumby-source/jouets/blob/main/oscillo/oscillo-ssd1306/oscillo-ssd1306.ino)
 
+# un oscillo pour Gometz
 
 Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL). J'ai aussi refait mes propres instruments !
 
