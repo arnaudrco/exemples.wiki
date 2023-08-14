@@ -76,6 +76,15 @@ FabGl ne s'utilise qu'avec un esp32 mais il permet de réaliser des afficheurs �
 
 https://github.com/arnaudrco/exemples/tree/main/esp-graphicstest
 
+Pas très pratique : il faut modifier trouver le répertoire de la bibliothèque Adafruit
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/14e8b219-60ff-4b4f-8ecd-e0eb110f7523)
+
+j'ai modifié ensuite le fichier de description pour trouver le bon afficher
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9faf05cb-dc07-4d3a-a949-b0382ec97710)
+
+
 ## bibliothèque FabGl
 
 https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf
