@@ -19,6 +19,11 @@ Avec un esp 8266 [montages](https://github.com/anumby-source/jouets/wiki/Montage
 * TRIGGER_ENABLE_PIN       6  >>  pour valider l'acquisition d'une trame ( trigger )
 * SCREEN_UPDATE_ENABLE_PIN 7  >> pour figer l'écran
 
+J'utilise les librairies graphiques toutes faites (GFX)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f6503c08-b658-4cd0-a481-f827cb9ff863)
+
+
 # un oscillo pour Gometz
 
 Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL). J'ai aussi refait mes propres instruments !
