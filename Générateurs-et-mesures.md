@@ -23,6 +23,12 @@ J'utilise les librairies graphiques toutes faites (GFX) ; cliquez sur installer
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/373c043f-b073-4ad1-8924-e378e42a49a2)
 
+La librairie Adarfuit n'est pas simple 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/84f5cd1a-cf0a-42c9-81fa-5c40fa97121a)
+
+
+Le fichier est à modifier dans [adafruit_xxx](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#biblioth%C3%A8que-adafruit)
 
 # un oscillo pour Gometz
 
