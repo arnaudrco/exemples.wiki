@@ -6,9 +6,16 @@ avec un esp je réalise une transformée de Fourier (FFT )
 
 https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aab9dafae7b9
 
+# réalisez votre oscilloscope 
+
+Avec un esp32 code [ici](https://github.com/TheAmadeus25/Oscilloscope32/tree/master
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e1f51ec2-75f4-4f9d-ae43-017fb7fce7c4)
+
 # réalisez votre oscilloscope sans soudure !
 
 code [ici](https://github.com/anumby-source/jouets/tree/main/oscillo)
+
 
 Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL). J'ai aussi refait mes propres instruments !
 
