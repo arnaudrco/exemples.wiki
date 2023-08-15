@@ -2,8 +2,7 @@
 
 réalisez votre oscilloscope ne me paraissait d'abord qu'un thème pour faire des jouets : mes premières réalisations étaient amusantes mais peu performantes ; avec des contrôleurs à 200 MHz, les fréquences d'acquisition sont excellentes et nous voulons avec Gilles et Etienne regarder des oscilloscopes performants avec des FPGA .. tout en s'amusant
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/1f6f2bb6-3386-4f7a-a7ec-63c3e436acaf)
-
+![image](https://github.com/arnaudrco/exemples/assets/90700891/5c3f44bf-fc7f-4dc5-b5ae-29054cf0ffc5)
 
 # réalisez votre oscilloscope 
 
