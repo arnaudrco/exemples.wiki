@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpemenrcot-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+réalisez votre oscilloscope ne me paraissait d'abord qu'un thème pour faire des jouets : mes premières réalisations étaient amusantes mais peu performantes ; avec des contrôleurs à 200 MHz, les fréquences d'acquisition sont excellentes et nous voulons avec Gilles et Etienne regarder des oscilloscopes performants avec des FPGA .. tout en s'amusant
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1f6f2bb6-3386-4f7a-a7ec-63c3e436acaf)
+
+
 # réalisez votre oscilloscope 
 
 avec un  [arduino](https://www.hackster.io/sainisagar7294/arduino-nano-20khz-pocket-sized-digital-oscilloscope-39e28b)
