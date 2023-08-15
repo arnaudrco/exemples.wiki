@@ -6,67 +6,6 @@ avec un esp je réalise une transformée de Fourier (FFT )
 
 https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aab9dafae7b9
 
-# réalisez votre oscilloscope 
-
-avec un  [arduino](https://www.hackster.io/sainisagar7294/arduino-nano-20khz-pocket-sized-digital-oscilloscope-39e28b)
-
-
-https://github.com/arnaudrco/exemples/assets/90700891/ae2f7c05-7e1d-4b86-8564-9793db80e1d9
-
-
-
-
-Avec un esp32 code [ici](https://github.com/TheAmadeus25/Oscilloscope32/tree/master)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/e1f51ec2-75f4-4f9d-ae43-017fb7fce7c4)
-
-# réalisez votre oscilloscope sans soudure !
-
-Avec un esp 8266 [montages](https://github.com/anumby-source/jouets/wiki/Montages) sans soudure en clipsant un afficheur oled ( pin GND esp sur pin GND esp ) code [ici](https://github.com/anumby-source/jouets/blob/main/oscillo/oscillo-ssd1306/oscillo-ssd1306.ino)
-
-* TRIGGER_ENABLE_PIN       6  >>  pour valider l'acquisition d'une trame ( trigger )
-* SCREEN_UPDATE_ENABLE_PIN 7  >> pour figer l'écran
-
-J'utilise les librairies graphiques toutes faites (GFX) ; cliquez sur installer
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/373c043f-b073-4ad1-8924-e378e42a49a2)
-
-La librairie Adarfuit n'est pas simple 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/84f5cd1a-cf0a-42c9-81fa-5c40fa97121a)
-
-
-Le fichier est à modifier dans [adafruit_xxx](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#biblioth%C3%A8que-adafruit)
-
-
-
-## avec un esp
-
-Je peux construire mon oscillo avec un arduino ou un esp [source]( https://circuitdigest.com/microcontroller-projects/diy-esp32-oscilloscope) !
-![image](https://github.com/arnaudrco/exemples/assets/90700891/d13d143d-b7c7-424e-a786-734e7c8cc9db)
-
-## avec un rasberry pico 
-
-
-https://github.com/arnaudrco/exemples/assets/90700891/5ccf9408-5b1a-47bc-aaac-029b51142d61
-
-## avec un convertisseur numérique rapide
-
-Une entreprise bulgare propose un convertisseur numérique analogique ( ADC ) travaillant à 100 MHz
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/45161f04-a07b-44b5-9a20-cedabb25ab47)
-
-Et voila un nouvel oscillo tout neuf [source](https://forum.lvgl.io/t/100-mhz-oscilloscope-with-raspberry-pi-pico-lvgl-v8-and-micropython/5669)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/8b587169-c1b7-4469-b5db-1cee641d6d8f)
-
-## avec un raspberry pi
-
-Un petit chapeau pour un raspberry pi
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/45c98743-c079-49b6-b122-1f40d0ed3181)
-
-
 
 # un oscillo pour Gometz
 
