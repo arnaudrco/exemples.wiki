@@ -8,6 +8,11 @@ https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aa
 
 # réalisez votre oscilloscope 
 
+avec un  [arduino](https://www.hackster.io/sainisagar7294/arduino-nano-20khz-pocket-sized-digital-oscilloscope-39e28b)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cff2f9b5-12fc-4989-b506-b77f78f812ca)
+
+
 Avec un esp32 code [ici](https://github.com/TheAmadeus25/Oscilloscope32/tree/master)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e1f51ec2-75f4-4f9d-ae43-017fb7fce7c4)
