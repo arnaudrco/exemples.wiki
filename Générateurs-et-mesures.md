@@ -10,7 +10,10 @@ https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aa
 
 avec un  [arduino](https://www.hackster.io/sainisagar7294/arduino-nano-20khz-pocket-sized-digital-oscilloscope-39e28b)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/cff2f9b5-12fc-4989-b506-b77f78f812ca)
+
+https://github.com/arnaudrco/exemples/assets/90700891/ae2f7c05-7e1d-4b86-8564-9793db80e1d9
+
+
 
 
 Avec un esp32 code [ici](https://github.com/TheAmadeus25/Oscilloscope32/tree/master)
