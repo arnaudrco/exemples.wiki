@@ -38,6 +38,36 @@ La librairie Adarfuit n'est pas simple
 
 Le fichier est à modifier dans [adafruit_xxx](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#biblioth%C3%A8que-adafruit)
 
+
+
+## avec un esp
+
+Je peux construire mon oscillo avec un arduino ou un esp [source]( https://circuitdigest.com/microcontroller-projects/diy-esp32-oscilloscope) !
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d13d143d-b7c7-424e-a786-734e7c8cc9db)
+
+## avec un rasberry pico 
+
+
+https://github.com/arnaudrco/exemples/assets/90700891/5ccf9408-5b1a-47bc-aaac-029b51142d61
+
+## avec un convertisseur numérique rapide
+
+Une entreprise bulgare propose un convertisseur numérique analogique ( ADC ) travaillant à 100 MHz
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/45161f04-a07b-44b5-9a20-cedabb25ab47)
+
+Et voila un nouvel oscillo tout neuf [source](https://forum.lvgl.io/t/100-mhz-oscilloscope-with-raspberry-pi-pico-lvgl-v8-and-micropython/5669)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8b587169-c1b7-4469-b5db-1cee641d6d8f)
+
+## avec un raspberry pi
+
+Un petit chapeau pour un raspberry pi
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/45c98743-c079-49b6-b122-1f40d0ed3181)
+
+
+
 # un oscillo pour Gometz
 
 Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL). J'ai aussi refait mes propres instruments !
@@ -105,36 +135,6 @@ Notre centrale inertielle est très sensible aux erreurs de mesure. En intégran
 Code [ici](https://github.com/anumby-source/jouets/tree/main/board_5110_9250)
 
 # Montage sur epoxy
-
-## avec un esp
-
-Je peux construire mon oscillo avec un arduino ou un esp [source]( https://circuitdigest.com/microcontroller-projects/diy-esp32-oscilloscope) !
-![image](https://github.com/arnaudrco/exemples/assets/90700891/d13d143d-b7c7-424e-a786-734e7c8cc9db)
-
-## avec un rasberry pico 
-
-
-https://github.com/arnaudrco/exemples/assets/90700891/5ccf9408-5b1a-47bc-aaac-029b51142d61
-
-## avec un convertisseur numérique rapide
-
-Une entreprise bulgare propose un convertisseur numérique analogique ( ADC ) travaillant à 100 MHz
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/45161f04-a07b-44b5-9a20-cedabb25ab47)
-
-Et voila un nouvel oscillo tout neuf [source](https://forum.lvgl.io/t/100-mhz-oscilloscope-with-raspberry-pi-pico-lvgl-v8-and-micropython/5669)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/8b587169-c1b7-4469-b5db-1cee641d6d8f)
-
-## avec un raspberry pi
-
-Un petit chapeau pour un raspberry pi
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/45c98743-c079-49b6-b122-1f40d0ed3181)
-
-une fois monté
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/f63e5456-7ad7-4712-8c00-cc94f856dbcd)
 
 ## décalage de fréquence
 
