@@ -1,14 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Sommaire:
-* [Ateliers-participatifs-de-réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
-* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
-* [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
-* [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
-* [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
-* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
-* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
-
 Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons facilement des anciennes tours à réparer, cela fournit un équipement informatique de qualité ... et c'est facile à réparer !
 
 équipements informatiques d'une entreprise d'Orsay pour le Repair Café Orsay
@@ -20,8 +11,6 @@ Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons fa
 Les claviers de PC portable sont fragiles ; avec un peu d'aide et un bon tuto Gaelle a retrouvé un nouveau PC !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e5631f88-d0f9-41a1-84d9-aa16395eec38)
-
-
 
 # Anciens PC
 
@@ -118,17 +107,14 @@ https://www.repaircafe-orsay.org/atelier-numerique-pour-ordinateurs/
 
 ![image](https://user-images.githubusercontent.com/90700891/218245948-473ee3c2-8bed-41d6-a4ad-c620734bbc8b.png)
 
+* [Ateliers-participatifs-de-réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
+* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+
 Les autres ateliers du Proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-
-
-
-
-
-
-
- 
-
-
-
 
  
