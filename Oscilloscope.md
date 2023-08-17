@@ -4,6 +4,10 @@ réalisez votre oscilloscope ne me paraissait d'abord qu'un thème pour faire de
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5c3f44bf-fc7f-4dc5-b5ae-29054cf0ffc5)
 
+C'est une horreur à programmer ; des solutions libres commencent à apparaître et des kits économiques
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/53409df3-5ac5-4368-8474-4cd97d00f592)
+
 # réalisez votre oscilloscope 
 
 avec un  [arduino](https://www.hackster.io/sainisagar7294/arduino-nano-20khz-pocket-sized-digital-oscilloscope-39e28b)
