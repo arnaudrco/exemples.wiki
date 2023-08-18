@@ -6,6 +6,8 @@ avec un esp je réalise une transformée de Fourier (FFT )
 
 https://github.com/arnaudrco/exemples/assets/90700891/88db3d8a-757e-49c8-8d94-aab9dafae7b9
 
+code [ici](https://github.com/G6EJD/ESP32-8266-Audio-Spectrum-Display/tree/master)
+
 
 # un oscillo pour Gometz
 
