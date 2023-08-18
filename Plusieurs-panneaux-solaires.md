@@ -4,6 +4,12 @@
 
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
+# plusieurs expositions avec un seul panneau 
+
+Avec un bout de tapis de plage, j'ai un beau miroir
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/69976978-361f-4e82-997f-d1f6d35e8fa5)
+
 # panneau souple ou panneau rigide
 
 Test comparatif entre monocristallin en support plastique et en support rigide : j'ai testé les deux ! Ils étaient équivalent s en plein soleil au début de la mesure : le rendement est très sensible à la chaleur. Les deux panneaux donnent 300 mA sur un ampèremètre pour le rigide et 100 mA pour le support plastique qui devient chaud
