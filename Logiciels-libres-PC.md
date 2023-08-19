@@ -1,3 +1,7 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
+
 Logiciels libres PC
 
 "rendez vous compte on nous oblige a prendre des logiciels gratuits"  expliquait sur france culture Ludovic Friat, vice-président du tribunal judiciaire de Bobigny et secrétaire général de l’Union Syndicale des magistrats (USM)
@@ -6,7 +10,7 @@ Nous recommandons la lecture de https://www.april.org/
 
 # Musique
 
-[Sonic_Pi](https://fr.wikipedia.org/wiki/Sonic_Pi) pour programmer le Bolero sous forme [Mathématique](https://github.com/anumby-source/jouets/wiki/Math#musique)
+[sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi) pour programmer le Bolero sous forme [Mathématique](https://github.com/anumby-source/jouets/wiki/Math#musique)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/dab6592b-70b5-419f-8427-7600aea1eecd)
 
@@ -107,6 +111,7 @@ Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une lig
 
 De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-python/wiki
 
+* [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 * [Math](https://github.com/anumby-source/jouets/wiki/Mathh#musique)
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
@@ -119,7 +124,7 @@ De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-p
 * [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
 * [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 * [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
-* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Éolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
 * [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
 
