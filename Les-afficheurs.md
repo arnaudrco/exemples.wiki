@@ -97,6 +97,10 @@ Des démonstrations de menu avec cette bibliothèque qui gère d'autres écrans 
 
 Oups, le raspberry pico n'a pas encore de version Adafruit ; pour réaliser un oscilloscope , j'ai pris U8g2lib
 
+    #include <U8g2lib.h>
+
+Je précise mon écran : pour un écran organique très faible consommation (OLED) SCL pin 5 et SDA pin 4  
+
     U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
 
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
