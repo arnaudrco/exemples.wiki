@@ -11,7 +11,7 @@ code [ici](https://github.com/G6EJD/ESP32-8266-Audio-Spectrum-Display/tree/maste
 
 # un oscillo pour Gometz
 
-Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL). J'ai aussi refait mes propres instruments !
+Un instrument de mesure du commerce pour le nouveau repair café de [Gometz](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL). J'ai aussi refait mon propre [Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c49388d7-ad09-40ca-b89e-2e3d6265a311)
 
