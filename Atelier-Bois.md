@@ -21,6 +21,12 @@ Avec des palettes [conception-du-poulailler Blaise Pascal](https://github.com/ar
 
 # construire une carriole
 
+## montage de ridelles
+
+montage de ridelles avec des équerres en aluminium et des tasseaux en bois 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ba415747-89bb-46b5-b282-f826b40b8c53)
+
 projet en cours avec Clément
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b170c3be-16c9-4f30-9990-b532f0a3129f)
