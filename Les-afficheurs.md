@@ -89,9 +89,15 @@ j'ai modifié ensuite le fichier de description pour trouver le bon afficheur
 
 https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf
 
-## bibliothèque SSD1306
+## bibliothèque pour SSD1306
 
 Des démonstrations de menu avec cette bibliothèque qui gère d'autres écrans comme l'[écran TFT_ili9341_demo ](https://github.com/arnaudrco/exemples/tree/main/TFT_ili9341_demo)
+
+### bibliothèque pour pico
+
+Oups, le raspberry pico n'a pas encore ; pour réliser un oscilloscope , j'ai pris U8g2lib
+
+   U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
 
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
