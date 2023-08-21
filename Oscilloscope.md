@@ -32,18 +32,15 @@ J'utilise les librairies graphiques toutes faites (GFX) ; cliquez sur installer
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/373c043f-b073-4ad1-8924-e378e42a49a2)
 
-La librairie Adarfuit n'est pas simple 
+La librairie Adafruit n'est pas simple 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/84f5cd1a-cf0a-42c9-81fa-5c40fa97121a)
 
-
 Le fichier est à modifier dans [adafruit_xxx](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#biblioth%C3%A8que-adafruit)
 
+## référence non testée
 
-
-## avec un esp
-
-Je peux construire mon oscillo avec un arduino ou un esp [source]( https://circuitdigest.com/microcontroller-projects/diy-esp32-oscilloscope) !
+Je peux construire mon oscillo avec un arduino ou un esp [source]( https://circuitdigest.com/microcontroller-projects/diy-esp32-oscilloscope) 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d13d143d-b7c7-424e-a786-734e7c8cc9db)
 
 ## avec un rasberry pico 
@@ -63,7 +60,7 @@ Et voila un nouvel oscillo tout neuf [source](https://forum.lvgl.io/t/100-mhz-os
 
 ## avec un raspberry pi
 
-Un petit chapeau pour un raspberry pi
+Non testé. Un petit chapeau (hat) pour un raspberry pi pour avoir 4 entrées avec 4 convertisseurs analogiques vers digital (ADC)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/45c98743-c079-49b6-b122-1f40d0ed3181)
 
