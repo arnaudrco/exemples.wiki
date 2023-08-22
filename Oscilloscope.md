@@ -2,6 +2,14 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Oscilloscope low tech
+
+J'ai trouvé des montages d'oscilloscope connecté sur téléphone android sans les codes sources et avec publicité ; du coup, j'ai refait le code pour avoir l'oscilloscope le plus simple possible :  le signal d'entrée pin 13 et click ça marche !
+
+code [ici](https://github.com/arnaudrco/exemples/tree/main/board-oscillo)
+
+# Oscilloscope high tech
+
 réalisez votre oscilloscope ne me paraissait d'abord qu'un thème pour faire des jouets : mes premières réalisations étaient amusantes mais peu performantes ; avec des contrôleurs à 200 MHz, les fréquences d'acquisition sont excellentes et nous voulons avec Gilles et Etienne regarder des oscilloscopes performants avec des FPGA .. tout en s'amusant
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5c3f44bf-fc7f-4dc5-b5ae-29054cf0ffc5)
