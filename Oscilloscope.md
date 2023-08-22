@@ -4,7 +4,7 @@
 
 # Oscilloscope low tech
 
-J'ai trouvé des montages d'oscilloscope connecté sur téléphone android sans les codes sources et avec publicité ; du coup, j'ai refait le code pour avoir l'oscilloscope le plus simple possible :  le signal d'entrée pin 13 et click ça marche !
+J'ai trouvé des montages d'oscilloscope connecté sur téléphone android sans les codes sources et avec une application avec publicité à télécharger en s'inscrivant ; du coup, j'ai repris un code un peu ancien pour avoir l'oscilloscope le plus simple possible :  le signal d'entrée pin 13 et click ça marche !
 
 code [ici](https://github.com/arnaudrco/exemples/tree/main/board-oscillo)
 
