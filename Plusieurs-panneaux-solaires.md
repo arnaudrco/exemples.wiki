@@ -16,6 +16,10 @@ Test comparatif entre monocristallin en support plastique et en support rigide :
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6912bc23-9ef8-49fe-ab4a-29afde8a80d9)
 
+Les panneaux standards font 2 m2 environ. Ils sont plus difficiles à poser pour une [installation-sur-le-toit](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable#installation-sur-le-toit). En associant deux panneaux rigides de 50 cm, la puissance produite est de 150 à 200 W
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/79a03aae-2209-40b4-b211-905e014f032e)
+
 # analyser sa consommation électrique 
 
 
