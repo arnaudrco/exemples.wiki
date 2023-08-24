@@ -84,6 +84,12 @@ La découpe a été faite après avoir réalisé un perçage de 20 mm
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9c7c0a3f-92d9-4ae7-ac8b-7909499d8283)
 
+# double convertisseur
+
+Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pompage de tension est réduit
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/147d5cc9-f603-4a21-94df-182a5a1f1cd2)
+
 Francis à Bures n'a pas fait de mesures rigoureuses sur son installation car le matériel tuya utilisé a un fonctionnement très aléatoire : Je peux seulement mentionner qu'en hiver, je renvoie 1 à 1,5kwh par jour. En été je suis autour de 2kwh par jour qui correspond au max que je souhaite réinjecter : c'est ma consommation talon journalière. L'excédent est stocké et sert les jours nuageux. J'ai 14 panneaux de 200w à 250w disposés au niveau du sol dans diverses orientations et reliés en parallèle avec des diodes. En été cela représente de l'ordre de 10% de ma consommation journalière J'ai à peu près 4,5 kwh de stockage avec des batteries en fin de vie. 
 * 60Ah en lithium/phosphate de fer
 * 30Ah en NIMH
