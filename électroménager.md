@@ -20,9 +20,12 @@ En fait, le programmateur est réparable. La panne est trouvée !
 
 ## La loi AGEC.
 
+
+Montant de la prime réparation électroménager : Le bonus réparation équivaut à 20% du coût total de la réparation. Il prend ainsi la forme d'une aide financière, dont le montant oscille entre 10 et 45 euros selon le type d'appareil à réparer. Lire [loi-agec-quelles-mesures-en-vigueur-au-1er-janvier-2022](https://institut-economie-circulaire.fr/loi-agec-quelles-mesures-en-vigueur-au-1er-janvier-2022/)
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/afaf9e72-9d08-4f2f-8a01-95a78050924e)
 
-Montant de la prime réparation électroménager : Le bonus réparation équivaut à 20% du coût total de la réparation. Il prend ainsi la forme d'une aide financière, dont le montant oscille entre 10 et 45 euros selon le type d'appareil à réparer.  Cela n'empêche pas de prendre des marges confortables sur les pièces détachées et les professionnels indélicats. Prenez vos réparation en main !
+Cela n'empêche pas de prendre des marges confortables sur les pièces détachées et les professionnels indélicats. Prenez vos réparation en main.
 
 # Une application bien pratique
 
