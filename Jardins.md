@@ -43,10 +43,6 @@ Le poirier de José était en piteux état ; après l'amendement, le traitement 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cd7e0f15-b83d-45aa-9fc1-8f84682b9688)
 
-## hydroponie
-
-## poulaillers
-
 # les lianes
 
 La mode était au "tout minéral" pour les construction. Plantez des lianes devant votre maison : cela contribue à l'isolation, l'humidité refroidit, comme pour l'ENSTA installée en 2012 [source](https://www.ensta-paris.fr/fr/campus-ensta-paris)
