@@ -2,17 +2,34 @@
 
 # montages
 
-Vous avez des projets ? Vous avez réalisé un montage comme des panneaux solaires pour jardins partages, des automates pour l'arrosage automatique, des poulaillers ? Envoyez des photos ou contactez [nous](https://github.com/arnaudrco/visio/wiki/Organigramme)
+Vous avez des projets ? Vous avez réalisé un montage comme des panneaux solaires pour jardins partages, des automates pour l'arrosage automatique, des poulaillers ? Envoyez des photos ou contactez [nous](https://github.com/arnaudrco/visio/wiki/Organigramme). Tous ces projets sont à découvrir sur le wiki !
 
-. Tous ces projets sont à découvrir sur le wiki !
+
+## animations à la MJC Orsay
+
+Disponibles sur le wiki du [festival des solidarités(https://github.com/arnaudrco/festisol/wiki#festival-solidarit%C3%A9-et-activit%C3%A9s-mjc-orsay)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/68c8aba5-42a1-48c4-a611-8d539f88c95c)
 
+## des bacs à salade
+
+bacs de récupération coupés en 2 très apprécié par le Golden Retriever de José !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/52621358-7d86-4050-9b48-5d5fff8eacd0)
+
 ## une table de jardin
+
+Ne jetez pas votre vieille table de jardin. Les fraises ne poussaient pas bien. C'est plus facile à cueillir !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/633594ae-6075-41be-a7c2-859e2bc30a70)
 
 voici la table de jardin 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/adf41cd0-8f56-4004-bb3e-0446e8b699a8)
+
+Montage avec un sommier à lattes, une nappe et un treillis
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ad157f03-41fa-41df-817a-0da8113b438f)
 
 ## un arbre fruitier ressuscité
 
