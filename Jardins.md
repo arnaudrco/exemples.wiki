@@ -8,6 +8,19 @@ Vous avez des projets ? Vous avez réalisé un montage comme des panneaux solair
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/68c8aba5-42a1-48c4-a611-8d539f88c95c)
 
+## une table de jardin
+
+voici la table de jardin 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/adf41cd0-8f56-4004-bb3e-0446e8b699a8)
+
+## un arbre fruitier ressuscité
+
+Le poirier de José était en piteux état
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/74c2cfd5-e0bf-4771-bf0d-8a69401f45b9)
+
+
 ## panneaux solaires pour jardins partages
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cd7e0f15-b83d-45aa-9fc1-8f84682b9688)
