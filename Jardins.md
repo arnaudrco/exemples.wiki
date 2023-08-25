@@ -33,10 +33,11 @@ Montage avec un sommier à lattes, une nappe et un treillis
 
 ## un arbre fruitier ressuscité
 
-Le poirier de José était en piteux état
+Le poirier de José était en piteux état ; après l'amendement, le traitement au souffre et la taille : il revit
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/74c2cfd5-e0bf-4771-bf0d-8a69401f45b9)
 
+[ A COMPLETER ]
 
 ## panneaux solaires pour jardins partages
 
