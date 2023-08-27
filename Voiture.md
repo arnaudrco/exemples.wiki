@@ -1,6 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# sonde OBD 2
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e00fa387-bbed-4208-a6eb-64c7ac0b5f4d)
+
+La voiture donne plein d'information ps toujours disponible pour l'utilisateur ; avec un outil de diagnostic de voiture OBD2, lecteur de code, détecteur automobile je dispose de plein d'information disponible en Bluetooth ou en WIFI
+
 # Garage associatif des Ulis
+
+Le Garage associatif des Ulis est une [association](http://garage.asso.ulis.free.fr/) bien sympathique
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9d4dc7f7-e935-431f-8f25-1bdc41c0a55b)
+
 
 ## réglage des phares d'une voiture
 
