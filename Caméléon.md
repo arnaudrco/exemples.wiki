@@ -31,6 +31,12 @@ Les couleurs en sortie directe sont peu visibles à l'oeil : la LED donne une lu
 
 ## Utilisation de la fonction Gamma pour corriger les couleurs 
 
+Le gamma peut être décrit comme la fluidité avec laquelle l’image passe du noir au blanc sur un [écran](https://www.benq.eu/fr-fr/knowledge-center/knowledge/gamma-monitor.html) : en bas un passage linéaire, en haut après application d'un gamma de 2.2
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/713f92f5-04f0-4ccd-bc2e-4886f613da90)
+
+la fonction Gamma est traduite par une courbe 
+
 ![image](https://user-images.githubusercontent.com/90700891/224771908-30802e3e-c152-4bc0-88a0-c44330f39b4a.png)
 
 ## Utilisation de la température de couleur
