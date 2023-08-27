@@ -36,7 +36,8 @@ Utilisez des quaternions pour modéliser votre capteur dans l'espace
 
 ![image](https://user-images.githubusercontent.com/90700891/226362008-05041786-d7ac-4458-80f5-543581e532e5.png)
 
-pour les passionnés du mathématicien irlandais Hamilton, voici la table de multiplication 
+pour les passionnés du mathématicien irlandais [Hamilton](https://github.com/anumby-source/jouets/wiki/Math#hamilton)
+, voici la table de multiplication 
 
 ![image](https://user-images.githubusercontent.com/90700891/226364130-dbbf1c3c-690e-4e06-b145-64fcc2652574.png)
 
