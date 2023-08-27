@@ -2,10 +2,17 @@
 
 # metier à tisser 
 
-Réparer un metier à tisser jacquard
+Réparer un metier à tisser Jacquard ? C'est possible
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/74f4bb2f-a78d-45d0-916a-4af0b32f41c4)
 
+L'articulation du peigne sur le chassis était cassée. Voici le métier de José
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/841bb37b-f01d-4c6d-a511-b782de0d87bc)
+
+le bras articulé a été réparé
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/fbd04d2e-bc6d-4f42-909c-013fa2d02fc0)
 
 # planter des arbres 
 
