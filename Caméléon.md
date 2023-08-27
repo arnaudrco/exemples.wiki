@@ -39,6 +39,8 @@ la fonction Gamma est traduite par une courbe
 
 ![image](https://user-images.githubusercontent.com/90700891/224771908-30802e3e-c152-4bc0-88a0-c44330f39b4a.png)
 
+Le gamma va donner des couleurs plus vives !
+
 ## Utilisation de la température de couleur
 
 ![image](https://user-images.githubusercontent.com/90700891/224772122-ad22add7-24d6-4f8d-b06b-d81043ffe0be.png)
@@ -52,6 +54,8 @@ Suivant la sortie « ct » du capteur TCS 34327 : allumage des LEDs suivant les 
 Les trois couleurs sont normalisées à 1
 
 R + B + V = 1
+
+Nous allons avoir un nombre limité de couleurs soigneusement choisies !
 
 Présentation sur https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf
 
