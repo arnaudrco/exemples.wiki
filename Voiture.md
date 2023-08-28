@@ -8,6 +8,12 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 La voiture donne plein d'information ps toujours disponible pour l'utilisateur ; avec un outil de diagnostic de voiture OBD2, lecteur de code, détecteur automobile je dispose de plein d'information disponible en Bluetooth ou en WIFI
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0bc07376-eb6b-48b6-85ce-dcde9508a4d1)
+
+
+Par exemple elle ne donne pas la consommation en l/h quand on ne roule pas. Le mouchard l'a révélé. C'était juste pour voir s'il y avait eu de défauts enregistrés, et regarder les autres paramètres. En fait il y a une foultitude de capteurs.
+
+
 # Garage associatif des Ulis
 
 Le Garage associatif des Ulis est une [association](http://garage.asso.ulis.free.fr/) bien sympathique
