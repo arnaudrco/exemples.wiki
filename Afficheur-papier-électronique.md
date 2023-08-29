@@ -14,7 +14,7 @@ Je peux modifier dans le programme 4 fils
 * RST D4
 * BUSY D0
 
-code disponible ici
+code disponible [ici](https://github.com/arnaudrco/exemples/tree/main/Epaper_ESP8266)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/19628b69-4c63-46c2-b998-d9d5322a3761)
 
