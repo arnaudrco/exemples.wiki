@@ -4,8 +4,27 @@ Comment réparer le contrôleur d'ouverture et de fermeture d'une piscine
 
 # Réalisation à St Médard
 
+Merci à Thierry pour les photos de la réalisation de l'électronique de commande de sa piscine
+
+le couvercle est ouvert pour voir le rail de déplacement des plaques de protections 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f4f44f02-06d7-4089-8045-92f87cff5cda)
+
+boîtier de commande 
+
 ![leblond](https://github.com/arnaudrco/exemples/assets/90700891/6610764c-de63-428c-bc77-0dad4283e5fa)
 
+ensemble des relais
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/980a19be-f358-44cd-9f79-5f5d15044960)
+
+module arduino
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/024ac2eb-4eb0-4fef-80d6-fb6f69820680)
+
+
+
+# Dossier de montage
 
 L'électronique de commande d'une piscine est fragile ; un ami bordelais en avait assez de dépenser tous les 2 ans 1000€ pour l'automate commandant l'ouverture du couvercle  de protection ( sécurité enfant + hivernage ) de sa piscine ; voici ce qu'il a fait avec un arduino uno :
 
