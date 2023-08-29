@@ -1,5 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+Les afficheurs papier électronique sont longtemps restés mystérieux à programmer ; avec un esp j'ai préparé un programme de test ; ils ont l'avantage de ne rien consommer au repos 
+
+https://github.com/arnaudrco/exemples/assets/90700891/c82204a0-a50d-4996-9472-2cd90e2aa461
+
+La communication avec l'afficheur est "cablée" par le module esp. Deux broches sont toujours les mêmes 
+* Clock D5
+* SDA D7
+
+Je peux modifier dans le programme 4 fils 
+* CS D3
+* DC D1 
+* RST D4
+* BUSY D0
+
+code disponible ici
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/19628b69-4c63-46c2-b998-d9d5322a3761)
 
 Pour avoir les brochages sur esp , j'ai pris modèle sur [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
