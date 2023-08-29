@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Comment réparer le contrôleur d'ouverture et de fermeture d'une piscine
+Cela tombe souvent en panne. Très pratique pourtant ces modèles de protection avec des plaques qui s'empilent les une sur les autre automatiquement grâce à un automate. Comment réparer le contrôleur d'ouverture et de fermeture d'une piscine
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/209ed765-f56c-4882-97b5-e56f122e0e6a)
 
