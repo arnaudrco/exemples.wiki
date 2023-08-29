@@ -2,6 +2,9 @@
 
 Comment réparer le contrôleur d'ouverture et de fermeture d'une piscine
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/209ed765-f56c-4882-97b5-e56f122e0e6a)
+
+
 # Réalisation à St Médard
 
 Merci à Thierry pour les photos de la réalisation de l'électronique de commande de sa piscine
