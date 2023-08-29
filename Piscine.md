@@ -10,11 +10,11 @@ le couvercle est ouvert pour voir le rail de déplacement des plaques de protect
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f4f44f02-06d7-4089-8045-92f87cff5cda)
 
-boîtier de commande 
+L'électronique a 2 niveaux de puissance pour commander les relais : boîtier de commande de premier niveau 
 
 ![leblond](https://github.com/arnaudrco/exemples/assets/90700891/6610764c-de63-428c-bc77-0dad4283e5fa)
 
-ensemble des relais
+ensemble des relais de commande de deuxième niveau 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/980a19be-f358-44cd-9f79-5f5d15044960)
 
