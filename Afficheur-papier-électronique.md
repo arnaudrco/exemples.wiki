@@ -22,6 +22,11 @@ Pour avoir les brochages sur esp , j'ai pris modèle sur [électronique-de-voitu
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cd97a7e0-8f6d-4109-9d3e-5ac0cdcc5012)
 
+Pour le composant testé, le nom a rentrer est avec l'en tête
+
+    GxEPD2_3C<GxEPD2_213_Z98c, GxEPD2_213_Z98c::HEIGHT> display(GxEPD2_213_Z98c(/*CS=5*/ D3, /*DC=*/ D1, /*RST=*/ D4, /*BUSY=*/ D0)); // GDEY0213Z98 122x250, SSD1680
+
+
 je regrette que les constructeurs ne donnent pas directement le nom utilisé dans le dépôt GitHub ; la difficulté est de trouver le nom du bon afficheur dans la bibliothèque  ; edp2 ( avec la dernière mise à jour ) est une très bonne bibliothèque, particulièrement efficace et riche en modèles 
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
