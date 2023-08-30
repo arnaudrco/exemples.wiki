@@ -12,10 +12,10 @@ J'ai une plaque sur les trois qui fonctionne encore
 
 https://www.mesdepanneurs.fr/blog/panne-plaque-cuisson
 
-* La carte électronique ou le régulateur de puissance sont défaillants
-* [Des messages d'erreur apparaissent](https://www.mesdepanneurs.fr/blog/panne-plaque-cuisson#2-des-messages-derreur-apparaissent)
-* [Les résistances et éléments de chauffe sont en panne](https://www.mesdepanneurs.fr/blog/panne-plaque-cuisson#3-les-rsistances-et-lments-de-chauffe-sont-en-panne)
-* [Le câblage interne ou extérieur à l'appareil est défectueux](https://www.mesdepanneurs.fr/blog/panne-plaque-cuisson#4-le-cblage-interne-ou-extrieur--lappareil-est-dfectueux)
+1. La carte électronique ou le régulateur de puissance sont défaillants
+2. Des messages d'erreur apparaissent
+3. Les résistances et éléments de chauffe sont en panne
+4. Le câblage interne ou extérieur à l'appareil est défectueux
 
 https://www.spareka.fr/comment-reparer/electromenager/plaques-de-cuisson/pourquoi-ma-plaque-a-induction-ne-chauffe-pas
 
