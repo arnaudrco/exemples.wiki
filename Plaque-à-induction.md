@@ -6,7 +6,7 @@
 
 J'ai une plaque sur les trois qui fonctionne encore
 
-# références
+# Faire un diagnostic
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4717399c-d6df-4de8-ac4b-ec33d2dd26cb)
 
