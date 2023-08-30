@@ -22,6 +22,7 @@ Pour avoir les brochages sur esp , j'ai pris modèle sur [électronique-de-voitu
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cd97a7e0-8f6d-4109-9d3e-5ac0cdcc5012)
 
+je regrette que les constructeurs ne donnent pas directement le nom utilisé dans le dépôt GitHub ; la difficulté est de trouver le nom du bon afficheur dans la bibliothèque  ; edp2 ( avec la dernière mise à jour ) est une très bonne bibliothèque, particulièrement efficace et riche en modèles 
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
