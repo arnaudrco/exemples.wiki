@@ -15,6 +15,12 @@ https://www.mesdepanneurs.fr/blog/panne-plaque-cuisson
 
 https://www.spareka.fr/comment-reparer/electromenager/plaques-de-cuisson/pourquoi-ma-plaque-a-induction-ne-chauffe-pas
 
+
+    vérifier la matière des différents récipients que vous mettez sur votre plaque à induction,
+    regarder s'il y a un code panne spécifique,
+    tester l'alimentation au bornier.
+
+
 https://mesnotices.20minutes.fr/pieces-detachees-electromenager/panne/plaque/la-plaque-induction-ne-chauffe-plus;5119.html
 
 
