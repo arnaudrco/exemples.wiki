@@ -1,8 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# metier à tisser 
+# tourner du contreplaqué 
 
-Réparer un metier à tisser Jacquard ? C'est possible
+![image](https://github.com/arnaudrco/exemples/assets/90700891/4f12dc58-d3be-481b-8978-1556174f17e7)
+
+nouvelle réalisation de Jean - qui dit que le contreplaqué n'est pas un bois noble 😁 ! (il y a juste un insert de hêtre au milieu, mais sinon j'ai fait un gros cube de contreplaqué collé, puis tourné...)
+
+# métier à tisser 
+
+Réparer un métier à tisser Jacquard ? C'est possible
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/74f4bb2f-a78d-45d0-916a-4af0b32f41c4)
 
