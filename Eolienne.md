@@ -2,6 +2,18 @@
 
 # essai d'une Éolienne à 5 pales
 
+## montage des fixations
+
+Montage du support de l'éolienne
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1b3527be-5826-4260-a3aa-ea5add9d8704)
+
+montage de premier étage de tube
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/04847545-9d3a-4a2c-974c-051bf61b3e01)
+
+## montage en bord de mer
+
 Éolienne montée sur un mât de planche à voile avec essais en bord de mer. Un empennage de 20 cm a été ajoute sur le kit d'origine avec un morceau de clayette en bois léger pour favoriser le régime laminaire. La stabilisation est grandement améliorée
 
 https://github.com/arnaudrco/exemples/assets/90700891/4458936e-e0e3-4fc1-950a-b6d14a297a11
