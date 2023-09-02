@@ -15,6 +15,11 @@ Montage du support de l'éolienne
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c0739b52-df41-4894-a4f6-2561259c1892)
 
+Arrimage sur une fenêtre
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/44ef081a-f952-440a-ab1e-ea4f53acb169)
+
+
 montage de premier étage de tube
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/04847545-9d3a-4a2c-974c-051bf61b3e01)
