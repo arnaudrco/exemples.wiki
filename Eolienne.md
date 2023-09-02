@@ -2,11 +2,18 @@
 
 # essai d'une Éolienne à 5 pales
 
+
+
+
 ## montage des fixations
 
 Montage du support de l'éolienne
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1b3527be-5826-4260-a3aa-ea5add9d8704)
+
+étrier pour le premier étage
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c0739b52-df41-4894-a4f6-2561259c1892)
 
 montage de premier étage de tube
 
