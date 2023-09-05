@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Références
+
+Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé des conseils et l'intelligence collective aide beaucoup à mener l'enquête ; je recommande aussi aux réparateurs des références de livres comme [reparez-vous-meme-vos-appareils-electroniques](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e810c3c4-0c9d-4f1e-8aff-01cd15a8bfeb)
+
+https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences
+
 # Réparer l'irréparable
 
 Il y a un an, ce lave linge était tombé en panne. Le propriétaire fait appel à un professionnel qui se déplace, démonte la machine et la laisse en plan, facture son déplacement et annonce qu'il reviendra parce qu'il faut changer la pièce. Il n'est jamais revenu
