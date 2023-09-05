@@ -2,11 +2,9 @@
 
 # Références
 
-Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé des conseils et l'intelligence collective aide beaucoup à mener l'enquête ; je recommande aussi aux réparateurs des références de livres comme [reparez-vous-meme-vos-appareils-electroniques](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/)
+Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé des conseils et l'intelligence collective aide beaucoup à mener l'enquête ; je recommande aussi aux réparateurs des références de livres comme [reparez-vous-meme-vos-appareils-electroniques](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/) dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e810c3c4-0c9d-4f1e-8aff-01cd15a8bfeb)
-
-https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences
 
 # Réparer l'irréparable
 
