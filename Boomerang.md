@@ -15,6 +15,13 @@ Projet de Gilles D : réaliser un boomerang donnant les informations du vol avec
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8634bd02-8ecd-48a5-986e-ff119962adba)
 
+# version domotique
+
+Le progiciel de domotique [tasmota-settings](https://tasmota.github.io/docs/MPU-6050/#tasmota-settings) accepte le circuit 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/56ad0b1d-36fb-4041-b266-9c44a1959596)
+
+
 # références
 
 Un bon exemple [mpu6050-esp8266-01-mqtt](https://www.itsalllost.com/mpu6050-esp8266-01-mqtt/)
