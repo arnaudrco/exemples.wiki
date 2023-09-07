@@ -1,5 +1,20 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Démontage des appareils
+
+Un ventilateur qui ne tourne plus ? Venez le réparer avec nous
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/7d394bc8-46f4-4448-b750-15185dfe8c88)
+
+Le démontage des appareils est souvent difficile : l'ouverture est la moitié du travail de réparation . Le constructeur du ventilateur Bionaire avait ajouté une vis pour empêcher l'ouverture sans un outillage spécifique.
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d60f7c7f-c14d-4c3c-a781-d42fa48b7974)
+
+Voici le tournevis à employer
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cd041a22-f3e2-4c2b-afbf-ff07b79855bd)
+
+
 # Références
 
 Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé des conseils et l'intelligence collective aide beaucoup à mener l'enquête ; je recommande aussi aux réparateurs des références de livres comme [reparez-vous-meme-vos-appareils-electroniques](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/) dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
