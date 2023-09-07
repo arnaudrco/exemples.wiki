@@ -19,4 +19,6 @@ Projet de Gilles D : réaliser un boomerang donnant les informations du vol avec
 
 Un bon exemple [mpu6050-esp8266-01-mqtt](https://www.itsalllost.com/mpu6050-esp8266-01-mqtt/)
 
+[Fusée](https://github.com/anumby-source/developpement-voiture/wiki/Fus%C3%A9e)
+
 [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
