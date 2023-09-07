@@ -8,6 +8,14 @@ Logiciels libres PC
 
 Nous recommandons la lecture de https://www.april.org/
 
+# navigateur
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/97201a1d-aec2-44a8-b4ca-280b7e91ed69)
+
+Les administrations ne laissent pas toujours le choix. Le navigateur Firefox est excellent ; si vous devez utiliser chromium suivez [how-to-install-chromium-browser-on-linux-mint](https://www.linuxcapable.com/how-to-install-chromium-browser-on-linux-mint/)
+
+    sudo apt install chromium-browser -y
+
 # Musique
 
 [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi) pour programmer le Bolero sous forme [Mathématique](https://github.com/anumby-source/jouets/wiki/Math#musique)
