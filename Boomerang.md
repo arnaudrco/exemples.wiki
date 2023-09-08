@@ -11,6 +11,8 @@ boomerang donnant les informations du vol ?
 
 Projet de Gilles D : réaliser un boomerang donnant les informations du vol avec le portage en python de la centrale inertielle reliée à un petit esp 01 en communication I2C
 
+https://github.com/gildeb/Micropython/tree/main/Boomerang
+
 # version C/C++
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8634bd02-8ecd-48a5-986e-ff119962adba)
