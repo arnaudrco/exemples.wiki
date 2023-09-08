@@ -15,7 +15,7 @@ Commentaire de Michel : Par exemple une voiture ne donne pas la consommation en 
 
 # Garage associatif des Ulis
 
-Visite au GAU avec Xavier, José et Arnaud
+Visite au GAU 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9bfda23c-6191-4a9b-a340-91744d9a0caa)
 
