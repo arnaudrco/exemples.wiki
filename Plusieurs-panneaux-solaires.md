@@ -90,6 +90,11 @@ Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pom
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/147d5cc9-f603-4a21-94df-182a5a1f1cd2)
 
+La tension de sortie est réglée à 50 V pour le premier et 90 V pour le deuxième ; la tension de démarrage du deuxième est réglée un peu plus haut pour qu'il ne se mette en route que si le soleil est suffisant ; une diode est placée entre la sortie 50 et 90 V et ça marche !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b58d7bd4-956e-46f2-b8ae-8c97f9a90aba)
+
+
 Francis à Bures n'a pas fait de mesures rigoureuses sur son installation car le matériel tuya utilisé a un fonctionnement très aléatoire : Je peux seulement mentionner qu'en hiver, je renvoie 1 à 1,5kwh par jour. En été je suis autour de 2kwh par jour qui correspond au max que je souhaite réinjecter : c'est ma consommation talon journalière. L'excédent est stocké et sert les jours nuageux. J'ai 14 panneaux de 200w à 250w disposés au niveau du sol dans diverses orientations et reliés en parallèle avec des diodes. En été cela représente de l'ordre de 10% de ma consommation journalière J'ai à peu près 4,5 kwh de stockage avec des batteries en fin de vie. 
 * 60Ah en lithium/phosphate de fer
 * 30Ah en NIMH
