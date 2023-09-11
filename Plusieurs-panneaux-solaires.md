@@ -84,12 +84,17 @@ La découpe a été faite après avoir réalisé un perçage de 20 mm
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9c7c0a3f-92d9-4ae7-ac8b-7909499d8283)
 
-# plusieurs convertisseur
+# plusieurs convertisseurs
 
 Un convertisseur a plusieurs modes de fonctionnement
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/aaaa98c0-6221-45a6-a37f-a4f65ffa3eb6)
 
+Mon convertisseur limité la tension d'entrée. En fonction de la puissance disponible en entrée, la LED de limitation de la tension d'entrée indique : 
+
+# zone stable LED éteinte
+# clignotement de la LED de régulation
+# arrêt du convertisseur  LED tout le temps allumée
 
 Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pompage de tension est réduit
 
