@@ -2,6 +2,10 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9fe219b5-04a5-4bde-abf5-a62ec75a7aa5)
 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cf265a60-94a1-4d00-a1d0-1a93aa866991)
+
+
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
 # plusieurs expositions avec un seul panneau 
