@@ -1,10 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/9fe219b5-04a5-4bde-abf5-a62ec75a7aa5)
-
-
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cf265a60-94a1-4d00-a1d0-1a93aa866991)
-
 
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
@@ -103,6 +99,11 @@ La tension de sortie est réglée à 50 V pour le premier et 90 V pour le deuxi�
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b58d7bd4-956e-46f2-b8ae-8c97f9a90aba)
 
+# références
+
+Guy Séguier, Électronique de puissance, 7e édition, Paris, Dunod, 1999.
+
+https://fr.wikipedia.org/wiki/Convertisseur_Buck
 
 Francis à Bures n'a pas fait de mesures rigoureuses sur son installation car le matériel tuya utilisé a un fonctionnement très aléatoire : Je peux seulement mentionner qu'en hiver, je renvoie 1 à 1,5kwh par jour. En été je suis autour de 2kwh par jour qui correspond au max que je souhaite réinjecter : c'est ma consommation talon journalière. L'excédent est stocké et sert les jours nuageux. J'ai 14 panneaux de 200w à 250w disposés au niveau du sol dans diverses orientations et reliés en parallèle avec des diodes. En été cela représente de l'ordre de 10% de ma consommation journalière J'ai à peu près 4,5 kwh de stockage avec des batteries en fin de vie. 
 * 60Ah en lithium/phosphate de fer
