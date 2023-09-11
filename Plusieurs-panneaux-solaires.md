@@ -104,7 +104,6 @@ La zone intéressante est la zone verte : le rendement est le meilleur ; si nous
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0307bc4f-79fe-409f-b5d0-7ce348e8f614)
 
-
 Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pompage de tension est réduit
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/147d5cc9-f603-4a21-94df-182a5a1f1cd2)
@@ -112,6 +111,8 @@ Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pom
 La tension de sortie est réglée à 50 V pour le premier et 90 V pour le deuxième ; la tension de démarrage du deuxième est réglée un peu plus haut pour qu'il ne se mette en route que si le soleil est suffisant ; une diode est placée entre la sortie 50 et 90 V et ça marche !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b58d7bd4-956e-46f2-b8ae-8c97f9a90aba)
+
+Pour aller plus loin [Convertisseur-de-tension-doubleur-tripleur-et-buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 
 # références
 
