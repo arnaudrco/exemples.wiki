@@ -96,11 +96,14 @@ Mon convertisseur limité la tension d'entrée. En fonction de la puissance disp
 
 En fonction de la  tension en entrée
 
-* arrêt du convertisseur  LED tout le temps allumée
+* blocage du convertisseur  LED tout le temps allumée
 * clignotement de la LED de régulation
 * zone stable LED éteinte
 
-La zone intéressante est la zone verte : le rendement est le meilleur
+La zone intéressante est la zone verte : le rendement est le meilleur ; si nous réduisons la tension en sortie, la zone verte devient plus importante
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0307bc4f-79fe-409f-b5d0-7ce348e8f614)
+
 
 Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pompage de tension est réduit
 
