@@ -92,9 +92,9 @@ Un convertisseur a plusieurs modes de fonctionnement
 
 Mon convertisseur limité la tension d'entrée. En fonction de la puissance disponible en entrée, la LED de limitation de la tension d'entrée indique : 
 
-# zone stable LED éteinte
-# clignotement de la LED de régulation
-# arrêt du convertisseur  LED tout le temps allumée
+* zone stable LED éteinte
+* clignotement de la LED de régulation
+* arrêt du convertisseur  LED tout le temps allumée
 
 Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pompage de tension est réduit
 
