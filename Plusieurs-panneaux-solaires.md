@@ -4,10 +4,6 @@
 
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/0769e352-5297-46f9-a473-112cd2fdf771)
-
-
 # plusieurs expositions avec un seul panneau 
 
 Avec un bout de tapis de plage, j'ai un beau miroir
@@ -96,9 +92,15 @@ Un convertisseur a plusieurs modes de fonctionnement
 
 Mon convertisseur limité la tension d'entrée. En fonction de la puissance disponible en entrée, la LED de limitation de la tension d'entrée indique : 
 
-* zone stable LED éteinte
-* clignotement de la LED de régulation
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0769e352-5297-46f9-a473-112cd2fdf771)
+
+En fonction de la  tension en entrée
+
 * arrêt du convertisseur  LED tout le temps allumée
+* clignotement de la LED de régulation
+* zone stable LED éteinte
+
+La zone intéressante est la zone verte : le rendement est le meilleur
 
 Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pompage de tension est réduit
 
