@@ -27,7 +27,7 @@ Avec notre booster, la tension d'entrée ici de 38V peut  monter jusqu'à 100V (
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5786d75a-86b7-490b-880d-77d53329c8b5)
 
-Nous pouvons utiliser [plusieurs-convertisseur](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires#plusieurs-convertisseurs)
+Nous pouvons utiliser [plusieurs-convertisseurs](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires#plusieurs-convertisseurs)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cf265a60-94a1-4d00-a1d0-1a93aa866991)
 
