@@ -84,7 +84,12 @@ La découpe a été faite après avoir réalisé un perçage de 20 mm
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9c7c0a3f-92d9-4ae7-ac8b-7909499d8283)
 
-# double convertisseur
+# plusieurs convertisseur
+
+Un convertisseur a plusieurs modes de fonctionnement
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/aaaa98c0-6221-45a6-a37f-a4f65ffa3eb6)
+
 
 Essais en cours : Pas facile à régler mais avec 2 étages de conversion le pompage de tension est réduit
 
