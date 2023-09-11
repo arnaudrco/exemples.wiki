@@ -4,6 +4,10 @@
 
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0769e352-5297-46f9-a473-112cd2fdf771)
+
+
 # plusieurs expositions avec un seul panneau 
 
 Avec un bout de tapis de plage, j'ai un beau miroir
