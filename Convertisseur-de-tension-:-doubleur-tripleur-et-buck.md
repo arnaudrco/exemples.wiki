@@ -31,11 +31,6 @@ Nous pouvons utiliser [plusieurs-convertisseur](https://github.com/arnaudrco/exe
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cf265a60-94a1-4d00-a1d0-1a93aa866991)
 
-# références 
-
-Guy Séguier, Électronique de puissance, 7e édition, Paris, Dunod, 1999.
-
-https://fr.wikipedia.org/wiki/Convertisseur_Buck
 
 # Réduire une tension
 
@@ -212,6 +207,13 @@ Le régulateur est monté sur une résistance de test ; la diode LED indique la 
 https://user-images.githubusercontent.com/90700891/229443352-5fa2b8bf-28d5-43d4-a368-5fac88e03915.mp4
 
 Aller plus loin avec les convertisseurs optimisés [MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT#adaptation-de-puissance-optimale-par-mppt)
+
+# références 
+
+Guy Séguier, Électronique de puissance, 7e édition, Paris, Dunod, 1999.
+
+https://fr.wikipedia.org/wiki/Convertisseur_Buck
+
 
 Pages connexes :
 
