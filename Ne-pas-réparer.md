@@ -34,6 +34,7 @@ Une rubrique sur les [capteurs--avec-un-fil-de-commande](https://github.com/arna
 
 Pages connexes :
 
+1. [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
