@@ -28,4 +28,8 @@ https://forum.adepem.com/t/liebherr-iks250-20b-088-refroidit-trop/5501
 
 Dommage que je n'ai pas eu l'info avant car je me serais bien lancé dans une réparation. Moi, j'aime bien réparer les matériels avant de les jeter. J'ai fait venir un tech de Darty pour le réparer mais il m'a tout simplement dit que c'est un pb de fluide réfrigérant....Est-ce vrai?? ou un pb d'incompétence du gars? Entretemps, j'ai acheté une autre machine et celle ci pour la donner à qui est intéressé.
 
+# solutions alternatives
+
+Une rubrique sur les [capteurs--avec-un-fil-de-commande](https://github.com/arnaudrco/exemples/wiki/Capteurs#capteurs--avec-un-fil-de-commande) montrent d'autres possibilités de mesurer une température 
+
 https://github.com/arnaudrco/exemples/wiki/Proto-204
