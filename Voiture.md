@@ -4,7 +4,7 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 # batterie usée
 
-chargeur intelligent avec pulsation pour régénérer une batterie usée
+Les batteries sont souvent en panne mais plein de réparations sont réussies dans l'[Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie) ; pour les voitures j'utilise un chargeur intelligent avec pulsation pour régénérer une batterie usée
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4e1e5054-fbbf-4b36-aaab-29601b434b20)
 
