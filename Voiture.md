@@ -41,7 +41,7 @@ Réglage avec une clé Allen
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ea279569-7f71-42f0-bb01-e8f3c5e5f090)
 
 
-
+1. [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
