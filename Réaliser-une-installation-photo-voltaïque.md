@@ -242,7 +242,7 @@ Démonstrateur pédagogique de maison solaire de Philippe J
 ![image](https://user-images.githubusercontent.com/90700891/197852049-76912b3d-741d-4d45-8f2a-29990e4f94d8.png)
 
 [ en cours ] liens vers la documentation Anumby, description de l'installation modèle réduit de Philippe ... 
- 
+ Capture d’écran du 2023-09-14 10-50-57
 pour l'orientation EST OUEST En France en Moyenne sur l'Année https://www.objetsolaire.com/que-penser-d-une-exposition-est-ouest-pour-une-installation-photovoltaique.html
 : le plus simple !
 - Un panneau solaire orienté plein Est ou plein Ouest nous fera perdre environs 20% par rapport au sud.
@@ -273,8 +273,24 @@ Panneau polycristallin de Christophe
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f5eeb10a-0739-4334-b474-fae1ad3613a7)
 
+## déclaration papier 
 
 Formulaire de déclaration ENEDIS [ici](https://www.fournisseurs-electricite.com/sites/fournisseurs-electricite.com/files/2021-08/Enedis-FOR-RAC_43E.pdf)
+
+## déclaration en ligne
+
+l'adresse de la déclaration en ligne n'est pas la même que celle du compteur linky ; j'ai du créer un compte sur 
+    https://connect-racco.enedis.fr
+
+J'ai du rassembler les documents : attestation de conformité est sur le site du constructeur dans mon cas [enphase](https://www4.enphase.com/fr-fr/support/vde-0126-1-1-certification-en-fran%C3%A7ais-m250-et-m215) 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d66a66ea-cb81-4e31-b186-a415c9624931)
+
+
+Après avoir rempli tous les champs
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0c302a2c-fa58-40a9-8055-9f2daaf52062)
+
 
 présentation pdf [ici](https://github.com/arnaudrco/exemples/blob/main/pv2022-13.pdf)
 
