@@ -146,7 +146,7 @@ La batterie, le régulateur et le booster ( en rouge à droite ) qu'il reste à 
 
 Vue de l'installation avec un boitier (ouvert)
 
-![image](https://user-images.githubusercontent.com/90700891/203560585-88838462-b16b-4478-8f58-12db99b2fbe9.png)
+![image](httpsil faut un nouveau mot de passe sur enedis "connect" que enedis "linky" ://user-images.githubusercontent.com/90700891/203560585-88838462-b16b-4478-8f58-12db99b2fbe9.png)
 Capture d’écran du 2023-03-21 08-56-11
 L'électronique existante du chauffe eau  est en 2 parties : le contrôle de la température est dans la partie basse ; sur ce modèle, nous avons un kit amovible avec 3 relais contrôlant les 3 phases dans la partie haute 
 
@@ -205,7 +205,7 @@ Une barre horizontale blanche sert à bloquer le panneau avec le poids de la bat
 ![image](https://user-images.githubusercontent.com/90700891/199770478-eafc7efd-7b4b-42d5-89f1-4b86e0407e96.png)
 
 pour aller plus loin sur l'adaptation entre le PV et les autres appareils https://github.com/arnaudrco/exemples/wiki/PMW-et-MPPT
-
+il faut un nouveau mot de passe sur enedis "connect" que enedis "linky" 
 ## Avec onduleur non relié au secteur
 
 Ce sont des kits très courant pour une installation isolée. L'onduleur augmente la tension à 220 V. Il n'est pas possible de brancher directement sur le secteur l'onduleur. Pour une installation autonome avec une batterie 12V pour avoir à tout moment de l'électricité 
@@ -279,13 +279,12 @@ Formulaire de déclaration ENEDIS [ici](https://www.fournisseurs-electricite.com
 
 ## déclaration en ligne
 
-l'adresse de la déclaration en ligne n'est pas la même que celle du compteur linky ; j'ai du créer un compte sur 
+j'ai eu du mal : il faut un nouveau mot de passe pour enedis "connect" alors que j'avais un compte enedis "linky"  ; l'adresse de la déclaration en ligne n'est pas la même que celle du compteur linky ; j'ai du créer un compte sur 
     https://connect-racco.enedis.fr
 
-J'ai du rassembler les documents : attestation de conformité est sur le site du constructeur dans mon cas [enphase](https://www4.enphase.com/fr-fr/support/vde-0126-1-1-certification-en-fran%C3%A7ais-m250-et-m215) 
+Pour rassembler les documents : l'attestation de conformité est sur le site du constructeur dans mon cas [enphase](https://www4.enphase.com/fr-fr/support/vde-0126-1-1-certification-en-fran%C3%A7ais-m250-et-m215) 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d66a66ea-cb81-4e31-b186-a415c9624931)
-
 
 Après avoir rempli tous les champs
 
