@@ -2,6 +2,13 @@
 
 Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais je peux faire plein d'opérations simples comme changer la batterie, le liquide de refroidissement ou régler les phares. Avec une association, c'est encore mieux !
 
+# batterie usée
+
+chargeur intelligent avec pulsation pour régénérer une batterie usée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/4e1e5054-fbbf-4b36-aaab-29601b434b20)
+
+
 # sonde OBD 2
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e00fa387-bbed-4208-a6eb-64c7ac0b5f4d)
