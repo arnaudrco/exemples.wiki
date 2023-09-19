@@ -6,6 +6,11 @@ Peu de rendement pour cette petite éolienne a faible inertie
 
 https://github.com/arnaudrco/exemples/assets/90700891/2667b2de-fa81-4f40-8297-b26797ba61c1
 
+## améliorations possibles
+
+La tension de sortie dépasse 12 Volts uniquement par grand vent : je peux récupérer de l'énergie en augmentant la tension
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a37db9ed-e505-456f-a35f-371ebc4641e0)
 
 
 
