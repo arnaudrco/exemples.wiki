@@ -10,6 +10,10 @@ https://github.com/arnaudrco/exemples/assets/90700891/2667b2de-fa81-4f40-8297-b2
 
 La tension de sortie dépasse 12 Volts uniquement par grand vent : je peux récupérer de l'énergie en augmentant la tension
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e0135794-b038-4dee-bf84-f0d5eb065900)
+
+Le module est monté avec 2 LEDs et une résistance de 500 ohms en série : les LED s’allument dès que la tension atteint 2-3 volts seulement
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a37db9ed-e505-456f-a35f-371ebc4641e0)
 
 
