@@ -2,6 +2,23 @@ Les smartphones sont fragiles : il suffit d'un choc ou simplement d'une batterie
 
 ![image](https://user-images.githubusercontent.com/90700891/197530577-664903f4-827f-49a9-a5f5-5b6260624f93.png)
 
+# Réparation écran google
+
+Sans écran, un smartphone est inutilisable. Bravo Arnaud !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/5e281850-1d46-46be-aaa3-ed4a632f0dea)
+
+Le téléphone ouvert
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/13b125d8-cee9-4f07-b22a-8e7a2c49c6cb)
+
+Décollage de l'écran à chaud 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/463f0091-d2db-4920-848e-2dfd61bb2341)
+
+
+# Réparation Zenphone
+
 La pièce de rechange est posée au centre entre le socle et le couvercle du téléphone ouvert : peu d'outils sont nécessaires pour réaliser la réparation
 
 # Changer la batterie
