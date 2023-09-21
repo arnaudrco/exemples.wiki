@@ -3,6 +3,8 @@
 
 # Agrafeuse électrique ou manuelle 
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2f077f48-cc9d-4899-a2df-68fec35dfee5)
+
 Un bon coup de marteau et elle repart
 
 https://github.com/arnaudrco/exemples/assets/90700891/19d422f9-d046-4f87-a765-85cbb3a2a75d
