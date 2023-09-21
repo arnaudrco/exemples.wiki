@@ -2,11 +2,11 @@
 
 # Machine à café
 
-Quoi d'autre dit la publicité ? Elles sont souvent en panne. Les machines à café ont mauvaise réputation auprès des professionnels. 
+Quoi d'autre dit la publicité ? Elles sont souvent en panne. Les machines à café ont mauvaise réputation auprès des professionnels. Mais nous en sommes venus à bout et elle remarche !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e33a00a0-4e29-4105-bfbd-cda4efaec60e)
 
-La machine avait un défaut : elle ne s'allumait pas. Nous l'avons ouverte à Audiberti avec Daniel : le contact est abimé
+La machine avait un défaut : elle ne s'allumait pas. Nous l'avons ouverte à Audiberti avec Daniel : le contact est abîmé
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d94c9aaf-f981-450d-ae00-f587405dff72)
 
