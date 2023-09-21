@@ -1,5 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+
+# Agrafeuse électrique ou manuelle 
+
+Un bon coup de marteau et elle repart
+
+https://github.com/arnaudrco/exemples/assets/90700891/19d422f9-d046-4f87-a765-85cbb3a2a75d
+
+
+
 # Machine à café
 
 Quoi d'autre dit la publicité ? Elles sont souvent en panne. Les machines à café ont mauvaise réputation auprès des professionnels. Mais nous en sommes venus à bout et elle remarche !
