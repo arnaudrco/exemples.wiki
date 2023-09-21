@@ -72,6 +72,8 @@ FabGl ne s'utilise qu'avec un esp32 mais il permet de réaliser des afficheurs �
 
 [écran de petites taille ST7735](https://github.com/arnaudrco/exemples/tree/main/TFT-7735-128-160)
 
+[écran de grande taille ST7789 sur esp32](https://github.com/arnaudrco/exemples/blob/main/esp-graphicstest/st7789-esp32/st7789-esp32.ino)
+
 ## bibliothèque Adafruit
 
 https://github.com/arnaudrco/exemples/tree/main/esp-graphicstest
