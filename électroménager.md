@@ -14,8 +14,7 @@ Avec un peu de patience, la réparation est réussie !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b52cc839-309a-4efc-9c6b-c66facfed30c)
 
-
-
+il faut un peu de magie pour réussir cette superbe réparation !
 
 # Démontage des appareils
 
