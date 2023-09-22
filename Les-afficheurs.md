@@ -2,6 +2,20 @@
 
 Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Heureusement, la documentation est abondante. Nous proposons des montages simples pour les tester ou les utiliser dans des [exemples-ludiques](https://github.com/arnaudrco/exemples) ou en choisissant dans le chapitre ses [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
+
+# Tester les afficheurs
+
+les afficheurs que j'ai reçus depuis quelques années ne sont pas fiables ; un module arduino ou esp avec un programme de test est bien pratique ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt
+
+pour esp32 , j'utilise uniquement 3 fils   
+
+    #define TFT_MOSI 23  // SDA Pin on ESP32
+    #define TFT_SCLK 18  // SCL Pin on ESP32
+    #define TFT_CS   -1  // Chip select control pin
+    #define TFT_DC    2  // Data Command control pin
+    #define TFT_RST   -1  // Reset pin (could connect to RST pin)
+
+
 # afficheurs dédiés arduino
 
 Les afficheurs dédiés utilisent tous les connecteurs. Il ne va pas rester beaucoup d'entrées disponibles, mais il suffit de l'adapter sur le support uno ou mega ; pour arduino,nous avons réalisé un détecteur de CO2 et plein de jouets faciles à monter [un détecteur de CO2 avec un écran arduino](https://github.com/arnaudrco/festisol/blob/main/co2/read-me-CO2.pdf) avec une calibration automatique ou manuelle
