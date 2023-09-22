@@ -7,7 +7,7 @@ Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de co
 
 les afficheurs que j'ai reçus depuis quelques années ne sont pas fiables ; un module arduino ou esp avec un programme de test est bien pratique ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt
 
-pour esp32 , j'utilise uniquement 3 fils   
+Les branchements sont souvent complexes ; je peux supprimer des fils : dans le code, en notant la broche -1 je n'ai plus besoin de ce fil ; pour un esp32 , j'utilise uniquement 3 fils   
 
     #define TFT_MOSI 23  // SDA Pin on ESP32
     #define TFT_SCLK 18  // SCL Pin on ESP32
