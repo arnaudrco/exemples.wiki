@@ -15,6 +15,8 @@ Les branchements sont souvent complexes ; je peux supprimer des fils : dans le c
     #define TFT_DC    2  // Data Command control pin
     #define TFT_RST   -1  // Reset pin (could connect to RST pin)
 
+Le fil CS doit être mis à 0 ; le fil RST est à 1 ; le fil BLK n'est pas relié
+
 
 # afficheurs dédiés arduino
 
