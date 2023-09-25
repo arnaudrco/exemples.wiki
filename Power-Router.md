@@ -4,6 +4,7 @@ Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8d623a98-ce83-42e3-b5af-78c9cbea1b3c)
 
+Le code que j'ai utilisé est [ici](https://github.com/arnaudrco/exemples/tree/main/Power-router)
 
 https://www.anumby.org/pv-routeur/
 
