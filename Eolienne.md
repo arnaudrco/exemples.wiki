@@ -257,6 +257,10 @@ Le générateur est installé dans son évidement. Il ne bouge pas
 
 # Références
 
+Un classique l'éolienne [piggott](https://alizes.jimdofree.com/monter-un-projet/eolienne-piggott/) ici en Afganistan
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9a690172-f7ac-4caa-aecf-fb409d04cd8f)
+
 Éolienne de bateau commerciale
 
 ![image](https://user-images.githubusercontent.com/90700891/206911326-86268e64-ff84-4210-b73c-11bcb8c6c224.png)
