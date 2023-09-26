@@ -4,14 +4,14 @@ Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8d623a98-ce83-42e3-b5af-78c9cbea1b3c)
 
-Le code que j'ai utilisé est [ici](https://github.com/arnaudrco/exemples/tree/main/Power-router)
+Montage réalisé par Fred. Le code que j'ai utilisé est [ici](https://github.com/arnaudrco/exemples/tree/main/Power-router)
 
 Le power router  utilise les unités de comptage du compteur (1 W.h soit 3600 J). "Lorsque le Power Router détecte un début d'injection via les capteurs de courant et de tension situés en entrée, à partir du seuil de seuil de 1300 J et avant que 3600 J ne déclenche une impulsion au niveau du compteur électrique (tel que décrit ci-dessus), le Power Router alimente, via un module triac situé en sortie, une résistance électrique jusqu'à ce que la puissance liée à la consommation annule la puissance liée à la production électrique". (réf)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
 
 
-https://www.anumby.org/pv-routeur/
+
 
 nous utilisons la librairie EmonLib
 
@@ -20,7 +20,9 @@ https://github.com/openenergymonitor/EmonLib
 
 # références
 
+Article ANUMBY
 
+https://www.anumby.org/pv-routeur/
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7a7bb162-b3f0-4aa8-a43f-81131efe5a0c)
 
