@@ -43,7 +43,7 @@ Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 aller plus loin avec l'exposé de l'opération "zéro déchet" réalisée au marché d'Orsay [ici](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 
 Pages connexes :
-
+*  [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
 *  [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 *  [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
 *  [BMS pour batterie de vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
