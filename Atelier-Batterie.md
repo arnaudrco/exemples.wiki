@@ -8,7 +8,7 @@ La trottinette électrique utilise un pack  d'éléments standards assembles dan
 
 ![image](https://user-images.githubusercontent.com/90700891/213367403-077b3194-9850-4deb-880a-2bc504883820.png)
 
-Une installation de soudeuse à point réglable par impulsions à également été installé à demeure 
+Une installation de soudeuse à point réglable par impulsions a également été installé à demeure 
 
 # soudeuse à point réglable par impulsions
 
