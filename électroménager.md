@@ -1,5 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# réparer un appareil qui fait disjoncter le compteur électrique 
+
+Réparer un appareil qui fait disjoncter le compteur électrique est difficile ; au repair café nous prenons des précautions ; avec un multimètre je peux déjà mesurer une résistance entre le fil de terre et les fils de la résistance 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2e762a8f-aaaa-4d71-b4b9-7d8bd9cfb3ce)
+
+
 
 # Agrafeuse électrique ou manuelle 
 
