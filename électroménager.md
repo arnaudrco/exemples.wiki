@@ -6,9 +6,11 @@ Réparer un appareil qui fait disjoncter le compteur électrique est difficile ;
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2e762a8f-aaaa-4d71-b4b9-7d8bd9cfb3ce)
 
-avec un multimètre je mesure la résistance entre le fil de terre ( en jaune ) et les fils L et N ( brun et bleu ) : souvent de l'eau s'est introduite qu'il faut éliminer 
+avec un multimètre je mesure la résistance entre le fil de terre ( en jaune ) et les fils L et N ( brun et bleu )
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/74cd0645-ba34-4af9-847b-e73cba6f609c)
+
+En remontant le circuit électrique je cherche la pièce à changer ou à déshydrater  : souvent de l'eau ou de l’humidité qu'il faut éliminer 
 
 
 # Agrafeuse électrique ou manuelle 
