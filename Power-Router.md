@@ -6,6 +6,10 @@ Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme 
 
 Montage réalisé par Fred. Le code que j'ai utilisé est [ici](https://github.com/arnaudrco/exemples/tree/main/Power-router)
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/fb78382c-f48d-4172-bea3-e0a75043eef4)
+
+Boîtier réalisé avec un afficheur pour avoir la puissance restituée
+
 Le power router  utilise les unités de comptage du compteur (1 W.h soit 3600 J). "Lorsque le Power Router détecte un début d'injection via les capteurs de courant et de tension situés en entrée, à partir du seuil de seuil de 1300 J et avant que 3600 J ne déclenche une impulsion au niveau du compteur électrique (tel que décrit ci-dessus), le Power Router alimente, via un module triac situé en sortie, une résistance électrique jusqu'à ce que la puissance liée à la consommation annule la puissance liée à la production électrique". (réf)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
