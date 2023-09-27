@@ -19,10 +19,6 @@ En remontant le circuit électrique je cherche la pièce à changer ou à déshy
 
 Un bon coup de marteau et elle repart
 
-https://github.com/arnaudrco/exemples/assets/90700891/19d422f9-d046-4f87-a765-85cbb3a2a75d
-
-
-
 # Machine à café
 
 Quoi d'autre dit la publicité ? Elles sont souvent en panne. Les machines à café ont mauvaise réputation auprès des professionnels. Mais nous en sommes venus à bout et elle remarche !
