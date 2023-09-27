@@ -50,12 +50,6 @@ Voici le tournevis à employer
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cd041a22-f3e2-4c2b-afbf-ff07b79855bd)
 
 
-# Références
-
-Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé des conseils et l'intelligence collective aide beaucoup à mener l'enquête ; je recommande aussi aux réparateurs des références de livres comme [reparez-vous-meme-vos-appareils-electroniques](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/) dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/e810c3c4-0c9d-4f1e-8aff-01cd15a8bfeb)
-
 # Réparer l'irréparable
 
 Il y a un an, ce lave linge était tombé en panne. Le propriétaire fait appel à un professionnel qui se déplace, démonte la machine et la laisse en plan, facture son déplacement et annonce qu'il reviendra parce qu'il faut changer la pièce. Il n'est jamais revenu
@@ -284,6 +278,13 @@ Les liens pour trouver des tutos [Transmission-des-savoirs](https://github.com/a
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3ecb0b29-be35-42df-97ef-4e77274aa4fe)
 
 Vous en connaissez d’autres ? N’hésitez-pas à nous le faire savoir…
+
+
+# Références
+
+Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé des conseils et l'intelligence collective aide beaucoup à mener l'enquête ; je recommande aussi aux réparateurs des références de livres comme [reparez-vous-meme-vos-appareils-electroniques](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/) dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e810c3c4-0c9d-4f1e-8aff-01cd15a8bfeb)
 
 Pages connexes :
 
