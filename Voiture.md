@@ -23,6 +23,14 @@ La voiture donne une information pas toujours disponible pour l'utilisateur ; av
 
 Commentaire de Michel : Par exemple une voiture ne donne pas la consommation en l/h quand on ne roule pas. Le capteur OBD l'a révélé. C'était juste pour voir s'il y avait eu de défauts enregistrés, et regarder les autres paramètres. En fait il y a une foultitude de capteu
 
+## logiciel scantool
+
+Pour l'installer sous Linux
+
+    sudo apt-get install scantool
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6463da95-8ffc-460e-80ba-21a2d542d039)
+
 
 # Garage associatif des Ulis
 
