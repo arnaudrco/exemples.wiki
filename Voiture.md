@@ -17,6 +17,16 @@ Les batteries sont souvent en panne mais plein de réparations sont réussies da
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e00fa387-bbed-4208-a6eb-64c7ac0b5f4d)
 
+installation sur prise USB pour un véhicule C4 : Test de la sonde obd2 réussi avec la vitesse de 38400 bauds
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1a7a0bdc-6f6b-4748-b88c-4d22082fe299)
+
+La sonde OBD2 clignote lors de la lecture des données
+
+https://github.com/arnaudrco/exemples/assets/90700891/156d929a-62c1-404d-9aa6-648e03dd6eb2
+
+
+
 La voiture donne une information pas toujours disponible pour l'utilisateur ; avec un outil de diagnostic de voiture OBD2, lecteur de code, détecteur automobile je dispose de plein d'information disponible en Bluetooth ou en WIFI
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0bc07376-eb6b-48b6-85ce-dcde9508a4d1)
