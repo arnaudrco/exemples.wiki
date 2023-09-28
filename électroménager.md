@@ -14,7 +14,7 @@ avec un multimètre je mesure la résistance entre le fil de terre ( en jaune ) 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/74cd0645-ba34-4af9-847b-e73cba6f609c)
 
-En remontant le circuit électrique je cherche la pièce à changer ou à déshydrater  : souvent de l'eau ou de l’humidité qu'il faut éliminer 
+En remontant le circuit électrique je cherche la pièce à changer ou à déshydrater  : souvent de l'eau ou de l’humidité qu'il faut éliminer ; pour les smartphones qui ont pris l'eau un tupperware de riz ou du dessicant marchent quelquefois ; pour des pièces métalliques un passage à four doux entre-ouvert pour dessécher lentement. La résistance de fuite est systématiquement à contrôler après. 
 
 
 # Agrafeuse électrique ou manuelle 
