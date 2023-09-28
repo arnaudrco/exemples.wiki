@@ -1,6 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# réparer un appareil qui fait disjoncter le compteur électrique 
+# réparer un appareil qui fait disjoncter le compteur électrique
+
+Une machine à repasser fait disjoncter le compteur : Gilles et Yann commencent à vider l'eau de la cuve. Il faudra sécher la pièce qui présente une résistance vers la masse de l’ordre de 200 K Ohms ou la remplacer ( une électro-vanne ici )
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/23f33dfb-08f6-43fe-9b3a-dd2ef187aaf4)
 
 Réparer un appareil qui fait disjoncter le compteur électrique est difficile ; pour un grille pain des miettes carbonisées font un contact électrique ; les fours sont souvent en panne après un nettoyage qui a introduit de l'eau ; au repair café nous prenons des précautions avec notre [table-isolée-électriquement](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique#table-isol%C3%A9e-%C3%A9lectriquement)
 
