@@ -2,6 +2,9 @@
 
 Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais je peux faire plein d'opérations simples comme changer la batterie, le liquide de refroidissement ou régler les phares. Avec une association, c'est encore mieux !
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3c37abe0-23c7-4268-8e9f-9f70954aec23)
+
+
 Le repair café dans la publication du Garage associatif des Ulis
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a3208363-b7f3-4e95-b536-23e975063a2e)
