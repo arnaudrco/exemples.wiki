@@ -22,6 +22,13 @@ nous utilisons la librairie EmonLib
 
 https://github.com/openenergymonitor/EmonLib
 
+## montage électrique
+
+Je dois donner l'information de tension et de courant 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/66e161b1-716a-4296-8d37-c762ef5463eb)
+
+
 # références
 
 Article ANUMBY
