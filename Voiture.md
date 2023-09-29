@@ -43,6 +43,32 @@ Pour l'installer sous Linux
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6463da95-8ffc-460e-80ba-21a2d542d039)
 
+## Python
+
+https://github.com/brendan-w/python-OBD
+
+    Calculated Engine Load
+    Engine Coolant Temperature
+    Fuel Pressure
+    Intake Manifold Pressure
+    Engine RPM
+    Vehicle Speed
+    Timing Advance
+    Intake Air Temp
+    Air Flow Rate (MAF)
+    Throttle Position
+    Engine Run Time
+    Fuel Level Input
+    Number of warm-ups since codes cleared
+    Barometric Pressure
+    Ambient air temperature
+    Commanded throttle actuator
+    Time run with MIL on
+    Time since trouble codes cleared
+    Hybrid battery pack remaining life
+    Engine fuel rate
+    Vehicle Identification Number (VIN)
+
 
 # Garage associatif des Ulis
 
