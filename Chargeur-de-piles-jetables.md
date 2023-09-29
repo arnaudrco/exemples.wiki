@@ -17,6 +17,8 @@ La tension de la pile en charge est moyennée sur les 32 mesures. La quantité d
 
 la résistance interne donne une indication de la "santé" de la pile ( < 3 ohms ) .
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d1b8ab5c-630c-4f31-944c-006060ad896f)
+
 
 # référence
 
