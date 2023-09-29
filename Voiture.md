@@ -65,6 +65,11 @@ Réglage avec une clé Allen
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ea279569-7f71-42f0-bb01-e8f3c5e5f090)
 
+# références
+
+Site est en anglais pour les outils de diagnostic
+
+https://samhobbs.co.uk/2015/04/scantool-obdii-car-diagnostic-software-linux
 
 1. [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
