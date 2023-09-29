@@ -45,7 +45,7 @@ Pour l'installer sous Linux
 
 ## Python
 
-https://github.com/brendan-w/python-OBD
+Certaines fonctions sont programmées en Python https://github.com/brendan-w/python-OBD
 
     Calculated Engine Load
     Engine Coolant Temperature
@@ -68,6 +68,12 @@ https://github.com/brendan-w/python-OBD
     Hybrid battery pack remaining life
     Engine fuel rate
     Vehicle Identification Number (VIN)
+
+## valise de test
+
+il existe des versions libres des valises de test
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/7e262825-c587-47b0-a4c5-3a260bd09521)
 
 
 # Garage associatif des Ulis
