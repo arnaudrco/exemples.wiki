@@ -71,7 +71,7 @@ Certaines fonctions sont programmées en Python https://github.com/brendan-w/pyt
 
 ## valise de test
 
-il existe des versions libres des valises de test
+[EN COURS] versions libres des sondes de test
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7e262825-c587-47b0-a4c5-3a260bd09521)
 
