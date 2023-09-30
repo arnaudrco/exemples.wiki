@@ -23,8 +23,7 @@ la résistance interne donne une indication de la "santé" de la pile ( < 3 ohms
 
 ## version arduino nano
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/9290e293-ec82-4b33-a095-5e4164e4d580)
-
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b03ae5f7-c5ac-4d39-8cc5-a1134dc8ac5f)
 
 Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/chargeur.ino)
 
