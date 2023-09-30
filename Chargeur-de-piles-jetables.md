@@ -17,7 +17,14 @@ La tension de la pile en charge est moyennée sur les 32 mesures. La quantité d
 
 la résistance interne donne une indication de la "santé" de la pile ( < 3 ohms ) .
 
+## ATT85
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d1b8ab5c-630c-4f31-944c-006060ad896f)
+
+## version arduino nano
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9290e293-ec82-4b33-a095-5e4164e4d580)
+
 
 Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/chargeur.ino)
 
