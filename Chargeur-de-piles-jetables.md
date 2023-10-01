@@ -17,15 +17,36 @@ La tension de la pile en charge est moyennée sur les 32 mesures. La quantité d
 
 la résistance interne donne une indication de la "santé" de la pile ( < 3 ohms ) .
 
-## ATT85
+## version ATT85
+
+la version ATT85 utilise une référence de tension donnée par un régulateur de tension réalisé avec une diode Zener externe : elle fournit une tension fixe de 2.24 V
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d1b8ab5c-630c-4f31-944c-006060ad896f)
 
 ## version arduino nano
 
+La référence de tension est donnée par la sortie 3.3 V directement fournie par l'arduino nano ( pin Réf et 3.3 reliées )
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b03ae5f7-c5ac-4d39-8cc5-a1134dc8ac5f)
 
 Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/chargeur.ino)
+
+voici le premier prototype 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e5e038b8-80a6-4820-8d95-ada0847cb874)
+
+## version double avec nano v3
+
+le clone  nano v3 que l'on trouve aussi comme mini EVB ou "green logic" n'a pas besoin de référence de tension avec ses 2048 pas d'échantillonnage
+
+Sortie du signal DRAIN sur le transistor 2N7000 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/17fbc7a8-58f1-4f3c-a902-528f56e6eb8d)
+
+J'ai réalisé un double bloc de charge pour l'installer dans l'ancien chargeur de pile 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1e2f72aa-2abb-456f-bbbb-8cfd5ef95cf8)
+
 
 # référence
 
