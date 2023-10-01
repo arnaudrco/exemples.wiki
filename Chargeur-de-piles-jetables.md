@@ -19,7 +19,7 @@ la résistance interne donne une indication de la "santé" de la pile ( < 3 ohms
 
 ## version ATT85
 
-la version ATT85 utilise une référence de tension donnée par un régulateur de tension réalisé avec une diode Zener externe : elle fournit une tension fixe de 2.24 V
+la version ATT85 utilise une référence de tension donnée par un régulateur de tension réalisé avec une diode Zener externe : elle fournit une tension fixe de 2.5 V
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d1b8ab5c-630c-4f31-944c-006060ad896f)
 
