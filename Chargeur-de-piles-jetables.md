@@ -25,15 +25,15 @@ la version ATT85 utilise une référence de tension donnée par un régulateur d
 
 ## version arduino nano
 
-La référence de tension est donnée par la sortie 3.3 V directement fournie par l'arduino nano ( pin Réf et 3.3 reliées )
+Le modèle a été testé sur une pile alcaline qui a fourni 1.7 V en fin de charge
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b03ae5f7-c5ac-4d39-8cc5-a1134dc8ac5f)
 
 Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/chargeur.ino)
 
-voici le premier prototype 
+La référence de tension est donnée par la sortie 3.3 V directement fournie par l'arduino nano ( fil noir entre pin REF et 3.3 ) voici le premier prototype 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/e5e038b8-80a6-4820-8d95-ada0847cb874)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bcd9852d-04b9-4f67-bc88-6b193b60defe)
 
 ## version double avec nano v3
 
