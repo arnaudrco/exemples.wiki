@@ -41,7 +41,7 @@ pour installer cette [famille-de-cartes](https://github.com/arnaudrco/CROUS-micr
 
     https://raw.githubusercontent.com/dbuezas/lgt8fx/master/package_lgt8fx_index.json
 
-le clone  nano v3 que l'on trouve aussi comme mini EVB ou "green logic" n'a pas besoin de référence de tension avec ses 2048 pas d'échantillonnage
+nano v3 que l'on trouve aussi comme mini EVB ou "green logic" 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/41e255fd-9ef6-4a63-bf92-b4c781edf57c)
 
