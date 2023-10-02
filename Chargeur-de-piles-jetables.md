@@ -37,6 +37,10 @@ La référence de tension est donnée par la sortie 3.3 V directement fournie pa
 
 ## version double avec nano v3
 
+pour installer cette [famille-de-cartes](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino#une-famille-de-cartes)
+
+    https://raw.githubusercontent.com/dbuezas/lgt8fx/master/package_lgt8fx_index.json
+
 le clone  nano v3 que l'on trouve aussi comme mini EVB ou "green logic" n'a pas besoin de référence de tension avec ses 2048 pas d'échantillonnage
 
 Sortie du signal DRAIN sur le transistor 2N7000 
