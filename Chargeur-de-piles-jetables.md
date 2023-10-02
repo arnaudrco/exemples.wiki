@@ -53,7 +53,8 @@ J'ai réalisé un double bloc de charge pour l'installer dans l'ancien chargeur 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1e2f72aa-2abb-456f-bbbb-8cfd5ef95cf8)
 
-Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/chargeur.ino)
+Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/board_5110_chargeur_EVB/board_5110_chargeur_EVB.ino)
+
 
 # référence
 
