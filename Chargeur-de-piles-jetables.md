@@ -43,6 +43,8 @@ pour installer cette [famille-de-cartes](https://github.com/arnaudrco/CROUS-micr
 
 le clone  nano v3 que l'on trouve aussi comme mini EVB ou "green logic" n'a pas besoin de référence de tension avec ses 2048 pas d'échantillonnage
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/41e255fd-9ef6-4a63-bf92-b4c781edf57c)
+
 Sortie du signal DRAIN sur le transistor 2N7000 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/17fbc7a8-58f1-4f3c-a902-528f56e6eb8d)
@@ -51,6 +53,7 @@ J'ai réalisé un double bloc de charge pour l'installer dans l'ancien chargeur 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1e2f72aa-2abb-456f-bbbb-8cfd5ef95cf8)
 
+Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/chargeur.ino)
 
 # référence
 
