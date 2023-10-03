@@ -28,6 +28,10 @@ Je dois donner l'information de tension et de courant
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/66e161b1-716a-4296-8d37-c762ef5463eb)
 
+La pince ampèremétrique
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9e750ec5-6a42-4b9f-8630-7ecd790d5d47)
+
 
 # références
 
@@ -40,6 +44,7 @@ https://www.anumby.org/pv-routeur/
 
 https://ptiwatt.kyna.eu/post/2022/07/09/Construction-d-un-Power-Router-pas-%C3%A0-pas
 
+wikipedia [pince ampèremétrique](https://fr.wikipedia.org/wiki/Pince_amp%C3%A8rem%C3%A9trique)
 
 Pages connexes:
 * [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
