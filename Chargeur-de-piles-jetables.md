@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
-Réalisation d'un économiseur de pile jetable
+Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8b7183fb-0098-4de1-bff0-425284a7d10f)
 
