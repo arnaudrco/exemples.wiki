@@ -2,6 +2,11 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+Réalisation d'un économiseur de pile jetable
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8b7183fb-0098-4de1-bff0-425284a7d10f)
+
+
 Il existe des modèles commerciaux ; ils sont plus difficiles à trouver maintenant et le mien était en panne ; j'ai cherché à le réparer 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8de51f17-b3f1-4283-871d-038a5cb2e84b)
