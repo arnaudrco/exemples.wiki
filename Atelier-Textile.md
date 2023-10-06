@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+Georges et Ghislaine continue l'atelier avec des séances à la maison pour des réparations un peu difficile ; une étudiante voulant apprendre la couture les a contacté avec succès pour avoir une initiation ; une réparation de Jean's
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/25e59983-3bfa-49ee-8374-4155938c54ef)
+
+
 Chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes ! Poche trouée, doublure d'un manteau abîmé, pièce de tissus à coudre, couture de boutons, tabouret à refaire : nous avons fait de tout ! Nous pouvons même réparer les machines à coudre ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles…) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser… ou créer à partir de vieux tissus ?
 
 ![image](https://user-images.githubusercontent.com/90700891/222719583-feae9cf7-f5bd-402e-9667-62b4240c10c4.png)
