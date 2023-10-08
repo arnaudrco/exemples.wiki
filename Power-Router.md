@@ -1,14 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# version avec sonde de courant
-
-UxIx2
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/63541bfd-970d-4c7f-95ad-950f1fdad43e)
 
 # version LINKY
 
-le LINKY fournit 
+le LINKY fournit les informations de l'injection et nous pouvons [Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
 
 "Le Linky donne toute les 2s, la puissance instantanée apparente soutirée SINSTS, la puissance instantanée apparente injectée SINSTI, mais ce qui nous intéresse le plus, c’est la puissance active en W qui n’est pas fournie. Néanmoins, en analysant l’énergie en Wh, EAST et EAIT, on a une mesure de la puissance active moyenne sur une longue période.
 
@@ -22,7 +17,13 @@ Pw < 0 on injecte de l’énergie vers le réseau public Enedis"
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
 
+# version avec sonde de courant
 
+version "UxIx2" 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/63541bfd-970d-4c7f-95ad-950f1fdad43e)
+
+[Reférence](https://f1atb.fr/index.php/fr/2023/10/06/routeur-photovoltaique-simple-a-realiser/)
 
 # sans liaison LINKY
 
