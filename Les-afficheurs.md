@@ -84,6 +84,8 @@ FabGl ne s'utilise qu'avec un esp32 mais il permet de réaliser des afficheurs �
 
 ## bibliothèque eSPI
 
+Le fichier User_Setup.h est mis à jour dans les exemples >>
+
 [écran de grande taille ST7789](https://github.com/arnaudrco/exemples/tree/main/TFT_7789_Mandlebrot)
 
 [écran de petites taille ST7735](https://github.com/arnaudrco/exemples/tree/main/TFT-7735-128-160)
