@@ -13,6 +13,8 @@ Par la suite, pour le pilotage des actions, on utilise la variable Pw qui corres
 Pw > 0 on soutire de l’énergie en provenance dEnedis
 Pw < 0 on injecte de l’énergie vers le réseau public Enedis"
 
+Nous connectons PIN 35 le LINKY
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/89b64441-85b9-4823-8063-9de482d735fb)
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
