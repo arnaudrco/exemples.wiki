@@ -66,6 +66,11 @@ La pince ampèremétrique
 
 # références
 
+Merci à André Buhart pour son site
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f591f4a2-33b2-4dd3-80f3-6625d9c8beec)
+
+
 Article ANUMBY
 
 https://www.anumby.org/pv-routeur/
