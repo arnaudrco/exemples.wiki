@@ -2,7 +2,9 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
-Jeter les piles ? j'ai cherché à remplacer les piles jetables par des piles rechargeables ; mais c'est possible de régénérer des piles de 5 à 10 fois si la tension n'est pas trop faible et le module calcule meme l'état de la pile avec une estimation de sa résistance interne tout seul. Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
+Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles rechargeables ; mais c'est possible de régénérer des piles de 5 à 10 fois si la tension n'est pas trop faible et le module calcule meme l'état de la pile avec une estimation de sa résistance interne tout seul. 
+
+Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8b7183fb-0098-4de1-bff0-425284a7d10f)
 
