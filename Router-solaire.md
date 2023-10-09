@@ -2,7 +2,7 @@
 
 # Utilisation de LINKY
 
-Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit les informations de l'injection 
+Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
 
 "Le Linky donne toute les 2s, la puissance instantanée apparente soutirée SINSTS, la puissance instantanée apparente injectée SINSTI, mais ce qui nous intéresse le plus, c’est la puissance active en W qui n’est pas fournie. Néanmoins, en analysant l’énergie en Wh, EAST et EAIT, on a une mesure de la puissance active moyenne sur une longue période.
 
