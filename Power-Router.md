@@ -1,11 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt ; avec le site d'André Buhart, il y a encore plus simple !
-
-
 # version LINKY
 
-le LINKY fournit les informations de l'injection et nous pouvons [Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
+Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit les informations de l'injection 
 
 "Le Linky donne toute les 2s, la puissance instantanée apparente soutirée SINSTS, la puissance instantanée apparente injectée SINSTI, mais ce qui nous intéresse le plus, c’est la puissance active en W qui n’est pas fournie. Néanmoins, en analysant l’énergie en Wh, EAST et EAIT, on a une mesure de la puissance active moyenne sur une longue période.
 
@@ -70,9 +67,6 @@ La pince ampèremétrique
 
 Merci à André Buhart pour son site
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/f591f4a2-33b2-4dd3-80f3-6625d9c8beec)
-
-
 Article ANUMBY
 
 https://www.anumby.org/pv-routeur/
@@ -85,6 +79,8 @@ https://ptiwatt.kyna.eu/post/2022/07/09/Construction-d-un-Power-Router-pas-%C3%A
 wikipedia [pince ampèremétrique](https://fr.wikipedia.org/wiki/Pince_amp%C3%A8rem%C3%A9trique)
 
 Pages connexes:
+
+* [Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
 * [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 * [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
