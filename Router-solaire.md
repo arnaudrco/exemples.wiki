@@ -28,6 +28,8 @@ version "UxIx2"
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/10/06/routeur-photovoltaique-simple-a-realiser/)
 
+Code [RouteurSolaire_V_3_04_UxI](https://github.com/arnaudrco/exemples/blob/main/Power-router/RouteurSolaire_V_3_04_UxI/RouteurSolaire_V_3_04_UxI.ino)
+
 # Utilisation d'une sonde de courant et de tension
 
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; c'était longtemps mystérieux pour moi ; avec Fred, j'ai découvert comment réaliser un dispositif pour récupérer cette énergie en surplus pour alimenter un ballon d'eau chaude ou une bouilloire  
