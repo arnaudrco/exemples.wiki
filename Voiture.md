@@ -4,7 +4,11 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0848a1a3-552b-4834-89c8-7a4bfd7f7493)
 
-# sonde OBD2 sur téléphone
+# sonde OBD2 sur téléphone 
+
+Les sondes "elm327 bluetooth android" sont économiques 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ef49a8a4-008f-4abc-9579-b5d2b64580dc)
 
 les applications android sont nombreuses ; j'ai essayé InCarDoc
 
