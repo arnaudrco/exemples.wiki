@@ -6,11 +6,11 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 # sonde OBD2 sur téléphone 
 
-Les sondes "elm327 bluetooth android" sont économiques 
+Les sondes "elm327 bluetooth android" sont économiques ; pas besoin de fil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ef49a8a4-008f-4abc-9579-b5d2b64580dc)
 
-les applications android sont nombreuses ; j'ai essayé InCarDoc
+Pour interpréter les résultats cela reste mystérieux ; les applications android sont nombreuses ; j'ai essayé InCarDoc
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3177ac97-36a8-47d9-b5b5-d2a60c400fcb)
 
