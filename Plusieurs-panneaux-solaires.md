@@ -2,6 +2,8 @@
 
 # Panneau solaire pour parking
 
+Comment trouver un emplacement pour un panneau solaire ? Partout ! J'ai même vu un modèle pour parking
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/328dd87d-358f-4518-a485-a3ed69cfd942)
 
 
@@ -9,7 +11,7 @@
 
 climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
-# plusieurs expositions avec un seul panneau 
+# Plusieurs expositions avec un seul panneau 
 
 Avec un bout de tapis de plage, j'ai un beau miroir
 
