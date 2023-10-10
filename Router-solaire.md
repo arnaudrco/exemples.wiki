@@ -9,14 +9,14 @@ Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme 
 Avec SINSTS et SINSTI, on voit immédiatement si on consomme ou injecte de la puissance, ce qui est le plus important pour le routeur même si on ne connait pas la puissance active avec exactitude. Il y a également un paradoxe avec SINSTS et SINSTI, car une puissance apparente est le produit de la tension efficace par le courant efficace qui ne tient pas compte de la phase ou du sens de transfert (soutiré ou injecté). Cette distinction faite par le Linky nous sera utile.
 
 Par la suite, pour le pilotage des actions, on utilise la variable Pw qui correspond à la Puissance Active Moyenne Soutirée – Puissance Active Moyenne Injectée.
-Pw > 0 on soutire de l’énergie en provenance dEnedis
+Pw > 0 on soutire de l’énergie en provenance d'Enedis
 Pw < 0 on injecte de l’énergie vers le réseau public Enedis"
 
 Nous connectons PIN 26 le LINKY
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/639fd6b4-43e8-4f53-811d-f639692b6b06)
 
-Code [ici](https://f1atb.fr/wp-content/uploads/2023/10/Solar_Router_V4_00_RMS.zip)
+Le code est en pleine évolution et la dernière version lors de la rédaction est [Solar_Router_V4_00_RMS ici](https://f1atb.fr/wp-content/uploads/2023/10/Solar_Router_V4_00_RMS.zip)
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
 
