@@ -27,11 +27,11 @@ Les batteries sont souvent en panne mais plein de réparations sont réussies da
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4e1e5054-fbbf-4b36-aaab-29601b434b20)
 
 
-# sonde OBD 2
+# sonde OBD2 filaire
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e00fa387-bbed-4208-a6eb-64c7ac0b5f4d)
 
-installation sur prise USB pour un véhicule C4 : Test de la sonde obd2 réussi avec la vitesse de 38400 bauds
+Cette sonde était resté dans mon garage longtemps inutilisable sans trop de documentation ; installation sur prise USB pour un véhicule C4 : test de la sonde obd2 réussi avec la vitesse de 38400 bauds essayée par hasard !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1a7a0bdc-6f6b-4748-b88c-4d22082fe299)
 
