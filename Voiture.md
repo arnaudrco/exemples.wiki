@@ -4,6 +4,13 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0848a1a3-552b-4834-89c8-7a4bfd7f7493)
 
+# sonde OBD2 sur téléphone
+
+les applications android sont nombreuses ; j'ai essayé InCarDoc
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3177ac97-36a8-47d9-b5b5-d2a60c400fcb)
+
+
 Le repair café dans la publication du Garage associatif des Ulis
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a3208363-b7f3-4e95-b536-23e975063a2e)
