@@ -10,6 +10,11 @@ les applications android sont nombreuses ; j'ai essayé InCarDoc
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3177ac97-36a8-47d9-b5b5-d2a60c400fcb)
 
+Je n'ai pas essayé les versions payantes ; le monde nouveau du diagnostic est prometteur  
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/de591764-bef3-4d07-a4ea-34cb5534f3db)
+
+# publication du Cambuis
 
 Le repair café dans la publication du Garage associatif des Ulis
 
