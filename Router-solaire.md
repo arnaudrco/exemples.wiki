@@ -28,7 +28,13 @@ version "UxIx2"
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/10/06/routeur-photovoltaique-simple-a-realiser/)
 
-Code [RouteurSolaire_V_3_04_UxI](https://github.com/arnaudrco/exemples/blob/main/Power-router/RouteurSolaire_V_3_04_UxI/RouteurSolaire_V_3_04_UxI.ino)
+Beaucoup de bibliothèques sont à installer ; les habitués du monde arduino vont dans outils > gérer les bibliothèques
+
+    RemoteDebug
+    OneWire
+    DallasTemperature
+
+Pour commencer, j'ai utilisé une ancienne version du code [RouteurSolaire_V_3_04_UxI](https://github.com/arnaudrco/exemples/blob/main/Power-router/RouteurSolaire_V_3_04_UxI/RouteurSolaire_V_3_04_UxI.ino) en supprimant RemoteDebug pour simplifier la prise en main avant de passer à la version v4 
 
 # Utilisation d'une sonde de courant et de tension
 
