@@ -70,6 +70,11 @@ Beaucoup de bibliothèques sont à installer ; les habitués du monde arduino vo
 
 Pour commencer, j'ai utilisé une version du code Solar_Router_V4_00_RMS téléchargeable [ICI](https://github.com/arnaudrco/exemples/blob/main/Power-router/Solar_Router_V4_00_RMS.zip) en supprimant RemoteDebug pour simplifier la prise en main, en modifiant la vitesse de Linky et en étalonnant les valeurs de références tension / courant pour UxI
 
+Pour étalonner les valeurs de références tension et courant : je note la valeur donnée sur le site web 264 et la valeur réelle de la prise Wattmètre 234 pour mes résistances
+
+    float KV = 0.2083 * 234 / 264 ;  // réel et relevé web
+    float KI = 0.0642 * 3 / 47 ;  // réel et relevé web
+
 # ancienne version arduino
 
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; c'était longtemps mystérieux pour moi ; avec Fred, j'ai découvert comment réaliser un dispositif pour récupérer cette énergie en surplus pour alimenter un ballon d'eau chaude ou une bouilloire  
