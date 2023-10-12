@@ -4,7 +4,7 @@
 
 ## avec un module esp32
 
-Il faut un opto coupleur et un esp contenant TASMOTA ; en reliant L1 L2 j'obtiens aussitôt les informations de LINKY
+Il faut un opto coupleur et un esp contenant TASMOTA ; en reliant L1 L2 j'obtiens aussitôt les informations de LINKY par liaison Wifi
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/551328b8-9b69-4a64-bb62-2813f0e31e51)
 
