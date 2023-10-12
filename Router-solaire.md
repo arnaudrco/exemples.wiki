@@ -25,7 +25,7 @@ Avec un editeur de texte, ouvrez le fichier dans vos bibliothèques Arduino C:\U
 
 J'ai supprimé le mode RemoteDebug dans le code pour éviter l'erreur qui est mentionnée par l'auteur ; le paramétrage est très agréable ; le router est vu sur le reseau ici 192.168.1.5
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/5d9af0ac-00f3-467c-8f5c-84c07ca7628c)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/498094de-6191-496a-8966-b5a33759555b)
 
 Pour avoir les informations par MQTT, je rentre mon adresse 192.168.1.90 dans le menu très clair
 
