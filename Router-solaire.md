@@ -8,6 +8,8 @@ https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9c
 
 # Utilisation de LINKY
 
+
+
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
 
 "Le Linky donne toute les 2s, la puissance instantanée apparente soutirée SINSTS, la puissance instantanée apparente injectée SINSTI, mais ce qui nous intéresse le plus, c’est la puissance active en W qui n’est pas fournie. Néanmoins, en analysant l’énergie en Wh, EAST et EAIT, on a une mesure de la puissance active moyenne sur une longue période.
@@ -24,17 +26,11 @@ Nous connectons PIN 26 le LINKY
 
 Le code est en pleine évolution et la dernière version lors de la rédaction est [Solar_Router_V4_00_RMS ici](https://f1atb.fr/wp-content/uploads/2023/10/Solar_Router_V4_00_RMS.zip). 
 
-## Test UxI
-
-il faut trouver les bonnes valeurs de résistance ; j'ai commencé avec un oscilloscope ; l'affichage est bien pratique 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/567e777c-0f66-43c6-a78d-55f2467a0b62)
-
-La sonde de courant n'est pas étalonnée ; j'ai allumé un grille pain deux fois ; la puissance est aussitôt affichée
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/c68eba94-7d50-4623-aa83-19c9f0659171)
 
 ## Test Linky
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6e9de0a3-9e11-43c1-8c9c-71dfc20022e9)
+
 
 " Sur certaines configurations, lors de la compilation, il y a une erreur de librairie inexistante :…..include <hwcrypto/sha.h>
 Avec un editeur de texte, ouvrez le fichier dans vos bibliothèques Arduino C:\Users\Utilisateur\Documents\Arduino\libraries\RemoteDebug\src\utility\Websockets.cpp. Le début de l’adresse peut changer suivant l’utilisateur. Retrouvez le dossier Arduino pour localiser le fichier dans les sous-dossiers. A la ligne 42, remplacez : #include <hwcrypto/sha.h> par #include <esp32/sha.h> "
@@ -54,7 +50,18 @@ J'ai du modifier la vitesse du Linky de 9600 à 1200 bauds pour mon modèle. La 
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
 
-# Utilisation d'une sonde de courant
+## Utilisation d'une sonde de courant et de tension simple UxI
+
+il faut trouver les bonnes valeurs de résistance ; j'ai commencé avec un oscilloscope ; l'affichage est bien pratique 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/567e777c-0f66-43c6-a78d-55f2467a0b62)
+
+La sonde de courant n'est pas étalonnée ; j'ai allumé un grille pain deux fois ; la puissance est aussitôt affichée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c68eba94-7d50-4623-aa83-19c9f0659171)
+
+
+## Utilisation d'une sonde de courant et de tension spécifique  UxIx2
 
 version "UxIx2" 
 
