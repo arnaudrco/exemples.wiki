@@ -30,6 +30,9 @@ il faut trouver les bonnes valeurs de résistance ; j'ai commencé avec un oscil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/567e777c-0f66-43c6-a78d-55f2467a0b62)
 
+La sonde de courant n'est pas étalonnée ; j'ai allumé un grille pain deux fois ; la puissance est aussitôt affichée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c68eba94-7d50-4623-aa83-19c9f0659171)
 
 ## Test Linky
 
