@@ -16,7 +16,17 @@ Nous connectons PIN 26 le LINKY
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/639fd6b4-43e8-4f53-811d-f639692b6b06)
 
-Le code est en pleine évolution et la dernière version lors de la rédaction est [Solar_Router_V4_00_RMS ici](https://f1atb.fr/wp-content/uploads/2023/10/Solar_Router_V4_00_RMS.zip)
+Le code est en pleine évolution et la dernière version lors de la rédaction est [Solar_Router_V4_00_RMS ici](https://f1atb.fr/wp-content/uploads/2023/10/Solar_Router_V4_00_RMS.zip). 
+
+## Test 
+
+" Sur certaines configurations, lors de la compilation, il y a une erreur de librairie inexistante :…..include <hwcrypto/sha.h>
+Avec un editeur de texte, ouvrez le fichier dans vos bibliothèques Arduino C:\Users\Utilisateur\Documents\Arduino\libraries\RemoteDebug\src\utility\Websockets.cpp. Le début de l’adresse peut changer suivant l’utilisateur. Retrouvez le dossier Arduino pour localiser le fichier dans les sous-dossiers. A la ligne 42, remplacez : #include <hwcrypto/sha.h> par #include <esp32/sha.h> "
+
+J'ai supprimé le mode RemoteDebug dans le code pour éviter l'erreur qui est mentionnée par l'auteur ; le paramétrage est très agréable ; le router est vu sur le reseau 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/5d9af0ac-00f3-467c-8f5c-84c07ca7628c)
+
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
 
