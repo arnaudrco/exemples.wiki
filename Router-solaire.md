@@ -71,7 +71,7 @@ Beaucoup de bibliothèques sont à installer ; les habitués du monde arduino vo
     OneWire
     DallasTemperature
 
-Pour commencer, j'ai utilisé une ancienne version du code [RouteurSolaire_V_3_04_UxI](https://github.com/arnaudrco/exemples/blob/main/Power-router/RouteurSolaire_V_3_04_UxI/RouteurSolaire_V_3_04_UxI.ino) en supprimant RemoteDebug pour simplifier la prise en main avant de passer à la version v4 
+Pour commencer, j'ai utilisé une version du code [Solar_Router_V4_00_RMS](https://github.com/arnaudrco/exemples/blob/main/Power-router/Solar_Router_V4_00_RMS.zip) en supprimant RemoteDebug pour simplifier la prise en main, en modifiant la vitesse de Linky et en étalonnant les valeurs de références tension / courant pour UxI
 
 # ancienne version arduino
 
