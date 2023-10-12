@@ -29,7 +29,7 @@ J'ai supprimé le mode RemoteDebug dans le code pour éviter l'erreur qui est me
 
 Pour avoir les informations par MQTT, je rentre mon adresse 192.168.1.90 dans le menu très clair
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/0ec48dd6-06c5-4c41-86bb-19e029145ed7)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/69af39c7-c5ff-4ea1-a670-3c78bbf6c7bb)
 
 
 
