@@ -44,6 +44,8 @@ J'ai du modifier la vitesse du Linky de 9600 à 1200 bauds pour mon modèle. La 
 
 ## Utilisation d'une sonde de courant et de tension simple UxI
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
+
 il faut trouver les bonnes valeurs de résistance ; j'ai commencé avec un oscilloscope ; l'affichage est bien pratique 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/567e777c-0f66-43c6-a78d-55f2467a0b62)
@@ -81,9 +83,8 @@ Montage réalisé par Fred. Le code que j'ai utilisé est [ici](https://github.c
 
 Boîtier réalisé avec un afficheur pour avoir la puissance restituée
 
-Le power router  utilise les unités de comptage du compteur (1 W.h soit 3600 J). "Lorsque le Power Router détecte un début d'injection via les capteurs de courant et de tension situés en entrée, à partir du seuil de seuil de 1300 J et avant que 3600 J ne déclenche une impulsion au niveau du compteur électrique (tel que décrit ci-dessus), le Power Router alimente, via un module triac situé en sortie, une résistance électrique jusqu'à ce que la puissance liée à la consommation annule la puissance liée à la production électrique". (réf)
+Le power router  utilise les unités de comptage du compteur (1 W.h soit 3600 J). "Lorsque le Power Router détecte un début d'injection via les capteurs de courant et de tension situés en entrée, à partir du seuil de seuil de 1300 J et avant que 3600 J ne déclenche une impulsion au niveau du compteur électrique (tel que décrit ci-dessus), le Power Router alimente, via un module triac situé en sortie, une résistance électrique jusqu'à ce que la puissance liée à la consommation annule la puissance liée à la production électrique". (réf 3)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
 
 nous utilisons la librairie EmonLib
 
@@ -119,7 +120,7 @@ https://www.anumby.org/pv-routeur/
 3) ptiwatt
 
 https://ptiwatt.kyna.eu/post/2022/07/09/Construction-d-un-Power-Router-pas-%C3%A0-pas
-
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
 4) wikipedia [pince ampèremétrique](https://fr.wikipedia.org/wiki/Pince_amp%C3%A8rem%C3%A9trique)
 
 Pages connexes:
