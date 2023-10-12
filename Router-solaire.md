@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+
+https://github.com/arnaudrco/exemples/assets/90700891/07c61451-981f-464f-85b2-96944fb7fdad
+
+
+https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9cb602415a28
+
+
+
 # Utilisation de LINKY
 
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
