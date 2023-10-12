@@ -23,9 +23,14 @@ Le code est en pleine évolution et la dernière version lors de la rédaction e
 " Sur certaines configurations, lors de la compilation, il y a une erreur de librairie inexistante :…..include <hwcrypto/sha.h>
 Avec un editeur de texte, ouvrez le fichier dans vos bibliothèques Arduino C:\Users\Utilisateur\Documents\Arduino\libraries\RemoteDebug\src\utility\Websockets.cpp. Le début de l’adresse peut changer suivant l’utilisateur. Retrouvez le dossier Arduino pour localiser le fichier dans les sous-dossiers. A la ligne 42, remplacez : #include <hwcrypto/sha.h> par #include <esp32/sha.h> "
 
-J'ai supprimé le mode RemoteDebug dans le code pour éviter l'erreur qui est mentionnée par l'auteur ; le paramétrage est très agréable ; le router est vu sur le reseau 
+J'ai supprimé le mode RemoteDebug dans le code pour éviter l'erreur qui est mentionnée par l'auteur ; le paramétrage est très agréable ; le router est vu sur le reseau ici 192.168.1.5
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5d9af0ac-00f3-467c-8f5c-84c07ca7628c)
+
+Pour avoir les informations par MQTT, je rentre mon adresse 192.168.1.90 dans le menu très clair
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0ec48dd6-06c5-4c41-86bb-19e029145ed7)
+
 
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
