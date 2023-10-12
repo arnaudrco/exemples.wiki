@@ -63,7 +63,7 @@ La sonde de courant n'est pas étalonnée ; j'ai allumé un grille pain deux foi
 
 ## Utilisation d'une sonde de courant et de tension spécifique  UxIx2
 
-version "UxIx2" 
+version non encore testée ; la sonde est 30 € environ ; sur le site version "UxIx2" 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/63541bfd-970d-4c7f-95ad-950f1fdad43e)
 
@@ -77,7 +77,7 @@ Beaucoup de bibliothèques sont à installer ; les habitués du monde arduino vo
 
 Pour commencer, j'ai utilisé une ancienne version du code [RouteurSolaire_V_3_04_UxI](https://github.com/arnaudrco/exemples/blob/main/Power-router/RouteurSolaire_V_3_04_UxI/RouteurSolaire_V_3_04_UxI.ino) en supprimant RemoteDebug pour simplifier la prise en main avant de passer à la version v4 
 
-# Utilisation d'une sonde de courant et de tension
+# ancienne version arduino
 
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; c'était longtemps mystérieux pour moi ; avec Fred, j'ai découvert comment réaliser un dispositif pour récupérer cette énergie en surplus pour alimenter un ballon d'eau chaude ou une bouilloire  
 
@@ -93,11 +93,7 @@ Le power router  utilise les unités de comptage du compteur (1 W.h soit 3600 J)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
 
-
-
-
 nous utilisons la librairie EmonLib
-
 
 https://github.com/openenergymonitor/EmonLib
 
