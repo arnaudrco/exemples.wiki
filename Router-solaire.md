@@ -32,11 +32,7 @@ J'ai supprimé le mode RemoteDebug dans le code pour éviter l'erreur qui est me
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/498094de-6191-496a-8966-b5a33759555b)
 
 Pour avoir les informations par MQTT, je rentre mon adresse 192.168.1.90 dans le menu très clair
-# Test avec un arduino
 
-La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1600 W que j'allume et j’éteins
-
-https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9cb602415a28
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/69af39c7-c5ff-4ea1-a670-3c78bbf6c7bb)
 
 J'ai du modifier la vitesse du Linky de 9600 à 1200 bauds pour mon modèle. La cadence pour le Linky est faible (2s) ; le triac n'est pas connecté pour ce premier essai par un jour pluvieux ; je peux lire les données 
