@@ -18,9 +18,6 @@ Nous connectons PIN 26 le LINKY
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/639fd6b4-43e8-4f53-811d-f639692b6b06)
 
-Le code est en pleine évolution et la dernière version lors de la rédaction est [Solar_Router_V4_00_RMS ici](https://f1atb.fr/wp-content/uploads/2023/10/Solar_Router_V4_00_RMS.zip). 
-
-
 ## Test Linky
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6e9de0a3-9e11-43c1-8c9c-71dfc20022e9)
