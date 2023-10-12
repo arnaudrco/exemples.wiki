@@ -8,6 +8,11 @@ Amusez à lire votre consommation avec votre linky et un module du commerce esp3
 
 ![image](https://user-images.githubusercontent.com/90700891/216813110-4615a096-0d86-45c9-92c9-67f2f46b4efe.png)
 
+J'utilise une LED et un opto-coupleur ; l'opto-coupleur et la LED sont inversés et reliés sur L1 L2 ; pas besoin de plus de composants !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3f0e128e-8c09-4d04-9047-e32aee44eb03)
+
+
 ## avec un module SONOFF
 
 Amusez à lire votre consommation avec votre linky et un module du commerce SONOFF 
