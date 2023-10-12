@@ -78,11 +78,7 @@ la résistance est optionnelle si vous utilisez le mode PULLUP des entrées esp 
 
 ![image](https://user-images.githubusercontent.com/90700891/217182671-38679142-15ae-42a1-b27f-a4fae8b25ef2.png)
 
-Le montage décrit dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/ utilise un PC814 et 2 résistances
-
-![opto](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-814.png)
-
-Il est aussi possible d'utiliser les connecteurs C1 C2 pour remonter l'information si vous n'avez pas l'option heure creuse
+On peut faire plus compliqué. Le montage décrit dans le site https://miniprojets.net/index.php/2019/06/28/recuperer-les-donnees-de-son-compteur-linky/ utilise un PC814 et 2 résistances. Il est aussi possible d'utiliser les connecteurs C1 C2 pour remonter l'information si vous n'avez pas l'option heure creuse
 
 ![C1C2](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/C1C2.png)
 
