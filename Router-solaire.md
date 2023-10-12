@@ -1,12 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Test avec un arduino
 
-https://github.com/arnaudrco/exemples/assets/90700891/07c61451-981f-464f-85b2-96944fb7fdad
-
+La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1300 W que j'allume et j’éteins
 
 https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9cb602415a28
-
-
 
 # Utilisation de LINKY
 
@@ -96,18 +94,19 @@ La pince ampèremétrique
 
 # références
 
-Merci à André Buhart pour son site
+1) Merci à André Buhart pour son [site](https://f1atb.fr/index.php/fr/2023/10/06/routeur-photovoltaique-simple-a-realiser/)
 
-Article ANUMBY
+2) Article ANUMBY de Fred
 
 https://www.anumby.org/pv-routeur/
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7a7bb162-b3f0-4aa8-a43f-81131efe5a0c)
 
+3) ptiwatt
 
 https://ptiwatt.kyna.eu/post/2022/07/09/Construction-d-un-Power-Router-pas-%C3%A0-pas
 
-wikipedia [pince ampèremétrique](https://fr.wikipedia.org/wiki/Pince_amp%C3%A8rem%C3%A9trique)
+4) wikipedia [pince ampèremétrique](https://fr.wikipedia.org/wiki/Pince_amp%C3%A8rem%C3%A9trique)
 
 Pages connexes:
 
