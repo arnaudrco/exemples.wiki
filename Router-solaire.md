@@ -47,9 +47,9 @@ Pour avoir les informations par MQTT, je rentre mon adresse 192.168.1.90 dans le
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/69af39c7-c5ff-4ea1-a670-3c78bbf6c7bb)
 
-La cadence pour le Linky est faible (2s) ; le triac n'est pas connecté pour ce premier essai par un jour pluvieux ; je peux lire les données 
+J'ai du modifier la vitesse du Linky de 9600 à 1200 bauds pour mon modèle. La cadence pour le Linky est faible (2s) ; le triac n'est pas connecté pour ce premier essai par un jour pluvieux ; je peux lire les données 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/31315e14-28c9-4d69-bbed-d9693bb78131)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d988fa0a-244e-4d9a-95ed-0b14251b45b5)
 
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
