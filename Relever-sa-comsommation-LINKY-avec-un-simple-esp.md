@@ -4,6 +4,11 @@
 
 ## avec un module esp32
 
+Il faut un opto coupleur et un esp contenant TASMOTA ; en reliant L1 L2 j'obtiens aussitôt les informations de LINKY
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/47814b41-93ff-432b-84d4-1ca90da8d097)
+
+
 Amusez à lire votre consommation avec votre linky et un module du commerce esp32 
 
 ![image](https://user-images.githubusercontent.com/90700891/216813110-4615a096-0d86-45c9-92c9-67f2f46b4efe.png)
