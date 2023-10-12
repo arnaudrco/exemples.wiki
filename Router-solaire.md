@@ -24,7 +24,14 @@ Nous connectons PIN 26 le LINKY
 
 Le code est en pleine évolution et la dernière version lors de la rédaction est [Solar_Router_V4_00_RMS ici](https://f1atb.fr/wp-content/uploads/2023/10/Solar_Router_V4_00_RMS.zip). 
 
-## Test 
+## Test UxI
+
+il faut trouver les bonnes valeurs de résistance ; j'ai commencé avec un oscilloscope ; l'affichage est bien pratique 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/567e777c-0f66-43c6-a78d-55f2467a0b62)
+
+
+## Test Linky
 
 " Sur certaines configurations, lors de la compilation, il y a une erreur de librairie inexistante :…..include <hwcrypto/sha.h>
 Avec un editeur de texte, ouvrez le fichier dans vos bibliothèques Arduino C:\Users\Utilisateur\Documents\Arduino\libraries\RemoteDebug\src\utility\Websockets.cpp. Le début de l’adresse peut changer suivant l’utilisateur. Retrouvez le dossier Arduino pour localiser le fichier dans les sous-dossiers. A la ligne 42, remplacez : #include <hwcrypto/sha.h> par #include <esp32/sha.h> "
