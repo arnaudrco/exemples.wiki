@@ -1,14 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# Test avec un arduino
-
-La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1600 W que j'allume et j’éteins
-
-https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9cb602415a28
-
 # Utilisation de LINKY
-
-
 
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
 
@@ -40,7 +32,11 @@ J'ai supprimé le mode RemoteDebug dans le code pour éviter l'erreur qui est me
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/498094de-6191-496a-8966-b5a33759555b)
 
 Pour avoir les informations par MQTT, je rentre mon adresse 192.168.1.90 dans le menu très clair
+# Test avec un arduino
 
+La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1600 W que j'allume et j’éteins
+
+https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9cb602415a28
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/69af39c7-c5ff-4ea1-a670-3c78bbf6c7bb)
 
 J'ai du modifier la vitesse du Linky de 9600 à 1200 bauds pour mon modèle. La cadence pour le Linky est faible (2s) ; le triac n'est pas connecté pour ce premier essai par un jour pluvieux ; je peux lire les données 
@@ -106,6 +102,12 @@ Je dois donner l'information de tension et de courant
 La pince ampèremétrique
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9e750ec5-6a42-4b9f-8630-7ecd790d5d47)
+
+# Test avec un arduino
+
+La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1600 W que j'allume et j’éteins
+
+https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9cb602415a28
 
 
 # références
