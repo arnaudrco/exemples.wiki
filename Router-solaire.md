@@ -2,7 +2,7 @@
 
 # Test avec un arduino
 
-La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1300 W que j'allume et j’éteins
+La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1600 W que j'allume et j’éteins
 
 https://github.com/arnaudrco/exemples/assets/90700891/978e8f66-3cb7-4aed-821a-9cb602415a28
 
