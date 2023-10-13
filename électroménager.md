@@ -4,6 +4,8 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0364fdb8-0cfa-4b8a-afdf-9f52a91c4526)
 
+souvent je rédige des pages en invitant le public a venir discuter au repair café : le repair-café a deux facettes avec la réparation et l'accueil ; à côté de la recherche de solution "Diagnostic du réparateur" venez découvrir l'esprit de solidarité de notre café d'Orsay avec ce "retour d’expérience" 
+
 Diagnostic du réparateur : Piste décollée sur le circuit imprimé au niveau du connecteur d'alimentation. Soudure refaite.
 
 retour d’expérience : Elle était bien, cette petite radio sur la table de nuit dans la chambre de maman à l’Ehpad. Une Sony. Mais après avoir rendu de nombreux mois de service sur secteur, elle ne fonctionnait déjà plus que sur piles. Jusqu’à ne plus fonctionner du tout. J’ai donc contacté le service après-vente de la marque. Après des difficultés d’accès au bon service, j’ai été en contact téléphonique avec un expert de la marque. J’ai reçu comme réponse, « il ne vous reste qu’à en racheter une nouvelle ! » et de me communiquer le lien pour un nouvel achat.
