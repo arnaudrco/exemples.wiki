@@ -1,5 +1,19 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Radio réparée
+
+Piste décollée sur le circuit imprimé au niveau du connecteur d'alimentation. Soudure refaite.
+
+retour d’expérience : Elle était bien, cette petite radio sur la table de nuit dans la chambre de maman à l’Ehpad. Une Sony. Mais après avoir rendu de nombreux mois de service sur secteur, elle ne fonctionnait déjà plus que sur piles. Jusqu’à ne plus fonctionner du tout. J’ai donc contacté le service après-vente de la marque. Après des difficultés d’accès au bon service, j’ai été en contact téléphonique avec un expert de la marque. J’ai reçu comme réponse, « il ne vous reste qu’à en racheter une nouvelle ! » et de me communiquer le lien pour un nouvel achat.
+
+Fort heureusement, il y a le Repair Café! J’y suis allé samedi matin avec le poste défectueux. J’y ai été très bien accueilli. La première étape a été d’ouvrir le poste. Avec patience, et un peu d’outillage adapté, nous arrivons au niveau de la carte électronique. Le temps ayant passé, Gilles prends en main le poste et le traitera ultérieurement. Dès le mercredi, je reçois le message. « la radio est réparée ! Un faux contact dû à une pastille de cuivre décollée sur le circuit imprimé du connecteur d’alimentation. »
+
+La petite radio va pouvoir passer le reste de sa vie sur la table de nuit. Merci et vive le Repair café.
+
+Bravo à l’équipe et félicitations pour l’initiative. 
+
+Gérard Ducrotoy 
+
 # réparer un appareil qui fait disjoncter le compteur électrique
 
 Une machine à repasser fait disjoncter le compteur : Gilles et Yann commencent à vider l'eau de la cuve. Il faudra sécher la pièce qui présente une résistance vers la masse de l’ordre de 200 K Ohms ou la remplacer ( une électro-vanne ici )
