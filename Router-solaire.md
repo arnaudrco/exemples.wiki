@@ -104,6 +104,36 @@ La pince ampèremétrique
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9e750ec5-6a42-4b9f-8630-7ecd790d5d47)
 
+Un Power Router est un appareil qui détecte tout dépassement d'énergie électrique de fabrication artisanale. Si c'est le cas 
+plusieurs actions peuvent être entreprises :
+- avec la fonction Triac : activer progressivement une charge résistive qui prendra toute la dépasser l'énergie. Cette charge doit être résistive (lumière d'edison, chaleur de l'eau, etc...) en raison 
+ le facteur de puissance qui doit rester proche de 1.
+- avec la fonction SSR : prévenir tout dépassement en effectuant un délestage : juste 
+ avant l'injection dans le réseau électrique public, soit une charge peut être ajoutée pour augmenter 
+ consommation, ou un générateur d'électricité (panneau solaire, éolienne) peut être arrêté.
+
+L'opération est effectuée par :
+- une détection de décalage entre le courant du réseau et la tension qui détecte une consommation d'énergie
+ ou une injection d'énergie.
+- en cas d'injection, il amorce l'absorption progressive par une charge résistive de tout dépassement de puissance
+- la mesure actuelle permet l'ajustement de l'absorption
+- un délestage devient actif lorsque le système est très proche de l'injection et automatiquement 
+ s'arrête dès qu'un niveau de consommation est élevé.
+
+Matériel :
+
+- 1* Arduino Uno R3 - IDE version 1.8.7
+- 1* Capteur de courant alternatif 20A/25mA
+- 1* transformateur AC-AC 230V-2,5V 
+- 1* LCD 1602 avec extension I2C
+- 1* blindage : voir la documentation manuelle pour la mise en œuvre du câblage
+- 1* module de gradation à triac avec détection de passage à zero
+- 3* boutons-poussoirs
+- 1* relai électronique (SSR) + 1 transistor NPN, 1 transistor PNP, quelques résistances, condensateurs... 
+
+
+
+
 # Test avec un arduino
 
 La réalisation avec un arduino demande du matériel et de la soudure ; les explications des tutos et un essai avec Fred m'ont bien aidé ; Étalonnage du routeur solaire réussie avec un appareil grille-pain de 1600 W que j'allume et j’éteins
@@ -126,6 +156,8 @@ https://www.anumby.org/pv-routeur/
 https://ptiwatt.kyna.eu/post/2022/07/09/Construction-d-un-Power-Router-pas-%C3%A0-pas
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
 4) wikipedia [pince ampèremétrique](https://fr.wikipedia.org/wiki/Pince_amp%C3%A8rem%C3%A9trique)
+5 ) Merci à Ryan McLaughlin pour sa description du triac :
+https://web.archive.org/web/20091212193047/http://www.arduino.cc:80/cgi-bin/yabb2/YaBB.pl?num=1230333861/15
 
 Pages connexes:
 
