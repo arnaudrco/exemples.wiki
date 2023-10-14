@@ -1,5 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+Comment avons nous réparé tous les appareils électroniques et électroménagers ? certains bénévoles demandent des explications sur un type de matériel ; j'ajoute les références aux tutos ou des fiches à compléter sur des réussites au fil de l'eau comme les [Plaques-à-induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction) et une repair café académie se tiendra le 21 octobre à Gometz le Chatel pour les JNR 
+
+
+
 # Radio réparée
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0364fdb8-0cfa-4b8a-afdf-9f52a91c4526)
