@@ -29,3 +29,15 @@ https://mesnotices.20minutes.fr/pieces-detachees-electromenager/panne/plaque/la-
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3c4bd066-a804-40f4-9c86-b3a223227363)
 
+
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
