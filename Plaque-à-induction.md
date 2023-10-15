@@ -8,7 +8,7 @@ EN COURS
 
 # Sauver ma plaque à induction
 
-J'ai une plaque sur les trois qui fonctionne encore ; je n'ai pas trouvé de tuto simple pour réparer ;  mon objectif est une base de connaissance des nombreux appareils qui ont été réparés ; un dépannage sur une plaque à 3 feux par exemple en déconnectant un des 3 étages de puissance 
+J'ai une plaque sur les trois qui fonctionne encore ; je n'ai pas trouvé de tuto simple pour réparer ;  mon objectif est une base de connaissance des nombreux appareils qui ont été réparés ; j'ai fait un dépannage d'une plaque à 3 feux par exemple en déconnectant un des 3 étages de puissance 
 
 # Faire un diagnostic
 
