@@ -115,7 +115,7 @@ Réglage avec une clé Allen
 
 # références
 
-## Site pour les outils de diagnostic
+## logiciels de diagnostic
 
 https://samhobbs.co.uk/2015/04/scantool-obdii-car-diagnostic-software-linux
 
