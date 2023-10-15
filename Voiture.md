@@ -6,7 +6,7 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 # sonde OBD2 sur téléphone 
 
-Les sondes "elm327 bluetooth android" sont économiques ; pas besoin de fil
+Le code "1234" ouvre la connexion bluetooth. Les sondes "elm327 bluetooth android" sont économiques ; pas besoin de fil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ef49a8a4-008f-4abc-9579-b5d2b64580dc)
 
