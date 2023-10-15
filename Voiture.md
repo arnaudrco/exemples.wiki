@@ -123,6 +123,8 @@ https://samhobbs.co.uk/2015/04/scantool-obdii-car-diagnostic-software-linux
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d0627999-f2b4-43ff-a3a4-b423fa43a04c)
 
+Cette sonde visualise quelques services (PID) 
+
     char *obd2_request_calculated_engine_load() { return "01 04"; }
     char *obd2_request_engine_rpm() { return "01 0C"; }
     char *obd2_request_engine_coolant_temp() { return "01 05"; }
@@ -132,10 +134,13 @@ https://samhobbs.co.uk/2015/04/scantool-obdii-car-diagnostic-software-linux
     char *obd2_request_ambient_air_temperature() { return "01 46"; }
     char *obd2_request_abs_barometric_pressure() { return "01 33"; }
 
-## liste des service OBD2
+bibliothèque ELMduino avec un exemple de communication ici
 
-https://en.wikipedia.org/wiki/OBD-II_PIDs#Service_01
+https://github.com/PowerBroker2/ELMduino/blob/master/examples/ESP32_test/ESP32_test.ino
 
+## liste des services OBD2
+
+les Services (PID) standards sur [wikipedia](https://en.wikipedia.org/wiki/OBD-II_PIDs#Service_01)
 
 1. [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
