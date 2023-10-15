@@ -114,9 +114,27 @@ Réglage avec une clé Allen
 
 # références
 
-Site est en anglais pour les outils de diagnostic
+## Site pour les outils de diagnostic
 
 https://samhobbs.co.uk/2015/04/scantool-obdii-car-diagnostic-software-linux
+
+## sonde [esp32-obd2](https://github.com/akos-sereg/esp32-obd2-v2/tree/master#esp32-obd2-v2)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d0627999-f2b4-43ff-a3a4-b423fa43a04c)
+
+    char *obd2_request_calculated_engine_load() { return "01 04"; }
+    char *obd2_request_engine_rpm() { return "01 0C"; }
+    char *obd2_request_engine_coolant_temp() { return "01 05"; }
+    char *obd2_request_fuel_level() { return "01 2F"; }
+    char *obd2_request_battery_voltage() { return "01 42"; }
+    char *obd2_request_intake_air_temperature() { return "01 0F"; }
+    char *obd2_request_ambient_air_temperature() { return "01 46"; }
+    char *obd2_request_abs_barometric_pressure() { return "01 33"; }
+
+## liste des service OBD2
+
+https://en.wikipedia.org/wiki/OBD-II_PIDs#Service_01
+
 
 1. [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
