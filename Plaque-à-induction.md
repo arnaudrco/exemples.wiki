@@ -2,11 +2,17 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
+EN COURS 
+
+
+
 # Sauver ma plaque à induction
 
-J'ai une plaque sur les trois qui fonctionne encore
+J'ai une plaque sur les trois qui fonctionne encore ; je n'ai pas trouvé de tuto simple pour réparer ;  mon objectif est une base de connaissance des nombreux appareils qui ont été réparés ; un dépannage sur une plaque à 3 feux par exemple en déconnectant un des 3 étages de puissance 
 
 # Faire un diagnostic
+
+Les diagnostics des constructeurs concluent souvent : il faut tout changer ; j'ai trouvé de nombreux tutos sur les diagnostics à faire ; en allant plus loin nous allons trouver le composant à changer 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4717399c-d6df-4de8-ac4b-ec33d2dd26cb)
 
@@ -28,6 +34,7 @@ https://www.spareka.fr/comment-reparer/electromenager/plaques-de-cuisson/pourquo
 https://mesnotices.20minutes.fr/pieces-detachees-electromenager/panne/plaque/la-plaque-induction-ne-chauffe-plus;5119.html
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3c4bd066-a804-40f4-9c86-b3a223227363)
+
 
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
