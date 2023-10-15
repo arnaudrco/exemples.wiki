@@ -4,6 +4,16 @@
 
 EN COURS 
 
+# Problème électrique
+
+Fonctionne mais l'interrupteur on off ne jour plus son rôle : reste tout le temps en ouvert sur on
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/535cd1e9-dc8a-4267-aaf3-28c2712a3fa4)
+
+Une des plaques ne fonctionne plus
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/de4959e9-9921-40d6-9589-675b376bdd42)
+
 
 
 # Sauver ma plaque à induction
