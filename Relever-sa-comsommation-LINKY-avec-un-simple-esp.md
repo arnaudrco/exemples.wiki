@@ -90,6 +90,8 @@ On peut faire plus compliqué. Le montage décrit dans le site https://miniproje
 
 Nous avons maintenant l'information de notre consommation. Nous pouvons aller plus loin en suivant notre consommation avec un serveur : enedis pour le compteur linky ou notre propre serveur avec Home Assistant ou Domoticz
 
+
+1. [Router-solaire](https://github.com/arnaudrco/exemples/wiki/Router-solaire)
 * [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 * [Lampe connectée](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
 * [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
