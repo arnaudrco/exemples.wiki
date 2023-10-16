@@ -22,7 +22,7 @@ J'ai une plaque sur les trois qui fonctionne encore ; je n'ai pas trouvé de tut
 
 # Faire un diagnostic
 
-Les diagnostics des constructeurs concluent souvent : il faut tout changer ; j'ai trouvé de nombreux tutos sur les diagnostics à faire ; en allant plus loin nous allons trouver le composant à changer 
+Je suis très déçu par les sites de réparation des entreprises spécialisées. Les diagnostics des constructeurs concluent souvent : il faut tout changer ; par contre j'ai trouvé de nombreux tutos sur les diagnostics à faire ; en allant plus loin nous allons trouver le composant à changer 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4717399c-d6df-4de8-ac4b-ec33d2dd26cb)
 
