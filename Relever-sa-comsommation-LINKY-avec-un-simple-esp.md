@@ -10,14 +10,14 @@ Il faut un opto coupleur et un esp contenant TASMOTA ; en reliant L1 L2 j'obtien
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/551328b8-9b69-4a64-bb62-2813f0e31e51)
 
-Amusez à lire votre consommation avec votre linky et un module du commerce esp32 
-
-![image](https://user-images.githubusercontent.com/90700891/216813110-4615a096-0d86-45c9-92c9-67f2f46b4efe.png)
 
 J'utilise une LED et un opto-coupleur ; l'opto-coupleur est relié sur L1 L2, le fil court de la diode LED est relié pin 1 de l'opto-coupleur , le fil long (+) pin 2 ; pas besoin de plus de composants !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3f0e128e-8c09-4d04-9047-e32aee44eb03)
 
+Amusez à lire votre consommation avec votre linky et un module du commerce esp32 
+
+![image](https://user-images.githubusercontent.com/90700891/216813110-4615a096-0d86-45c9-92c9-67f2f46b4efe.png)
 
 ## avec un module SONOFF
 
