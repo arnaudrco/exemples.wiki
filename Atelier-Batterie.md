@@ -18,7 +18,9 @@ La trottinette électrique utilise un pack  d'éléments standards assembles dan
 
 Une installation de soudeuse à point réglable par impulsions a également été installé à demeure 
 
-# soudeuse à point réglable par impulsions
+# soudeuse à point du Proto
+
+Il faut plus de 100 A de courant. C'est une soudeuse à point réglable par impulsion branchée sur une batterie de voiture 42 Ah capable de gérer des pointes de courant pour le démarreur de plus de 150 A.
 
 ![image](https://user-images.githubusercontent.com/90700891/227153222-f37ec97b-5c9d-422e-8c10-60a2b5db2028.png)
 
