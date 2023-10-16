@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+Le Siom a organisé avec le Repair Café Orsay la 13e édition de la Fête de la Récup’ le dimanche 15 octobre 2023.
+
+https://www.repaircafe-orsay.org/fete-de-la-recup-avec-le-siom/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0b25629c-fdec-4c24-be94-d8a4ddfbb67b)
+
 Nous avons maintenant le droit d'installer un conteneur de collecte d'objets à la plateforme de Villejust, de récupérer les objets qui seront déposés dans ce bac, de les réparer, de faire ce que l'on veut des objets réparés et de redonner au SIOM les objets pas réparables ou ceux sur lesquels on aura prélevé des pièces détachées. Notre objectif est d'inculquer un réflexe "réparation", former des gens à la réparation, et d'aider des personnes qui en ont besoin avec les objets réparés
 
 Le repair café regarde quels objets récupérer, comment les récupérer et que faire des objets réparés. Nous allons maintenant concrétiser ce beau projet avec des listes d'objets que nous voulons réparer ou écarter comme les imprimantes : les constructeurs ont ajoutés trop d'obstacles aux réparateurs. Nous trions les objets qui fonctionnent ou pas. Ceux qui ne fonctionnent pas seront réparables ou non. Une partie servira pour des pièces détachées.
