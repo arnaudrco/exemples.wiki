@@ -46,6 +46,7 @@ Mon compteur doit passer du mode "historique" au mode standard. Pour ENEDIS : Po
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a05bde96-19d4-4792-b8dd-842303440650)
 
+pour le fournisseur [totalenergies](https://www.totalenergies.fr/clients/ma-conso/mon-compteur-linky/gestion-de-la-tic)
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
 
