@@ -2,6 +2,12 @@
 
 Les batteries électriques sont de plus en plus présentes dans notre quotidien. Nous avions déjà commencé lors de la journée zéro déchet à faire de la récupération pour les éléments non endommagés et à réparer l’électronique de commande. Nous avons 2 soudeuses à point pour assembler des éléments au lithium. Il est déjà possible de recharger des piles alcalines classiques avec des chargeurs à impulsion ( [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) comme pour les batteries au plomb). Pour les éléments au lithium rechargeables qui sont endommagés, cela marche aussi !
 
+![image](https://user-images.githubusercontent.com/90700891/198523861-ffee6f81-1d6e-445f-982d-e91c13f8b7ba.png)
+
+Elements 18650 assemblés
+
+![image](https://user-images.githubusercontent.com/90700891/198523994-25b4ad7d-2528-44b9-b8b7-c34d36f26e70.png)
+
 # trottinette électrique
 
 La trottinette électrique utilise un pack  d'éléments standards assembles dans un boîtier étanche. Le montage n'est pas facile mais nous avons une soudeuse spéciale (soudure par point) pour les fixer qui fait des étincelles ! 
