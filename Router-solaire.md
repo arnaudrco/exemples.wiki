@@ -38,6 +38,11 @@ J'ai du modifier la vitesse du Linky de 9600 à 1200 bauds pour mon modèle. La 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d988fa0a-244e-4d9a-95ed-0b14251b45b5)
 
+En modifiant la vitesse les données Linky apparaissent
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/89bcc9ce-7164-41e7-9e32-82487b301ef5)
+
+
 
 [Reférence](https://f1atb.fr/index.php/fr/2023/09/25/capteur-linky-pour-routeur-photovoltaique/)
 
