@@ -6,7 +6,7 @@ EN COURS
 
 # Problème électrique
 
-Fonctionne mais l'interrupteur on off ne jour plus son rôle : reste tout le temps en ouvert sur on
+Fonctionne mais l'interrupteur on off ne jour plus son rôle : reste tout le temps en ouvert sur on >> la réparation était facile en changeant l'interrupteur et la plaque remarche.
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/535cd1e9-dc8a-4267-aaf3-28c2712a3fa4)
 
