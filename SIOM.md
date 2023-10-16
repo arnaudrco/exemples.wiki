@@ -77,13 +77,14 @@ http://www.siom.fr/appel-a-projets-participatifs/
 
 ![image](https://user-images.githubusercontent.com/90700891/198252728-cfb8d2d3-c960-4439-bdb5-7689ccb1a792.png)
 
-Atelier batterie ( Maxime )
-
-![image](https://user-images.githubusercontent.com/90700891/198523861-ffee6f81-1d6e-445f-982d-e91c13f8b7ba.png)
-
-Elements 18650 assemblés
-
-![image](https://user-images.githubusercontent.com/90700891/198523994-25b4ad7d-2528-44b9-b8b7-c34d36f26e70.png)
-
 Le site est participatif ; pour ajouter des ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+
+
+Pages connexes :
+*  [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
+*  [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+*  [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
+*  [BMS pour batterie de vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+*  [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie)
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
