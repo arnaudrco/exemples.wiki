@@ -18,6 +18,11 @@ Nous connectons PIN 26 le LINKY
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/639fd6b4-43e8-4f53-811d-f639692b6b06)
 
+Une fois connecté, les informations brutes sont affichées 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1028e887-014d-47b7-b272-4299aef81e5e)
+
+
 ## Test Linky
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6e9de0a3-9e11-43c1-8c9c-71dfc20022e9)
