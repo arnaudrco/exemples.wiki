@@ -23,10 +23,11 @@ Une fois connecté, les informations brutes sont affichées
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1028e887-014d-47b7-b272-4299aef81e5e)
 
 
-## Test Linky
+## Test 
+
+avec une sonde ampèremétrique, tension et courant sont affichés 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6e9de0a3-9e11-43c1-8c9c-71dfc20022e9)
-
 
 " Sur certaines configurations, lors de la compilation, il y a une erreur de librairie inexistante :…..include <hwcrypto/sha.h>
 Avec un editeur de texte, ouvrez le fichier dans vos bibliothèques Arduino C:\Users\Utilisateur\Documents\Arduino\libraries\RemoteDebug\src\utility\Websockets.cpp. Le début de l’adresse peut changer suivant l’utilisateur. Retrouvez le dossier Arduino pour localiser le fichier dans les sous-dossiers. A la ligne 42, remplacez : #include <hwcrypto/sha.h> par #include <esp32/sha.h> "
