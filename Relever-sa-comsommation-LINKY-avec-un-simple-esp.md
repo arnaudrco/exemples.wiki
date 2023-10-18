@@ -19,6 +19,8 @@ Amusez à lire votre consommation avec votre linky et un module du commerce esp3
 
 ![image](https://user-images.githubusercontent.com/90700891/216813110-4615a096-0d86-45c9-92c9-67f2f46b4efe.png)
 
+Le Linky n'est pas très simple  : la vitesse est de 9600 bauds (mode "standard") et 1200 bauds sur le Linky en mode "historique" 
+
 ## avec un module SONOFF
 
 Amusez à lire votre consommation avec votre linky et un module du commerce SONOFF 
