@@ -2,6 +2,8 @@
 
 # Segway de Francis
 
+Engin à deux roues motorisées avec pilotage avec capteur IR et deux servomoteurs dont le potentiomètre est débrayé afin d'être multitours et pilotables en vitesse et sens de rotation.
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3d78f7b7-5463-4c1d-a69d-b9f5580fcb05)
 
 Les roues sont faites avec des compacts disques de récupération et des bandes noires pour faire de l’odométrie.
