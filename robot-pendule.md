@@ -1,0 +1,53 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
+
+# Segway de Francis
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3d78f7b7-5463-4c1d-a69d-b9f5580fcb05)
+
+Les roues sont faites avec des compacts disques de récupération et des bandes noires pour faire de l’odométrie.
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/fc99f579-4733-467f-9b11-6a40dd2b3e82)
+
+
+
+# robot pendule de Gilles 
+
+Peut-on tenir en équilibre sur 2 roues ? oui avec un peu d'électronique !
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/63dfe6d9-d17a-4837-a77d-9f4f711e3915)
+
+
+Le robot équilibriste se maintient droit avec seulement 2 roues : c'est un "pendule inversé" réalisé par Gilles D en version moteur DC 
+
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/6045b667-459b-44fa-9b4f-e7e6fedfad06)
+
+Version avec moteur pas à pas
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/44f1b367-aa6f-43fa-ae70-1c46e540bde7)
+
+
+
+
+Pages connexes:
+
+* [Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
+* [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
+* [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
+* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+***
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
