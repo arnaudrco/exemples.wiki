@@ -171,8 +171,7 @@ https://www.anumby.org/pv-routeur/
 https://ptiwatt.kyna.eu/post/2022/07/09/Construction-d-un-Power-Router-pas-%C3%A0-pas
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b5a64377-ee9d-427c-b40b-b82a0048de53)
 4) wikipedia [pince ampèremétrique](https://fr.wikipedia.org/wiki/Pince_amp%C3%A8rem%C3%A9trique)
-5 ) Merci à Ryan McLaughlin pour sa description du triac :
-https://web.archive.org/web/20091212193047/http://www.arduino.cc:80/cgi-bin/yabb2/YaBB.pl?num=1230333861/15
+
 
 Pages connexes:
 
