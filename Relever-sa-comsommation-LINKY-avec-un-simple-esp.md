@@ -2,7 +2,9 @@
 
 Commencer une installation complète de [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) n'est pas facile. J'ai réalisé un appareil de mesure autonome pour regarder travailler le Linky et relever les informations ; il n'y a pas de logiciel à développer : je paramètre une version de TASMOTA bien pratique et la sonde opto-coupleur a été simplifiée au maximum
 
-# capteur esp 
+# capteur esp avec LINKY en mode "standard"
+
+https://github.com/arnaudrco/exemples/wiki/Router-solaire
 
 Le LINKY est à mettre en mode standard ; construire un opto-coupleur un peu plus élaboré ; à lire sur Routeur Solaire 
 
