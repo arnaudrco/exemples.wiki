@@ -4,7 +4,7 @@ Comment avons nous réparé tous les appareils électroniques et électroménage
 
 # Micro onde et alimentation à découpage
 
-Tous les jours des appareils sont jetés et certains repair cafés les refusent. Il faut être attentif à l'appareil et prendre des précautions électriques. Nous avons réparé de nombreux appareils avec des alimentations de puissance comme les micro-ondes : plus d'une vingtaine de micro-ondes dans notre base et encore certaines réparations élémentaires n'ont même pas été notées !
+Tous les jours des appareils sont jetés et certains repair cafés les refusent. Il faut être attentif à l'appareil et prendre des précautions électriques. Nous avons réparé de nombreux appareils avec des alimentations de puissance comme les micro-ondes : plus d'une vingtaine de micro-ondes dans notre base et encore certaines réparations élémentaires n'ont même pas été notées dans [réparer-un-micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde) !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/db11995c-1f7e-4612-b767-c0febc674a45)
 
@@ -19,6 +19,7 @@ Avec un fusible ou un magnétron il repart
 A regarder dans les références en fin de page
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/21aa2c44-f48a-4270-a156-2ba3949fd6fc)
+
 
 # Radio réparée
 
@@ -341,6 +342,7 @@ https://www.youtube.com/watch?v=JUtZB_2ljE0&list=RDCMUCVqmChrQTH3dvqqo9H3nhhA&in
 
 Pages connexes :
 
+* [ Réparer-un-micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
