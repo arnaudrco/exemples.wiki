@@ -12,7 +12,11 @@ Quelquefois c'est assez mystérieux !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e171165a-d4a9-4c80-ab32-db5f6b93709c)
 
-A regarder dans les références 
+Avec un fusible ou un magnétron il repart
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/7eaf9bf4-66e7-44cf-9023-43c3f3fcc5a5)
+
+A regarder dans les références en fin de page
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/21aa2c44-f48a-4270-a156-2ba3949fd6fc)
 
