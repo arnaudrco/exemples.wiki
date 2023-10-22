@@ -37,6 +37,7 @@ Voici la pièce qui a servi de remplacement pour moins de 2€ !
 
 Pages connexes :
 
+* [ Électroménager ](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
