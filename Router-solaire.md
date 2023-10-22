@@ -2,7 +2,7 @@
 
 Cette page ne présente pas d'originalité ; les montages ont été fait en suivant les tutos donnés en référence mais je propose de commencer par une version arduino avec une boucle de courant (ref 2) et une réalisation de mesure pour regarder travailler le Linky avec [Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp) 
 
-Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
+Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension-simple-uxi) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
 
 # Utilisation de LINKY
 
