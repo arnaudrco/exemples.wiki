@@ -2,11 +2,11 @@
 
 Cette page ne présente pas d'originalité ; les montages ont été fait en suivant les tutos donnés en référence mais je propose de commencer par une version arduino avec une boucle de courant (ref 2) et une réalisation de mesure pour regarder travailler le Linky avec [Relever-sa-comsommation-LINKY-avec-un-simple-esp](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp) 
 
+Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
+
 # Utilisation de LINKY
 
 Le Linky n'est pas très simple  : je propose des modifications mineures pour avoir un fonctionnement pour passer la vitesse de 9600 (mode "standard") à 1200 bauds sur le Linky en mode "historique" , supprimer le debug à distance, simplification de l'opto-coupleur réduit à 2 composants : cela marche mais j'ai commencé par une pince ampèremétrique sur le compteur avant d'utiliser le Linky
-
-Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
 
 "Le Linky donne toute les 2s, la puissance instantanée apparente soutirée SINSTS, la puissance instantanée apparente injectée SINSTI, mais ce qui nous intéresse le plus, c’est la puissance active en W qui n’est pas fournie. Néanmoins, en analysant l’énergie en Wh, EAST et EAIT, on a une mesure de la puissance active moyenne sur une longue période.
 
