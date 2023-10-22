@@ -4,7 +4,7 @@ Comment avons nous réparé tous les appareils électroniques et électroménage
 
 # Micro onde et alimentation à découpage
 
-Tous les jours des appareils sont jetés et certains repair café les refusent. Il faut être attentif à l'appareil et prendre des précautions électrique. Nous avons réparé de nombreux appareils avec des alimentations de puissance comme les micro-ondes : plus de 30 dans notre base et encore certaines réparations élémentaires n'ont même pas été notées !
+Tous les jours des appareils sont jetés et certains repair cafés les refusent. Il faut être attentif à l'appareil et prendre des précautions électriques. Nous avons réparé de nombreux appareils avec des alimentations de puissance comme les micro-ondes : plus d'une vingtaine de micro-ondes dans notre base et encore certaines réparations élémentaires n'ont même pas été notées !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/db11995c-1f7e-4612-b767-c0febc674a45)
 
