@@ -326,7 +326,9 @@ Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé
 
 ##  alimentation à découpage
 
-Les vidéos de réparations que j'ai trouvées intéressantes (Gilles) :
+![image](https://github.com/arnaudrco/exemples/assets/90700891/67425cf7-226a-4ac0-b86c-19fa66fb6cb4)
+
+Les vidéos de réparations que j'ai trouvées intéressantes (Gilles) ; elles sont vraiment savoureuses à écouter :
 
 https://www.youtube.com/watch?v=1lnsS_6QuEc  (alim à découpage)
 
