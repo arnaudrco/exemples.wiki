@@ -310,6 +310,14 @@ Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e810c3c4-0c9d-4f1e-8aff-01cd15a8bfeb)
 
+##  alimentation à découpage
+
+Les vidéos de réparations que j'ai trouvées intéressantes (Gilles) :
+
+https://www.youtube.com/watch?v=1lnsS_6QuEc  (alim à découpage)
+
+https://www.youtube.com/watch?v=JUtZB_2ljE0&list=RDCMUCVqmChrQTH3dvqqo9H3nhhA&index=4
+
 Pages connexes :
 
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
