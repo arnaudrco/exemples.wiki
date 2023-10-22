@@ -50,6 +50,8 @@ En modifiant la vitesse les données Linky apparaissent
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/89bcc9ce-7164-41e7-9e32-82487b301ef5)
 
+### passage du mode "historique" au mode "standard"
+
 Mon compteur doit passer du mode "historique" au mode standard. Pour ENEDIS : Pour passer son compteur Linky du mode historique au mode standard, il faut appeler votre Fournisseur d'Electricité, et demander le passage de votre compteur Linky en mode standard, en précisant qu’il s’agit de la prestation F185 auprès d'Enedis. Cette opération est gratuite et en général, le changement est effectué dans les 24 heures ouvrées."
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a05bde96-19d4-4792-b8dd-842303440650)
