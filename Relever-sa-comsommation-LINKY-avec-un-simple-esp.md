@@ -14,6 +14,12 @@ Le LINKY est à mettre en mode standard ; construire un opto-coupleur un peu plu
 
 ## avec un module esp32
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/12ad2065-f4d3-40f1-9a2d-4e12ef943fbd)
+
+Nous pouvons relever notre comsommation LINKY avec un simple esp relié au compteur Linky avec un opto-coupleur PC814 ! Pour aller plus loins consulter le [github](https://github.com/hallard/WeMos-TIC)
+
+![tasmota](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/tasmota.png)
+
 Il faut un opto coupleur et un esp contenant TASMOTA ; en reliant L1 L2 j'obtiens aussitôt les informations de LINKY par liaison Wifi ; le montage est économique 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/551328b8-9b69-4a64-bb62-2813f0e31e51)
@@ -61,10 +67,6 @@ SONOFF est à l'intérieur de la boite de fusible
 Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32 : nous relions les fils (blanc et rouge) L1 L2 venant du compteur Linky à gauche, l'entrée pin 23 de l'esp32 décode le signal 
 
 ![tele](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-tele.png)
-
-Nous pouvons relever notre comsommation LINKY avec un simple esp relié au compteur Linky avec un opto-coupleur PC814 ! Pour aller plus loins consulter le [github](https://github.com/hallard/WeMos-TIC)
-
-![tasmota](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/tasmota.png)
 
 Amusez vous à télécharger le logiciel Tasmota sur un esp en appuyant sur la touche "connect" ! Il faut un navigateur compatible avec "web browser" comme chromium. Brancher un esp sur prise USB et en même temps naviguer sur l'adresse https://jason2866.github.io/Tasmota-specials/
 
