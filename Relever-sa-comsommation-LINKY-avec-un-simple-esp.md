@@ -6,8 +6,7 @@ Commencer une installation complète de [Domotique](https://github.com/arnaudrco
 
 https://github.com/arnaudrco/exemples/wiki/Router-solaire
 
-Le LINKY est à mettre en mode [standard](https://github.com/arnaudrco/exemples/wiki/Router-solaire#passage-du-mode-historique-au-mode-standard) ; j'ai ajouté un opto-coupleur ; à lire sur Routeur Solaire 
-
+Le LINKY est à mettre en mode [standard](https://github.com/arnaudrco/exemples/wiki/Router-solaire#passage-du-mode-historique-au-mode-standard) ; j'ai ajouté un opto-coupleur ; à lire sur [Routeur Solaire](https://github.com/arnaudrco/exemples/wiki/Router-solaire)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/beb803c0-39a4-4b0b-b250-f60e8155c77f)
 
