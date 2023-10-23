@@ -33,7 +33,7 @@ Il faut un opto coupleur et un esp contenant TASMOTA ; en reliant L1 L2 j'obtien
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/551328b8-9b69-4a64-bb62-2813f0e31e51)
 
 
-J'utilise une LED et un opto-coupleur ; l'opto-coupleur est relié sur L1 L2, le fil court de la diode LED est relié pin 1 de l'opto-coupleur , le fil long (+) pin 2 ; si j'active le mode "PULLUP", pas besoin de plus de composants !
+J'utilise une LED et un opto-coupleur ; l'opto-coupleur est relié sur L1 L2, le fil court de la diode LED est relié pin 1 de l'opto-coupleur , le fil long (+) pin 2 ; si j'active le mode "PULLUP", pas besoin de plus de composants si je suis à vitesse lente 1200 bauds !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3f0e128e-8c09-4d04-9047-e32aee44eb03)
 
