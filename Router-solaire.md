@@ -79,11 +79,12 @@ version non encore testée ; la sonde est 30 € environ ; sur le site version "
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/63541bfd-970d-4c7f-95ad-950f1fdad43e)
 
-[Reférence](https://f1atb.fr/index.php/fr/2023/10/06/routeur-photovoltaique-simple-a-realiser/)
+[routeur-photovoltaique-simple-a-realiser](https://f1atb.fr/index.php/fr/2023/10/06/routeur-photovoltaique-simple-a-realiser/)
 
 Beaucoup de bibliothèques sont à installer ; les habitués du monde arduino vont dans outils > gérer les bibliothèques
 
-    RemoteDebug
+    PubSubClient
+    ArduinoJson
     OneWire
     DallasTemperature
 
