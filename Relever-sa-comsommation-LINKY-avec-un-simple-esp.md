@@ -10,6 +10,11 @@ Le LINKY est à mettre en mode [standard](https://github.com/arnaudrco/exemples/
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/beb803c0-39a4-4b0b-b250-f60e8155c77f)
 
+Le montage comprend un opto coupleur relié à un esp 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c3c95a88-de33-4352-b199-c8d4e94e9edf)
+
+
 # Capteur esp Tasmota en mode "historique"
 
 Le mode "historique" est celui par défaut ; le passage en mode "standard" est [ici](https://github.com/arnaudrco/exemples/wiki/Router-solaire#passage-du-mode-historique-au-mode-standard)
