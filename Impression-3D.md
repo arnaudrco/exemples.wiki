@@ -6,14 +6,10 @@ Comment réparer des appareils lorsque les pièces sont introuvables ? Un blende
 
 ![image](https://user-images.githubusercontent.com/90700891/218245804-642dd358-bdf0-46f5-8e84-2bdc9b49c9d7.png)
 
-
-
 https://www.repaircafe-orsay.org/impression-en-3d/
 
-
-
 Pages connexes :
-
+* [ Réalisations 3D](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
