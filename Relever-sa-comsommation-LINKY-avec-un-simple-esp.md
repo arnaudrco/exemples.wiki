@@ -18,7 +18,11 @@ Enedis donne un relevé toutes les 30 minutes. Avec un esp, le relevé est toute
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/43e0522a-8de9-4de4-b1de-280cab7f8fe3)
 
-Le montage est adapté suivant la longueur de cable ; pour un environnement bruité je préfère un condensateur de 2 nF à une résistance de 1200 ohms ; en réglant un mode particulier des broches esp (PULLUP) la résistance de 20 Kohms est optionnelle
+Le montage est adapté suivant la longueur de cable ; pour un environnement bruité je préfère un condensateur de 2 nF à une résistance de 1200 ohms 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2b2c90f0-894c-4db5-8f0f-eba33602c586)
+
+En réglant un mode particulier des broches esp (PULLUP) la résistance de 20 Kohms est optionnelle
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/bc5ce4f6-f2c8-48a6-8ebc-3e888e22f2dc)
 
