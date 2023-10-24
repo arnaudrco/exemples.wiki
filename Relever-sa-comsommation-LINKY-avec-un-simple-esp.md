@@ -14,7 +14,7 @@ Le montage comprend un opto coupleur relié à un esp
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c3c95a88-de33-4352-b199-c8d4e94e9edf)
 
-Enedis donne un relevé toutes les 30 minutes. Avec un esp, le relevé est toutes les 2 secondes et je visualise meme le fonctionnement ( créneaux tout ou rien de plus de 1000 W ) des radiateurs électriques. En vitesse lente 1200 bauds ( historique ) je n'ai pas besoin d'avoir un transistor
+Enedis donne un relevé toutes les 30 minutes. Avec un esp, le relevé est toutes les 2 secondes et je visualise meme le fonctionnement ( créneaux tout ou rien de plus de 1000 W ) des radiateurs électriques. En vitesse lente 1200 bauds ( historique ) je n'ai pas besoin d'avoir un transistor [capteur-esp-tasmota-en-mode-historique](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp#capteur-esp-tasmota-en-mode-historique)
 
 # Capteur esp Tasmota en mode "historique"
 
