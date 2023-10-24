@@ -14,7 +14,7 @@ Le montage comprend un opto coupleur relié à un esp
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c3c95a88-de33-4352-b199-c8d4e94e9edf)
 
-En vitesse lente 1200 bauds ( historique ) je n'ai pas besoin d'avoir un transistor
+Enedis donne un relevé toutes les 30 minutes. Avec un esp, je visualise meme le fonctionnement ( créneaux tout ou rien ) des radiateurs électriques. En vitesse lente 1200 bauds ( historique ) je n'ai pas besoin d'avoir un transistor
 
 # Capteur esp Tasmota en mode "historique"
 
