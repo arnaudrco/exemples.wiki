@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Panneau solaire de jardin
+
+La pose d'un panneau solaire de jardin est soumise à des ombres partielles défavorables à un bon rendement. Nouveau support en hauteur : Puissance doublée grâce a 2 planches de récupération, 4 écrous, un bout de corde. C'est un montage low tech.
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/91da8e3e-ebc3-4a38-b539-a0b920ad0bf0)
+
 # Panneau solaire pour parking
 
 Comment trouver un emplacement pour un panneau solaire ? Partout ! J'ai même vu un modèle pour parking
