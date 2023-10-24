@@ -72,7 +72,7 @@ SONOFF est à l'intérieur de la boite de fusible
 ![image](https://user-images.githubusercontent.com/90700891/215817420-1849cb23-dff4-45a4-8059-64c8cc3e4f2b.png)
 
 
-Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32 : nous relions les fils (blanc et rouge) L1 L2 venant du compteur Linky à gauche, l'entrée pin 23 de l'esp32 décode le signal 
+Ma première maquette était compliquée avec plein de fils. Amusez vous à lire votre consommation avec votre linky, un opto-coupleur PC817 et un simple esp32 : nous relions les fils (blanc et rouge) L1 L2 venant du compteur Linky à gauche, l'entrée pin 23 de l'esp32 décode le signal 
 
 ![tele](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/node-tele.png)
 
