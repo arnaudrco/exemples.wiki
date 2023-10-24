@@ -20,6 +20,10 @@ Enedis donne un relevé toutes les 30 minutes. Avec un esp, le relevé est toute
 
 Le montage est adapté suivant la longueur de cable ; pour un environnement bruité je préfère un condensateur de 2 nF à une résistance de 1200 ohms ; en réglant un mode particulier des broches esp (PULLUP) la résistance de 20 Kohms est optionnelle
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e8a3829b-b003-4633-99a5-c8c223f13066)
+
+Il faut modifier le code mais j'aime bien avoir une indication de fonctionnement de la liaison wifi : je fais clignoter la LED qui est présente sur mon esp ( broche 2 ou 22 suivant le modèle LED_BUILTIN ) ; très pratique d'avoir un bip toutes les 2 secondes lors de la transmission des données lorsque le wifi est connecté.
+
 # Capteur esp Tasmota en mode "historique"
 
 Le mode "historique" est celui par défaut ; le passage en mode "standard" est [ici](https://github.com/arnaudrco/exemples/wiki/Router-solaire#passage-du-mode-historique-au-mode-standard)
