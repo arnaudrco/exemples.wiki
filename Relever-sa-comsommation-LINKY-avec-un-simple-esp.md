@@ -16,6 +16,10 @@ Le montage comprend un opto coupleur relié à un esp
 
 Enedis donne un relevé toutes les 30 minutes. Avec un esp, le relevé est toutes les 2 secondes et je visualise meme le fonctionnement ( créneaux tout ou rien de plus de 1000 W ) des radiateurs électriques. En vitesse lente 1200 bauds ( historique ) je n'ai pas besoin d'avoir un transistor [capteur-esp-tasmota-en-mode-historique](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp#capteur-esp-tasmota-en-mode-historique)
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/43e0522a-8de9-4de4-b1de-280cab7f8fe3)
+
+Le montage est adapté suivant la longueur de cable ; pour un environnement bruité je préfère un condensateur de 2 nF à une résistance de 1200 ohms ; en réglant un mode particulier des broches esp (PULLUP) la résistance de 20 Kohms est optionnelle
+
 # Capteur esp Tasmota en mode "historique"
 
 Le mode "historique" est celui par défaut ; le passage en mode "standard" est [ici](https://github.com/arnaudrco/exemples/wiki/Router-solaire#passage-du-mode-historique-au-mode-standard)
