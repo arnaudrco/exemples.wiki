@@ -20,7 +20,7 @@ Enedis donne un relevé toutes les 30 minutes. Avec un esp, le relevé est toute
 
 Le montage est adapté suivant la longueur de cable ; pour un environnement bruité je préfère un condensateur de 2 nF à une résistance de 1200 ohms ; en réglant un mode particulier des broches esp (PULLUP) la résistance de 20 Kohms est optionnelle
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/e8a3829b-b003-4633-99a5-c8c223f13066)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bc5ce4f6-f2c8-48a6-8ebc-3e888e22f2dc)
 
 Il faut modifier le code mais j'aime bien avoir une indication de fonctionnement de la liaison wifi : je fais clignoter la LED qui est présente sur mon esp ( broche 2 ou 22 suivant le modèle LED_BUILTIN ) ; très pratique d'avoir un bip toutes les 2 secondes lors de la transmission des données lorsque le wifi est connecté.
 
@@ -32,7 +32,7 @@ Le mode "historique" est celui par défaut ; le passage en mode "standard" est [
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/12ad2065-f4d3-40f1-9a2d-4e12ef943fbd)
 
-Nous pouvons relever notre comsommation LINKY avec un simple esp relié au compteur Linky avec un opto-coupleur PC814 ! Pour aller plus loins consulter le [github](https://github.com/hallard/WeMos-TIC)
+Nous pouvons relever notre comsommation LINKY avec un simple esp relié au compteur Linky avec un opto-coupleur PC817 ! Pour aller plus loins consulter le [github](https://github.com/hallard/WeMos-TIC)
 
 ![tasmota](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/tasmota.png)
 
