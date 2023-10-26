@@ -215,6 +215,8 @@ une alimentation de PC de récupération et voici notre générateur de tension 
 
 # Moyens de contrôle des Muses et du Proto
 
+Projet en cours [Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
+
 ## oscillo de récupération
 
 [Etienne/Sylvain] étudier réparation de l’oscilloscope qui est au local
