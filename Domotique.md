@@ -39,9 +39,15 @@ esp-easy avec un GPS
 
 ## Tasmota
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ae2406c7-50b6-4eb7-96bb-b15223bb205c)
+
 Tasmota est très pratique pour relier des capteurs et les visualiser. Amusez-vous à connecter la sonde ampèremétrique [pzem](https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM) avec ses broches RX et TX sur une prise USB ou un module connecté
 
+### références
 
+sonde ampèremétrique [pzem](https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM)
+
+Tuto [compile-own-tasmota-firmware-on](https://blog.denninger.at/2020/compile-own-tasmota-firmware-on/)
 
 
 
