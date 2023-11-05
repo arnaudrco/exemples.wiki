@@ -214,6 +214,18 @@ Guy Séguier, Électronique de puissance, 7e édition, Paris, Dunod, 1999.
 
 https://fr.wikipedia.org/wiki/Convertisseur_Buck
 
+## formation repair cafe
+
+A lire  [ICI](http://repair-cafe-paris-05.ouvaton.org/w/lib/exe/fetch.php?media=formation:alim-sylvain-presentation.pdf)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3e15707a-548a-41b2-9e11-80edab9e9189)
+
+A lire  [ICI](https://academie.repaircafeparis.fr/images/imagesrcp/fichiersfiches/alimentations-decoupage.pdf)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e9a8771c-0690-4717-9806-ade269e576ed)
+
+
+
 
 Pages connexes :
 
