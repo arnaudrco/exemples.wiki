@@ -214,7 +214,13 @@ Guy Séguier, Électronique de puissance, 7e édition, Paris, Dunod, 1999.
 
 https://fr.wikipedia.org/wiki/Convertisseur_Buck
 
-## formation repair cafe
+pas facile de réparer les alimentations à decoupage  ; j'ai regardé d'un peu plus près le power-factor-correction (PFC) sur le blog
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8fc9e410-5f47-4802-b09b-cb924f5b4aac)
+
+https://www.a-m-c.com/fr/power-factor-correction-blog/
+
+## formations repair cafe
 
 A lire  [ICI](http://repair-cafe-paris-05.ouvaton.org/w/lib/exe/fetch.php?media=formation:alim-sylvain-presentation.pdf)
 
