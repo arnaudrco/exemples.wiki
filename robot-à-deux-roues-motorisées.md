@@ -10,6 +10,9 @@ Les roues sont faites avec des compacts disques de récupération et des bandes 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/fc99f579-4733-467f-9b11-6a40dd2b3e82)
 
+Voici le processeur puce MC146805 ou 68hc05
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9854c047-c6d7-46c2-94dc-9bf5f45fae08)
 
 
 # robot pendule de Gilles 
