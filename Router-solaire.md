@@ -4,6 +4,11 @@ Cette page ne présente pas d'originalité ; les montages ont été fait en suiv
 
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension-simple-uxi) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
 
+Prototype de routeur monté avec un arduino 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6878ecd7-0ec7-49bb-8e65-26b188cc9bab)
+
+
 # Utilisation de LINKY
 
 Le Linky n'est pas très simple  : je propose des modifications mineures pour avoir un fonctionnement pour passer la vitesse de 9600 (mode "standard") à 1200 bauds sur le Linky en mode "historique" , supprimer le debug à distance, simplification de l'opto-coupleur réduit à 2 composants en mode 1200 bauds : cela marche mais j'ai commencé par une pince ampèremétrique sur le compteur avant d'utiliser le Linky
