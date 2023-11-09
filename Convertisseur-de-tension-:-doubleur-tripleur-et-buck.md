@@ -254,6 +254,7 @@ Pages connexes :
 1. [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+2. [Afficheurs LVGL](https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
