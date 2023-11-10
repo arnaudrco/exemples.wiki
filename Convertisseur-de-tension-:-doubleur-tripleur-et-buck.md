@@ -9,6 +9,17 @@
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
 ***
+
+# Construire son alimentation
+
+C'est un projet collaboratif, l'idée originale est de Jérôme , Laurent et Gilles E pour l'ingénierie mécanique et Gilles D pour câblage phase 1 et tests initiaux. 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cc9707fe-1d63-4968-b7bf-df2ce4caf76d)
+
+## références
+
+[Générateurs-et-mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+
 # Augmenter une tension
 
 Pour des panneaux solaires, les courants peuvent être intenses et augmenter la tension va rendre l'installation plus simple ; doubler ou tripler la tension de sortie multiplie respectivement par 4 et par 9 la puissance transportée sans avoir de trop gros cables électriques ; avec une tension plus importante, la puissance transmise permet de maintenir en température une bouilloire ou en partie pour un chauffe eau.
