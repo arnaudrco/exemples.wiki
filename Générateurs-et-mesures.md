@@ -235,6 +235,7 @@ modèle avec générateur incorporé 2x100 MHz
 
 
 Pages connexes
+1. [Convertisseur-de-tension-:-doubleur-tripleur-et-buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 1. [Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 1. [Math](https://github.com/anumby-source/jouets/wiki/Math)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
