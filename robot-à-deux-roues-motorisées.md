@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
+# Odométrie
+
+Ce n'est pas si facile parce que les 2 moteurs ne sont pas identiques. J'ai voulu voir si un robot pouvait se diriger avec uniquement une roue codeuse ; avec des élastiques pour éviter les glissements et une petite correction de l’asymétrie des moteurs cela marche ; pour sortir d'un labyrinthe, rien de mieux que de compter ses pas !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/69e879ef-0a8e-4369-ba5d-7814dca56a68)
+
+Code disponible [ICI](https://github.com/anumby-source/developpement-voiture/tree/main/odometre)
+
 # Segway de Francis
 
 Engin à deux roues motorisées avec pilotage avec capteur IR et deux servomoteurs dont le potentiomètre est débrayé afin d'être multitours et pilotables en vitesse et sens de rotation.
