@@ -6,6 +6,12 @@ Ce n'est pas si facile parce que les 2 moteurs ne sont pas identiques. J'ai voul
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/69e879ef-0a8e-4369-ba5d-7814dca56a68)
 
+ ICACHE_RAM_ATTR avec un esp8266 pour mettre en ram la fonction isr
+
+j'ai simplifié avec un arrêt complet l'algorithme PID : erreur - erreur_précédente = 0
+
+commande = Kp * erreur + Ki * somme_erreurs + Kd * (erreur - erreur_précédente)
+
 Code disponible [ICI](https://github.com/anumby-source/developpement-voiture/tree/main/odometre)
 
 # Segway de Francis
