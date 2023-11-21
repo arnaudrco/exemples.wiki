@@ -6,11 +6,15 @@ Ce n'est pas si facile parce que les 2 moteurs ne sont pas identiques. J'ai voul
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/69e879ef-0a8e-4369-ba5d-7814dca56a68)
 
- ICACHE_RAM_ATTR avec un esp8266 pour mettre en ram la fonction isr
-
 j'ai simplifié avec un arrêt complet l'algorithme PID : erreur - erreur_précédente = 0
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/70cf8e38-4bc8-48ff-bcdf-02a3f811a9c3)
+
 commande = Kp * erreur + Ki * somme_erreurs + Kd * (erreur - erreur_précédente)
+
+Le capteur optique est branché sur une broche et crée une interruption ; pour le module esp8266 j'utilise ICACHE_RAM_ATTR pour mettre en ram la routine d'interruption ( isr ) 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/754be7bb-0098-43b0-a1d7-8ede001d27dc)
 
 Code disponible [ICI](https://github.com/anumby-source/developpement-voiture/tree/main/odometre)
 
