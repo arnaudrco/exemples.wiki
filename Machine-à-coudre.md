@@ -6,6 +6,8 @@ Pour cette machine PFAFF, il manquait juste un nettoyage avec de l'huile fine
 
 Du fil était coincé dans la navette
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d7a12251-2f30-43aa-be2e-0af1863811a8)
+
 Et voilà c'est reparti
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ec80d570-8343-431b-be9d-ccc4b9e6c013)
