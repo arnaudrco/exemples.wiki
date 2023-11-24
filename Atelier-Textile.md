@@ -50,11 +50,11 @@ Finies !
 
 
 Pages connexes :
+1. [Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre)
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-1. [Exemples](#Exemples)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudrehttps://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 * [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 * [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
 * [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
