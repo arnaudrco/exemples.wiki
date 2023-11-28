@@ -2,7 +2,8 @@
 
 un générateur de chaos est réalisable avec des circuits électroniques
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/d480a6e6-a3a0-4733-a9a0-a531f244ab69)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a4dd5766-efe7-48f4-af6f-d54e2ff84603)
+
 
 Simulateur de chaos de Laurent : Laurent prépare un simulateur de chaos avec une machine à godets 
 
