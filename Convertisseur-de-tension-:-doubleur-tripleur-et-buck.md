@@ -16,6 +16,10 @@ C'est un projet collaboratif, l'idée originale est de Jérôme , Laurent et Gil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cc9707fe-1d63-4968-b7bf-df2ce4caf76d)
 
+Une alimentation peut simuler un panneau solaire sommairement en réglant le limiteur de courant ; très pratique pour tester nos montages comme ici un limiteur de tension réglable avec un comparateur de tension ( lm741 ) en test
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/60a60463-3b14-4e9a-b066-92ec8ca391c6)
+
 ## références
 
 [Générateurs-et-mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
