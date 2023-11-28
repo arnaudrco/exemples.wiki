@@ -1,6 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Nous avons souvent des machines à coudre à réparer ; mais ce sont souvent des petites pannes ; il faut bien tourner la manivelle vers soi
+Nous avons souvent des machines à coudre à réparer ; mais ce sont souvent des petites pannes ; il faut bien tourner la manivelle vers soi comme indiqué par la flèche : amener  vers soi si vous la saisissez par en haut
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a03b552c-07c4-4362-9049-6de794634336)
 
 Pour cette machine PFAFF, il manquait juste un nettoyage avec de l'huile fine 
 
