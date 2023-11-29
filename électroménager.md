@@ -4,6 +4,8 @@ Comment avons nous réparé tous les appareils électroniques et électroménage
 
 # Machine à café
 
+A lire sur https://www.repaircafe-orsay.org/journee-marathon-du-samedi/
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b3e62d6c-a06c-4432-869f-b1240d22e704)
 
 # Micro onde et alimentation à découpage
