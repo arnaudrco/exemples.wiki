@@ -2,6 +2,10 @@
 
 Comment avons nous réparé tous les appareils électroniques et électroménagers ? Certains bénévoles demandent des explications sur un type de matériel : j'ajoute au fil de l'eau les références aux tutos ou des fiches à compléter sur des réussites  comme les [Plaques-à-induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction) 
 
+# Machine à café
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b3e62d6c-a06c-4432-869f-b1240d22e704)
+
 # Micro onde et alimentation à découpage
 
 Tous les jours des appareils sont jetés et certains repair cafés les refusent. Il faut être attentif à l'appareil et prendre des précautions électriques. Nous avons réparé de nombreux appareils avec des alimentations de puissance comme les micro-ondes : plus d'une vingtaine de micro-ondes dans notre base et encore certaines réparations élémentaires n'ont même pas été notées dans [réparer-un-micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde) !
