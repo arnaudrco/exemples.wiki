@@ -2,11 +2,8 @@
 
 Comment avons nous réparé tous les appareils électroniques et électroménagers ? Certains bénévoles demandent des explications sur un type de matériel : j'ajoute au fil de l'eau les références aux tutos ou des fiches à compléter sur des réussites  comme les [Plaques-à-induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction) 
 
-# Machine à café
+Dans repair café il y a aussi réparation des [machines à café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9) ! Ce n'est pas toujours simple ; mais cela ne fait pas peur aux réparateurs qui ne comptent plus leurs succès !
 
-A lire sur https://www.repaircafe-orsay.org/journee-marathon-du-samedi/
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/b3e62d6c-a06c-4432-869f-b1240d22e704)
 
 # Micro onde et alimentation à découpage
 
@@ -67,22 +64,6 @@ En remontant le circuit électrique je cherche la pièce à changer ou à déshy
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2f077f48-cc9d-4899-a2df-68fec35dfee5)
 
 Un bon coup de marteau et elle repart
-
-# Machine à café
-
-Quoi d'autre dit la publicité ? Elles sont souvent en panne. Les machines à café ont mauvaise réputation auprès des professionnels. Mais nous en sommes venus à bout et elle remarche !
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/e33a00a0-4e29-4105-bfbd-cda4efaec60e)
-
-La machine avait un défaut : elle ne s'allumait pas. Nous l'avons ouverte à Audiberti avec Daniel : le contact est abîmé
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/d94c9aaf-f981-450d-ae00-f587405dff72)
-
-Avec un peu de patience, la réparation est réussie !
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/b52cc839-309a-4efc-9c6b-c66facfed30c)
-
-il faut un peu de magie pour réussir cette superbe réparation !
 
 # Démontage des appareils
 
