@@ -1,10 +1,31 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
+
+# Machine à café
+
+Quoi d'autre dit la publicité ? Elles sont souvent en panne. Les machines à café ont mauvaise réputation auprès des professionnels. Mais nous en sommes venus à bout et elle remarche !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e33a00a0-4e29-4105-bfbd-cda4efaec60e)
+
+La machine avait un défaut : elle ne s'allumait pas. Nous l'avons ouverte à Audiberti avec Daniel : le contact est abîmé
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d94c9aaf-f981-450d-ae00-f587405dff72)
+
+Avec un peu de patience, la réparation est réussie !
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b52cc839-309a-4efc-9c6b-c66facfed30c)
+
+il faut un peu de magie pour réussir cette superbe réparation !
+
 La révélation autour d'une machine à café ?
 
-Lire l'article sur https://www.repaircafe-orsay.org/journee-marathon-du-samedi/
-
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0ca5773e-6df1-467e-9810-c3c1168aded8)
+
+
+A lire sur https://www.repaircafe-orsay.org/journee-marathon-du-samedi/
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b3e62d6c-a06c-4432-869f-b1240d22e704)
+
 
 Résistance HS ; réparation par Maxime avec Gilles ; pièce commandée
 
