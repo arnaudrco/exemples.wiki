@@ -18,8 +18,7 @@ Après correction de la résistance d'entrée, le signal est bien meilleur : Apr
 
 Le réglage THD est fixe dans le kit mais en remplaçant la résistance par un potentiomètre la forme d'onde triangle s'ajuste parfaitement
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/f1cd7335-efee-4f04-a88d-a17e87263c41)
-
+![image](https://github.com/arnaudrco/exemples/assets/90700891/94349c72-8232-4f92-a351-a009226799f8)
 
 
 ## Générateur de hautes fréquences
