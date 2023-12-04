@@ -1,6 +1,25 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
-Générateur de signaux
+# Générateur de signaux
+
+## Générateur de basses fréquences
+
+Il y a beaucoup de kits à monter. Le kit à base de XR2206 fournit des signaux carrés, triangles et sinus. Il est économique et facile à construire 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a307789e-0bde-4d33-a970-79597ac5d183)
+
+Test du module générateur BF xr2206  la sinusoïde a l'air d'un triangle. Et gros décalage DC . A revoir.
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6466c506-c7e9-4bca-b821-4cf78e0013f7)
+
+Après correction de la résistance d'entrée, le signal est bien meilleur : Après correction la composante continue, raie 0 , reste un peu mais les harmoniques 3,4 et 5 sont bien descendues.
+
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/d0bba499-e1bc-456a-b5c7-10907fec9cb2)
+
+
+## Générateur de hautes fréquences
+
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/23a9d19a-af51-4636-806a-b0d1949d81fb)
 
