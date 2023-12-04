@@ -56,6 +56,7 @@ une alimentation de PC de récupération et voici notre générateur de tension 
 
 
 Pages connexes
+1. [Convertisseur-de-tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 1. [Générateurs-et-mesures](https://github.com/arnaudrco/exemples/wiki/Générateurs-et-mesures)
 1. [Convertisseur-de-tension-:-doubleur-tripleur-et-buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 1. [Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
