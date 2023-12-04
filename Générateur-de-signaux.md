@@ -14,8 +14,12 @@ Test du module générateur BF xr2206  la sinusoïde a l'air d'un triangle. Et g
 
 Après correction de la résistance d'entrée, le signal est bien meilleur : Après correction la composante continue, raie 0 , reste un peu mais les harmoniques 3,4 et 5 sont bien descendues.
 
-
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d0bba499-e1bc-456a-b5c7-10907fec9cb2)
+
+Le réglage THD est fixe dans le kit mais en remplaçant la résistance par un potentiomètre la forme d'onde triangle s'ajuste parfaitement
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f1cd7335-efee-4f04-a88d-a17e87263c41)
+
 
 
 ## Générateur de hautes fréquences
