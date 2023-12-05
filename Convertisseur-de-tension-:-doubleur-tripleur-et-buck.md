@@ -1,4 +1,5 @@
-8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication  [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle
+ [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki)micro-python [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog ateliers numériques 
 
 * [PWM-et-MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Réalisations Énergie renouvelable](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
@@ -16,9 +17,13 @@ C'est un projet collaboratif, l'idée originale est de Jérôme , Laurent et Gil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cc9707fe-1d63-4968-b7bf-df2ce4caf76d)
 
-Que se passe-t-il si nous court-circuitons un panneau solaire m'a demandé Christophe ? Pas si simple de répondre. Ce n'est pas comme une prise de courant. Il n'y a pas de fusible qui saute. L'énergie est perdue si la tension devient trop faible. 
+## simuler un panneau solaire 
 
-Une alimentation peut simuler un panneau solaire sommairement en réglant un limiteur de courant ; très pratique pour tester nos montages comme ici un limiteur de tension réglable avec un comparateur de tension ( lm741 ) en test
+Que se passe-t-il si nous court-circuitons un panneau solaire m'a demandé Christophe ? Pas si simple de répondre. Ce n'est pas comme une prise de courant. Il n'y a pas de fusible qui saute. L'énergie est perdue si la tension devient trop faible. Une alimentation peut simuler un panneau solaire sommairement en réglant le limiteur de courant 
+
+## limiter en tension un panneau solaire
+
+très pratique pour tester nos montages : un limiteur de tension réglable avec un comparateur de tension ( lm741 ) 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/60a60463-3b14-4e9a-b066-92ec8ca391c6)
 
