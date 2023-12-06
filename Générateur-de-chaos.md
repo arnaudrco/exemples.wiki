@@ -10,7 +10,7 @@ Simulateur de chaos de Laurent : Laurent prépare un simulateur de chaos avec un
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f67c6806-7967-4ceb-976c-ec34acd5f46e)
 
 
-Là, l'idée était surtout la faisabilité avec du matériel simple. J'ai dû limiter le nombre de LEDs (godets) à 6 car en faisant du pwm à la main + les calculs + les mouvements du moteur, j'avais de gros problèmes d'affichage. Clignotements.
+Message de Laurent : Là, l'idée était surtout la faisabilité avec du matériel simple. J'ai dû limiter le nombre de LEDs (godets) à 6 car en faisant du pwm à la main + les calculs + les mouvements du moteur, j'avais de gros problèmes d'affichage. Clignotements.
 Mais 6 godets suffisent déjà pour avoir du chaos.
 Sur la photo, la version sur plaque me permet de jouer avec les valeurs et de tester le soft.
 Et je suis en train de faire une version qui va tourner. Mais il faut que j'alimente le montage via la base fixe. C'est pas si simple que cela... Ce n'est pas encore fini.
