@@ -35,6 +35,8 @@ Il n’a pas été choisi de remplacer la pièce entière : le contacteur intern
 Voici la pièce qui a servi de remplacement pour moins de 2€ !
 ![image](https://user-images.githubusercontent.com/90700891/198319118-8f21c2d9-18cd-4d15-a022-7ee147b17c5a.png)
 
+A lire sur https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager#micro-onde
+
 Pages connexes :
 
 * [ Électroménager ](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
