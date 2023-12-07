@@ -9,3 +9,11 @@ Telemetre laser
 
 https://github.com/arnaudrco/exemples/tree/main/telemetre_vl53l0x_oled
 
+# référence
+
+Capteur de distance laser à temps de vol (ToF) VL53L0X
+
+https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2
+
+
+
