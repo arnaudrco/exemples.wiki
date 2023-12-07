@@ -1,12 +1,20 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Vous avez des jouets inutilisés, des jouets anciens ou devenus obsoletes ? Jouets [FESTISOL](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+Vous avez des jouets inutilisés, des jouets anciens ou devenus obsolètes ? Il faut un peu de temps mais c'est possible ; ici nous avons remplacer la télécommande perdue par une nouvelle télécommande par IR 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/dfa69a56-f553-4dce-9cce-de7c3886348f)
+
+A lire sur [télécommande par IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+
+
+Jouets [FESTISOL](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 
 n'hésitez pas à venir les apporter au Repair café Orsay
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/25b752e6-f54f-4dac-8128-6ce3aed7e04d)
 
 
+1. [télécommande par IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 1. [Jouets à construire](https://github.com/anumby-source/jouets/wiki)
 1. [Jeux anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
