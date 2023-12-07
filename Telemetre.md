@@ -2,6 +2,14 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+Comment mesurer une distance pour un appareil ? les capteurs à ultrasons sont très pratiques ; j'ai essayé un composant miniature pour calculer la distance 
+
+
+Uploading telemetre.mp4…
+
+
+
+
 Telemetre laser 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/81cc572a-b916-4dc6-a42f-3a9e503c39aa)
