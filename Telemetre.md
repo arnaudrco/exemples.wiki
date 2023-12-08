@@ -10,17 +10,14 @@ https://github.com/arnaudrco/exemples/assets/90700891/d94c2cdd-2085-4fb2-b3aa-83
 
 Telemetre laser 
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/81cc572a-b916-4dc6-a42f-3a9e503c39aa)
-
 
 Code disponible [ici](https://github.com/arnaudrco/exemples/tree/main/telemetre_vl53l0x_oled)
 
 # référence
 
-Capteur de distance laser à temps de vol (ToF) VL53L0X
+Le code utilise le Capteur de distance laser à temps de vol (ToF) VL53L0X [VL53L0X](https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2)
 
-https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2
-
+![image](https://github.com/arnaudrco/exemples/assets/90700891/81cc572a-b916-4dc6-a42f-3a9e503c39aa)
 
 1. [Générateur-de-signaux](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux)
 1. [Convertisseur-de-tension-:-doubleur-tripleur-et-buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
