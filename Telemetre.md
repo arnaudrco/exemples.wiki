@@ -15,7 +15,7 @@ Code disponible [ici](https://github.com/arnaudrco/exemples/tree/main/telemetre_
 
 # référence
 
-Le code utilise le Capteur de distance laser à temps de vol (ToF) VL53L0X [VL53L0X](https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2)
+Le code utilise le [Capteur de distance laser à temps de vol (ToF) VL53L0X](https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/81cc572a-b916-4dc6-a42f-3a9e503c39aa)
 
