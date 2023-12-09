@@ -13,7 +13,11 @@ Telemetre laser
 
 Code disponible [ici](https://github.com/arnaudrco/exemples/tree/main/telemetre_vl53l0x_oled)
 
-J'ai commencer le schéma
+J'ai commencé le schéma pour le composant Adafruit
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3464ba73-f850-4259-a045-bc2f99a0097b)
+
+Schéma sans afficheur
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4fe5102e-0f54-43b6-ba9c-453386592d03)
 
