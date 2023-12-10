@@ -31,7 +31,7 @@ Schéma sans afficheur
 
 Le code utilise le [Capteur de distance laser à temps de vol (ToF) VL53L0X](https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/81cc572a-b916-4dc6-a42f-3a9e503c39aa)
+
 
 1. [Générateur-de-signaux](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux)
 1. [Convertisseur-de-tension-:-doubleur-tripleur-et-buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
