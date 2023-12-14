@@ -26,12 +26,21 @@ Cheminée dans une chambre : la photo a été prise le matin, le conduit est enc
 
 # Référence
 
-1) Mise à disposition d’une caméra thermographique et d’appareils de mesures pour ALEC [ici](https://alec-sudparisienne.org/particuliers/mise-a-disposition-dune-camera-thermographique-et-dappareils-de-mesures/)
+## 1) Mise à disposition d’une caméra thermographique et d’appareils de mesures pour ALEC [ici](https://alec-sudparisienne.org/particuliers/mise-a-disposition-dune-camera-thermographique-et-dappareils-de-mesures/)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ef3681a2-a95b-4f6a-b3c8-b61113f0a756)
 
 
 "Toitures non-isolées, menuiseries peu performantes, ponts thermiques en façade, fuite d’air…, la caméra thermographique est un outil qui vous permettra de prioriser vos actions de rénovation énergétique. Par la suite, un Conseiller Info Energie pourra analyser les clichés obtenus et vous accompagner dans votre projet de rénovation."
+
+## 2) Mise à disposition d’une caméra thermographique par une Mairie 
+
+"Il faisait beau ce jour-là. Mais seulement 4°C dehors. Parfait pour « voir » les pertes thermiques, de l’intérieur comme de l’extérieur. La personne à la mairie ne m’avait pas expliqué le fonctionnement de tous les boutons de la caméra, donc je n’ai pas pu utiliser toutes les fonctionnalités de ce petit ordinateur traqueur de fuites d’air.
+Mais ce que j’ai vu m’a suffi pour comprendre que ma maison était plutôt… mal isolée ! Contrairement à ce que je pensais."
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cb336190-de91-4d5f-b014-a9e3fa960dca)
+
+https://www.consoglobe.com/utiliser-camera-thermique-fait-froid-dans-le-dos-cg
 
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
