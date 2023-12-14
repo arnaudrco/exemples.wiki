@@ -2,15 +2,19 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Maîtrise de l'Energie (ADEME), le toit est responsable d'une grande partie des pertes thermiques. Je me suis amusé à faire des mesures
+
 # Capteur thermique
 
-Premiers essais de caméra thermique commerciale. Avec la pluie les contrastes thermiques sont lavés mais je visualise les fuites thermiques à l'intérieur
+La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante. Pour un logement social, nous avons mesurer la température des pièces et la température des parois avec un capteur qui donne la température ( comme les thermomètres frontaux )
 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/277f4ed1-abb6-4bdd-a3f9-3b60034993c1)
 
 
 # Camera thermique en intérieur
+
+Premiers essais de caméra thermique commerciale. Avec la pluie les contrastes thermiques sont lavés mais je visualise les fuites thermiques à l'intérieur
 
 Fuite thermique dans un plafond : certaines zones sont très froides par manque d'isolation
 
