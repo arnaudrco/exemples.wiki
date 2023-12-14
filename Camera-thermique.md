@@ -2,6 +2,11 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# Capteur thermique
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/277f4ed1-abb6-4bdd-a3f9-3b60034993c1)
+
+
 # Camera thermique en intérieur
 
 Fuite thermique dans un plafond : certaines zones sont très froides par manque d'isolation
