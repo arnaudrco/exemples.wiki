@@ -26,10 +26,11 @@ Cheminée dans une chambre : la photo a été prise le matin, le conduit est enc
 
 # Référence
 
-## 1) Mise à disposition d’une caméra thermographique et d’appareils de mesures pour ALEC [ici](https://alec-sudparisienne.org/particuliers/mise-a-disposition-dune-camera-thermographique-et-dappareils-de-mesures/)
+## 1) Mise à disposition d’une caméra thermographique par ALEC 
+
+A lire [ici](https://alec-sudparisienne.org/particuliers/mise-a-disposition-dune-camera-thermographique-et-dappareils-de-mesures/)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ef3681a2-a95b-4f6a-b3c8-b61113f0a756)
-
 
 "Toitures non-isolées, menuiseries peu performantes, ponts thermiques en façade, fuite d’air…, la caméra thermographique est un outil qui vous permettra de prioriser vos actions de rénovation énergétique. Par la suite, un Conseiller Info Energie pourra analyser les clichés obtenus et vous accompagner dans votre projet de rénovation."
 
