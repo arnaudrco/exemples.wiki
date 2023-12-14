@@ -4,6 +4,9 @@
 
 # Capteur thermique
 
+Premiers essais de caméra thermique commerciale. Avec la pluie les contrastes thermiques sont lavés mais je visualise les fuites thermiques à l'intérieur
+
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/277f4ed1-abb6-4bdd-a3f9-3b60034993c1)
 
 
@@ -21,6 +24,14 @@ Cheminée dans une chambre : la photo a été prise le matin, le conduit est enc
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/thermique/chambre.jpg)
 
+# Référence
+
+1) Mise à disposition d’une caméra thermographique et d’appareils de mesures pour ALEC [ici](https://alec-sudparisienne.org/particuliers/mise-a-disposition-dune-camera-thermographique-et-dappareils-de-mesures/)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ef3681a2-a95b-4f6a-b3c8-b61113f0a756)
+
+
+"Toitures non-isolées, menuiseries peu performantes, ponts thermiques en façade, fuite d’air…, la caméra thermographique est un outil qui vous permettra de prioriser vos actions de rénovation énergétique. Par la suite, un Conseiller Info Energie pourra analyser les clichés obtenus et vous accompagner dans votre projet de rénovation."
 
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
