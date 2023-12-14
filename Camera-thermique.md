@@ -13,7 +13,7 @@ La température des parois a une grande influence sur la température ressentie 
 
 le capteur
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/6ce1ee13-41c2-48cb-aa8e-7539c9f662d1)
+![image](https://github.com/arnaudrco/exemples/assets/90700891/af4c865d-5a73-4c08-ab45-c1b1213ebdb1)
 
 # Camera thermique en intérieur
 
