@@ -4,7 +4,7 @@
 
 Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Maîtrise de l'Energie (ADEME), le toit est responsable d'une grande partie des pertes thermiques. Je me suis amusé à faire des mesures
 
-# Capteur thermique
+# Mesure de température
 
 La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante. Pour un logement social, nous avons mesurer la température des pièces et la température des parois avec un capteur qui donne la température ( comme les thermomètres frontaux )
 
