@@ -11,6 +11,9 @@ La température des parois a une grande influence sur la température ressentie 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/277f4ed1-abb6-4bdd-a3f9-3b60034993c1)
 
+le capteur
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6ce1ee13-41c2-48cb-aa8e-7539c9f662d1)
 
 # Camera thermique en intérieur
 
