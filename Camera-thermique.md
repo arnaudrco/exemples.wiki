@@ -6,7 +6,12 @@ Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Ma�
 
 # Mesure de température
 
-La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante. Pour un logement social, nous avons mesurer la température des pièces et la température des parois avec un capteur qui donne la température ( comme les thermomètres frontaux )
+La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante.
+ 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/691dff8f-5776-4f4d-9352-2a703a2bc2ac)
+
+
+Pour un logement social, j'ai mesuré la température des pièces et la température des parois avec un capteur qui donne la température ( comme les thermomètres frontaux )
 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/277f4ed1-abb6-4bdd-a3f9-3b60034993c1)
