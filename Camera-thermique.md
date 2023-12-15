@@ -55,6 +55,15 @@ Mais ce que j’ai vu m’a suffi pour comprendre que ma maison était plutôt�
 
 https://www.consoglobe.com/utiliser-camera-thermique-fait-froid-dans-le-dos-cg
 
+## 3) quelle-temperature-ideale-a-la-maison
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/59bd517e-4539-4863-8332-7f55aab35869)
+ 
+
+https://www.choisir.com/energie/articles/116963/quelle-temperature-ideale-a-la-maison
+
+
+
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
