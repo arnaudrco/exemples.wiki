@@ -6,9 +6,12 @@ Comment mesurer une distance pour un appareil ? les capteurs à ultrasons sont t
 
 https://github.com/arnaudrco/exemples/assets/90700891/d94c2cdd-2085-4fb2-b3aa-83aae2a6ea27
 
+# Telemetre IR 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/27018a1c-1d02-4e0a-8016-d465d1e08205)
 
 
-Telemetre laser 
+# Telemetre laser 
 
 https://github.com/arnaudrco/exemples/assets/90700891/76e94f0a-159f-4795-bbe6-8c709d1455b5
 
