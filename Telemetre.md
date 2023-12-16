@@ -2,11 +2,15 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-Comment mesurer une distance pour un appareil ? les capteurs à ultrasons sont très pratiques ; j'ai essayé un composant miniature pour calculer la distance 
+Comment mesurer une distance pour un appareil ? les [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) à ultrasons sont très pratiques ; j'ai essayé des composants miniatures optiques pour calculer la distance 
 
 https://github.com/arnaudrco/exemples/assets/90700891/d94c2cdd-2085-4fb2-b3aa-83aae2a6ea27
 
 # Telemetre IR 
+
+Avec une mesure de la lumière réfléchie par une objet, j'ai une approximation de la proximité de l'objet
+
+Capteur de lumière ambiante numérique AP3216  capteur de distance de proximité,
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/27018a1c-1d02-4e0a-8016-d465d1e08205)
 
@@ -35,7 +39,7 @@ Schéma sans afficheur
 Le code utilise le [Capteur de distance laser à temps de vol (ToF) VL53L0X](https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2)
 
 
-
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Générateur-de-signaux](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux)
 1. [Convertisseur-de-tension-:-doubleur-tripleur-et-buck](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 1. [Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
