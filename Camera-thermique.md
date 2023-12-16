@@ -36,6 +36,19 @@ Cheminée dans une chambre : la photo a été prise le matin, le conduit est enc
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/thermique/chambre.jpg)
 
+Porte d'entrée renforcée
+
+La porte est avec des caissons
+
+![image](https://github.com/arnaudrco/exemples/blob/main/porte.bmp)
+
+![image](https://github.com/arnaudrco/exemples/blob/main/porte.jpg)
+
+# Camera thermique en extérieur
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9ce316d8-b239-42c6-af89-cad94abddee5)
+
+
 # Référence
 
 ## 1) Mise à disposition d’une caméra thermographique par ALEC 
