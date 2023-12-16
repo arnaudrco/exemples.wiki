@@ -10,9 +10,15 @@ https://github.com/arnaudrco/exemples/assets/90700891/d94c2cdd-2085-4fb2-b3aa-83
 
 Avec une mesure de la lumière réfléchie par une objet, j'ai une approximation de la proximité de l'objet
 
-Capteur de lumière ambiante numérique AP3216  capteur de distance de proximité,
+ADPS9930 Capteur RGB sans contact, détection de proximité, de geste et de posture
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/81de6513-282c-49df-bf60-376f7d87f03b)
+
+AP3216 : Capteur de lumière ambiante numérique   capteur de distance de proximit
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/27018a1c-1d02-4e0a-8016-d465d1e08205)
+
+Code [ICI](https://github.com/anumby-source/jouets/blob/main/board_5110_proxi9930/board_5110_proxi9930.ino)
 
 
 # Telemetre laser 
