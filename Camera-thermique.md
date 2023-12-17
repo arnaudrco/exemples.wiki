@@ -94,6 +94,16 @@ https://www.consoglobe.com/utiliser-camera-thermique-fait-froid-dans-le-dos-cg
 https://www.choisir.com/energie/articles/116963/quelle-temperature-ideale-a-la-maison
 
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e02b8336-71a2-49ea-9da2-103949dc2caa)
+
+## 4) Caractérisation de la camera par MRTD (Minimum Resolvable Temperature Difference) 
+
+https://en.wikipedia.org/wiki/Minimum_resolvable_temperature_difference
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/93a2c982-660f-4283-92d2-2a0cfe487233)
+
+
+La Minimum Resolvable Temperature Difference (MRTD), se traduit en français par « Différence de Température Minimale Résolvable » (ou Perceptible, selon les auteurs) ; c’est une mesure physique utilisée pour caractériser les caméras infrarouges. C'est la plus petite différence de température que l'on peut distinguer à l'œil sur un écran de visualisation de la caméra quand celle-ci est placée en face d'une mire thermique. 
 
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
