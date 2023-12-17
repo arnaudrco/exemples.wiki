@@ -38,7 +38,7 @@ Cheminée dans une chambre : la photo a été prise le matin, le conduit est enc
 
 Porte d'entrée renforcée
 
-La porte est avec des caissons
+La porte avec des caissons est très mal isolée
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/porte.bmp)
 
@@ -48,14 +48,19 @@ La porte est avec des caissons
 
 ## image de nuit
 
+L'imagerie thermique fonctionne très bien de nuit !
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9ce316d8-b239-42c6-af89-cad94abddee5)
 
 ## image de jour
 
-la dalle crée un pont thermique (fuite de chaleur visible sur la fleche et le bandeau au dessus des fenêtres 
+la dalle crée un pont thermique : fuite de chaleur visible fléchée en rouge et le bandeau au dessus des fenêtres entourée en rouge
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b119371f-a9f3-4d75-9765-bb39291b9987)
 
+L'arrière de la maison montre une fuite de chaleur 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e00b1a5b-9827-493c-81f3-02357325b31f)
 
 
 # Référence
