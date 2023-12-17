@@ -46,7 +46,16 @@ La porte est avec des caissons
 
 # Camera thermique en extérieur
 
+## image de nuit
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9ce316d8-b239-42c6-af89-cad94abddee5)
+
+## image de jour
+
+la dalle crée un pont thermique (fuite de chaleur visible sur la fleche et le bandeau au dessus des fenêtres 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b119371f-a9f3-4d75-9765-bb39291b9987)
+
 
 
 # Référence
