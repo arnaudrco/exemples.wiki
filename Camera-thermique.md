@@ -102,7 +102,7 @@ https://www.choisir.com/energie/articles/116963/quelle-temperature-ideale-a-la-m
 
 ## 4) Caractéristique MRTD de la camera  
 
-https://en.wikipedia.org/wiki/Minimum_resolvable_temperature_difference
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1a563a94-b26f-42ac-a75c-5977b22178b0)
 
 Une bonne caméra thermique se caractérise par sa MRTD. Source https://en.wikipedia.org/wiki/Minimum_resolvable_temperature_difference : La Minimum Resolvable Temperature Difference (MRTD), se traduit en français par « Différence de Température Minimale Résolvable » (ou Perceptible, selon les auteurs) ; c’est une mesure physique utilisée pour caractériser les caméras infrarouges. C'est la plus petite différence de température que l'on peut distinguer à l'œil sur un écran de visualisation de la caméra quand celle-ci est placée en face d'une mire thermique. 
 
