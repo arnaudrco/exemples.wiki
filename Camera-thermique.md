@@ -110,6 +110,12 @@ Pas facile à expliquer mais très efficace : une mire thermique sert de référ
 
 Une bonne caméra thermique se caractérise par sa MRTD. Source https://en.wikipedia.org/wiki/Minimum_resolvable_temperature_difference : La Minimum Resolvable Temperature Difference (MRTD), se traduit en français par « Différence de Température Minimale Résolvable » (ou Perceptible, selon les auteurs) ; c’est une mesure physique utilisée pour caractériser les caméras infrarouges. C'est la plus petite différence de température que l'on peut distinguer à l'œil sur un écran de visualisation de la caméra quand celle-ci est placée en face d'une mire thermique. 
 
+## 5) Thermographie  
+
+https://en.wikipedia.org/wiki/Thermography
+
+https://upload.wikimedia.org/wikipedia/commons/f/f2/Passivhaus_thermogram_gedaemmt_ungedaemmt.png
+
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
