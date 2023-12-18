@@ -104,7 +104,7 @@ https://www.choisir.com/energie/articles/116963/quelle-temperature-ideale-a-la-m
 
 ## 4) Caractéristique MRTD de la camera  
 
-Pas facile à expliquer mais très efficace : une mire thermique sert de référence, ce sont des bandes contrôlées en températures et de plus en plus petites ; une bonne caméra est capable de distinguer les bandes même si la différence de température entre bandes est faible et la résolution importante ; plus nous allons loin vers les petites bandes à droite, meilleure est la caméra
+Pas facile à expliquer mais très efficace : une mire thermique sert de référence, ce sont des bandes contrôlées en températures et de plus en plus petites ; une bonne caméra est capable de distinguer les bandes même si la différence de température entre bandes est faible et la résolution importante ; autrement dit, pour une différence de température T donnée entre bande noire et blanche, plus nous allons loin vers les petites bandes à droite, meilleure est la caméra
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1a563a94-b26f-42ac-a75c-5977b22178b0)
 
