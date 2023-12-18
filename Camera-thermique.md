@@ -28,7 +28,7 @@ Fuite thermique dans un plafond : certaines zones sont très froides par manque 
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/thermique/IR2.bmp)
 
-La même image en noir et blanc dans le visible
+La même image dans le visible
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/thermique/IR2.jpg)
 
@@ -36,7 +36,7 @@ Cheminée dans une chambre : la photo a été prise le matin, le conduit est enc
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/thermique/chambre.bmp)
 
-La même image en noir et blanc dans le visible
+La même image dans le visible
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/thermique/chambre.jpg)
 
@@ -45,6 +45,8 @@ Porte d'entrée renforcée
 La porte avec des caissons est très mal isolée
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/porte.bmp)
+
+Le froid est visible sur les caissons
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/porte.jpg)
 
