@@ -112,9 +112,11 @@ Une bonne caméra thermique se caractérise par sa MRTD. Source https://en.wikip
 
 ## 5) Thermographie  
 
-https://en.wikipedia.org/wiki/Thermography
+A lire en anglais sur https://en.wikipedia.org/wiki/Thermography
 
-https://upload.wikimedia.org/wikipedia/commons/f/f2/Passivhaus_thermogram_gedaemmt_ungedaemmt.png
+Image thermique d'un bâtiment traditionnel à gauche et d'un bâtiment passif à droite : il n'y a pas photo
+
+![image](https://upload.wikimedia.org/wikipedia/commons/f/f2/Passivhaus_thermogram_gedaemmt_ungedaemmt.png)
 
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
