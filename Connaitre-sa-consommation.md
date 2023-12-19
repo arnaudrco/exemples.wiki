@@ -9,13 +9,13 @@ Sommaire:
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 ***
 
-# Production d'électricité en France 
+# Production d'électricité
 
-La production d'électricité en France est constituée de 75 % de nucléaire et 13 % de renouvelables ( soit près de 90 % décarbonée )
-
-https://www.google.com/search?client=firefox-b-lm&q=chiffres_cles_energie_edition2022
+La consommation d'énergie est peu décarbonée (53 % ) source https://www.google.com/search?client=firefox-b-lm&q=chiffres_cles_energie_edition2022
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3bf6099a-58a4-4eef-b5cc-e32214dfc513)
+
+Par contre, la production d'électricité en France est constituée de 75 % de nucléaire et 13 % de renouvelables ( soit près de 90 % décarbonée )
 
 # Consommation d'une chaudière à gaz
 
