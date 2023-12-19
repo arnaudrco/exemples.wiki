@@ -8,6 +8,11 @@ Sommaire:
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 ***
+
+# Production d'électricité en France 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/3bf6099a-58a4-4eef-b5cc-e32214dfc513)
+
 # Consommation d'une chaudière à gaz
 
 nous pouvons réduire la consommation d'une chaudière à gaz en ajoutant un régulateur de température s'il n'existe pas dans votre appartement en location ou votre maison : Chloé a Chateauroux a constaté une réduction de 25% de sa consommation simplement en ajoutant ce régulateur
