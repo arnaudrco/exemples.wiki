@@ -15,7 +15,10 @@ La consommation d'énergie est peu décarbonée (53 % ) source https://www.googl
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3bf6099a-58a4-4eef-b5cc-e32214dfc513)
 
-Par contre, la production d'électricité en France est constituée de 75 % de nucléaire et 13 % de renouvelables ( soit près de 90 % décarbonée )
+Par contre, la production d'électricité en France est décarbonée à plus de 90%
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/532dd0f6-16ac-4022-86c3-750e7f428f03)
+
 
 # Consommation d'une chaudière à gaz
 
