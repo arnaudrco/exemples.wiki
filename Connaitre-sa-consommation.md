@@ -11,10 +11,10 @@ Sommaire:
 
 # Production d'électricité
 
-La consommation d'énergie est peu décarbonée (53 % ) source https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2022-0
+La consommation globale d'énergie est peu décarbonée (53 % ) source https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2022-0
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3bf6099a-58a4-4eef-b5cc-e32214dfc513)
 
-Par contre, la production d'électricité en France est décarbonée à plus de 90%
+Par contre, la production d'électricité en France est décarbonée à plus de 90% : l'électrique est vertueux pour le climat en France !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/532dd0f6-16ac-4022-86c3-750e7f428f03)
 
