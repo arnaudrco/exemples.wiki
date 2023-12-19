@@ -6,7 +6,12 @@ Comment mesurer une distance pour un appareil ? les [capteurs](https://github.co
 
 https://github.com/arnaudrco/exemples/assets/90700891/d94c2cdd-2085-4fb2-b3aa-83aae2a6ea27
 
-# Telemetre IR 
+version arduino de Jean Pierre 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/562e105f-0a71-465d-842f-17f1eb461c6e)
+
+
+# Télémètre IR 
 
 Avec une mesure de la lumière réfléchie par un objet, j'ai une approximation de la proximité de l'objet
 
