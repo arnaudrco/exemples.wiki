@@ -63,18 +63,7 @@ Néanmoins, les écoulements simulés, sont assez proches de ce que l'on observe
 Enfin, pour fixer les idées, les images obtenues sur cette page et les pages liées ont été faites sur un PC qu'on peut qualifier de base fin 2004. (Athlon a 1,8GHz, avec 256Mo). Sur un beau PC, ça doit vraiment être agréable…
 
  
-Avant d'aller plus loin:
 
-Devant l'évidence qui me dit que seuls les "teigneux" prendront assez de temps et d'énergie pour créer leurs propres modèles, naviguer entre les bugs, ne pas essayer de comprendre pourquoi ce cas marche et pas l'autre, etc … J'ai fait ce que je considère comme une évolution majeure:
-
-Une version qui démarre sur une démo beaucoup plus complète que dans les versions précédentes. C'est une version 'expérimentale', mais qui risque d'évoluer. Revenez donc faire un tour de temps en temps si vous voulez la toute dernière version. 
-Enfin, pour fixer les idées, les images obtenues sur cette page et les pages liées ont été faites sur un PC qu'on peut qualifier de base fin 2004. (Athlon a 1,8GHz, avec 256Mo). Sur un beau PC, ça doit vraiment être agréable…
-
-Avant d'aller plus loin:
-
-Devant l'évidence qui me dit que seuls les "teigneux" prendront assez de temps et d'énergie pour créer leurs propres modèles, naviguer entre les bugs, ne pas essayer de comprendre pourquoi ce cas marche et pas l'autre, etc … J'ai fait ce que je considère comme une évolution majeure:
-
-Une version qui démarre sur une démo beaucoup plus complète que dans les versions précédentes. C'est une version 'expérimentale', mais qui risque d'évoluer. 
 
 # Exécutables
 
