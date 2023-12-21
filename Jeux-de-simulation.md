@@ -10,5 +10,14 @@ Simulations réalisées par Laurent
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e91772a3-b7bc-4be3-acd6-c50d550b47e5)
 
+# Exécutables
+
+Soufflerie
+
+https://github.com/arnaudrco/exemples/blob/main/simulation/Soufflerie030706.zip
+
+Billard Français
+
+https://github.com/arnaudrco/exemples/blob/main/simulation/B150800.zip
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
