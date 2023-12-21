@@ -11,14 +11,6 @@ Quelques coups de billard "artistiques"
 
 Vous trouverez la majeure partie des positions présentées ici sur le site de la fédération francaise de billard, à la page de Jean REVERCHON.
 
-Rendez-vous sur ce site (tout à l'heure), et découvrez de très bons conseils sur le jeu de série, le billard artistique, les lieux où l'on peut jouer ...
- 
-[Page d'entrée de la F.F.B.](http://www.promo-billard.asso.fr/)
-[Page consacrée au billard artistique.](http://www.promo-billard.asso.fr/decouvrir/artistique/artistique1.htm)
- 
-
- 
- 
 
 Il ne faut pas beaucoup plus d'une minute, avec les explications pour réaliser ces points sur mon simulateur. Combien d'année de pratique (en étant doué, sur un vrai billard ?).
 
