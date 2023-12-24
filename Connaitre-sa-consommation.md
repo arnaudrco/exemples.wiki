@@ -13,15 +13,27 @@ Sommaire:
 
 ## Production européenne
 
-https://app.electricitymaps.com/zone/FR 
-
 Production européenne sur l'année 2023
 
 ![ElectricityMaps](https://github.com/arnaudrco/exemples/blob/main/ElectricityMaps)
 
-Production européenne pour une journée du 2 décembre 2023 ; peu de vent ni de soleil ; la France reste très décarbonée
+Production européenne pour la journée du 2 décembre 2023 ; peu de vent ni de soleil ; la France reste très décarbonée
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/fec68d5f-2d84-4523-8f96-ace8faf4c7be)
+
+Nous avons pour la France le détail 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/78667544-f553-4318-b096-8528712a527c)
+
+Pour l'Allemagne, l'énergie est carbonée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/46d444cf-5174-43f7-a4da-004bafe07ab5)
+
+
+
+### références
+
+https://app.electricitymaps.com/zone/FR 
 
 ## Production France
 
