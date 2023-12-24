@@ -13,7 +13,7 @@ Sommaire:
 
 ## Production européenne
 
-Production européenne sur l'année 2023
+Pas facile de trouver les bonnes informations. La carte montre la production européenne sur l'année 2023 avec les flux. Les flèches indique la direction des échanges
 
 ![ElectricityMaps](https://github.com/arnaudrco/exemples/blob/main/ElectricityMaps)
 
