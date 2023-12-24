@@ -37,6 +37,10 @@ https://app.electricitymaps.com/zone/FR
 
 ## Production France
 
+Il est possible d'avoir la productio en temps réel sur https://www.rte-france.com/eco2mix/la-production-delectricite-par-filiere#
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/430c1cb4-5fe8-4b5b-96c2-19555adb26a7)
+
 La consommation globale d'énergie est peu décarbonée (53 % ) source https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2022-0
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3bf6099a-58a4-4eef-b5cc-e32214dfc513)
 
