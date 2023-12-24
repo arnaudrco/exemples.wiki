@@ -11,6 +11,20 @@ Sommaire:
 
 # Production d'électricité
 
+## Production européenne
+
+https://app.electricitymaps.com/zone/FR 
+
+Production européenne sur l'année 2023
+
+![ElectricityMaps](https://github.com/arnaudrco/exemples/blob/main/ElectricityMaps)
+
+Production européenne pour une journée du 2 décembre 2023 ; peu de vent ni de soleil ; la France reste très décarbonée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/fec68d5f-2d84-4523-8f96-ace8faf4c7be)
+
+## Production France
+
 La consommation globale d'énergie est peu décarbonée (53 % ) source https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2022-0
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3bf6099a-58a4-4eef-b5cc-e32214dfc513)
 
