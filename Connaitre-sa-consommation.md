@@ -1,12 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication  [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki)micro-python [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog ateliers numériques 
 
+Avoir sa propre installation domotique faite maison n'est pas facile ; mais connaître sa consommation est très utile : les personnes qui la suivent économisent 23 % de leur consommation selon l'ADEME. Savez vous que notre électricité est décarbonée à plus de 90 % en France ? 
+
 Sommaire:
 * [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 * [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 * [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
-* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+* [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique)
 ***
 
 # Production d'électricité
@@ -25,11 +27,9 @@ Nous avons pour la France le détail
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/78667544-f553-4318-b096-8528712a527c)
 
-Pour l'Allemagne, l'énergie est carbonée
+Pour l'Allemagne, l'énergie est très carbonée
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/46d444cf-5174-43f7-a4da-004bafe07ab5)
-
-
 
 ### références
 
