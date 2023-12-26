@@ -37,7 +37,7 @@ https://app.electricitymaps.com/zone/FR
 
 ## Production France
 
-Il est possible d'avoir la productio en temps réel sur https://www.rte-france.com/eco2mix/la-production-delectricite-par-filiere#
+Il est possible d'avoir la production en temps réel sur https://www.rte-france.com/eco2mix/la-production-delectricite-par-filiere#
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/430c1cb4-5fe8-4b5b-96c2-19555adb26a7)
 
