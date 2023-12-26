@@ -75,6 +75,8 @@ https://github.com/arnaudrco/exemples/blob/main/simulation/Soufflerie030706.zip
 
 Billard Français
 
-https://github.com/arnaudrco/exemples/blob/main/simulation/B150800.zip
+![ici](https://github.com/arnaudrco/exemples/blob/main/simulation/B150800.zip)
+
+https://github.com/arnaudrco/exemples/blob/main/billard.png)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
