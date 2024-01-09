@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
-Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Maîtrise de l'Energie (ADEME), le toit est responsable d'une grande partie des pertes thermiques. Je me suis amusé à faire des mesures
+Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Maîtrise de l'Energie (ADEME), le toit est responsable d'une grande partie des pertes thermiques. Je me suis amusé à faire des mesures avec une caméra thermique
 
 # Mesure de température
 
