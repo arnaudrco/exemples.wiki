@@ -118,6 +118,15 @@ Image thermique d'un bâtiment traditionnel à gauche et d'un bâtiment passif �
 
 ![image](https://upload.wikimedia.org/wikipedia/commons/f/f2/Passivhaus_thermogram_gedaemmt_ungedaemmt.png)
 
+## 6) Rayonnement du corps noir
+
+https://fr.wikipedia.org/wiki/Rayonnement_du_corps_noir
+  
+les essais de nuit sont les plus impressionnants. "La nuit tous les chats sont gris" dit le proverbe. En fait, tous les objets émettent de la lumière.  Mais notre œil ne voit qu'une fraction, les longueurs d'ondes de 0.4 à 0.8 microns. Avec une caméra thermique je peux visualiser des longueurs d'ondes de 8 à 12 microns : notre corps émet pour une température de 30° un rayonnement autour de 10 microns, donc nous sommes vus avec la caméra.
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/678c1e11-1271-474d-aa15-6919b4b88427)
+
+
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
