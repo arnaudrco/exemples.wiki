@@ -124,6 +124,8 @@ https://fr.wikipedia.org/wiki/Rayonnement_du_corps_noir
   
 les essais de nuit sont les plus impressionnants. "La nuit tous les chats sont gris" dit le proverbe. En fait, tous les objets émettent de la lumière.  Mais notre œil ne voit qu'une fraction, les longueurs d'ondes de 0.4 à 0.8 microns. Avec une caméra thermique je peux visualiser des longueurs d'ondes de 8 à 12 microns : notre corps émet pour une température de 30° un rayonnement autour de 10 microns, donc nous sommes vus avec la caméra.
 
+Sur ce graphique, la température de 30° ( Celsius ) correspond à la courbe rouge de température de 300 K (Kelvin)
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/678c1e11-1271-474d-aa15-6919b4b88427)
 
 
