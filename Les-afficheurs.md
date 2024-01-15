@@ -115,7 +115,11 @@ Des démonstrations de menu avec cette bibliothèque qui gère d'autres écrans 
 
 ### bibliothèque pour pico
 
-Oups, le raspberry pico n'a pas encore de version Adafruit ; pour réaliser un oscilloscope , j'ai pris U8g2lib
+le raspberry pico a une bibliothèque pour les écrans ili9341 en python
+
+https://github.com/rdagger/micropython-ili9341/tree/master
+
+le raspberry pico n'a pas encore de version Adafruit ; pour réaliser un oscilloscope , j'ai pris U8g2lib
 
     #include <U8g2lib.h>
 
