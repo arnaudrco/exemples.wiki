@@ -68,7 +68,7 @@ L'arrière de la maison montre une fuite de chaleur
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e00b1a5b-9827-493c-81f3-02357325b31f)
 
-# réparation de carte électronique
+# réparation de carte électronique ou tableau électrique
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7bb583ac-f955-4d3b-9a09-50e80c55c063)
 
