@@ -70,6 +70,10 @@ L'arrière de la maison montre une fuite de chaleur
 
 # réparation de carte électronique
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/7bb583ac-f955-4d3b-9a09-50e80c55c063)
+
+Vue d’un tableau électrique : les points chauds doivent faire l’objet d’une attention particulière : vérifier que les vis sont bien serrées (sinon un point chaud peut se créer, et peut devenir le départ d’un incendie)
+
 La caméra thermique infrarouge est un outil de diagnostic rapide pour la réparation de carte électronique 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a535027a-0237-4201-ac5d-83be0f455108)
