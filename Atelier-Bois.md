@@ -2,6 +2,8 @@
 
 # Tour métal
 
+Il reste beaucoup à faire pour l'utiliser. José, Laurent et Gilles ont commencé à monter notre nouveau tour métal pour l’atelier… 
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7306dd19-2e02-40fa-9631-cf5f659cd4a1)
 
 
