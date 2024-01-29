@@ -1,15 +1,19 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication  [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki)micro-python [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog ateliers numériques 
 
+Bien connaître sa consommation est une première étape pour enisager les solutions pour mieux consommer. J'ai rédiger plusieurs pages qui regardent des solutions simples et économiques comme [une-installation-photo-voltaique](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque) pour de l'auto-consommation pendant une journée avec un peu de soleil pendant la journée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/031f2b6f-a46c-4384-ab25-0bcbc8343cdf)
+
 Avoir sa propre installation domotique faite maison n'est pas facile ; mais connaître sa consommation est très utile : les personnes qui la suivent économisent 23 % de leur consommation selon l'ADEME. Savez vous que notre électricité est décarbonée à plus de 90 % en France ? 
 
-Sommaire:
+
 * [Réalisations](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 * [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 * [Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique)
-***
+
 
 # Production d'électricité
 
