@@ -124,7 +124,11 @@ Emmanuel MICHAU – Éditions IDF
 
 A lire :
 
-L'initiative 4 pour 1000 a été élaborée par des chercheurs de l’Inra à la fin du XXe siècle pour restaurer la fertilité de sols et piéger des gaz à effet de serre [si-la-solution-climat-passait-par-les-sols](https://agriculture.gouv.fr/4-pour-1000-et-si-la-solution-climat-passait-par-les-sols)
+Humus de Gaspard Koenig
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8a5977a3-c45e-43b1-aade-840c2911fccc)
+
+Le sol est un excellent moyen de stocker le carbone. L'initiative 4 pour 1000 a été élaborée par des chercheurs de l’Inra à la fin du XXe siècle pour restaurer la fertilité de sols et piéger des gaz à effet de serre [si-la-solution-climat-passait-par-les-sols](https://agriculture.gouv.fr/4-pour-1000-et-si-la-solution-climat-passait-par-les-sols)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8cf2fd18-cb16-4701-8a63-6ce46bc962a5)
 
