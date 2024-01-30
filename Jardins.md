@@ -4,6 +4,11 @@
 
 Vous avez des projets ? Vous avez réalisé un montage comme des panneaux solaires pour jardins partages, des automates pour l'arrosage automatique, des poulaillers ? Envoyez des photos ou contactez [nous](https://github.com/arnaudrco/visio/wiki/Organigramme). Tous ces projets sont à découvrir sur le wiki !
 
+Nous redécouvrons l'importance des sols : les lombrics sont aussi la pour nous aider ; il faut cultiver notre jardin 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e83800e6-99f1-4baf-83e9-45aac1a912f7)
+
+
 
 ## animations à la MJC Orsay
 
