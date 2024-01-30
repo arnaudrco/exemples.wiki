@@ -116,6 +116,14 @@ Claude BOURGUIGNON – Éditions Sang de la Terre
 L’élagage et la taille des arbres d’ornement
 Emmanuel MICHAU – Éditions IDF
 
+
+A lire :
+
+L'initiative 4 pour 1000 a été élaborée par des chercheurs de l’Inra à la fin du XXe siècle pour restaurer la fertilité de sols et piéger des gaz à effet de serre [si-la-solution-climat-passait-par-les-sols](https://agriculture.gouv.fr/4-pour-1000-et-si-la-solution-climat-passait-par-les-sols)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8cf2fd18-cb16-4701-8a63-6ce46bc962a5)
+
+
 1. [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
 1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
