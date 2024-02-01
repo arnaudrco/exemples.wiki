@@ -121,8 +121,8 @@ Claude BOURGUIGNON – Éditions Sang de la Terre
 L’élagage et la taille des arbres d’ornement
 Emmanuel MICHAU – Éditions IDF
 
-
-A lire :
+## références sur les sols
+Merci Rémy pour nos discussions et les écrits de ton père. C'est un sujet ancien qui revient sur le devant de la scène
 
 Humus de Gaspard Koenig
 
