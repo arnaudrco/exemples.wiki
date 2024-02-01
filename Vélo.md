@@ -87,4 +87,22 @@ Pour aller plus loin les ateliers [Proto 204](https://github.com/arnaudrco/exemp
 
 
 
+## Home trainer transformé
+
+Le cyclopower de Cyril 
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/01437098-fb79-4dfa-88c6-b71284c2819b)
+
+
+http://cyclopowerv2.blogspot.com/
+
+## Vélo d'appartement transformé
+
+Le Vélo d'appartement transformé en générateur électrique
+
+![image](https://github.com/anumby-source/jouets/assets/90700891/68e2ae27-f9c4-4068-a24e-2cf45e5672bc)
+
+
+La progression par 5 niveaux des [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) est importante pour aborder des projets de plus en plus ambitieux. Compléter votre boite à outils avec des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs), des [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) en utilisant des [Instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures). Regarder les [Videos](https://github.com/arnaudrco/visio/wiki/Video) et montez vos propres projets pour refaire les jeux du festival [festisol](https://github.com/arnaudrco/festisol/wiki) et commencer à utiliser les nouveaux [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki). Voulez-vous nous aider à développer d'autres applications ? Commencez un peu de code [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki), participez au [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) ou pour construire des [jouets](https://github.com/anumby-source/jouets/wiki) Anumby
+
 
