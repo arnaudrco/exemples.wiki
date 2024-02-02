@@ -12,7 +12,7 @@ Nous redécouvrons l'importance des sols : les lombrics sont aussi la pour nous 
 
 ## animations à la MJC Orsay
 
-Disponibles sur le wiki du [festival des solidarités(https://github.com/arnaudrco/festisol/wiki#festival-solidarit%C3%A9-et-activit%C3%A9s-mjc-orsay)
+Disponibles sur le wiki du [festival des solidarités](https://github.com/arnaudrco/festisol/wiki#festival-solidarit%C3%A9-et-activit%C3%A9s-mjc-orsay)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/68c8aba5-42a1-48c4-a611-8d539f88c95c)
 
