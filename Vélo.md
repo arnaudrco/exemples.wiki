@@ -1,5 +1,14 @@
 Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bd23de19-25fa-4f76-9260-b07bd4221583)
+
+A lire sur https://www.repaircafe-orsay.org/reparation-avec-sesame/
+
+# Journée repair vélo 
+
+à priori le 27 Avril, en attente de confirmation de la mairie. A priori dans le parc boucher, qui semble très bien pour ça. Prêt de barnum par la mairie ( à confirmer )
+
+
 # donner la priorité aux mobilités douces 
 
 Vous avez le droit de voter ? Vous avez la chance de pouvoir vous exprimer ? alors faites le ! Je pensais qu'il fallait donner la priorité à la voie cyclable le long de l'Yvette ; le passage piéton a été coupé à Villebon et déplacé dans une zone dangereuse au profit des voitures "pour notre sécurité" annonce les pancartes ; j'ai protesté ; l'association mdb a protesté ; j'ai créé un wiki pour [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
@@ -43,12 +52,6 @@ pour reprendre l'ensemble dans l'ordre:
 - vérifier BMS: bon câblage de toutes les équipotentielles, et des soudures sur les points "chauds" ( P-, B-)
 - batterie: avant de tout casser c'est sûrement plus simple de faire débiter du courant à la batterie et mesurer pendant la décharge chaque étage de la série:
 * il y a probablement une ou "quelques" cellules qui vont voir chuter leur tension avant les autres, pas besoin de démonter les autres...
-
-# Journée repair vélo 
-
-dimanche 28 mai 2023 au stade municipal d'Orsay
-
-une journée repair vélo est en préparation avec la Mairie d'Orsay, MDB et Orsay en transition. Elle aura lieu le dimanche 28 mai au stade municipal dans le cadre de la semaine de la mobilité. Comme à chaque fois, nous assurerons la réparation des vélos et MDB proposera de graver les vélos pour 10 euros.
 
 
 # Maison Audiberti à Palaiseau
