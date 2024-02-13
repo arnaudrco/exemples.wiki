@@ -7,7 +7,7 @@ Comment restaurer des vieilles tours PC ? lorsque le boîtier est au format ATX 
 
 #  kits pour vieux PC 
 
-Dommage d'avoir des vieux PC abandonnés parce qu'ils sont devenus trop lents ou vulnérables. Avec un vieux boîtier, des mémoires et un processeur d'occasion il suffit d'une nouvelle carte mère NMVe
+Dommage d'avoir des vieux PC abandonnés parce qu'ils sont devenus trop lents ou vulnérables. Avec un vieux boîtier, des mémoires et un processeur d'occasion il suffit d'une nouvelle carte mère. J'ai choisi un modèle à 20€ qui a même l'accélération par un petit disque relié directement sur la carte ( NMVe )
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2d909506-be53-41a2-a20d-8fc5108beae6)
 
