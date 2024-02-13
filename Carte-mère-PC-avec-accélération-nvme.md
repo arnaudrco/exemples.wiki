@@ -3,6 +3,12 @@
 Comment restaurer des vieilles tours PC ? lorsque le boîtier est au format ATX et que l'alimentation est suffisamment récente, j'ai testé l'installation d'une carte mère PC avec accélération nvme 
 
 
+#  kits pour vieux PC 
+
+Dommage d'avoir des vieux PC abandonnés parce qu'ils sont devenus trop lents ou vulnérable. Avec un vieux boîtier, des mémoires ou un processeur d'occasion il suffit d'une nouvelle carte mère NMVe
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2d909506-be53-41a2-a20d-8fc5108beae6)
+
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/77b8d4d2-e6ef-46e6-912c-b72d52cf0695)
 
@@ -10,7 +16,6 @@ nvme-drive-auto-installer.sh
 
 https://gist.github.com/justsml/6e1f69b3e3afa5a10455438dd7322e66
 
-#  kits nmve pour vieux PC 
 
 # références
 
