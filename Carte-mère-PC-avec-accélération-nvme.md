@@ -27,10 +27,11 @@ https://gist.github.com/justsml/6e1f69b3e3afa5a10455438dd7322e66
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1c4def7e-0baf-4860-a5ac-323f672af5d4)
 
 
- Le protocole NVMe devient la norme de communication entre une machine et ses disques SSD. Il permet aux SSD d’être bien plus performants que lorsqu’ils sont reliés en SAS ou en SATA.
+Le protocole NVMe devient la norme de communication entre une machine et ses disques SSD. Il permet aux SSD d’être bien plus performants que lorsqu’ils sont reliés sur leur connecteur série (SATA).
 
 https://www.lemagit.fr/conseil/Pourquoi-les-SSD-NVMe-sont-ils-plus-performants
 
+A lire aussi
 
 * [Tour-PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
