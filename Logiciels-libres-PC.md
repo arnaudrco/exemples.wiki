@@ -119,6 +119,14 @@ Moins libre mais gratuit pour les particuliers onlyoffice s'installe par une lig
 
 De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-python/wiki
 
+# références
+
+A lire : presentation licence libre ANUMBY
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/924c8d04-eb30-4727-ac62-920013d5c3ca)
+
+https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%20-%20v20190314.pdf
+
 * [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 * [Math](https://github.com/anumby-source/jouets/wiki/Mathh#musique)
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
