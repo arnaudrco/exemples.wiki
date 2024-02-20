@@ -13,7 +13,7 @@ Dommage d'avoir des vieux PC abandonnés parce qu'ils sont devenus trop lents ou
 
 # montage du PC
 
-Cela n'a pas été immédiat. J'ai testé l'accélération NMVe ; le PC est fonctionnel !
+Cela n'a pas été immédiat. J'ai testé l'accélération NMVe en vérifiant sa présence avec la commande lsklb ; le PC est fonctionnel !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/77b8d4d2-e6ef-46e6-912c-b72d52cf0695)
 
