@@ -13,11 +13,11 @@ Dommage d'avoir des vieux PC abandonnés parce qu'ils sont devenus trop lents ou
 
 # montage du PC
 
-Il me reste à tester l'accélération NMVe mais le PC est fonctionnel !
+Cela n'a pas été immédiat. J'ai testé l'accélération NMVe ; le PC est fonctionnel !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/77b8d4d2-e6ef-46e6-912c-b72d52cf0695)
 
-nvme-drive-auto-installer.sh
+Suivant les installations, il faut lancer nvme-drive-auto-installer.sh Pour un Linux récent ( testé avec Mint 21 ) tout était fait !
 
 https://gist.github.com/justsml/6e1f69b3e3afa5a10455438dd7322e66
 
