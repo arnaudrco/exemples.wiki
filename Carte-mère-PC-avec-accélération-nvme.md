@@ -21,6 +21,9 @@ nvme-drive-auto-installer.sh
 
 https://gist.github.com/justsml/6e1f69b3e3afa5a10455438dd7322e66
 
+voici les résultats du MVNe ( 256 Go ) : 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/b636f1ad-d2cb-4323-bbab-dceaf5a9a92f)
 
 # références
 
