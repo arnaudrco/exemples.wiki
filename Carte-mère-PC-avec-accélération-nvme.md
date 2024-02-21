@@ -11,6 +11,12 @@ Dommage d'avoir des vieux PC abandonnés parce qu'ils sont devenus trop lents ou
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2d909506-be53-41a2-a20d-8fc5108beae6)
 
+J'ai préparé 3 kits
+
+* kit 1 : carte mère pour intel 2000 >> 3999
+* kit 2 : avec processeur de serveur type XEON et mémoire DDR3 
+* kit 3 : avec processeur XEON et mémoire DDR4
+
 # montage du PC
 
 Cela n'a pas été immédiat. J'ai testé l'accélération NMVe en vérifiant sa présence avec la commande lsklb ; le PC est fonctionnel !
