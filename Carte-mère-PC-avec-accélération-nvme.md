@@ -2,7 +2,7 @@
 
 # Faire du neuf avec de l'ancien 
 
-Comment restaurer des vieilles tours PC ? lorsque le boîtier est au format ATX et que l'alimentation est suffisamment récente, j'ai testé l'installation d'une carte mère PC avec accélération nvme 
+Comment restaurer des vieilles tours PC ? lorsque le boîtier est au format ATX et que l'alimentation est suffisamment récente, j'ai testé l'installation d'une carte mère PC avec accélération NVMe (Non volatile Memory Express) des accès disques
 
 
 #  kits pour vieux PC 
