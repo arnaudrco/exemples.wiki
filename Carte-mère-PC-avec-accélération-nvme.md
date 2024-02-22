@@ -4,6 +4,20 @@
 
 Comment restaurer des vieilles tours PC ? lorsque le boîtier est au format ATX et que l'alimentation est suffisamment récente, j'ai testé l'installation d'une carte mère PC avec accélération NVMe (Non volatile Memory Express) des accès disques
 
+Commentaire de Jérôme 
+
+Maintenant on a des tonnes de cartes mères qui pourrissent dans nos caves ou même dans la rue.
+
+Des vieux pc qui partent à la déchetterie, pourquoi acheter du neuf? si ce n’est pour le plaisir que ça ailles un peu plus vite. Mais comme on met des softs encore beaucoup plus gros dessus, le gain n’st pas toujours probant.
+
+dans mon bureau de secrétaire de CHSCT et de CSE, j’avais retrouvé un vieux vieux PC de 1999 , avec windows 2000 je crois. Je l’allume, je clique sur word et Excel, et ça s’ouvre instantanément. Quelle ne fût pas ma surprise… Enfin ça m’a rappelé ce que je connaissais début des années 2000 avec mon PC à base de pentium 2 je crois.
+
+qu’a t-on gagné depuis ?
+
+C’est peut-être un peu plus joli, mais cette débauche d’effets graphiques -que j’aime bien- mais cela a un coût, en terme de vitesse d’exécution, d’obsolescence programmée ou en tous cas prévisible, et en termes écologiques aussi.
+
+J’aime la technologie, mais je suis de plus en plus écœuré par la débauche de moyens dans laquelle on nous emmène, un peu comme comme quand on est addict au sucre (j’aime bien les pâtisseries) et qu’on a envie d’en manger de plus en plus, jusqu’à être malade...
+
 
 #  kits pour vieux PC 
 
