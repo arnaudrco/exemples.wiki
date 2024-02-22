@@ -48,7 +48,7 @@ voici les résultats du NVMe ( 256 Go ) :
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1c4def7e-0baf-4860-a5ac-323f672af5d4)
 
 
-Le protocole NVMe devient la norme de communication entre une machine et ses disques SSD. Il permet aux SSD d’être bien plus performants que lorsqu’ils sont reliés sur leur connecteur série (SATA).
+"Le protocole NVMe devient la norme de communication entre une machine et ses disques SSD. Il permet aux SSD d’être bien plus performants que lorsqu’ils sont reliés sur leur connecteur série (SATA)". On retourne après quelques années de promotion de l'interface série à une interface parallèle. Commentaire de Patrick de Viroflay : Encore un peu et l'on va revenir à du 8 bits parallèles (l'IDE) ! comme la mode, un éternel recommencement ?
 
 https://www.lemagit.fr/conseil/Pourquoi-les-SSD-NVMe-sont-ils-plus-performants
 
