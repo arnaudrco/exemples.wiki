@@ -29,6 +29,11 @@ J'ai préparé 3 kits
 * kit 2 : avec processeur de serveur type XEON et mémoire DDR3 
 * kit 3 : avec processeur XEON et mémoire DDR4
 
+Pour un Intel XEON, j'ai monté une carte graphique supplémentaire
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/8afe5f75-f572-489b-ab65-002673ef0b24)
+
+
 # montage du PC
 
 Cela n'a pas été immédiat. J'ai testé l'accélération NMVe en vérifiant sa présence avec la commande lsklb ; le PC est fonctionnel !
