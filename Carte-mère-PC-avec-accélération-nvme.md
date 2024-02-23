@@ -36,7 +36,7 @@ Pour un Intel XEON, j'ai monté une carte graphique supplémentaire
 
 # montage du PC
 
-Cela n'a pas été immédiat. J'ai testé l'accélération NMVe en vérifiant sa présence avec la commande lsklb ; le PC est fonctionnel !
+Cela n'a pas été immédiat. J'ai testé l'accélération NMVe en vérifiant sa présence avec une commande ls (liste) particulière lsblk : La commande lsblk permet d'obtenir la liste et les caractéristiques des disques et de leurs partitions ; le PC est fonctionnel !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/77b8d4d2-e6ef-46e6-912c-b72d52cf0695)
 
