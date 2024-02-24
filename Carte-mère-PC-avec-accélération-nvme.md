@@ -8,9 +8,9 @@ Témoignage de Jérôme :
 
 "Maintenant on a des tonnes de cartes mères qui pourrissent dans nos caves ou même dans la rue. Des vieux pc qui partent à la déchetterie, pourquoi acheter du neuf? si ce n’est pour le plaisir que ça ailles un peu plus vite. Mais comme on met des softs encore beaucoup plus gros dessus, le gain n’est pas toujours probant.
 
-dans mon bureau de secrétaire de CHSCT et de CSE, j’avais retrouvé un vieux vieux PC de 1999 , avec windows 2000 je crois. Je l’allume, je clique sur word et Excel, et ça s’ouvre instantanément. Quelle ne fût pas ma surprise… Enfin ça m’a rappelé ce que je connaissais début des années 2000 avec mon PC à base de pentium 2 je crois.
+Dans mon bureau , j’avais retrouvé un vieux vieux PC de 1999, avec windows 2000 je crois. Je l’allume, je clique sur word et Excel, et ça s’ouvre instantanément. Quelle ne fût pas ma surprise… Enfin ça m’a rappelé ce que je connaissais début des années 2000 avec mon PC à base de pentium 2 je crois.
 
-qu’a t-on gagné depuis ?
+Qu’a t-on gagné depuis ?
 
 C’est peut-être un peu plus joli, mais cette débauche d’effets graphiques -que j’aime bien- mais cela a un coût, en terme de vitesse d’exécution, d’obsolescence programmée ou en tous cas prévisible, et en termes écologiques aussi.
 
