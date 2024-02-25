@@ -33,6 +33,7 @@ Pour un Intel XEON, j'ai monté une carte graphique supplémentaire
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8afe5f75-f572-489b-ab65-002673ef0b24)
 
+les brokers vendent des processeurs d'occasion très économiques , et les NVMe sont une façon de faire des évolutions plus tard avec un accès rapide à des pages pour épauler un gros disque recyclé : le kit 3 donne accès à 90% des derniers jeux de la boutique des applications
 
 # montage du PC
 
