@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+Soudure réalisée par Arnaud sur de l'étain
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/677f3ffd-7c5f-4619-80ea-4fdaa5708f69)
+
+
 Atelier soudure brasure avec réalisations et réparations dans le garage du Proto 204 dans le cadre des activités de la Diagonale Paris-Saclay
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/2b65a3e7-678b-4d52-ada5-6639424aa30e)
