@@ -17,7 +17,9 @@ C’est peut-être un peu plus joli, mais cette débauche d’effets graphiques 
 
 J’aime la technologie, mais je suis de plus en plus écœuré par la débauche de moyens dans laquelle on nous emmène, un peu comme comme quand on est addict au sucre (j’aime bien les pâtisseries) et qu’on a envie d’en manger de plus en plus, jusqu’à être malade..."
 
-Avez-vous besoin d'un PC puissant ? un simple [Raspberry-Pi](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi) peut faire aussi plein de choses pour s'initier à l'informatique
+Avez-vous besoin d'un PC puissant ? Samuel cherche des petits PC pour apprendre l'informatique système : un simple [Raspberry-Pi](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi) fait plein de choses pour s'initier à l'informatique et un pico 
+[Raspberry-Pico](https://github.com/anumby-source/raspberry-pico/wiki) peut faire tourner  [rust](https://github.com/anumby-source/jouets/wiki/Rust)
+
 
 #  kits pour vieux PC 
 
@@ -63,6 +65,7 @@ https://www.lemagit.fr/conseil/Pourquoi-les-SSD-NVMe-sont-ils-plus-performants
 A lire aussi
 
 * [Raspberry-Pi](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi)
+* [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
 * [Tour-PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
