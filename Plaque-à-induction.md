@@ -6,9 +6,16 @@ EN COURS
 
 # Panne électronique
 
-Comment tester un transistor mosfet igbt ?
+Comment tester un transistor mosfet igbt ? Excellente vidéo en référence. Étienne conseille à minima de dessouder la Gate du circuit imprimé (pour conserver les charges).
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7726ec55-63c4-4c10-80fd-9896e89fb5d0)
+
+## référence
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/6eba84a1-333f-4326-86de-9d29fe901d03)
+
+
+tester un transistor igbt sur https://m.youtube.com/watch?v=e6nFeV2tlSk
 
 # Problème électrique
 
@@ -51,9 +58,7 @@ https://mesnotices.20minutes.fr/pieces-detachees-electromenager/panne/plaque/la-
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3c4bd066-a804-40f4-9c86-b3a223227363)
 
-# référence
 
-tester un transistor igbt sur https://m.youtube.com/watch?v=e6nFeV2tlSk
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
