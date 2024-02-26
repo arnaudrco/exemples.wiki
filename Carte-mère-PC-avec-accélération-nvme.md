@@ -4,6 +4,7 @@
 
 Comment restaurer des vieilles tours PC ? lorsque le boîtier est au format ATX et que l'alimentation est suffisamment récente, j'ai testé l'installation d'une carte mère PC avec accélération NVMe (Non volatile Memory Express) des accès disques
 
+
 Témoignage de Jérôme :
 
 "Maintenant on a des tonnes de cartes mères qui pourrissent dans nos caves ou même dans la rue. Des vieux pc qui partent à la déchetterie, pourquoi acheter du neuf? si ce n’est pour le plaisir que ça ailles un peu plus vite. Mais comme on met des softs encore beaucoup plus gros dessus, le gain n’est pas toujours probant.
@@ -16,6 +17,7 @@ C’est peut-être un peu plus joli, mais cette débauche d’effets graphiques 
 
 J’aime la technologie, mais je suis de plus en plus écœuré par la débauche de moyens dans laquelle on nous emmène, un peu comme comme quand on est addict au sucre (j’aime bien les pâtisseries) et qu’on a envie d’en manger de plus en plus, jusqu’à être malade..."
 
+Avez-vous besoin d'un PC puissant ? un simple [Raspberry-Pi](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi) peut faire aussi plein de choses pour s'initier à l'informatique
 
 #  kits pour vieux PC 
 
@@ -60,6 +62,7 @@ https://www.lemagit.fr/conseil/Pourquoi-les-SSD-NVMe-sont-ils-plus-performants
 
 A lire aussi
 
+* [Raspberry-Pi](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi)
 * [Tour-PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
