@@ -65,7 +65,8 @@ https://www.lemagit.fr/conseil/Pourquoi-les-SSD-NVMe-sont-ils-plus-performants
 A lire aussi
 
 * [Raspberry-Pi](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi)
-* [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
+* [Raspberry-Pico](https://github.com/anumby-source/raspberry-pico/wiki)
+* [Rust sur pico](https://github.com/anumby-source/jouets/wiki/Rust)
 * [Tour-PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
