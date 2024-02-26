@@ -133,6 +133,11 @@ Référence donnée par Jérôme d'un site offrant des Low-tech Solutions https:
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f7f3b895-bbd5-4b36-af0d-901ef6929070)
 
+avec des constructions simples
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/986eb80e-18c5-4ec6-9485-2bbdd12d54a1)
+
+
 Guy Séguier, Électronique de puissance, 7e édition, Paris, Dunod, 1999.
 
 https://fr.wikipedia.org/wiki/Convertisseur_Buck
