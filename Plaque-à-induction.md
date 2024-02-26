@@ -4,6 +4,12 @@
 
 EN COURS 
 
+# Panne électronique
+
+Comment tester un transistor mosfet igbt ?
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/7726ec55-63c4-4c10-80fd-9896e89fb5d0)
+
 # Problème électrique
 
 Fonctionne mais l'interrupteur on off ne jour plus son rôle : reste tout le temps en ouvert sur on >> la réparation était facile en changeant l'interrupteur et la plaque remarche.
@@ -45,7 +51,9 @@ https://mesnotices.20minutes.fr/pieces-detachees-electromenager/panne/plaque/la-
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/3c4bd066-a804-40f4-9c86-b3a223227363)
 
+# référence
 
+tester un transistor igbt sur https://m.youtube.com/watch?v=e6nFeV2tlSk
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
