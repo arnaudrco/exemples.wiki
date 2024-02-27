@@ -1,5 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog 
 
+
+
 # Faire du neuf avec de l'ancien 
 
 Comment restaurer des vieilles tours PC ? lorsque le boîtier est au format ATX et que l'alimentation est suffisamment récente, j'ai testé l'installation d'une carte mère PC avec accélération NVMe (Non volatile Memory Express) des accès disques
@@ -55,12 +57,23 @@ voici les résultats du NVMe ( 256 Go ) :
 
 # références
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/1c4def7e-0baf-4860-a5ac-323f672af5d4)
+## NVMe du neuf avec de l'ancien
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/1c4def7e-0baf-4860-a5ac-323f672af5d4)
 
 "Le protocole NVMe devient la norme de communication entre une machine et ses disques SSD. Il permet aux SSD d’être bien plus performants que lorsqu’ils sont reliés sur leur connecteur série (SATA)". On retourne après quelques années de promotion de l'interface série à une interface parallèle. Commentaire de Patrick de Viroflay : Encore un peu et l'on va revenir à du 8 bits parallèles (l'IDE) ! comme la mode, un éternel recommencement ?
 
 https://www.lemagit.fr/conseil/Pourquoi-les-SSD-NVMe-sont-ils-plus-performants
+
+## un ordinateur dans un bidon
+
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/9417959f-1758-4564-a098-0e716ed94d7e)
+
+PrimTux une distribution à but éducatif
+
+https://www.framboise314.fr/primtux-sur-raspberry-pi-une-distribution-educative-de-3-a-10-ans/#Lrsquoadaptation_de_PrimTux_sur_Raspberry_Pi
+
 
 A lire aussi
 
