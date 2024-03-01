@@ -312,6 +312,13 @@ Vous en connaissez d’autres ? N’hésitez-pas à nous le faire savoir…
 
 # Références
 
+## Micro-onde
+
+Fonctionnement-d-un-micro-onde sur https://academie-du-recyclage.fr/Fonctionnement-d-un-micro-onde
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/df31b2f1-220d-4eb2-8eb6-b20cf1b2bf20)
+
+
 Pas facile de réparer une panne mystérieuse tout seul ; au café, j'ai trouvé des conseils et l'intelligence collective aide beaucoup à mener l'enquête ; je recommande aussi aux réparateurs des références de livres comme [reparez-vous-meme-vos-appareils-electroniques](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/) dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
 
 
