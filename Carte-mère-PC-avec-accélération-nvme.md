@@ -57,6 +57,10 @@ voici les résultats du NVMe ( 256 Go ) :
 
 # références
 
+## install party
+
+https://academie-du-recyclage.fr/Installer-Debian
+
 ## NVMe du neuf avec de l'ancien
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/1c4def7e-0baf-4860-a5ac-323f672af5d4)
