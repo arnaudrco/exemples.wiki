@@ -37,6 +37,10 @@ Voici la pièce qui a servi de remplacement pour moins de 2€ !
 
 A lire sur https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager#micro-onde
 
+# références
+
+hhttps://academie-du-recyclage.fr/Fonctionnement-d-un-micro-onde
+
 Pages connexes :
 
 * [ Électroménager ](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
