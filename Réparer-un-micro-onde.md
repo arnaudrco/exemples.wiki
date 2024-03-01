@@ -39,7 +39,7 @@ A lire sur https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager#m
 
 # références
 
-hhttps://academie-du-recyclage.fr/Fonctionnement-d-un-micro-onde
+https://academie-du-recyclage.fr/Fonctionnement-d-un-micro-onde
 
 Pages connexes :
 
