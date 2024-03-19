@@ -41,6 +41,11 @@ Pour un Intel XEON, j'ai monté une carte graphique supplémentaire
 
 les brokers vendent des processeurs d'occasion très économiques , et les NVMe sont une façon de faire des évolutions plus tard avec un accès rapide à des pages pour épauler un gros disque recyclé : le kit 3 donne accès à 90% des derniers jeux de la boutique des applications
 
+Voici l'intérieur du kit 3 avec la carte RX 580 montée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bf16a87a-b3f3-4d8a-b3b7-c10a93a5befc)
+
+
 # montage du PC
 
 Cela n'a pas été immédiat. J'ai testé l'accélération NMVe en vérifiant sa présence avec une commande ls (liste) particulière lsblk : La commande lsblk permet d'obtenir la liste et les caractéristiques des disques et de leurs partitions ; le PC est fonctionnel !
