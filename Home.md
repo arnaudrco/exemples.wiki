@@ -137,6 +137,7 @@ Mots clés
 [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
 [Service Jeunesse](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
 [Smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+[Simulateur](https://github.com/arnaudrco/exemples/wiki/simulateur-de-vol)
 [Sonnette programmable](https://github.com/anumby-source/jouets/wiki/Sonnette-programmable)
 [Status](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 [Stockage](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie)
