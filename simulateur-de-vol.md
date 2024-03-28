@@ -7,7 +7,6 @@ Bienvenue aux nouveaux bénévoles ! Le wiki s'ouvre aux réalisations des bén�
 
 Projet de Philippe : création d'un tableau de bord en matériaux recyclés
 
-[instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
 
 # références
 
@@ -21,6 +20,7 @@ https://entrevoisins.groupeadp.fr/mde/paris-orly/programmation
 
 Le programme sur la page programmation de la MDE. La page donne la prochaine séance, mais en cliquant sur "afficher plus" les dates suivantes apparaissent...
 
+1. [instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
 1. [Telemetre](https://github.com/arnaudrco/exemples/wiki/Telemetre)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Générateur-de-signaux](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux)
