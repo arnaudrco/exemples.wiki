@@ -3,6 +3,16 @@
 
 # Stockage amovible
 
+José a réalisé un stockage d'énergie amovible pour transporter une batterie, un onduleur pour alimenter un jardin partagé avec une poubelle recyclée
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/86a4d57b-9216-4142-8b51-76dfb9e3ebd8)
+
+
+Vue de dessus
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/2fe4935b-78ef-4b31-a384-41401ed6ca84)
+
+
 Vue du kit ouvert
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/698fe9a5-fca5-423b-9c17-4c2ecbad300c)
