@@ -4,6 +4,9 @@
 
 ## réseau de neurones
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/009d9d08-bdf2-4e20-b27f-85db41f3fa32)
+
+
 Le code du programme de reconnaissance de formes du Robot Service Jeunesse 2023 est [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py)
 
 ![image](https://user-images.githubusercontent.com/90700891/225354602-321ee792-e8e4-466e-bd4d-c00241e9d30f.png)
