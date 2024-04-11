@@ -22,7 +22,7 @@ Nous vous attendons, le tournevis à la main, le café sur la table et en plus a
 _Maxime, bénévole du repair café d'Orsay_
 
 
-# Exemples
+# Formation Atelier numérique
 
 Voulez vous comprendre le fonctionnement des appareils électroniques qui nous entourent ? Vous initiez aux logiciels libres ? Ou simplement réaliser un montage à emporter chez vous ?
 Vous pouvez être accompagnés pour réaliser un montage pour économiser l’énergie,  pour recycler des anciens jouets,  ou jouer avec des composants : des cellules photovoltaïques pour réaliser un tracker solaire , un détecteur de CO2 pour mesurer la pollution, un colorimètre pour faire un caméléon , un capteur de pression-température-humidité  pour une station météo, un détecteur à ultra-son pour une harpe musicale, ou une installation de domotique, des objets connectés, un robot, un arrosage pour un jardin partagé …
@@ -38,7 +38,9 @@ niveau 3 :  clique et connecte toi sur une connexion WIFI pour communiquer avec 
 
 niveau 4 : les robots ; interagir avec un environnement
 
-niveau 5 : système ; éco-système, intelligence artificielle , serveur, domotique ; le Raspberry pi est interdit d'importation en Australie mais c'est un outil très puissant! 
+niveau 5 : système ; éco-système, intelligence artificielle , serveur, domotique ; le Raspberry pi avait été interdit d'importation en Australie mais c'est un outil très puissant! 
+
+Affiche de l'ancien atelier à la MJC transféré actuellement au Proto 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
 
@@ -62,6 +64,7 @@ Pages connexes :
 * [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 * [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
