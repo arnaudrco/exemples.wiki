@@ -40,7 +40,7 @@ niveau 4 : les robots ; interagir avec un environnement
 
 niveau 5 : système ; éco-système, intelligence artificielle , serveur, domotique ; le Raspberry pi avait été interdit d'importation en Australie mais c'est un outil très puissant! 
 
-# Affiche de l'atelier à la MJC transféré au Proto 
+# Affiche de l'atelier MJC transféré au Proto 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
 
