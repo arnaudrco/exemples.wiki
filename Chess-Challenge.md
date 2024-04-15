@@ -2,7 +2,9 @@
 
 Venez discuter au repair café de restauration de jeux anciens !
 
-Le jeu de Marc
+Le jeu de Marc est en panne ; Laurent n'a pas encore réussi à retrouver un comportement normal, cela après avoir refait
+les soudures, testé les composants et changé ceux qui avaient dérivé. Mais une restauration avec un micro processeur esp32 en gardant l'interface Z80 d'époque est possible. Comme déjà dit, l'idée n'est pas de retrouver un jeu pleinement utilisable,
+il existe des émulations et des jeux bien plus agréables à utiliser, mais plutôt de faire une 'restauration'. Dans l'état actuel, on a le côté 'voix' de synthèse et l'afficheur très années 80.
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/9e0e569c-58d9-4fbf-952f-5c444de3e7f5)
 
