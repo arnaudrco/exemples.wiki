@@ -30,6 +30,17 @@ Bruits sur l'alimentation +-9V
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/ef8cbb6d-a04a-49fe-94bf-0990c1c9f6e5)
 
+# références
+
+un raspberry pi ou un simple esp32 suffit pour avoir un calculateur 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/bd2617e4-7243-49d2-a492-f59a313cd67f)
+
+ELO de 2023 pour ce moteur
+
+
+https://www.hackster.io/Sergey_Urusov/esp32-chess-engine-c29dd9
+
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
