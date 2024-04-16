@@ -41,6 +41,11 @@ ELO de 2023 pour ce moteur
 
 https://www.hackster.io/Sergey_Urusov/esp32-chess-engine-c29dd9
 
+Sur un esp32 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/4bb3800c-fb73-43b6-a738-14a31a38af7b)
+
+
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
