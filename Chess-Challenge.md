@@ -49,7 +49,7 @@ En entrant la commande en ligne "WAC", j'obtiens les positions
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/069af424-3193-4ce9-98fb-cabb13e73078)
 
-
+Code [ICI](https://github.com/arnaudrco/exemples/blob/main/esp32_chess_engine/esp32_chess_engine.ino)
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
