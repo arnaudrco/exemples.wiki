@@ -45,6 +45,10 @@ Sur un esp32
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4bb3800c-fb73-43b6-a738-14a31a38af7b)
 
+En entrant la commande en ligne "WAC", j'obtiens les positions
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/069af424-3193-4ce9-98fb-cabb13e73078)
+
 
 
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
