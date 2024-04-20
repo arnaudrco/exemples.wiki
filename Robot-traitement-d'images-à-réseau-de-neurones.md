@@ -1,12 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/c9456b84-0a5c-4c49-9b72-9d621c75336b)
-
-
 Le robot va-t-il reconnaître les chiffres posés sur le plateau pour jouer au Mastermind avec les enfants ?
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/87896e1c-42e4-4617-b525-a0d1a034b1d5)
-
 
 Fabrication de robots à Bures sur Yvette
 
@@ -20,6 +16,9 @@ Test avec une télécommande
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d726a06b-1141-4fa2-9617-b8ef53ad1d2b)
 
+L'image est transmise sur un PC, une lumière verte s'allume sur le robot : la lettre "3" est reconnue
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/688d0749-7ae6-485e-a7f3-1099f8cecd45)
 
 
 Opération robotique avec réseau de Neurones à Bures sur Yvette avec le Service Jeunesse [ICI](https://github.com/anumby-source/AnumbyMasterMind/blob/main/Pr%C3%A9sentation/Presentation.pdf). Le code du programme de reconnaissance de formes du Robot Service Jeunesse 2024 pour jouer à MASTERMIND est [ICI](https://github.com/anumby-source/AnumbyMasterMind/tree/main)
