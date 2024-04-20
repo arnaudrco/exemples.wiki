@@ -6,7 +6,13 @@ Fabrication de robots à Bures sur Yvette
 
 Séance de robotique à Bures sur Yvette
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/ed6ef1fc-808a-45fd-ae2a-ee2fee5bbe83)
+
+Test avec une télécommande 
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d726a06b-1141-4fa2-9617-b8ef53ad1d2b)
+
+
 
 Opération robotique avec réseau de Neurones à Bures sur Yvette avec le Service Jeunesse [ICI](https://github.com/anumby-source/AnumbyMasterMind/blob/main/Pr%C3%A9sentation/Presentation.pdf). Le code du programme de reconnaissance de formes du Robot Service Jeunesse 2024 pour jouer à MASTERMIND est [ICI](https://github.com/anumby-source/AnumbyMasterMind/tree/main)
 
