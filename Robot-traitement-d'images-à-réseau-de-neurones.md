@@ -95,6 +95,22 @@ Il reste des réglages à faire ; pas encore d'environement à distance rpyc htt
 
 ![image](https://user-images.githubusercontent.com/90700891/229554339-e6d566fb-f1ee-4b40-a0e6-f521b746c72f.png)
 
+# références
+
+Nous avions des enfants ayant tous des notions de programmation. Mais comment leur expliquer les réseaux de neurones ? Un calculateur exécute un programme sur un calculateur mais pour un réseau de neurones nous avons avec tous les neurones des milliards de calculateurs. Et il n'y a pas de programmation mais un apprentissage à partir de base de données pour régler les coefficients des réseaux de neurones.  
+
+## Vision de la Grenouille
+
+Les réseaux de neurones sont composés de plusieurs couches. La Vision de la Grenouille est un exemple de vision particulière : la grenouille analyse le mouvement 
+
+http://vision.animale.free.fr/grenouille.htm 
+
+" Lorsqu'elle perçoit un petit objet sombre de forme approximativement convenable (celle d'un ver ou d'une mouche par exemple) qui pénètre dans son champ visuel et s'y déplace de manière erratique, elle lance sa langue pour l'attraper avec extraordinaire précision qu'il y ait réellement une proie ou non. Si l'objet est un peu plus gros (toujours sombre et en déplacement), elle lui saute dessus afin de le mordre (ex : un chiffon). Enfin si cet objet est trop gros, elle s'enfuit (prédateur éventuel)."
+
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/46756b01-9c59-4b63-93fb-2c756b5ffd13)
+
+
 1. [Projet Anumby](#developpement-voiture)
 1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
 1. [Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
