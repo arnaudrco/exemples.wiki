@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+Fabrication de robots à Bures sur Yvette
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/f64e74f4-9a1f-4798-a11d-9b9489d3de18)
+
+Séance de robotique à Bures sur Yvette
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/d726a06b-1141-4fa2-9617-b8ef53ad1d2b)
 
 Opération robotique avec réseau de Neurones à Bures sur Yvette avec le Service Jeunesse [ICI](https://github.com/anumby-source/AnumbyMasterMind/blob/main/Pr%C3%A9sentation/Presentation.pdf). Le code du programme de reconnaissance de formes du Robot Service Jeunesse 2024 pour jouer à MASTERMIND est [ICI](https://github.com/anumby-source/AnumbyMasterMind/tree/main)
