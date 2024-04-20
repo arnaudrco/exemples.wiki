@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+Le robot va-t-il reconnaître les chiffres posés sur le plateau pour jouer au Mastermind avec les enfants ?
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/87896e1c-42e4-4617-b525-a0d1a034b1d5)
+
+
 Fabrication de robots à Bures sur Yvette
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/f64e74f4-9a1f-4798-a11d-9b9489d3de18)
