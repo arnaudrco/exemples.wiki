@@ -114,6 +114,18 @@ http://vision.animale.free.fr/grenouille.htm
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/46756b01-9c59-4b63-93fb-2c756b5ffd13)
 
+## Logiciel Pytesseract
+
+https://github.com/Vinexy/Live-Video-Text-Detection-Using-Pytesseract-OpenCV
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cb246f6a-dd8e-4ea7-a0e7-7392e96b84eb)
+
+
+
+Nous avons essayé sur une webcam 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0fa6d416-a6bb-486f-8864-c7dbaf8c8b25)
+
 
 1. [Projet Anumby](#developpement-voiture)
 1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
