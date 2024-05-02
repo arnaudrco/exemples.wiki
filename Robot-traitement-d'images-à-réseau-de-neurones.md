@@ -85,13 +85,11 @@ Test de l'installation de maixpy3 https://github.com/sipeed/MaixPy3
 
 ![image](https://user-images.githubusercontent.com/90700891/229555749-36197f77-0004-400c-8f6c-1717dbfd73be.png)
 
-sudo apt update && sudo apt install libjpeg-dev gcc libopencv-dev -qq -y && wget http://mirrors.kernel.org/ubuntu/pool/main/libf/libffi/libffi6_3.2.1-8_amd64.deb && sudo apt install ./libffi6_3.2.1-8_amd64.deb -qq -y
+J'ai installé avec pip l'utilitaire maix
 
-pip install pybind11
-
-python3 -m pip install pybind11 
-
-python3 -m pip install maixpy3
+    pip install pybind11
+    python3 -m pip install pybind11 
+    python3 -m pip install maixpy3
 
 Il reste des réglages à faire ; pas encore d'environement à distance rpyc https://github.com/sipeed/rpyc_ikernel ; mais c'est renversant !
 
@@ -120,6 +118,8 @@ Utilisation du logiciel [Pytesseract](https://github.com/Vinexy/Live-Video-Text-
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cb246f6a-dd8e-4ea7-a0e7-7392e96b84eb)
 
+J'ai installé avec pip pytesseract
+
     pip install numpy 
     pip install opencv-python 
     sudo apt install tesseract-ocr -y
@@ -127,7 +127,7 @@ Utilisation du logiciel [Pytesseract](https://github.com/Vinexy/Live-Video-Text-
 
 code python testé [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/webin.py)
 
-Nous avons essayé sur une webcam 
+Pas encore testé sur espcam mais sur une webcam :
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0fa6d416-a6bb-486f-8864-c7dbaf8c8b25)
 
