@@ -116,11 +116,11 @@ http://vision.animale.free.fr/grenouille.htm
 
 ## Logiciel Pytesseract
 
-https://github.com/Vinexy/Live-Video-Text-Detection-Using-Pytesseract-OpenCV
+Utilisation du logiciel [Pytesseract](https://github.com/Vinexy/Live-Video-Text-Detection-Using-Pytesseract-OpenCV) avec un espcam [ICI](https://github.com/ESP32-Work/Text-Recognition-ESP32-CAM/tree/main)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cb246f6a-dd8e-4ea7-a0e7-7392e96b84eb)
 
-
+code python testé [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/webin.py)
 
 Nous avons essayé sur une webcam 
 
