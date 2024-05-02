@@ -91,7 +91,7 @@ J'ai installé avec pip l'utilitaire maix
     python3 -m pip install pybind11 
     python3 -m pip install maixpy3
 
-Il reste des réglages à faire ; pas encore d'environement à distance rpyc https://github.com/sipeed/rpyc_ikernel ; mais c'est renversant !
+Il reste des réglages à faire mais c'est renversant !
 
 ![image](https://user-images.githubusercontent.com/90700891/229554339-e6d566fb-f1ee-4b40-a0e6-f521b746c72f.png)
 
