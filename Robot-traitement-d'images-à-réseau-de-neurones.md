@@ -125,9 +125,11 @@ J'ai installé avec pip pytesseract
     sudo apt install tesseract-ocr -y
     pip install pytesseract
 
+le code python démarre avec python3
 
+    python3 webin.py
 
-Pas encore testé sur espcam mais sur une webcam :
+Pas encore testé sur espcam mais commence à tourner sur une webcam
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0fa6d416-a6bb-486f-8864-c7dbaf8c8b25)
 
