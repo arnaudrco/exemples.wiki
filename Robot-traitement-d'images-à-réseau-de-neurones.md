@@ -120,6 +120,11 @@ Utilisation du logiciel [Pytesseract](https://github.com/Vinexy/Live-Video-Text-
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cb246f6a-dd8e-4ea7-a0e7-7392e96b84eb)
 
+    pip install numpy 
+    pip install opencv-python 
+    sudo apt install tesseract-ocr -y
+    pip install pytesseract
+
 code python testé [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/webin.py)
 
 Nous avons essayé sur une webcam 
