@@ -42,11 +42,11 @@ La même image dans le visible
 
 Porte d'entrée renforcée
 
-La porte avec des caissons est très mal isolée
+La porte avec des caissons métalliques est très mal isolée. Les caissons métalliques laissent passer le froid 
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/porte.bmp)
 
-Le froid est visible sur les caissons
+Le froid est visible sur les caissons : un simple rideau en tissu isolant thermiquement a été posé pour réduire les pertes de chaleur.
 
 ![image](https://github.com/arnaudrco/exemples/blob/main/porte.jpg)
 
