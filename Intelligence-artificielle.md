@@ -2,6 +2,8 @@
 
 # références
 
+Les usages de l’intelligence artificielle d'Olivier Ezratty
+
 ## dictionnaire
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0d132d09-4c48-4c37-96a2-b84a950ee25b)
