@@ -2,6 +2,13 @@
 
 # références
 
+## impact sur les métiers
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/28ede602-6875-43eb-bf8d-89553cf38cc5)
+
+
+https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/revue_personnel_-s._benhamou-_intelligence_artificielle.pdf
+
 Les usages de l’intelligence artificielle d'Olivier Ezratty
 
 ## dictionnaire
