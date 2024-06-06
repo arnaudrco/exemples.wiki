@@ -21,7 +21,7 @@ Les usages de l’intelligence artificielle d'Olivier Ezratty
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/99ede8f9-7450-42a9-8942-a11bb0db89b5)
 
-## travaux IESF
+## La Tribune
 
 ### Intelligence artificielle : ambition et stratégie du président de la République 
 
