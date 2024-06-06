@@ -23,8 +23,10 @@ Les usages de l’intelligence artificielle d'Olivier Ezratty
 
 ## travaux IESF
 
-Intelligence artificielle : ambition et stratégie du président de la République : 
-La Tribune 22 05 
+### Intelligence artificielle : ambition et stratégie du président de la République 
+
+Source : La Tribune 22 05 
+
 Intelligence artificielle : Macron promet un « fonds d'investissement très significatif »
 Mardi soir, Emmanuel Macron a présenté ses ambitions pour l'intelligence artificielle. Au coeur de ce nouveau plan, qui reprend les grandes recommandations de la commission sur l'intelligence artificielle se trouve un nouveau fonds d'investissement aux contours pour l'instant flous.
 La machine à financer de l'État peut-elle suivre la course à l'intelligence artificielle ? L'an dernier, Emmanuel Macron avait annoncé à l'occasion du salon Viva Technology plus de 900 millions d'euros d'investissements supplémentaires dans le secteur. Cette année, dans son discours désormais ritualisé, les annonces sont plus vagues. Certes, le président a confirmé sa promesse de financement de neufs clusters universitaires dédiés à l'IA, pour 430 millions d'euros, déjà annoncée l'an dernier, dans le cadre de France 2030.
@@ -39,9 +41,12 @@ Aux échelons inférieurs, le président appelle à former aux enjeux de l'IA d�
 Un grand sommet sur l'IA en 2025
 Pour compléter cette stratégie de formation, le président entend doter le Conseil du Numérique d'une mission d'acculturation des citoyens à l'IA, dotée de 10 millions d'euros. Elle sera notamment chargée de mettre en place des « cafés IA », une série de débats locaux où sera invitée la société civile. « L'impact sur l'emploi, à ne pas craindre, doit faire partie du dialogue social. Nous ne devons pas reproduire les erreurs que nous avons faites sur la robotisation industrielle », prévient Macron.
 Bien décidé à faire valoir une vision française et européenne de l'IA à l'échelle internationale, le chef d'État en a profité pour annoncer officiellement l'organisation de l'AI Action Summit les 10 et 11 février 2025. La France accueillera ainsi les principaux dirigeants et acteurs de l'écosystème. « La seule bonne gouvernance pour moi est mondiale », conclut-il.
+
+
+### La « stratégie bonsaï » de Macron dans l’IA
+
 La Tribune 26 05 
-La « stratégie bonsaï » de Macron dans l’IA
-…
+
 Malgré le très bel investissement de GlobalFoundries à Crolles, près de Grenoble, la Silicon Valley française, il n'y a « pas d'acteurs d'envergure dans les puces sophistiquées de l'IA », regrette le chef de l'État dans un entretien à L'Express . Le Chips Act européen s'est concentré sur les pénuries de semi-conducteurs dans l'automobile et les télécoms. À l'heure de la souveraineté, c'est la certitude d'une nouvelle dépendance.
 Il faut avoir le courage et l'honnêteté de le dire, ce qui manque le plus, dans cette stratégie IA, c'est l'argent. L'argent public, il ne faut pas trop y compter, alors que la France est en déficit excessif chronique. Pour tenir les 3 % du PIB promis en 2027, il faudrait 85 milliards d'euros d'économies ou... de hausse d'impôts. 
 On a la furieuse impression que la résignation l'emporte sur la volonté
@@ -49,17 +54,14 @@ On a la furieuse impression que la résignation l'emporte sur la volonté
 …
 . Public ou privé, on ne peut pas dire que l'argent coule à flots dans l'IA, en France comme en Europe, et c'est cela qui doit inquiéter. Car c'est maintenant que la bataille se joue, et, comme pour la première révolution Internet, on a la furieuse impression que, derrière les discours, la résignation l'emporte sur la volonté. Qu'il s'agisse des puces, du cloud ou des LLM (modèles de langage), l'avantage est à l'Amérique, et cela semble nous condamner à n'être que des consommateurs de solutions inventées par d'autres. Les récentes offensives de Google (Gemini, AI Overviews), de Meta avec Llama 3, qui va fournir des agents IA dans ses plateformes (WhatsApp, Facebook, Instagram), de Microsoft, qui va équiper ses ordinateurs de solutions IA embarquées, et enfin la sortie prochaine de ChatGPT 5, pour l'instant doté d'un nom de code assez transparent, GPT-Next, annoncent pour les prochains mois la seconde vague de l'IA, qui risque d'être le tsunami qui va nous submerger…
 
-
-
-
-Semi-conducteurs et Corée du Sud
+### Semi-conducteurs et Corée du Sud
 La Tribune 23 05 
 Semi-conducteurs : la Corée du Sud réalise des investissements monstrueux pour renforcer son industrie
  La Corée du Sud met les bouchées doubles. Le président sud-coréen Yoon Suk Yeol a annoncé ce jeudi un nouveau plan de soutien de quelque 17,5 milliards d'euros pour renforcer l'industrie des semi-conducteurs du pays, secteur stratégique au cœur d'une bataille mondiale… « qui inclut le financement, l'infrastructure, la recherche et le développement, ainsi que le soutien aux petites et moyennes entreprises » …
 « Comme vous le savez tous, les semi-conducteurs font l'objet d'une guerre totale entre pays », a déclaré Yoon Suk Yeol. « La victoire ou la défaite ira à celui qui fabriquera le premier les semi-conducteurs de pointe dotés d'une grande capacité de traitement des données »…
 La sécurisation de l'approvisionnement en semi-conducteurs de pointe est devenue une question cruciale pour de nombreux pays, les États-Unis et la Chine s'étant engagés dans une bataille féroce pour le contrôle du marché. Pour assurer sa souveraineté technologique sur ce marché estimé à 440 milliards d'euros, l'Union européenne ambitionne, de son côté, de produire 20% des semi-conducteurs dans le monde d'ici à 2030, le double de sa part actuelle.
  
-Règlement européen « AI Act »
+### Règlement européen « AI Act »
 Gouvernement 24 05 via Twitter 25 04
 L'évolution rapide de l'intelligence artificielle (IA), capable de composer de la musique, rédiger des essais et reproduire des œuvres d’art, a suscité à la fois l'admiration et des inquiétudes pour sa propension à générer des fausses informations et à influencer l'opinion publique. 
 Suite au déploiement de ChatGPT en 2022, l'Union européenne (UE) a adopté le [règlement « AI Act »](https://www.europarl.europa.eu/doceo/document/TA-9-2024-0138-FNL-COR01_FR.pdf) le 13 mars 2024 pour promouvoir une IA digne de confiance tout en assurant le respect des droits fondamentaux des individus.
@@ -102,8 +104,9 @@ Cela vaut aussi pour les droits d'auteur et les données personnelles. Il est es
 Un autre point d'attention qui me semble essentiel, c’est qu'il ne faut pas s'écarter de la régulation par les risques, par les usages. Il ne faut pas réguler les technologies. Parce que si on régule les technologies, le texte réglementaire devient obsolète extrêmement rapidement. 
 On a vu les progrès en 2023-2024 de l'intelligence artificielle. Chaque semaine, une nouvelle innovation technologique sur l'IA était rendue publique. 
 Si nous tenons cette ligne, ce qu’a fait la France au cours des négociations sur l’AI Act, nous aurons une réglementation européenne qui favorisera l’innovation et qui accélérera la diffusion de l’IA dans nos entreprises et notre société. 
+
+### L'UE se dote d'un bureau d'experts pour encadrer l'intelligence artificielle, une première
 La Tribune 29 05 
-L'UE se dote d'un bureau d'experts pour encadrer l'intelligence artificielle, une première
 Un bureau de l'IA, constitué d'experts chargés de mettre en œuvre la nouvelle législation de l'Union européenne, a été créé pour encadrer l'intelligence artificielle, a annoncé la Commission européenne ce mercredi. Établi au sein de la Commission européenne, à Bruxelles, ce service emploiera 140 spécialistes en technologie, juristes et économistes.
 …
 Prévu par le règlement sur l'IA définitivement adopté le 21 mai par les Vingt-Sept, le nouveau service jouera un rôle clé dans sa mise en œuvre.
