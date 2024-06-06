@@ -5,3 +5,7 @@
 ## dictionnaire
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0d132d09-4c48-4c37-96a2-b84a950ee25b)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/0cab38d2-f683-47f5-9280-6d7bfb1a026c)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/99ede8f9-7450-42a9-8942-a11bb0db89b5)
