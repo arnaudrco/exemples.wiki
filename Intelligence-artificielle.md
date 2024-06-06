@@ -13,6 +13,9 @@ https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/revue_pe
 
 Les usages de l’intelligence artificielle d'Olivier Ezratty
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/cddfa72e-3b5e-48c3-88b1-d2f023d9261a)
+
+
 ## dictionnaire
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0d132d09-4c48-4c37-96a2-b84a950ee25b)
