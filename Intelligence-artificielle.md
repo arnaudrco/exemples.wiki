@@ -15,12 +15,6 @@ Pour les enfants, des démonstrateurs et des formations ( Bures, Orsay )
 * [Commande vocale Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
 * [Robot avec traitement d'images](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
 
-1. [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki)
-1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
-1. [Développement-IA-en-python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
-1. [Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
-
-
 
 # références
 
@@ -135,3 +129,11 @@ Les géants de l'IA prennent des engagements pour la sécurité
 Seize des principales entreprises mondiales de l'IA ont pris [de nouveaux engagements](https://www.latribune.fr/technos-medias/informatique/intelligence-artificielle-16-geants-openai-google-microsoft-meta-s-engagent-vers-plus-de-securite-998004.html) pour assurer le développement en toute sécurité de cette science à Séoul mardi dernier. L'accord, signé notamment par OpenAI (ChatGPT), Google DeepMind et Anthropic, s'appuie sur les consensus atteint lors du premier « sommet » mondial sur la sécurité de l'IA, l'an dernier à Bletchley Park, au Royaume-Uni.
 Les entreprises d'IA qui n'ont pas encore rendu publique la façon dont elles évaluent la sécurité des technologies qu'elles développent s'engagent à le faire. Il s'agit notamment de déterminer quels sont les risques "jugés intolérables" et ce que les entreprises feront pour s'assurer que ces seuils ne sont pas franchis, explique le communiqué.
 Dans les circonstances les plus extrêmes, les entreprises s'engagent également à « ne pas développer ou déployer un modèle ou un système » si les mesures d'atténuation ne permettent pas de maintenir les risques en deçà des seuils fixés". Ces seuils seront définis avant le prochain "sommet" sur l'IA, en 2025 en France.
+
+
+1. [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki)
+1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
+1. [Développement-IA-en-python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+1. [Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
+
+
