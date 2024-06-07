@@ -12,9 +12,6 @@ les usages qui conditionnent les métiers de demain
 
 Pour les enfants, des démonstrateurs et des formations ( Bures, Orsay )
 
-* [Commande vocale Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
-* [Robot avec traitement d'images](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
-
 
 # références
 
@@ -130,6 +127,10 @@ Seize des principales entreprises mondiales de l'IA ont pris [de nouveaux engag
 Les entreprises d'IA qui n'ont pas encore rendu publique la façon dont elles évaluent la sécurité des technologies qu'elles développent s'engagent à le faire. Il s'agit notamment de déterminer quels sont les risques "jugés intolérables" et ce que les entreprises feront pour s'assurer que ces seuils ne sont pas franchis, explique le communiqué.
 Dans les circonstances les plus extrêmes, les entreprises s'engagent également à « ne pas développer ou déployer un modèle ou un système » si les mesures d'atténuation ne permettent pas de maintenir les risques en deçà des seuils fixés". Ces seuils seront définis avant le prochain "sommet" sur l'IA, en 2025 en France.
 
+# Liens 
+
+* [Commande vocale Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
+* [Robot avec traitement d'images](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
 
 1. [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki)
 1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
