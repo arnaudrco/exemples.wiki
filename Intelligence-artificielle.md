@@ -2,13 +2,13 @@
 
 Comment éviter le sujet ? Pourquoi l'aborder dans le cadre de la réparation ?
 
-donner des références, un dictionnaire , dans le cadre repair académie des formations internes ou ouvertes au public
+donner des références, un dictionnaire pour comprendre les termes souvent en anglais , dans le cadre repair académie des formations internes ou ouvertes au public
 
 les usages qui conditionnent les métiers de demain
 
 * reconnaissance vocale avec un robot à [Commande vocale Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
 * vidéo [Robot avec traitement d'images](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
-* texte en présentant les possibilités de IA générative et ses limites
+* texte en présentant les possibilités de IA générative et ses limites pour ChatGTP 
 
 Pour les enfants, des démonstrateurs et des formations ( Bures, Orsay )
 
