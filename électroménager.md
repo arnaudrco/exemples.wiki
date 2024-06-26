@@ -6,10 +6,14 @@ Dans repair café il y a aussi réparation des [machines à café](https://githu
 
 # Réparer à distance
 
-avec un peu de matériel et un téléphone, j'ai pu aider à la réparation : les résistances sont souvent en panne mais avec un multimètre elles ont été mises hors de cause ; un petit nettoyage des cosses du thermostat et le four remarche ! 
+avec un peu de matériel et un téléphone, j'ai pu aider à la réparation : les résistances sont souvent en panne mais avec une mesure avec un multimètre elles ont été mises hors de cause ; un petit nettoyage des cosses du thermostat et le four remarche ! 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0853b936-98e0-4bf7-a602-3754a4631a2d)
 
+voici le thermostat qui était en panne
+
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/c7d9c790-dec1-47b6-9b18-a311253bff64)
 
 
 # Micro onde et alimentation à découpage
@@ -62,6 +66,8 @@ Réparer un appareil qui fait disjoncter le compteur électrique est difficile ;
 avec un multimètre je mesure la résistance entre le fil de terre ( en jaune ) et les fils L et N ( brun et bleu )
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/74cd0645-ba34-4af9-847b-e73cba6f609c)
+
+
 
 En remontant le circuit électrique je cherche la pièce à changer ou à déshydrater  : souvent de l'eau ou de l’humidité qu'il faut éliminer ; pour les smartphones qui ont pris l'eau un tupperware de riz ou du dessicant marchent quelquefois ; pour des pièces métalliques un passage à four doux entre-ouvert pour dessécher lentement. La résistance de fuite est systématiquement à contrôler après. 
 
