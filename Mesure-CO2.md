@@ -24,6 +24,11 @@ branchement côté capteur
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b10f6b99-0c41-48b8-803f-72a167f1ab03)
 
+Les afficheurs sont [ICI](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#afficheurs-d%C3%A9di%C3%A9s-arduino)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/46b53b3a-b18c-410e-9422-24d4f743ab80)
+
+
 Le code est disponible [ICI](https://github.com/arnaudrco/festisol/blob/main/co2/co2.ino)
 
 # version domotique
