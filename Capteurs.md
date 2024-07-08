@@ -100,7 +100,7 @@ Amusez vous a assembler des capteurs et un afficheur pour comprendre leur foncti
 https://github.com/arnaudrco/exemples/tree/main/clique-et-test
 
 https://github.com/anumby-source/jouets/wiki
-
+* [CO2](https://github.com/arnaudrco/exemples/wiki/Mesure-CO2)
 * [Math](https://github.com/anumby-source/jouets/wiki/Math)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
