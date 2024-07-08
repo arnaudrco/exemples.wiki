@@ -5,7 +5,7 @@ Souvent nous n'ouvrons pas suffisamment les fenêtres ou nous restons enfermés 
 
 # Mesure CO2 simple
 
-Un arduino uno, un afficheur relié sans soudure sur les pins 2,3,4,5 et un capteur MHZ19D sur les pins A4 (RX) et A5 (TX)
+Un arduino uno, un afficheur relié sans soudure sur les pins 2,3,4,5 et un capteur MHZ19D sur les pins A4 (TX) et A5 (RX)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/a916fd4a-5ce6-4e86-99e4-7e475618266d)
 
