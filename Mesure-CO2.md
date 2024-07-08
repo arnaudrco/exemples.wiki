@@ -1,6 +1,10 @@
+Souvent nous n'ouvrons pas suffisamment les fenêtres ou nous restons enfermés avec un niveau de CO2 important . Il est facile de le mesurer avec un afficheur à 4 digits ( TM1637 ), un écran tactile interactif ou lire le capteur connecté à notre réseau domotique
+
 # Mesure CO2 simple
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/a916fd4a-5ce6-4e86-99e4-7e475618266d)
 
+Le code est disponible [ICI](https://github.com/arnaudrco/exemples/blob/main/ateliers-arduino/mhz19/mhz19.ino)
 # Mesure CO2 avec un écran tactile
 
 nous utilisons un écran spécifique arduino
