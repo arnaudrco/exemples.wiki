@@ -4,6 +4,12 @@ Souvent nous n'ouvrons pas suffisamment les fenêtres ou nous restons enfermés 
 
 # capteur réalisé par l'Anumby pour une école
 
+- Microcontrôleur : ESP32, doté de capacités Wifi, Bluetooth
+- Capteur CO2 de technologie NDIR (Non Dispersive Infra Red) réputée fiable et suffisamment précise pour nos usages (précision 50 ppm). Modèle MH-Z19 de chez Winsen.
+- Afficheur écran OLED 0,96’’
+- Led adressable (réglage couleur et luminosité par software)
+- Alimentation USB 5V (type chargeur téléphone)
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6bda5549-9222-4159-bba9-029795469c48)
 
 le projet est disponible [ICI](https://github.com/arnaudrco/exemples/blob/main/Description%20Atelier%20Coll%C3%A8ge.docx)
