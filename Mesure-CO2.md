@@ -2,11 +2,11 @@
 
 Souvent nous n'ouvrons pas suffisamment les fenêtres ou nous restons enfermés avec un niveau de CO2 important . Il est facile de le mesurer avec un afficheur à 4 digits ( TM1637 ), un écran tactile interactif ou lire le capteur connecté à notre réseau domotique
 
-# capteur réalisé par Anumby pour une école
+# capteur réalisé par l'Anumby pour une école
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6bda5549-9222-4159-bba9-029795469c48)
 
-
+le projet est disponible [ICI](https://github.com/arnaudrco/exemples/blob/main/Description%20Atelier%20Coll%C3%A8ge.docx)
 
 
 
