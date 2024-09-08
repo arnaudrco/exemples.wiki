@@ -2,6 +2,8 @@
 
 # Raccommodage ornemental. 
 
+Prochain atelier mercredi 18 septembre 2024 à 10h au Proto
+
 Ce sont des ateliers ouvert à tous pour explorer la question :comment réparer mes vêtements déchirés, troués ou tâchés ? Ces ateliers proposerons toutes sortes de techniques pour pratiquer un raccommodage "visible". Le raccommodage visible permet de détourner ces tâches et ces trous en personnalisation unique et esthétique du vêtement, et de prolonger avantageusement sa durée de vie.
 Il s'appuie sur des techniques de broderies, de sashiko, de boro, de tissus appliqués (dessus ou dessous), de tissage de fils, etc.
 Les possibilités sont infinies !
