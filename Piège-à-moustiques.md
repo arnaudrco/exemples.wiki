@@ -2,6 +2,9 @@
 
 Les moustiques sont particulièrement agressifs avec l'apparition en région parisienne des "tigres" ; nous sommes plusieurs à vouloir tester et construire des Pièges à moustiques
 
+![image](https://github.com/user-attachments/assets/76cb82df-3832-4603-9c20-e56b36e0ab31)
+
+
 # références
 
 https://www.excellium-antinuisibles.com/
