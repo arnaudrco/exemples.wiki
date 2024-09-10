@@ -11,6 +11,8 @@ Il s'appuie sur des techniques de broderies, de sashiko, de boro, de tissus appl
 
 Les possibilités sont infinies !
 
+https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental
+
 # atelier et leçons de couture 
 
 Georges et Ghislaine continuent l'atelier avec des séances à la maison pour des réparations un peu difficiles ou des cours ; une étudiante voulant apprendre la couture les a contacté avec succès pour avoir une initiation ; une réparation de Jean's
