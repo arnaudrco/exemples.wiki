@@ -4,12 +4,36 @@ Les moustiques sont particulièrement agressifs avec l'apparition en région par
 
 ![image](https://github.com/user-attachments/assets/76cb82df-3832-4603-9c20-e56b36e0ab31)
 
+# tutos
 
-# références
+![image](https://github.com/user-attachments/assets/7ce405b2-f368-47a3-9736-87586860a7cf)
+
+
+TUTO pour fabriquer un piège à moustique qui marche VRAIMENT
+
+Caractéristiques du ventilateur : 0,3 A sous 12 V soit 3,6 W, 150 m³/h, taille 12 cm de côté.
+
+(Pas un piège avec une bouteille en plastique et de la levure !) mais un VRAI piège, EFFICACE, pas cher avec des matériaux de récup.
+
+Il capture très bien les moustiques tigres !
+
+Il fonctionne sur le même principe que les pièges vendus dans le commerce (Mosquitaire biogents, Borne Qista, etc.), mais pour quelques Euros seulement.
+
+J'en ai fabriqué trois, et judicieusement placés sur la terrasse ou le jardin, ils font un carnage ! On peut les changer de place au bout de quelques semaines pour en capturer plus... en tous les cas, ça réduit bien la quantité de ces sales bêtes !!!
+
+
+# références industrielles
 
 https://www.excellium-antinuisibles.com/
 
 ![image](https://github.com/user-attachments/assets/27b32894-0f37-40e7-b9e9-bfeabb6634a1)
+
+# références DIY
+
+https://www.anti-moustiques-intelligent.com/shop?scrollToProduct=gel-co2 
+
+![image](https://github.com/user-attachments/assets/399776e9-bb22-4cdb-ba7e-21af65d5f660)
+
 
 1. [Animations-2024](https://github.com/arnaudrco/visio/wiki/Animations-2024)
 1. [Animations-2023](https://github.com/arnaudrco/visio/wiki/Animations-2023)
