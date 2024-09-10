@@ -21,6 +21,7 @@ Il fonctionne sur le même principe que les pièges vendus dans le commerce (Mos
 
 J'en ai fabriqué trois, et judicieusement placés sur la terrasse ou le jardin, ils font un carnage ! On peut les changer de place au bout de quelques semaines pour en capturer plus... en tous les cas, ça réduit bien la quantité de ces sales bêtes !!!
 
+extrait de https://youtu.be/PYcrZCXeyy8
 
 # références industrielles
 
