@@ -2,6 +2,9 @@
 
 # Raccommodage ornemental. 
 
+![image](https://github.com/user-attachments/assets/5144bc38-9b6a-4f0d-abdf-2d1b8be09c7a)
+
+
 Prochain atelier mercredi 18 septembre 2024 à 10h au Proto avec Filatati
 
 Ce sont des ateliers ouvert à tous pour explorer la question :comment réparer mes vêtements déchirés, troués ou tâchés ? Ces ateliers proposerons toutes sortes de techniques pour pratiquer un raccommodage "visible". Le raccommodage visible permet de détourner ces tâches et ces trous en personnalisation unique et esthétique du vêtement, et de prolonger avantageusement sa durée de vie.
