@@ -2,7 +2,14 @@
 
 # Raccommodage ornemental. 
 
+renforcement façon sashiko d'un tissu qui s'affine 
+
 ![image](https://github.com/user-attachments/assets/5144bc38-9b6a-4f0d-abdf-2d1b8be09c7a)
+![image](https://github.com/user-attachments/assets/1a26f900-93c0-4777-bbfc-9d461d2bdee3)
+
+exemples de racommodages visibles 
+
+![image](https://github.com/user-attachments/assets/0c728f72-2eb0-4334-ac88-53cc84f4815a)
 
 
 Prochain atelier mercredi 18 septembre 2024 à 10h au Proto avec Filatati
