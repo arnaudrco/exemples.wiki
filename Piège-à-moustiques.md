@@ -4,6 +4,9 @@ Les moustiques sont particulièrement agressifs avec l'apparition en région par
 
 ![image](https://github.com/user-attachments/assets/76cb82df-3832-4603-9c20-e56b36e0ab31)
 
+
+
+
 # tutos
 
 ![image](https://github.com/user-attachments/assets/7ce405b2-f368-47a3-9736-87586860a7cf)
@@ -22,6 +25,12 @@ Il fonctionne sur le même principe que les pièges vendus dans le commerce (Mos
 J'en ai fabriqué trois, et judicieusement placés sur la terrasse ou le jardin, ils font un carnage ! On peut les changer de place au bout de quelques semaines pour en capturer plus... en tous les cas, ça réduit bien la quantité de ces sales bêtes !!!
 
 extrait de https://youtu.be/PYcrZCXeyy8
+
+Je n'ai pas trouvé de document descriptif ; inspiré du même projet 
+
+https://www.youtube.com/watch?v=AOW1gGqQcaM
+
+![image](https://github.com/user-attachments/assets/1cb41e51-d708-467e-b86e-d014cec2360d)
 
 # références industrielles
 
