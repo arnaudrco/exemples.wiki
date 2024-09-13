@@ -4,6 +4,9 @@ Les moustiques sont particulièrement agressifs avec l'apparition en région par
 
 ![image](https://github.com/user-attachments/assets/76cb82df-3832-4603-9c20-e56b36e0ab31)
 
+Principe : les moustiques sont attirés par l'odeur et aspirés par un ventilateur d'ordinateur
+
+![image](https://github.com/user-attachments/assets/75ffb5ab-5183-4757-a894-ed397962d286)
 
 
 
