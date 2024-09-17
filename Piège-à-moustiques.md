@@ -35,6 +35,37 @@ https://www.youtube.com/watch?v=AOW1gGqQcaM
 
 ![image](https://github.com/user-attachments/assets/1cb41e51-d708-467e-b86e-d014cec2360d)
 
+LISTE DE MATERIEL
+
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Piège à moustic | Té 125mm F/F/M | 12,90 € | Leclerc |   |  
+-- | -- | -- | -- | -- | --
+  | Tampon de visite  pvc Diam.125 mm | 7,80 € | leroy merlin | https://is.gd/oJbRWk |  
+  | Toile de moustiquaire : | -   € | Récup |   |  
+  | Filet de recharge biogents | 4,90 € | https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-filet-entree-air |   |  
+  | Catch bag biogents: | 5,20 € | https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-catch-bag-filet |   |  
+  | Clapet biogents: | 9,50 € | Tunnel d'aspiration avec clapet pour Mosquitaire \| Antimoustic.com |   |  
+  | Sygonix SY-5233250 Ventilateur tubulaire | 20,00 € | ManoMano | https://is.gd/kcc1x5 |  
+  | Tuya-Prise intelligente WiFi | 7,50 € | Aliexpress | https://is.gd/D4od7l |  
+  | Cable elec | -   € | Récup | Cable aspirateur déchetterie |  
+  | Boite 52L | -   € | Action Récup | 5 ou 7 € à l'époque |  
+  | Couvercle | -   € | Récup | porte de placard déchetterie |  
+
+Piège à moustic	Té 125mm F/F/M	  12,90 € 	Leclerc		
+	Tampon de visite  pvc Diam.125 mm 	  7,80 € 	leroy merlin	https://is.gd/oJbRWk	
+	Toile de moustiquaire :	  -   € 	Récup		
+	 Filet de recharge biogents	  4,90 € 	https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-filet-entree-air		
+	Catch bag biogents: 	  5,20 € 	https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-catch-bag-filet		
+	Clapet biogents:	  9,50 € 	[Tunnel d'aspiration avec clapet pour Mosquitaire | Antimoustic.com](https://www.antimoustic.com/pieges/pieges-biogents/tunnel-d-aspiration-avec-clapet-pour-piege-biogents-mosquitaire)		
+	Sygonix SY-5233250 Ventilateur tubulaire	  20,00 € 	ManoMano	https://is.gd/kcc1x5	
+	Tuya-Prise intelligente WiFi 	  7,50 € 	Aliexpress	https://is.gd/D4od7l	
+	Cable elec	  -   € 	Récup	Cable aspirateur déchetterie	
+	Boite 52L	  -   € 	Action Récup	5 ou 7 € à l'époque	
+	Couvercle 	  -   € 	Récup	porte de placard déchetterie
+
+![image](https://github.com/user-attachments/assets/b0985d6e-615b-4f1d-a8d5-a9228dba71f3)
+
+
 # références industrielles
 
 https://www.excellium-antinuisibles.com/
