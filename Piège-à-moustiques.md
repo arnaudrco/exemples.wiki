@@ -37,7 +37,6 @@ https://www.youtube.com/watch?v=AOW1gGqQcaM
 
 LISTE DE MATERIEL
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Piège à moustic | Té 125mm F/F/M | 12,90 € | Leclerc |   |  
 -- | -- | -- | -- | -- | --
   | Tampon de visite  pvc Diam.125 mm | 7,80 € | leroy merlin | https://is.gd/oJbRWk |  
