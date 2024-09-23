@@ -1,5 +1,35 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# inauguration de la nouvelle déchetterie ressourcerie 13 octobre 2024
+
+ l’association Repair Café d’Orsay (RCO) a proposé de faire baisser la quantité de déchets portés à la déchetterie en promouvant la réparation des objets. Pour cela, le RCO a proposé de :
+    • récupérer des objets sur le site de la déchetterie ;
+    • réparer les objets récupérés, en prélevant autant que possible des pièces fonctionnelles sur des objets non-réparables par ailleurs ;
+    • donner les objets réparés à des associations de réemploi.
+
+De la part du SIOM, ce projet suppose :
+    • la fourniture d’un emplacement pour un conteneur de récupération des objets qui seront réparés ;
+    • l’autorisation pour le Repair Café de récupérer des objets d’une part, et de redonner les objets inutilisables (non-réparables et sur lesquels les pièces fonctionnelles auront été récupérées) d’autre part.
+De la part du Repair Café Orsay, ce projet suppose :
+    • le recrutement et la formation à la réparation de réparateurs ;
+    • l’acquisition de matériel (outils, consommables) ;
+    • la mise à disposition d’un local permettant les réparations et l’entreposage du matériel.
+
+
+
+    l'urgence est d'avoir un local
+    nous lançons une académie de réparation
+    nous tissons des liens avec d'autres acteurs locaux de la réparation ( Bures, Gometz, Orsay )
+    un début d'expérience de ressourcerie
+
+Expérience de ressourcerie que nous avons commencé à acquérir
+
+    expérience avec journée zéro déchet ou journée Leroy Merlin : les objets jetés sont souvent directement réutilisables !
+    certains objets comme un grille-pain sont facilement réparables cela donne des "réparations 5 minutes"
+    nous avons commencé de la "ressourcerie" sur certains types d'objets spécifiques comme HIFI, matériel informatique, jouets ( y compris reconception au Proto )
+
+# Fête de la Récup 2023
+
 Le Siom a organisé avec le Repair Café Orsay la 13e édition de la Fête de la Récup’ le dimanche 15 octobre 2023.
 
 https://www.repaircafe-orsay.org/fete-de-la-recup-avec-le-siom/
