@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# inauguration de la nouvelle déchetterie ressourcerie 13 octobre 2024
+# Inauguration de la nouvelle déchetterie ressourcerie 13 octobre 2024
 
  l’association Repair Café d’Orsay (RCO) a proposé de faire baisser la quantité de déchets portés à la déchetterie en promouvant la réparation des objets. Pour cela, le RCO a proposé de :
     • récupérer des objets sur le site de la déchetterie ;
@@ -10,6 +10,7 @@
 De la part du SIOM, ce projet suppose :
     • la fourniture d’un emplacement pour un conteneur de récupération des objets qui seront réparés ;
     • l’autorisation pour le Repair Café de récupérer des objets d’une part, et de redonner les objets inutilisables (non-réparables et sur lesquels les pièces fonctionnelles auront été récupérées) d’autre part.
+
 De la part du Repair Café Orsay, ce projet suppose :
     • le recrutement et la formation à la réparation de réparateurs ;
     • l’acquisition de matériel (outils, consommables) ;
