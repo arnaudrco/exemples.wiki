@@ -4,7 +4,12 @@ Les batteries électriques sont de plus en plus présentes dans notre quotidien.
 
 Témoignage de Francis de Bures 
 
-Ce qui est navrant est de constater que sur 8 batteries de vélo, mises à la poubelle, constituées de 40 bâtons 18650, en moyenne, seuls 2 bâtons sont HS. Pour les 7 blocs restants c'est l'électronique qui est à l'origine de la panne. Et sur ces 7 blocs, même la recharge ne fonctionnait plus. Les accus récupérés sont loin d'être en fin de vie et c'est un monstrueux gâchis de les envoyer en recyclage sous forme de matériaux. Remarque importante : environ la moitié des blocs sont indémontables sans destruction donc le dépannage est en général exclu. Enfin je pense qu'avec les voitures, l'électronique est probablement plus fiable et espérons le dépannable, cependant la masse de batterie concernée est peut-être multipliée par 10 ou plus,
+Ce qui est navrant est de constater que sur 8 batteries de vélo, mises à la poubelle, constituées de 40 bâtons 18650, en moyenne, seuls 2 bâtons sont HS. Pour les 7 blocs restants c'est l'électronique qui est à l'origine de la panne. Et sur ces 7 blocs, même la recharge ne fonctionnait plus. Les accus récupérés sont loin d'être en fin de vie et c'est un monstrueux gâchis de les envoyer en recyclage sous forme de matériaux. Remarque importante : environ la moitié des blocs sont indémontables sans destruction donc le dépannage est en général exclu. Enfin je pense qu'avec les voitures, l'électronique est probablement plus fiable et espérons le dépannable, cependant la masse de batterie concernée est peut-être multipliée par 10 ou plus
+
+Extrait 
+
+![image](https://github.com/user-attachments/assets/000e3c74-8d38-43d4-99f7-26cf5e235fa6)
+
 
 # Soudeuse à point de Maxime
 
