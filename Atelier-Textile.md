@@ -2,7 +2,7 @@
 
 # Raccommodage ornemental. 
 
-Prochain atelier un mercredi par mois  https://github.com/arnaudrco/visio/wiki/Animations-2024
+Prochain atelier : un mercredi par mois dates [ICI]( https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental)
 
 renforcement façon sashiko d'un tissu qui s'affine 
 
