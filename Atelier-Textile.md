@@ -4,6 +4,8 @@
 
 Prochain atelier : un mercredi par mois dates [ICI]( https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental)
 
+https://www.repaircafe-orsay.org/atelier-couture-au-proto/
+
 renforcement façon sashiko d'un tissu qui s'affine 
 
 ![image](https://github.com/user-attachments/assets/5144bc38-9b6a-4f0d-abdf-2d1b8be09c7a)
