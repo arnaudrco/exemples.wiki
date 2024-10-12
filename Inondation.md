@@ -5,3 +5,11 @@ Guide ouvert à la demande de Philippe Escandre pour la Mairie d'Orsay
 Échanges de bonnes pratiques et propositions de service en aide aux sinistrés
 
 ![image](https://github.com/user-attachments/assets/5b7d0766-7719-44db-a607-9a887511d626)
+
+# Réparation de matériels
+
+# Prêt de matériels
+
+# Moyens humains
+
+Les équipes se sont retrouvées samedi 9h au parking devant les tennis Boulevard de la terrasse à Orsay
