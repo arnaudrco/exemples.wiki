@@ -10,7 +10,14 @@ La piscine d'Orsay sous l'eau
 
 # Réparation de matériels
 
+Pensez à venir réparer ! Nous pouvons vous aider
+
 # Prêt de matériels
+
+Pompe, Karcher, outils ... Laurent B a aussitôt proposé de prêter sa pompe pour aider les familles
+
+![image](https://github.com/user-attachments/assets/b5b56dcb-9a10-4318-9e7d-086e98ee3f2d)
+
 
 # Moyens humains
 
