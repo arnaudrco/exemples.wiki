@@ -4,6 +4,8 @@ Guide ouvert à la demande de Philippe Escandre pour la Mairie d'Orsay
 
 Échanges de bonnes pratiques et propositions de services en aide aux sinistrés.  L'idée de cette page Wiki est de donner aux sinistrés des inondations des trucs et astuces pour limiter les dégâts. Par exemple, vider au plus vite l'eau stagnante dans les appareils électroménager... les rincer pour ne pas laisser la boue sécher et durcir...
 
+Le premier réflexe est de tout jeter. je l'ai constaté pour des appareils de musique. Une fois séchés et nettoyés et contrôlés ils peuvent parfaitement marcher !
+
 La piscine d'Orsay sous l'eau 
 
 ![image](https://github.com/user-attachments/assets/5b7d0766-7719-44db-a607-9a887511d626)
