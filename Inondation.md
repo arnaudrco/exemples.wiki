@@ -21,7 +21,7 @@ Pompe, Karcher, outils ... Laurent B a aussitôt proposé de prêter sa pompe po
 
 # Moyens humains
 
-Les équipes se sont retrouvées samedi 9h au parking devant les tennis Boulevard de la terrasse à Orsay
+Les équipes de bénévoles se sont retrouvées samedi 12 octobre 2024 à 9h au parking devant les tennis Boulevard de la terrasse à Orsay
 
 # Références de sites
 
