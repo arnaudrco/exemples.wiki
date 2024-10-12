@@ -4,6 +4,8 @@ Guide ouvert à la demande de Philippe Escandre pour la Mairie d'Orsay
 
 Échanges de bonnes pratiques et propositions de service en aide aux sinistrés
 
+La piscine d'Orsay sous l'eau 
+
 ![image](https://github.com/user-attachments/assets/5b7d0766-7719-44db-a607-9a887511d626)
 
 # Réparation de matériels
