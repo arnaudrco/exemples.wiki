@@ -2,7 +2,7 @@
 
 Guide ouvert à la demande de Philippe Escandre pour la Mairie d'Orsay 
 
-Échanges de bonnes pratiques et propositions de services en aide aux sinistrés
+Échanges de bonnes pratiques et propositions de services en aide aux sinistrés.  L'idée de cette page Wiki est de donner aux sinistrés des inondations des trucs et astuces pour limiter les dégâts. Par exemple, vider au plus vite l'eau stagnante dans les appareils électroménager... les rincer pour ne pas laisser la boue sécher et durcir...
 
 La piscine d'Orsay sous l'eau 
 
