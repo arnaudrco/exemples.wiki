@@ -22,3 +22,11 @@ Pompe, Karcher, outils ... Laurent B a aussitôt proposé de prêter sa pompe po
 # Moyens humains
 
 Les équipes se sont retrouvées samedi 9h au parking devant les tennis Boulevard de la terrasse à Orsay
+
+# Références de sites
+
+Que faire en cas d’inondation avec un risque électrique [ICI](https://electricien.belmard-batiment.fr/details-inondation+et+reparation+de+panne+electrique+les+bons+gestes-830) ?
+
+Le dégât d’eau, comment le réparer une fois qu’il est survenu [ICI](https://sossinistres.com/le-degat-deau-comment-le-reparer-une-fois-quil-est-survenu/) ?
+
+Article https://www.repaircafe-orsay.org/inondation-et-reparations/
