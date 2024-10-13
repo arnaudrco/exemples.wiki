@@ -1,4 +1,4 @@
-Dépôts github | [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café | [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC | [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS | [visio](https://github.com/arnaudrco/visio/wiki) et communication  | |
+Dépôts github | [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café | [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques | [visio](https://github.com/arnaudrco/visio/wiki) et communication  | |
 -- | -- | -- | -- | -- | --
 
 
