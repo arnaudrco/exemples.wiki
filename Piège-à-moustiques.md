@@ -39,35 +39,11 @@ https://www.youtube.com/watch?v=AOW1gGqQcaM
 
 LISTE DE MATERIEL
 
-Piège à moustic | Té 125mm F/F/M | 12,90 € | Leclerc |   |  
--- | -- | -- | -- | -- | --
-  | Tampon de visite  pvc Diam.125 mm | 7,80 € | leroy merlin | https://is.gd/oJbRWk |  
-  | Toile de moustiquaire : | -   € | Récup |   |  
-  | Filet de recharge biogents | 4,90 € | https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-filet-entree-air |   |  
-  | Catch bag biogents: | 5,20 € | https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-catch-bag-filet |   |  
-  | Clapet biogents: | 9,50 € | Tunnel d'aspiration avec clapet pour Mosquitaire \| Antimoustic.com |   |  
-  | Sygonix SY-5233250 Ventilateur tubulaire | 20,00 € | ManoMano | https://is.gd/kcc1x5 |  
-  | Tuya-Prise intelligente WiFi | 7,50 € | Aliexpress | https://is.gd/D4od7l |  
-  | Cable elec | -   € | Récup | Cable aspirateur déchetterie |  
-  | Boite 52L | -   € | Action Récup | 5 ou 7 € à l'époque |  
-  | Couvercle | -   € | Récup | porte de placard déchetterie |  
-
-Piège à moustic	Té 125mm F/F/M	  12,90 € 	Leclerc		
-	Tampon de visite  pvc Diam.125 mm 	  7,80 € 	leroy merlin	https://is.gd/oJbRWk	
-	Toile de moustiquaire :	  -   € 	Récup		
-	 Filet de recharge biogents	  4,90 € 	https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-filet-entree-air		
-	Catch bag biogents: 	  5,20 € 	https://www.antimoustic.com/pieges/pieges-biogents/biogents-piece-de-rechange-catch-bag-filet		
-	Clapet biogents:	  9,50 € 	[Tunnel d'aspiration avec clapet pour Mosquitaire | Antimoustic.com](https://www.antimoustic.com/pieges/pieges-biogents/tunnel-d-aspiration-avec-clapet-pour-piege-biogents-mosquitaire)		
-	Sygonix SY-5233250 Ventilateur tubulaire	  20,00 € 	ManoMano	https://is.gd/kcc1x5	
-	Tuya-Prise intelligente WiFi 	  7,50 € 	Aliexpress	https://is.gd/D4od7l	
-	Cable elec	  -   € 	Récup	Cable aspirateur déchetterie	
-	Boite 52L	  -   € 	Action Récup	5 ou 7 € à l'époque	
-	Couvercle 	  -   € 	Récup	porte de placard déchetterie
-
+Récupération de matériel en cours avec une version ventilateur 8 cm ( Jean-Luc ) et 12 cm type alimentation de PC
 
 ## appât 
 
-![dosage appat moustic](https://github.com/user-attachments/assets/7c44a9a9-e1a6-4094-8fbd-c2a9c2d8e8ab)
+![dosage appât moustic](https://github.com/user-attachments/assets/7c44a9a9-e1a6-4094-8fbd-c2a9c2d8e8ab)
 
 
 # références industrielles
