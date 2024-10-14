@@ -37,7 +37,10 @@ https://www.youtube.com/watch?v=AOW1gGqQcaM
 
 ![image](https://github.com/user-attachments/assets/1cb41e51-d708-467e-b86e-d014cec2360d)
 
-LISTE DE MATERIEL
+## LISTE DE MATERIEL
+
+![image](https://github.com/user-attachments/assets/301287ac-4b98-43a4-898c-fd7df1c50029)
+
 
 Récupération de matériel en cours avec une version ventilateur 8 cm ( Jean-Luc ) et 12 cm type alimentation de PC
 
