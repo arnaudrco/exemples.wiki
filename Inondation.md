@@ -29,6 +29,44 @@ Pompe, Karcher, outils ... Laurent B a aussitôt proposé de prêter sa pompe po
 
 Les équipes de bénévoles se sont retrouvées samedi 12 octobre 2024 à 9h au parking devant les tennis Boulevard de la terrasse à Orsay
 
+# machine à laver en cours de réparation
+
+Merci Philippe
+
+Expérience d’une machine à Laver victime de l’inondation du 11 octobre 2024 :
+La machine a été totalement immergée pendant 24 h (eau boueuse montée à 1,20m dans la pièce)
+Machine Miele SofttronicW3922WPR
+
+Opérations effectuées :
+    -    Débranchement de la machine et fermeture du robinet d’arrivée d’eau.
+    -    Surélever si possible un peu la machine, sur des parpaings par exemple, cela facilite largement l’inspection et les diverses opérations.
+    -    L’expérience est que nous avons travaillé de nombreuses heures sur la machine, autant être bien installé et éviter de devoir s’allonger ou s’accroupir sur un carrelage trempé et boueux.
+    -    Ouverture du bouchon de nettoyage du filtre pour vider l’eau présente dans le circuit.
+    -    Inclinaison de la machine pour vider le reste d’eau qui était dans le bas de la machine, sous le tambour.
+    -    Démontage des panneaux latéraux, ce qui nécessite de démonter le panneau avant avec son hublot.
+    -    Rinçage de l’intérieur de la machine avec de l’eau, une balayette et des pinceaux et aspiration de l’eau avec un aspi à eau.
+    -    Séchage de tout ce qui peut l’âtre avec un sèche-cheveux en prenant soin de ne rien cramer.
+    -    Débranchement des connecteurs pour les nettoyer et y passer un coup de produit amélioration contacts.
+    -    Séchage et nettoyage de tous les boutons poussoir du panneau de commande avec application du nettoyant contacts.
+    -    Aspersion d’un produit silicone sur les cartes électroniques pour aider à éliminer l’eau
+    -    Nettoyage général.
+    -    Aération et ventilation de l’ensemble de la machine pendant plusieurs heures pour la sécher au maximum.
+    -    Remontage mini de la machine (face AV) pour pouvoir la tester en gardant la vue et l’accès à l’intérieur pour voir au mieux les évènements éventuels.
+    -    Re-branchement de la machine :
+               o    Le tableau de commande fonctionne bien.
+               o    Ouverture de la porte OK
+               o    Ouverture du robinet d’eau : OK
+               o    Lancement d’un test de lavage, la machine commence à alimenter le tambour en eau, Ça semble bien marcher, l’eau arrive dans le tambour…
+               o    Mais soudain un bruit de pétard et une fumée et odeur de cramé au niveau du boitier de sélection d’arrivée d’eau (La ou l’eau est aiguillée vers les divers bacs tu tiroir à produits.
+               o    Flute, on commençait à y croire.
+    -    Démontage du boitier de sélection.
+    -    On sent bien que l’odeur de cramé vient de lui.
+    -    On remarque qu’un filtre (47n + 100 R X2) est éclaté… Il semble être celui qui a claqué et cramé. On a trouvé un remplacement pour 5 € sur ManoMano. Marianne en commande un. Livraison annoncée entre le 16 et le 23 oct (3 à 10 jours)
+    -    Suite au prochain épisode…
+
+
+
+
 # Témoignages
 
 Bonsoir ! 2,5 jours après avoir été inondés, la maison est propre et quasiment sèche. Merci beaucoup pour votre aide ! Marianne
