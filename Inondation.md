@@ -1,7 +1,6 @@
  [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café | [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques | [visio](https://github.com/arnaudrco/visio/wiki) et communication  | [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle | |
 -- | -- | -- | -- | -- | --
 
-
 Guide ouvert à la demande de Philippe Escande pour la Mairie d'Orsay 
 
 Échanges de bonnes pratiques et propositions de services en aide aux sinistrés.  L'idée de cette page Wiki est de donner aux sinistrés des inondations des trucs et astuces pour limiter les dégâts. Par exemple, vider au plus vite l'eau stagnante dans les appareils électroménager... les rincer pour ne pas laisser la boue sécher et durcir...
@@ -29,6 +28,10 @@ Pompe, Karcher, outils ... Laurent B a aussitôt proposé de prêter sa pompe po
 # Moyens humains
 
 Les équipes de bénévoles se sont retrouvées samedi 12 octobre 2024 à 9h au parking devant les tennis Boulevard de la terrasse à Orsay
+
+# Témoignages
+
+Bonsoir ! 2,5 jours après avoir été inondés, la maison est propre et quasiment sèche. Merci beaucoup pour votre aide ! Marianne
 
 # Références de sites
 
