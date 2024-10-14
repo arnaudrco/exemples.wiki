@@ -31,6 +31,9 @@ Les équipes de bénévoles se sont retrouvées samedi 12 octobre 2024 à 9h au 
 
 # machine à laver en cours de réparation
 
+![image](https://github.com/user-attachments/assets/e357412e-cee5-45c6-b71a-b3efddd0c3ef)
+
+
 Merci Philippe
 
 Expérience d’une machine à Laver victime de l’inondation du 11 octobre 2024 :
