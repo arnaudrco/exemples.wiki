@@ -41,7 +41,7 @@ Le dégât d’eau, comment le réparer une fois qu’il est survenu [ICI](https
 
 Article https://www.repaircafe-orsay.org/inondation-et-reparations/
 
-[Contacts](https://github.com/arnaudrco/visio/wiki/Organigramme)
+Envoyez nous vos commentaires [Contacts](https://github.com/arnaudrco/visio/wiki/Organigramme) !
 
 Pages connexes :
 
