@@ -18,6 +18,8 @@ La piscine d'Orsay sous l'eau
 
 Pensez à venir réparer ! Nous pouvons vous aider
 
+[électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+
 # Prêt de matériels
 
 Pompe, Karcher, outils ... Laurent B a aussitôt proposé de prêter sa pompe pour aider les familles
