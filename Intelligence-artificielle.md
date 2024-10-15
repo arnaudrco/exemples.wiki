@@ -28,7 +28,7 @@ Exemple : lire les modèles de réseaux pour le traitement des données textuell
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/78310036-6089-4178-b9f9-9ef219c6ce70)
 
-
+Résumé  [ici](https://github.com/arnaudrco/exemples/blob/main/20240606_principes_IA_apprentissage-profond_PMK.pdf)
 
 
 D'après le Fonds Monétaire International, l'intelligence artificielle aura un impact sur 60% des emplois dans les pays économiquement avancés, et seulement sur 26% dans les pays à faible revenu. L'institution alerte sur le risque d'aggravation des inégalités sociales au niveau mondial. Source : https://www.lemondeinformatique.fr/actualites/lire-l-ia-impactera-40-des-emplois-dans-le-monde-selon-le-fmi-92668.html
