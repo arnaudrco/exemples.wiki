@@ -74,7 +74,7 @@ Filtre remplacé. Machine actuellement fonctionnelle !
 
 ![image](https://github.com/user-attachments/assets/61ca91cd-c370-4cab-b915-8c0536d2ff18)
 
-Question de Pierre : Des conseils pour récupérer velos et roulements. Leau est montée dusqu'au pédalier. 
+Question de Pierre : Des conseils pour récupérer vélos et roulements. L'eau est montée jusqu’au pédalier. 
 
 Normalement pas de soucis pour le pédalier. Juste il faut rehuiler rapidement les câbles à l'huile fine type vaseline. Et les changer si besoin. Ils peuvent passer au Repair Café Orsay samedi pour voir. Bertrand.
 
