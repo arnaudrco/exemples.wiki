@@ -6,6 +6,8 @@ Dans repair café il y a aussi réparation des [machines à café](https://githu
 
 # Mixer
 
+Un mixer qui ne coupe pas !  affûtage de la lame : la lame a été repositionnée et testée sur un fruit dur 
+
 ![image](https://github.com/user-attachments/assets/7b45db4c-3411-4435-8039-90dfc2029ea6)
 
 
