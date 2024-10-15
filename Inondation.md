@@ -68,7 +68,17 @@ Opérations effectuées :
     -    Suite au prochain épisode…
 
 
+# vélos
 
+![image](https://github.com/user-attachments/assets/61ca91cd-c370-4cab-b915-8c0536d2ff18)
+
+Question de Pierre : Des conseils pour récupérer velos et roulements. Leau est montée dusqu'au pédalier. 
+
+Normalement pas de soucis pour le pédalier. Juste il faut rehuiler rapidement les câbles à l'huile fine type vaseline. Et les changer si besoin. Ils peuvent passer au Repair Café Orsay samedi pour voir. Bertrand.
+
+Pour les zones de roulements et articulations métalliques , tu peux vaporiser dessus du WD40, c'est hydrophobe par conception, c'est plus fluide que l'eau, ça devrait remplacer l'eau au contact du métal. Pour les coins pas uniquement métalliques, utilise un spray silicone, ça devrait avoir le même effet. L'idée c'est que dans ces endroits les gouttes d'eau peuvent oxyder la surface métallique si elles restent trop longtemps sur place. Donc: 1 vaporiser 2 pédaler! :) Gilles.
+
+voir aussi wiki [vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 
 # Témoignages
 
