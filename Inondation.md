@@ -33,8 +33,7 @@ Les équipes de bénévoles se sont retrouvées samedi 12 octobre 2024 à 9h au 
 
 ![image](https://github.com/user-attachments/assets/e357412e-cee5-45c6-b71a-b3efddd0c3ef)
 
-
-Merci Philippe
+Texte de Philippe (Orsay)
 
 Expérience d’une machine à Laver victime de l’inondation du 11 octobre 2024 :
 La machine a été totalement immergée pendant 24 h (eau boueuse montée à 1,20m dans la pièce)
