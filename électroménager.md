@@ -4,6 +4,11 @@ Comment avons nous réparé tous les appareils électroniques et électroménage
 
 Dans repair café il y a aussi réparation des [machines à café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9) ! Ce n'est pas toujours simple ; mais cela ne fait pas peur aux réparateurs qui ne comptent plus leurs succès !
 
+# Mixer
+
+![image](https://github.com/user-attachments/assets/7b45db4c-3411-4435-8039-90dfc2029ea6)
+
+
 # Réparer à distance
 
 avec un peu de matériel et un téléphone, j'ai pu aider à la réparation : les résistances sont souvent en panne mais avec une mesure avec un multimètre elles ont été mises hors de cause ; un petit nettoyage des cosses du thermostat et le four remarche ! 
