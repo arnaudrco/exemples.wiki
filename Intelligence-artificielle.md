@@ -19,6 +19,9 @@ Pour les enfants, des démonstrateurs et des formations ( Bures, Orsay )
 
 Deep learning : introduction aux réseaux de neurones profonds
 
+![image](https://github.com/user-attachments/assets/41385438-41c7-4eb4-b02a-ed60c3667a73)
+
+
 Presentation de Pascal Maryniak ici https://github.com/arnaudrco/visio/blob/main/20240606_pr%C3%A9sentation_deeplearning_IESF.pdf
 
 Exemple : lire les modèles de réseaux pour le traitement des données textuelles  utilisés par ChatGTP 
