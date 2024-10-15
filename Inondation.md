@@ -67,6 +67,7 @@ Opérations effectuées :
     -    On remarque qu’un filtre (47n + 100 R X2) est éclaté… Il semble être celui qui a claqué et cramé. On a trouvé un remplacement pour 5 € sur ManoMano. Marianne en commande un. Livraison annoncée entre le 16 et le 23 oct (3 à 10 jours)
     -    Suite au prochain épisode…
 
+Machine actuellement fonctionnelle !
 
 # vélos
 
