@@ -1,3 +1,5 @@
+
+![image](https://github.com/user-attachments/assets/bbb336a6-b138-4b9a-9e9b-e05bf85dc620)|
  [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café | [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques | [visio](https://github.com/arnaudrco/visio/wiki) et communication  | [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle | |
 -- | -- | -- | -- | -- | --
 
