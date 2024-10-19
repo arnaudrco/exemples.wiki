@@ -4,6 +4,13 @@ Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemple
 
 A lire sur https://www.repaircafe-orsay.org/reparation-avec-sesame/
 
+# Manifestation à la Mairie de Palaiseau samedi 19 octobre 2024
+
+Mort d'un cycliste à Paris : un rassemblement en hommage à Paul organisé devant la Mairie de Palaiseau samedi 19 octobre 2024
+
+samedi des rassemblements dans toute la France en hommage à Paul Varry, le cycliste de 27 ans écrasé par un automobiliste mardi à Paris. 
+
+
 # Journée repair vélo 
 
 à priori le 27 Avril, en attente de confirmation de la mairie. A priori dans le parc boucher, qui semble très bien pour ça. Prêt de barnum par la mairie ( à confirmer )
