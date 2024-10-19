@@ -82,6 +82,14 @@ Pour les zones de roulements et articulations métalliques , tu peux vaporiser d
 
 voir aussi wiki [vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 
+# Bois, textile, chaussures
+
+Avec le traumatisme d'une inondation, on a envie de tout jeter. Mais une table en bois dont les pieds ont été trempés est encore utile : le bois résiste à l'eau ; le textile et même des chaussures comme les tennis se mettent parfaitement dans un lave linge.
+
+[Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+
+[Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+
 # Témoignages
 
 Bonsoir ! 2,5 jours après avoir été inondés, la maison est propre et quasiment sèche. Merci beaucoup pour votre aide ! Marianne
