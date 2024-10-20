@@ -6,6 +6,9 @@ A lire sur https://www.repaircafe-orsay.org/reparation-avec-sesame/
 
 # Manifestation à la Mairie de Palaiseau samedi 19 octobre 2024
 
+![image](https://github.com/user-attachments/assets/b53982f6-6e83-4d65-ade0-17bced289d35)
+
+
 Il y a trop de violence sur la route. Une voiture n'est pas une arme. Mort d'un cycliste à Paris : un rassemblement en hommage à Paul organisé devant la Mairie de Palaiseau samedi 19 octobre 2024 nous étions une cinquantaine pour une minute de silence ; samedi des rassemblements dans toute la France en hommage à Paul Varry, le cycliste de 27 ans écrasé par un automobiliste mardi à Paris. 
 
 
