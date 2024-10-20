@@ -84,6 +84,9 @@ voir aussi wiki [vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 
 # Bois, textile, chaussures
 
+![image](https://github.com/user-attachments/assets/d282245d-bb08-4f33-8dc7-28f0e9f6b561)
+
+
 Avec le traumatisme d'une inondation, on a envie de tout jeter. Mais une table en bois dont les pieds ont été trempés est encore utile : le bois résiste à l'eau ; le textile et même des chaussures comme les tennis se mettent parfaitement dans un lave linge.
 
 [Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
