@@ -2,6 +2,11 @@
 
 Les batteries électriques sont de plus en plus présentes dans notre quotidien. Nous avions déjà commencé lors de la journée zéro déchet à faire de la récupération pour les éléments non endommagés et à réparer l’électronique de commande. Nous avons 2 soudeuses à point pour assembler des éléments au lithium. Il est déjà possible de recharger des piles alcalines classiques avec des chargeurs à impulsion ( [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) comme pour les batteries au plomb). Pour les éléments au lithium rechargeables qui sont endommagés, cela marche aussi !
 
+L'atelier de Chévry
+
+![image](https://github.com/user-attachments/assets/b8842ce2-0dc5-4263-8e03-25ea7a69cade)
+
+
 Témoignage de Francis de Bures 
 
 Ce qui est navrant est de constater que sur 8 batteries de vélo, mises à la poubelle, constituées de 40 bâtons 18650, en moyenne, seuls 2 bâtons sont HS. Pour les 7 blocs restants c'est l'électronique qui est à l'origine de la panne. Et sur ces 7 blocs, même la recharge ne fonctionnait plus. Les accus récupérés sont loin d'être en fin de vie et c'est un monstrueux gâchis de les envoyer en recyclage sous forme de matériaux. Remarque importante : environ la moitié des blocs sont indémontables sans destruction donc le dépannage est en général exclu. Enfin je pense qu'avec les voitures, l'électronique est probablement plus fiable et espérons le dépannable, cependant la masse de batterie concernée est peut-être multipliée par 10 ou plus
