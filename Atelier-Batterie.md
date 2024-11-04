@@ -2,6 +2,52 @@
 
 Les batteries électriques sont de plus en plus présentes dans notre quotidien. Nous avions déjà commencé lors de la journée zéro déchet à faire de la récupération pour les éléments non endommagés et à réparer l’électronique de commande. Nous avons 2 soudeuses à point pour assembler des éléments au lithium. Il est déjà possible de recharger des piles alcalines classiques avec des chargeurs à impulsion ( [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) comme pour les batteries au plomb). Pour les éléments au lithium rechargeables qui sont endommagés, cela marche aussi !
 
+# Formations Stockage de l’énergie électrique et batteries d’accumulateurs (Francis).
+
+A/ Solutions nombreuses mais souvent difficiles d’accès :
+1/ Divers principes de stockage envisageables :
+Gravité
+Inertiel
+Thermique
+Pression
+Chimique
+souvent avec l’eau (barrages),
+volant d’inertie en béton avec cerclage métallique,
+briques réfractaires ou procédés à changement de phase,
+récupération avec stirling / modulespeltier / machine à vapeur,
+récupération simple par moteur à air comprimé,
+celle qui nous intéresse ici.
+2/ Solution la plus accessible au niveau individuel :
+Les batteries d’accumulateurs classiques, récentes et futures,
+expansion à suivre pour les sodium/ions, piles à combustible, batteries à flux...
+B/ Paramètres techniques spécifiques aux accumulateurs :
+1/ Grandeurs physiques et unités :
+tension en volt, intensité en ampère, capacité en Ah, énergie en Joule ou en Wh.
+2/ Paramètres critiques et association de cellules :
+résistance interne et autodécharge / montage série ou parallèle,
+Instruments de mesure / appareillages de charge , de décharge et de sécurité.
+C/ Récapitulatif des principaux accumulateurs :
+1/ Les classiques :
+Plomb, Cadmium/Nickel, Ni/Mh,
+2/ Les récentes : Lithium/ions sous de nombreuses versions LiFePO4, LCO (LiCoO2),
+LiMn2O4, NMC (LiNiMnCoO2), NCA,(LiNiCoAlO2), LTO (Li4Ti5O12) et Lipo.
+D/ Optimisation de l’exploitation des accumulateurs :
+1/ Sélectionner la technologie en fonction de l’application :
+stockage dans la durée ou disposer de fortes puissances instantanées.
+2/ Électronique de surveillance : BMS (Battery Management System)
+Le BMS protége les accumulateurs montés en batterie et évite certains risques.
+E/ Risques associés à l’utilisation des diverses technologies :
+1/ Toxicité et corrosivité de certains produits :
+Plomb, Cadmium, acide sulfurique, acide fluorhydrique, lithine, potasse...
+pollution, danger par inhalation ou ingestion, liquides, gaz ou vapeurs corrosives.
+2/ Risques associés à la température ou aux mélanges :
+Lithium, hydrogène, oxygène de l’air : combustion violente voire même explosive.
+F/ Réparation et recyclage des blocs batteries :
+1/ Diagnostic des pannes et actions possibles :
+défauts cellules ou électroniques : remplacement, rééquilibrage et régénération.
+2/ Recyclage de certains éléments des blocs batteries :
+récupération de bonnes cellules et de certaines parties électroniques.
+
 L'atelier de Chévry
 
 ![image](https://github.com/user-attachments/assets/b8842ce2-0dc5-4263-8e03-25ea7a69cade)
