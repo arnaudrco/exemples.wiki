@@ -4,6 +4,7 @@ Les batteries électriques sont de plus en plus présentes dans notre quotidien.
 
 # Formations Stockage de l’énergie électrique et batteries d’accumulateurs (Francis).
 
+RÉSUMÉ 
 A/ Solutions nombreuses mais souvent difficiles d’accès :
 1/ Divers principes de stockage envisageables :
 Gravité
@@ -47,6 +48,8 @@ F/ Réparation et recyclage des blocs batteries :
 défauts cellules ou électroniques : remplacement, rééquilibrage et régénération.
 2/ Recyclage de certains éléments des blocs batteries :
 récupération de bonnes cellules et de certaines parties électroniques.
+
+Exposé [ICI](https://github.com/arnaudrco/exemples/blob/main/1729640093028_pr%C3%A9sentation%20d%C3%A9taill%C3%A9e%20batteries.pdf)
 
 L'atelier de Chévry
 
