@@ -4,6 +4,13 @@ Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemple
 
 A lire sur https://www.repaircafe-orsay.org/reparation-avec-sesame/
 
+# vélo pied a terre
+
+L'affiche "vélo pied a terre" est de plus en plus fréquente. Très souvent posées pendant des travaux pour faciliter les engins. Les agents oublient de plus en plus souvent d'enlever les affiches après les travaux. Roulez au pas serait plus pratique pourtant !
+
+![image](https://github.com/user-attachments/assets/e5ffe60d-9da4-4361-aa28-368079c812bf)
+
+
 # Manifestation à la Mairie de Palaiseau samedi 19 octobre 2024
 
 ![image](https://github.com/user-attachments/assets/b53982f6-6e83-4d65-ade0-17bced289d35)
