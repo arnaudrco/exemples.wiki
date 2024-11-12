@@ -6,7 +6,7 @@ Témoignage de David.  Je suis loin des etablis du Repair café, la cause princi
 
 ![image](https://github.com/user-attachments/assets/0fb67491-9a15-455d-95e5-34cb95802476)
 
-https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme#un-ordinateur-dans-un-bidon
+Voir aussi [ordinateur-dans-un-bidon](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme#un-ordinateur-dans-un-bidon)
 
 Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons facilement des anciennes tours à réparer, cela fournit un équipement informatique de qualité ... et c'est facile à réparer ! Les logiciels d’aujourd’hui sont trop gourmands en ressources. Mise à niveau d'une tour PC : il est facile de trouver des processeurs d'occasion pour accéder à de meilleures performances : sur cette carte je change un i5 2500 par un 3470 pour quelques euros
 
