@@ -10,6 +10,11 @@ L'affiche "vélo pied a terre" est de plus en plus fréquente. Très souvent pos
 
 ![image](https://github.com/user-attachments/assets/e5ffe60d-9da4-4361-aa28-368079c812bf)
 
+## références
+
+https://fr.statista.com/a-propos/notre-engagement-pour-la-recherche
+
+Les Français : 20 %  utilisent leur vélo au moins deux fois par semaine, contre 53 % des Néerlandais et 34 % des Allemands. Une croissance de 5% de la fréquentation vélo selon le baromètre de Vélo et Territoires. Une augmentation à 11% de la part modale du vélo à Paris.
 
 # Manifestation à la Mairie de Palaiseau samedi 19 octobre 2024
 
