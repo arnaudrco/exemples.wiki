@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Des ordinateurs pour jouer et apprendre
+
+Témoignage de David.  Je suis loin des etablis du Repair café, la cause principale étant horaires de cours et fatigue, mais je suis de près les activités. Je viens de re-découvrir https://primtux.fr/ , de quoi recycler de vieux PC pour de jeunes enfants
+
+![image](https://github.com/user-attachments/assets/0fb67491-9a15-455d-95e5-34cb95802476)
+
+https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme#un-ordinateur-dans-un-bidon
+
 Les tours PC ne sont plus à la mode pour le grand public. Mais nous trouvons facilement des anciennes tours à réparer, cela fournit un équipement informatique de qualité ... et c'est facile à réparer ! Les logiciels d’aujourd’hui sont trop gourmands en ressources. Mise à niveau d'une tour PC : il est facile de trouver des processeurs d'occasion pour accéder à de meilleures performances : sur cette carte je change un i5 2500 par un 3470 pour quelques euros
 
 
