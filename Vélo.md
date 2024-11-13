@@ -6,7 +6,7 @@ A lire sur https://www.repaircafe-orsay.org/reparation-avec-sesame/
 
 # vélo pied a terre
 
-L'affiche "vélo pied a terre" est de plus en plus fréquente. Très souvent posées pendant des travaux pour faciliter les engins. Les agents oublient de plus en plus souvent d'enlever les affiches après les travaux. Roulez au pas serait plus pratique pourtant !
+L'affiche "vélo pied a terre" est malheureusement de plus en plus fréquente à Orsay. Très souvent posées pendant des travaux pour faciliter les engins. Les agents oublient de plus en plus souvent d'enlever les affiches après les travaux. "Roulez au pas" est une alternative pourtant.
 
 ![image](https://github.com/user-attachments/assets/e5ffe60d-9da4-4361-aa28-368079c812bf)
 
