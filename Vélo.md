@@ -16,6 +16,11 @@ https://fr.statista.com/a-propos/notre-engagement-pour-la-recherche
 
 Les Français : 20 %  utilisent leur vélo au moins deux fois par semaine, contre 53 % des Néerlandais et 34 % des Allemands. Une croissance de 5% de la fréquentation vélo selon le baromètre de Vélo et Territoires. Une augmentation à 11% de la part modale du vélo à Paris.
 
+Au Danemark, les vélos sont bienvenus Copenhague est la capitale du vélo en Europe. Le système danois, avec l'utilisation intensive du bolide a deux roues comme solution de déplacement, est la ville la plus propre dans le monde en terme d'émission carbone. 
+
+![image](https://github.com/user-attachments/assets/3918e383-4c66-406b-92c4-059ad91d17d8)
+
+
 # Manifestation à la Mairie de Palaiseau samedi 19 octobre 2024
 
 ![image](https://github.com/user-attachments/assets/b53982f6-6e83-4d65-ade0-17bced289d35)
