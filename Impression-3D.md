@@ -2,6 +2,34 @@
 
 # Réparation à l'aide de pièces imprimées
 
+## Un nettoyeur à haute pression
+
+Témoignage de José : Une petite réparation du porte-lance de mon nettoyeur haute-pression, cassé pendant le nettoyage de la maison d'un ami, après les dernières inondations. Avec impression 3D du support de lance. 
+
+voici la pièce à changer
+
+![image](https://github.com/user-attachments/assets/e2887031-2d83-4b9f-83af-4c2ab9524510)
+
+
+### esquisse d'une solution 
+
+![image](https://github.com/user-attachments/assets/797b8ab3-5df8-45ad-9b3b-c15ce442b3de)
+
+### modélisation de la pièce à réaliser 
+
+avec SolidWorks
+
+![image](https://github.com/user-attachments/assets/d7de73bd-2b7c-48a6-bf6c-7d8c1daf3243)
+
+
+### impression 3D de la pièce
+
+![image](https://github.com/user-attachments/assets/f33a2f80-4b05-46a0-94b2-d1c3895bc849)
+
+voici la pièce imprimée
+
+# Pièce de tronçonneuse
+
 Comment réparer des appareils lorsque les pièces sont introuvables ? Un blender en panne , un mixeur ou une tronçonneuse : il suffit quelquefois d’une seule pièce pour que l’appareil devienne inutilisable. La pièce orange de réparation est installée sur une tronçonneuse ici :
 
 ![image](https://user-images.githubusercontent.com/90700891/218245804-642dd358-bdf0-46f5-8e84-2bdc9b49c9d7.png)
