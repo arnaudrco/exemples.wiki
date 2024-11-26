@@ -29,6 +29,10 @@ voici la pièce imprimée
 
 ![image](https://github.com/user-attachments/assets/adafb2a9-4cdd-4c9c-86d2-f656dfbe6b88)
 
+C'est réparé !
+
+![image](https://github.com/user-attachments/assets/03bd64af-f536-48c0-8f28-4bb5c035139b)
+
 
 # Pièce de tronçonneuse
 
