@@ -10,7 +10,6 @@ voici la pièce à changer
 
 ![image](https://github.com/user-attachments/assets/e2887031-2d83-4b9f-83af-4c2ab9524510)
 
-
 ### esquisse d'une solution 
 
 ![image](https://github.com/user-attachments/assets/797b8ab3-5df8-45ad-9b3b-c15ce442b3de)
@@ -27,6 +26,9 @@ avec SolidWorks
 ![image](https://github.com/user-attachments/assets/f33a2f80-4b05-46a0-94b2-d1c3895bc849)
 
 voici la pièce imprimée
+
+![image](https://github.com/user-attachments/assets/adafb2a9-4cdd-4c9c-86d2-f656dfbe6b88)
+
 
 # Pièce de tronçonneuse
 
