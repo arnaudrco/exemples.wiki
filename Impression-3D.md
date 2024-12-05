@@ -4,7 +4,7 @@
 
 ## Un nettoyeur à haute pression
 
-Témoignage de José : Une petite réparation du porte-lance de mon nettoyeur haute-pression, cassé pendant le nettoyage de la maison d'un ami, après les dernières inondations. Avec impression 3D du support de lance. 
+Témoignage de José : Une réparation du porte-lance de mon nettoyeur haute-pression, cassé pendant le nettoyage de la maison d'un ami, après les dernières inondations. Avec impression 3D du support de lance. 
 
 voici la pièce à changer
 
