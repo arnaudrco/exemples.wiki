@@ -1,6 +1,10 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+Dernier wiki : Une réparation du porte-lance de mon nettoyeur haute-pression, cassé pendant le nettoyage de la maison d'un ami, après les dernières inondations. Avec impression 3D du support de lance.
+
+https://github.com/arnaudrco/exemples/wiki/Impression-3D
+
 Guide ouvert à la demande de Philippe Escande pour la Mairie d'Orsay 
 
 Échanges de bonnes pratiques et propositions de services en aide aux sinistrés.  L'idée de cette page Wiki est de donner aux sinistrés des inondations des trucs et astuces pour limiter les dégâts. Par exemple, vider au plus vite l'eau stagnante dans les appareils électroménager... les rincer pour ne pas laisser la boue sécher et durcir...
