@@ -2,7 +2,19 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-Logiciels libres PC
+# Cloud et IA 
+
+Dimanche soir le directeur de BPI notait : "la bataille du cloud est perdue pour l'Europe". Guillaume Poupard « Si on considère que la bataille du Cloud est perdue en Europe , cela veut dire que l'on perd également celle de l'intelligence artificielle"
+
+## références
+Dimanche 26 janvier dans l’émission C politique, Nicolas DUFOURCQ Directeur général de Bpifrance, auteur de « La Désindustrialisation de la France » 
+
+Post de Guillaume Poupard : https://fr.linkedin.com/posts/guillaume-poupard-3604531b5_donn%C3%A9es-de-sant%C3%A9-des-fran%C3%A7ais-lh%C3%A9bergement-activity-7161398415174615041-Haqo
+
+merci pour les vidéos viméo .. sans pub : on peut se préserver des espaces de liberté  en s'adaptant en changeant google contre qwant , linux plutôt que MS, ou les outils libres que la suite 365 qui vient d'augmenter de 30% cette année
+
+
+# Logiciels libres PC
 
 "rendez vous compte on nous oblige a prendre des logiciels gratuits"  expliquait sur france culture Ludovic Friat, vice-président du tribunal judiciaire de Bobigny et secrétaire général de l’Union Syndicale des magistrats (USM)
 
