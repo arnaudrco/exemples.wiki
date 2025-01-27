@@ -5,6 +5,11 @@ Bienvenue aux nouveaux bénévoles ! Le wiki s'ouvre aux réalisations des bén�
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/59a6602b-d936-4efc-964a-5abc38da146e)
 
+Témoignage de Laurent : Pour ceux qui ont la chance d'avoir des ordinateurs 'haut de gamme', et ont envie de visiter par eux
+mêmes, de revivre des vols, ou de découvrir des endroits mythiques, les simulateurs de vols ont atteint
+une qualité bluffante ces dernières années. La lecture d'un récit de voyage n'est pas l'aventure, mais avec ces outils, on peut un peu comme des enfants, faire comme si, et surtout ce qu'on veut. Un cran au dessus de la lecture passive...
+
+
 Projet de Philippe : création d'un tableau de bord en matériaux recyclés
 
 
