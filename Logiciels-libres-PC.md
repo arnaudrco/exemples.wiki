@@ -11,7 +11,7 @@ Dimanche 26 janvier dans l’émission C politique, Nicolas DUFOURCQ Directeur g
 
 Post de Guillaume Poupard : https://fr.linkedin.com/posts/guillaume-poupard-3604531b5_donn%C3%A9es-de-sant%C3%A9-des-fran%C3%A7ais-lh%C3%A9bergement-activity-7161398415174615041-Haqo
 
-merci pour les vidéos viméo .. sans pub : on peut se préserver des espaces de liberté  en s'adaptant en changeant google contre qwant , linux plutôt que MS, ou les outils libres que la suite 365 qui vient d'augmenter de 30% cette année
+merci pour les vidéos viméo .. sans pub : on peut se préserver des espaces de liberté  en s'adaptant en changeant google contre qwant , linux plutôt que microsoft, ou les outils libres que la suite 365 qui vient d'augmenter de 30% cette année
 
 
 # Logiciels libres PC
