@@ -14,3 +14,9 @@ Pour les aliments surgelés, laissez-les dégeler durant 24 h dans la partie bas
 
 
 https://github.com/arnaudrco/exemples/wiki/BBQ
+
+# Références
+
+Préparer ses repas à l'avance avec le "batch cooking "
+
+https://www.pebbly.fr/fr/actualites/post/20-cuisine-efficace-et-economique-adoptez-le-batch-cooking.html
