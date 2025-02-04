@@ -20,3 +20,13 @@ https://github.com/arnaudrco/exemples/wiki/BBQ
 Préparer ses repas à l'avance avec le "batch cooking "
 
 https://www.pebbly.fr/fr/actualites/post/20-cuisine-efficace-et-economique-adoptez-le-batch-cooking.html
+
+
+1. [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
+1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
+1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-à-réparer)
+1. [Reparation électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
