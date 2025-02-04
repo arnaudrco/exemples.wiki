@@ -21,6 +21,7 @@ Préparer ses repas à l'avance avec le "batch cooking "
 
 https://www.pebbly.fr/fr/actualites/post/20-cuisine-efficace-et-economique-adoptez-le-batch-cooking.html
 
+# Autres liens 
 
 1. [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
