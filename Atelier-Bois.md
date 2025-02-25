@@ -1,5 +1,18 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Matériauthèque
+
+Nous disposons de matériel pour le travail du bois
+
+![image](https://github.com/user-attachments/assets/6c57cca7-e01a-4540-90ce-b1a02a313cfb)
+
+
+Le bois a servi à la fabrication d'étagères
+
+![image](https://github.com/user-attachments/assets/55a18edc-8e3d-4cd2-a35b-249e0dcb7318)
+
+
+
 # Tour métal
 
 Il reste beaucoup à faire pour l'utiliser. José, Laurent et Gilles ont commencé à monter notre nouveau tour métal pour l’atelier… 
