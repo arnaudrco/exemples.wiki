@@ -2,12 +2,11 @@
 
 # Matériauthèque
 
-Nous disposons de matériel pour le travail du bois
+Du matériel pour le travail du bois est disponible
 
 ![image](https://github.com/user-attachments/assets/6c57cca7-e01a-4540-90ce-b1a02a313cfb)
 
-
-Le bois a servi à la fabrication d'étagères
+Disposer gratuitement de bois, de visserie, d'outils de découpage, quel rêve pour un bricoleur entouré de personnes compétentes ! Le bois a servi à la fabrication d'étagères
 
 ![image](https://github.com/user-attachments/assets/55a18edc-8e3d-4cd2-a35b-249e0dcb7318)
 
