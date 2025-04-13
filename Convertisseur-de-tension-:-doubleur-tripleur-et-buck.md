@@ -13,7 +13,7 @@
 
 # Construire son alimentation
 
-Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à gateau pour réaliser une alimentation réglable en tension et en courant.
+Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à gâteau de récupération pour réaliser une alimentation réglable en tension et en courant.
 
 ![image](https://github.com/user-attachments/assets/cb330c82-ad07-4735-9193-41055a7a5854)
 
@@ -21,6 +21,25 @@ Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à ga
 C'est un projet collaboratif, l'idée originale est de Jérôme , Laurent et Gilles E pour l'ingénierie mécanique et Gilles D pour câblage phase 1 et tests initiaux. 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cc9707fe-1d63-4968-b7bf-df2ce4caf76d)
+
+
+V 1. à base d'alim de PC "tour" (sorties fixes 3.3V, 5V, 12V, -12V, prises USB 5V, module buck / Boost 0 à 30V, 0 à  5A; accès séquentiel aux réglages par 1 seul potentiomètre / interrupteur) 
+ actuellement aux Muses.
+V 2. à base d'alim de PC "tour" (350W max, 4 sorties fixes, 2 USB, 1 seule sortie variable avec afficheur V/A et commutateur low [1 à 12v] / high [12 à 65v]) 
+
+V 3. à base d'alim de PC "portable" (130W max, 2 afficheurs V/A pour 2 sorties variables 0 à 19v ET 19 à 65v) c'est celle de la salle Devos
+ avec les convertisseurs déjà utilisés pour la version 2 :
+*  Boost 19 à 66 V: (15A max, 400 W max) module réglable en tension et courant . 
+ https://fr.aliexpress.com/item/1005001636280545.htm 
+ * Buck 1 à 19v: (9A max, 300W max) module réglable en tension et courant . 
+ https://fr.aliexpress.com/item/32798790724.html 
+ ces deux convertisseurs sont alimentés par le 19V de l 'alim PC (hp), 
+ * afficheur courant et tension: 
+  https://fr.aliexpress.com/item/1005003130522611.html (modèle 100V 10A) 
+
+Note: Un point dur = remplacer les résistances variables implantées sur les modules buck et boost par des potentiomètres en face avant (3 x 10k et 1 x 5k). ... dessoudage difficile (quasi - extraction !). 
+
+
 
 ## simuler un panneau solaire 
 
