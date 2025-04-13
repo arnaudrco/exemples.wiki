@@ -17,6 +17,11 @@ Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à g�
 
 ![image](https://github.com/user-attachments/assets/cb330c82-ad07-4735-9193-41055a7a5854)
 
+voici une version 1 
+
+![image](https://github.com/user-attachments/assets/effcf0d6-749e-4563-8ed1-d8bcca80a612)
+
+
 
 C'est un projet collaboratif, l'idée originale est de Jérôme , Laurent et Gilles E pour l'ingénierie mécanique et Gilles D pour câblage phase 1 et tests initiaux. 
 
