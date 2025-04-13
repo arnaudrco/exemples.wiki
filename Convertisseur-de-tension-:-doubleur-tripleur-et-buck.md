@@ -13,6 +13,11 @@
 
 # Construire son alimentation
 
+Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à gateau pour réaliser une alimentation réglable en tension et en courant.
+
+![image](https://github.com/user-attachments/assets/cb330c82-ad07-4735-9193-41055a7a5854)
+
+
 C'est un projet collaboratif, l'idée originale est de Jérôme , Laurent et Gilles E pour l'ingénierie mécanique et Gilles D pour câblage phase 1 et tests initiaux. 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cc9707fe-1d63-4968-b7bf-df2ce4caf76d)
