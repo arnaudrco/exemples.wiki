@@ -3,6 +3,12 @@
 
 # Machine à café
 
+la difficulté est d'abord dans le démontage ; la panne est quelquefois simple ; ici un contacteur dans la machine a été nettoyé et elle remarche !
+
+
+![image](https://github.com/user-attachments/assets/79a3fb3e-d301-4086-b073-ea7a98389f4b)
+
+
 Quoi d'autre dit la publicité ? Elles sont souvent en panne. Les machines à café ont mauvaise réputation auprès des professionnels. Mais nous en sommes venus à bout et elle remarche !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e33a00a0-4e29-4105-bfbd-cda4efaec60e)
