@@ -9,6 +9,7 @@
 * [Contrôleur MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 * [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+* [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 ***
 
 # Construire son alimentation
@@ -287,10 +288,9 @@ A lire  [ICI](https://academie.repaircafeparis.fr/images/imagesrcp/fichiersfiche
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e9a8771c-0690-4717-9806-ade269e576ed)
 
 
-
-
 Pages connexes :
 
+* [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
