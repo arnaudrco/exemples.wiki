@@ -2,7 +2,7 @@
 
 # Réparation de four
 
-Témoignage de Gilles : Petit retour technique sur nos investigations de samedi : Le four avait une fuite de courant à la terre (au châssis métallique du four) qui déclenchait le disjoncteur quasi instantanément dès qu'on le mettait sous tension 230v AC. Au multimètre on lisait une résistance de 4 Mohms entre phase ou neutre et terre ( qui équivaut à une fuite de moins de 1 mA, indétectable par le disjoncteur). En débranchant la résistance de chauffe du bas, la fuite à la terre devenait nulle (résistance infinie). Conclusion : une petite fuite de courant mesurée à l’ohmmètre peut en cacher une grande en utilisation. Un ancien appareil de mesure de résistance de fuite : il génère une tension de 500 V et il marche toujours
+Témoignage de Gilles : Petit retour technique sur nos investigations de samedi : Le four avait une fuite de courant à la terre (au châssis métallique du four) qui déclenchait le disjoncteur quasi instantanément dès qu'on le mettait sous tension 230v AC. Au multimètre on lisait une résistance de 4 M ohms entre phase ou neutre et terre ( qui équivaut à une fuite de moins de 1 mA, indétectable par le disjoncteur). En débranchant la résistance de chauffe du bas, la fuite à la terre devenait nulle (résistance infinie). Conclusion : une petite fuite de courant mesurée à l’ohmmètre peut en cacher une grande en utilisation avec une tension d'avalanche entre 2 V et 230 V ( comportement de type diode Zener ) . Un ancien appareil de mesure de résistance de fuite : il génère une tension de 500 V et il marche toujours
 
 ![image](https://github.com/user-attachments/assets/71114668-6992-4f08-baf6-f31d441b9037)
 
