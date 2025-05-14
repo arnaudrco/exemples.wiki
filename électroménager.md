@@ -7,7 +7,7 @@
 
 ![image](https://github.com/user-attachments/assets/d359740d-4cb0-4a2f-8e62-8dbc5caad72c)
 
-Voici la carte d'alimentation vue de dessous. En rouge un pont de résistances installés sous une des 2 selfs de filtrage. Après cette self, le pont de diodes devait sortir une tension de 400 V
+Voici la carte d'alimentation vue de dessous. En trait rouge un pont de résistances installés sous une des 2 selfs de filtrage. Après cette self, le pont de diodes devait sortir une tension d'environ 400 V ( trait bleu ).
 
 ![image](https://github.com/user-attachments/assets/845a6a06-af39-432e-b610-319971493ca8)
 
