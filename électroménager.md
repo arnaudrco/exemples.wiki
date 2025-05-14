@@ -3,7 +3,7 @@
 
 # Réparation de téléviseurs
 
-"Cet appareil ne contient aucune pièce réparable par l'utilisateur " affiche TECHWOOD sur ses téléviseurs. Nous avons souvent des écrans de grandes tailles. Après un certain nombre d'années le service après vente constructeur refuse de reprendre des appareils. L'appareil TECHWOOD que j'avais démonté restait obstinément noir sans aucun affichage. Et il a pu être réparé !
+"Cet appareil ne contient aucune pièce réparable par l'utilisateur " affiche TECHWOOD sur ses téléviseurs. Nous avons souvent des écrans de grandes tailles. Après un certain nombre d'années le service après vente constructeur refuse de reprendre des appareils. Cela représente des dizaines de kilos de déchets d'équipements électriques et électroniques sensibles (DEEE). L'appareil TECHWOOD que j'avais démonté restait obstinément noir sans aucun affichage. Et il a pu être réparé !
 
 ![image](https://github.com/user-attachments/assets/d359740d-4cb0-4a2f-8e62-8dbc5caad72c)
 
