@@ -6,14 +6,13 @@ La chaîne de vélo était bloquée entre le moteur central et le pédalier. Imp
 
 ![image](https://github.com/user-attachments/assets/78ade923-ab44-478b-9aaf-29809618e1ac)
 
-Pour une chaîne de vélo qui saute, j'ai commencé à vérifier l'alignement : des dérailleurs mal alignés entraînent souvent des sauts de chaîne et j'ai réglé visuellement l'alignement vertical des pignons . 
+Pour une chaîne de vélo qui saute, j'ai vérifié l'alignement : des dérailleurs mal alignés entraînent souvent des sauts de chaîne et j'ai réglé visuellement l'alignement vertical des pignons . 
 
-
-Le protecteur de chaîne
+Le protecteur de chaîne démonté 
 
 ![image](https://github.com/user-attachments/assets/72118d2f-da6e-41f6-8d54-a0a989a8043e)
 
-
+Un pied spécial pour vélo n'est pas toujours accessible : Benoît a trouvé une solution simple avec des palettes en bois 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/bd23de19-25fa-4f76-9260-b07bd4221583)
 
