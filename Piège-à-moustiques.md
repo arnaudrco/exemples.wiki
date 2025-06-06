@@ -4,7 +4,7 @@ Les moustiques sont particulièrement agressifs avec l'apparition en région par
 
 ![image](https://github.com/user-attachments/assets/76cb82df-3832-4603-9c20-e56b36e0ab31)
 
-Première réalisation par Jean Luc du boîtier 
+Première réalisation par Jean Luc du boîtier. J'espère que notre début d'été se passera bien malgré une fraîcheur certaine. C'est bientôt l'heure des moustiques et les tigres arrivent. Les lampes UV, les répulsifs à ultrason et les bougies ne sont pas assez efficaces. Nous avons décidé de nous lancer avec l'ANUMBY
 
 ![image](https://github.com/user-attachments/assets/82a31c86-f96d-4016-927f-092c0f6bed2f)
 
