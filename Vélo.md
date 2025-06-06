@@ -1,5 +1,20 @@
 Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Chaîne de vélo bloquée 
+
+La chaîne de vélo était bloquée entre le moteur central et le pédalier. Impossible à dégager à la main. Avec 2 serflex , et en démontant le carter, et avec un réglage final d'alignement, le vélo est maintenant réparé ! 
+
+![image](https://github.com/user-attachments/assets/78ade923-ab44-478b-9aaf-29809618e1ac)
+
+Pour une chaîne de vélo qui saute, j'ai commencé à vérifier l'alignement : des dérailleurs mal alignés entraînent souvent des sauts de chaîne et j'ai réglé visuellement l'alignement vertical des pignons . 
+
+
+Le protecteur de chaîne
+
+![image](https://github.com/user-attachments/assets/72118d2f-da6e-41f6-8d54-a0a989a8043e)
+
+
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/bd23de19-25fa-4f76-9260-b07bd4221583)
 
 A lire sur https://www.repaircafe-orsay.org/reparation-avec-sesame/
