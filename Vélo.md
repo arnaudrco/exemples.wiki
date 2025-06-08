@@ -1,5 +1,12 @@
 Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Pédalier qui grince
+
+Un tour de vis et c'est reparti !
+
+![image](https://github.com/user-attachments/assets/0111f177-6b65-4c77-859b-e9744465c806)
+
+
 # Chaîne de vélo bloquée 
 
 La chaîne de vélo était bloquée entre le moteur central et le pédalier. Impossible à dégager à la main. Avec 2 serflex , et en démontant le carter, et avec un réglage final d'alignement, le vélo est maintenant réparé ! 
