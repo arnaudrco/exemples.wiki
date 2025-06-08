@@ -2,7 +2,7 @@ Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemple
 
 # Pédalier qui grince
 
-Un tour de vis et c'est reparti !
+Au bout d'une dizaine d'années de bons services le pédalier a beaucoup de jeu et il fait du bruit. Un tour de vis et c'est reparti !
 
 ![image](https://github.com/user-attachments/assets/0111f177-6b65-4c77-859b-e9744465c806)
 
