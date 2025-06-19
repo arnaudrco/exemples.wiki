@@ -4,6 +4,8 @@
 
 https://github.com/arnaudrco/visio/wiki/Animations-2025
 
+https://www.repaircafe-orsay.org/repair-cafe-a-lespace-ressourcerie-de-saclay/
+
 # Inauguration de la nouvelle déchetterie ressourcerie 13 octobre 2024
 
  l’association Repair Café d’Orsay (RCO) a proposé de faire baisser la quantité de déchets portés à la déchetterie en promouvant la réparation des objets. Pour cela, le RCO a proposé de :
