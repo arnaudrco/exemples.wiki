@@ -2,6 +2,8 @@
 
 # Le Repair Café à la ressourcerie de Saclay 
 
+![image](https://github.com/user-attachments/assets/738ee9a9-4074-4c27-b81a-9ebdb29cc9a4)
+
 https://github.com/arnaudrco/visio/wiki/Animations-2025
 
 https://www.repaircafe-orsay.org/repair-cafe-a-lespace-ressourcerie-de-saclay/
