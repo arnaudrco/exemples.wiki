@@ -4,7 +4,7 @@
 
 # Circuit imprimé
 
-pour avoir un ensemble compact , le jeu a été réalisé avec un circuit imprimé
+La première maquette a été faite sur une planche "breadboard" sans soudure et n’était pas très résistante pendant le transport jusqu'au lieu de l'escape game ; une fois la maquette de test validée et pour avoir un ensemble compact , le jeu a été réalisé avec un circuit imprimé à souder ( à gauche ) et monté sur deux niveaux ( micro-contrôleur et détecteur RFID à droite ).
 
 ![image](https://github.com/user-attachments/assets/7fa94a1d-dbae-46f5-9566-2171fdd9c8e3)
 
