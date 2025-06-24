@@ -17,6 +17,9 @@ Des jouets sonores abîmés ont souvent une électronique qui a reçu des projec
 
 ![image](https://user-images.githubusercontent.com/90700891/204152518-09e8ff68-8549-4b4a-8be5-4648852d1d15.png)
 
+# référence : 
+
+https://github.com/earlephilhower/ESP8266Audio
 
 Pages connexes :
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
