@@ -8,7 +8,9 @@ pour avoir un ensemble compact , le jeu a été réalisé avec un circuit imprim
 
 ![image](https://github.com/user-attachments/assets/7fa94a1d-dbae-46f5-9566-2171fdd9c8e3)
 
-J'ai utilisé un logiciel de dessin de circuit KICAD
+J'ai utilisé un logiciel de dessin de circuit KICAD avec l'aide Gilles. Les fichiers de réalisation (Gerber) sont ici
+
+https://github.com/arnaudrco/exemples/blob/main/RFID2.zip
 
 
 # Préparer un escape game RFID. 
