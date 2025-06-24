@@ -2,6 +2,15 @@
 
 12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret en résolvant des énigmes ! Comment lire à distance la position des bouteilles sur chaque table ? Pour cela, nous avons placé une puce RFID sur chaque bouteille. La puce RFID est très courante : elle équipe certaines cartes sans contact ou sert d'antivol. Nous nous amusons à réaliser sans soudure et sans programmation un lecteur de puce.
 
+# Circuit imprimé
+
+pour avoir un ensemble compact , le jeu a été réalisé avec un circuit imprimé
+
+![image](https://github.com/user-attachments/assets/7fa94a1d-dbae-46f5-9566-2171fdd9c8e3)
+
+J'ai utilisé un logiciel de dessin de circuit KICAD
+
+
 # Préparer un escape game RFID. 
 
 Il nous faut un mini lecteur de carte tout prêt très économique RC522, une carte sans soudure, un microprocesseur esp et un peu de fil électrique.
