@@ -19,7 +19,7 @@ KICAD a été difficile à prendre en main ; j'ai été aidé par Gilles pour r�
 
 # Code informatique
 
-Le logiciel doit reconnaître une carte RFID unique.Je stocke son numéro en mémoire permanente ( mémoire flash ) ; une procédure secrète stocke le numéro en jouant sur les 2 boutons "BOOT" et "RESET" du contrôleur esp
+Le logiciel doit reconnaître une carte RFID unique. Je stocke son numéro en mémoire permanente ( mémoire flash ) ; une procédure secrète stocke le numéro en jouant sur les 2 boutons "BOOT" et "RESET" du contrôleur esp
 
 
 Code informatique ici https://github.com/arnaudrco/exemples/tree/main/escape-led-neo-prom
