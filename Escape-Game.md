@@ -19,7 +19,7 @@ KICAD a été difficile à prendre en main ; j'ai été aidé par Gilles pour r�
 
 # Code informatique
 
-Le logiciel doit reconnaître une carte RFID unique. Je stocke son numéro en mémoire permanente ( mémoire flash ) ; une procédure secrète stocke le numéro en jouant sur les 2 boutons "BOOT" et "RESET" du contrôleur esp. La méthode pour enregistrer un code RFID (nui) en suivant le code couleur de la LED :
+Le logiciel doit reconnaître une carte RFID unique. Je stocke son numéro en mémoire permanente ( mémoire flash ) ; une procédure secrète stocke le numéro en jouant sur les 2 boutons "BOOT" et "RESET" du contrôleur esp. La méthode pour enregistrer un code RFID ("nuid") en suivant le code couleur de la LED :
 * appui court sur RESET => BLEU
 * appui long sur BOOT => BLANC
 * la première carte présentée => VERT
