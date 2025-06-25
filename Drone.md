@@ -16,6 +16,12 @@ Voici un peu de matériel ; pour l'instant j'ai le minimum avec batteries, moteu
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c6017137-e232-405d-aa41-1fc8244318d1)
 
+# références
+
+Un exemple de drone esp32 contrôlé par smartphone https://www.youtube.com/watch?v=V_mZsiZcy7s 
+
+![image](https://github.com/user-attachments/assets/d1524784-92e1-4d2f-8678-57d585bc4d57)
+
 
 
 Pages connexes :
