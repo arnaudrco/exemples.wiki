@@ -4,10 +4,7 @@
 
 
 La documentation sur les drones est complexe. Nous voulons construire notre drone et le programmer. Merci Jérôme pour le lien
-![image](https://github.com/user-attachments/assets/df741c47-673b-42f2-b2f4-a07dbc00e92d)
-
-
-https://www.firediy.fr/article/realisation-d-un-drone-a-base-d-arduino-chapitre-1
+![image](https://github.com/user-attachments/assets/df741c47-673b-42f2-b2f4-a07dbc00e92d) https://www.firediy.fr/article/realisation-d-un-drone-a-base-d-arduino-chapitre-1
 
 # Pilotage de drone 
 
