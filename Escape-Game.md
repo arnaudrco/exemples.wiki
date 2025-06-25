@@ -145,7 +145,7 @@ voici le code pour afficher le numéro unique d'identification de la carte NUID 
 
 # références KICAD
 
-merci à Chris pour la liste des tutos
+merci à Chris pour la liste des tutos https://github.com/anumby-source/tutoriels/blob/main/Kicad.md
 
 ![image](https://github.com/user-attachments/assets/f48d4a57-392c-465e-be34-aa0f6ca66468)
 
