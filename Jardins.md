@@ -132,6 +132,11 @@ Le sol est un excellent moyen de stocker le carbone. L'initiative 4 pour 1000 a 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8cf2fd18-cb16-4701-8a63-6ce46bc962a5)
 
+# Forets
+
+![image](https://github.com/user-attachments/assets/4a7ecc59-b825-4862-af61-9a7239f2f85c)
+
+https://www.inrae.fr/dossiers/quelles-gestions-forets-demain/monde-forets
 
 1. [reparer-une-chaise-en-bois](https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
