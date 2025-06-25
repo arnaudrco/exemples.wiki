@@ -141,6 +141,14 @@ avec EspHome, une version avec le lecteur RFID existe https://esphome.io/compone
 
 voici le code pour afficher le numéro unique d'identification de la carte NUID [ici](https://github.com/arnaudrco/exemples/blob/main/escape/nuid-tm1637/nuid-tm1637.ino)
 
+# références KICAD
+
+merci à Chris pour la liste des tutos
+
+![image](https://github.com/user-attachments/assets/f48d4a57-392c-465e-be34-aa0f6ca66468)
+
+Je recommande la fiche https://geii.educlibre.net/er_cao/fichiers/td1/TD1%20-%20Fiche%20m%C3%A9thodologique%20-%20KiCad%205.pdf
+
 1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 1. [Lampe connectée](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
 1. [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
