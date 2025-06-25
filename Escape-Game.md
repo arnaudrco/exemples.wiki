@@ -12,6 +12,17 @@ J'ai utilisé un logiciel de dessin de circuit KICAD avec l'aide Gilles. Les fic
 
 https://github.com/arnaudrco/exemples/blob/main/RFID2.zip
 
+KICAD a été difficile à prendre en main ; j'ai été aidé par Gilles pour réaliser en moins d'une semaine le circuit (PCB )
+
+![image](https://github.com/user-attachments/assets/2c974783-f800-4ad8-aaf3-11867a1f38a3)
+
+
+# Code informatique
+
+
+
+https://github.com/arnaudrco/exemples/tree/main/escape-led-neo-prom
+
 
 # Préparer un escape game RFID. 
 
