@@ -19,14 +19,18 @@ KICAD a été difficile à prendre en main ; j'ai été aidé par Gilles pour r�
 
 # Code informatique
 
+Le logiciel doit reconnaître une carte RFID unique.Je stocke son numéro en mémoire permanente ( mémoire flash ) ; une procédure secrète stocke le numéro en jouant sur les 2 boutons "BOOT" et "RESET" du contrôleur esp
 
 
-https://github.com/arnaudrco/exemples/tree/main/escape-led-neo-prom
+Code informatique ici https://github.com/arnaudrco/exemples/tree/main/escape-led-neo-prom
 
 
 # Préparer un escape game RFID. 
 
-Il nous faut un mini lecteur de carte tout prêt très économique RC522, une carte sans soudure, un microprocesseur esp et un peu de fil électrique.
+Il nous faut un mini lecteur de carte tout prêt très économique RC522, une carte sans soudure, un microprocesseur esp et un peu de fil électrique. Voici le lecteur de carte utilisé
+
+![image](https://github.com/user-attachments/assets/0945aa65-f687-4d1c-b45d-95128dc42490)
+
 
 https://user-images.githubusercontent.com/90700891/209952272-8dfb06a0-b46a-41f5-b134-6bbaebf8358a.mp4 téléchargeable https://github.com/arnaudrco/exemples/blob/main/escape/nuid.mp4
 
