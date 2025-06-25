@@ -8,7 +8,7 @@ La première maquette a été faite sur une planche "breadboard" sans soudure et
 
 ![image](https://github.com/user-attachments/assets/7fa94a1d-dbae-46f5-9566-2171fdd9c8e3)
 
-J'ai utilisé un logiciel de dessin de circuit KICAD avec l'aide Gilles. Les fichiers de réalisation (Gerber) sont ici
+J'ai utilisé un logiciel de dessin de circuit KICAD. Les fichiers de réalisation (Gerber) sont ici
 
 https://github.com/arnaudrco/exemples/blob/main/RFID2.zip
 
