@@ -122,7 +122,7 @@ L’élagage et la taille des arbres d’ornement
 Emmanuel MICHAU – Éditions IDF
 
 ## références sur les sols
-Merci Rémy pour nos discussions et les écrits de ton père. C'est un sujet ancien qui revient sur le devant de la scène
+Merci Rémy pour nos discussions et les écrits de ton père de 1995. C'est un sujet ancien qui revient sur le devant de la scène
 
 Humus de Gaspard Koenig
 
@@ -134,9 +134,13 @@ Le sol est un excellent moyen de stocker le carbone. L'initiative 4 pour 1000 a 
 
 # Forets
 
+L'intervention humaine dans la foret rend anxieux mais la découverte du monde des arbres est passionnante et je recommande La Vie secrète des arbres de  Peter Wohlleben
+
 la forêt primaire est une forêt qui n’a pas été endommagée par l’activité humaine. La forêt primaire représente un peu moins de 30% des forêts du monde à l’heure actuelle. La plupart se trouvent au Brésil, au Canada et en Russie.
 
 la forêt secondaire est une forêt qui a subi d’importantes modifications de la main de l’Homme : destruction, exploitation, la forêt secondaire garde l’empreinte de ces dégradations, au point que sa biodiversité en a été fortement atteinte. 
+
+Retrouver une forêt primaire demande des années : ne coupons pas les arbres centenaires sans raison même si nous voulons reconstruire une cathédrale !
 
 ![image](https://github.com/user-attachments/assets/4a7ecc59-b825-4862-af61-9a7239f2f85c)
 
