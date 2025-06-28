@@ -1,5 +1,33 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Projet collectif de l'association ANUMBY
+
+      Étape 1 Découverte et essai
+    • Objectifs : 
+                • Découvrir la « mécanique de vol » d’un drone,
+                • Trouver un tuto sur le net qui correspond au drone souhaité,
+                • Étudier et comprendre le programme informatique.
+                  
+      Étape 2 Objectifs : élaborer un cahier des charges
+      Parmi les éléments importants :
+    • Poids du drone. + ou – de 250g. Très important pour respecter la réglementation de la DGAC (Direction Générale  de l’Aviation Civile),
+    • Charges supplémentaires en raison de la la fonctionnalité du drone (ou pas) : port de caméra (voire thermique) pour inspecter une toiture ? Port de liquide antimousse pour nettoyer un toit ? Pince ?
+    • Coût
+    • Ambition sur le niveau des difficultés techniques ou informatiques.
+    • Taille,
+    • Contrôle de vol : télécommande classique ou smartphone ?
+    • Fonctions souhaitées : capacité à revenir seul à sa base, décoller ou atterrir en appuyant sur un bouton, aller à un point programmé, FPV, ..
+      
+Étape 3 Fabriquer le drone Anumby,
+	Fabriquer l’Armature (3D ? métal ? Bois ?),
+	Choisir moteur, hélices, batteries, ESC (contrôleur de vitesse) appropriés, 
+	Développer les programme informatiques,
+	Élaborer le PCB si nécessaire,
+	Effectuer les essais.
+
+Étape 4 Conserver sur GitHub l’ensemble de la documentation
+
+
 # Documentation
 
 
