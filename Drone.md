@@ -57,6 +57,9 @@ Un exemple de drone esp32 contrôlé par smartphone
 ![image](https://github.com/user-attachments/assets/53310ffd-478a-4b5e-a4ee-d7a6d6b412a6)
 
 https://github.com/Circuit-Digest/ESP-Drone
+
+https://github.com/espressif/esp-drone
+
 Pages connexes :
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
