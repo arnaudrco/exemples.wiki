@@ -2,7 +2,7 @@
 
 # Jardinières 
 
-Les insectes et les maladies envahissent les jardins. José adore les tomates. Voici quelques photos des jardinières de José
+Les insectes et les maladies envahissent les jardins. José adore les tomates. Les tuteurs sont réglables en hauteur jusqu'à 1.5 m. Voici quelques photos des jardinières de José
 
 ![image](https://github.com/user-attachments/assets/c26063c7-9a03-419e-9964-5699d1505d9f)
 
