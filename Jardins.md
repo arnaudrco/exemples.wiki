@@ -2,7 +2,7 @@
 
 # Jardinières 
 
-photos des jardinières de José
+Les insectes et les maladies envahissent les jardins. José adore les tomates. Voici quelques photos des jardinières de José
 
 ![image](https://github.com/user-attachments/assets/c26063c7-9a03-419e-9964-5699d1505d9f)
 
@@ -10,7 +10,7 @@ Vue de dessus
 
 ![image](https://github.com/user-attachments/assets/47ddc64a-c827-475f-8a66-d408286f6d18)
 
-Les pieds sont faits à partir de poteaux carrés de 7*7cm, achetés. Réemploi de dalles de plancher en chêne récupérées, bâches...
+Les pieds sont faits à partir de poteaux carrés de 7*7cm, achetés. Réemploi de dalles de plancher en chêne récupérées, bâches de récupération de l'Université : ce sont d'anciennes affiches très robustes qui trouvent ici une nouvelle vie ...
 
 # projets
 
