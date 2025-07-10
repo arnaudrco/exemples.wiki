@@ -42,7 +42,7 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 
 # Affiche de l'atelier MJC 
 
-l'atelier est maintenant transféré au Proto 204 
+l'atelier est maintenant transféré aux Muses 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/affiche.png)
 
