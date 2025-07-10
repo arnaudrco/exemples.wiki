@@ -2,6 +2,8 @@
 
 # Kit Panneaux solaires pour maison
 
+Kit de 2 panneaux solaires avec un micro onduleur installé en Touraine
+
 <img width="360" height="384" alt="image" src="https://github.com/user-attachments/assets/92ddf4c2-5396-4339-946a-a6a5dda7d81c" />
 
 # Panneau solaire de jardin
