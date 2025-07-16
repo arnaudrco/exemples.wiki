@@ -2,6 +2,17 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Mémoire RAM
+
+Une mémoire défaillante soudée sur un ordinateur portable ; impossible à réparer ? MEMTEST86 a permis de sauver cette machine !
+
+<img width="910" height="368" alt="image" src="https://github.com/user-attachments/assets/d536dbab-ec91-4414-8375-45818579f756" />
+
+
+Merci Michel pour réparer des mémoires RAM défaillantes
+
+https://github.com/arnaudrco/exemples/blob/main/2025-07-16_PC%20%E2%80%93%20Probl%C3%A8mes%20RAM.pdf
+
 # Cloud et IA 
 
 Dimanche soir le directeur de BPI notait : "la bataille du cloud est perdue pour l'Europe". Guillaume Poupard « Si on considère que la bataille du Cloud est perdue en Europe , cela veut dire que l'on perd également celle de l'intelligence artificielle"
