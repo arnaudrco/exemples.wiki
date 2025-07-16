@@ -8,8 +8,9 @@ Une mémoire défaillante soudée sur un ordinateur portable ; impossible à ré
 
 <img width="910" height="368" alt="image" src="https://github.com/user-attachments/assets/d536dbab-ec91-4414-8375-45818579f756" />
 
+Commentaire de Fred : Quel dépannage ! Bravissimo ! Et documentation toujours aussi belle 
 
-Merci Michel pour réparer des mémoires RAM défaillantes
+Merci Michel pour cette documentation pour réparer des mémoires RAM défaillantes
 
 https://github.com/arnaudrco/exemples/blob/main/2025-07-16_PC%20%E2%80%93%20Probl%C3%A8mes%20RAM.pdf
 
