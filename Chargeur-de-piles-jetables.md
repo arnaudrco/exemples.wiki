@@ -21,6 +21,9 @@ Nous avons réalisé plusieurs circuits sur une seule plaque (PCB) puis ils ont 
 
 <img width="298" height="377" alt="image" src="https://github.com/user-attachments/assets/2f2db508-1119-4ecc-b021-bcdb6ce14822" />
 
+le fichier du circuit Gerber affiché sur Kicad 
+
+<img width="436" height="467" alt="image" src="https://github.com/user-attachments/assets/14f401e3-5492-4726-adb9-fce8520b2744" />
 
 # chargeur de pile arduino avec impulsions
 
