@@ -4,6 +4,9 @@
 
 Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles rechargeables ; mais c'est possible de régénérer des piles de 5 à 10 fois si la tension n'est pas trop faible et le module calcule meme l'état de la pile avec une estimation de sa résistance interne tout seul. 
 
+<img width="303" height="160" alt="image" src="https://github.com/user-attachments/assets/220f557c-31d3-44c3-bb70-1cf4ce869293" />
+
+
 # chargeur de pile à courant continu
 
 <img width="549" height="585" alt="image" src="https://github.com/user-attachments/assets/a2b18fc2-e438-4eb1-b47d-bef087875555" />
