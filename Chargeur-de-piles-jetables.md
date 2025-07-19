@@ -12,6 +12,13 @@ documentation [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile/0
 
 Projet REGENPILE Anumby
 
+les fichiers Gerber pour réaliser le circuit imprimer sont [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile)
+
+Nous avons réalisé plusieurs circuits sur une seule plaque (PCB) puis ils ont été découpés
+
+<img width="298" height="377" alt="image" src="https://github.com/user-attachments/assets/2f2db508-1119-4ecc-b021-bcdb6ce14822" />
+
+
 # chargeur de pile arduino
 
 Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
