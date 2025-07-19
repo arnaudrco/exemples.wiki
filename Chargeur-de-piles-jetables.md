@@ -4,6 +4,16 @@
 
 Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles rechargeables ; mais c'est possible de régénérer des piles de 5 à 10 fois si la tension n'est pas trop faible et le module calcule meme l'état de la pile avec une estimation de sa résistance interne tout seul. 
 
+# chargeur de pile à courant continu
+
+<img width="549" height="585" alt="image" src="https://github.com/user-attachments/assets/a2b18fc2-e438-4eb1-b47d-bef087875555" />
+
+documentation [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile/0notice%20regenpile%20V2.3.pdf)
+
+Projet REGENPILE Anumby
+
+# chargeur de pile arduino
+
 Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8b7183fb-0098-4de1-bff0-425284a7d10f)
