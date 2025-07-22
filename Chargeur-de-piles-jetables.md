@@ -25,6 +25,11 @@ le fichier du circuit Gerber affiché sur Kicad
 
 <img width="436" height="467" alt="image" src="https://github.com/user-attachments/assets/14f401e3-5492-4726-adb9-fce8520b2744" />
 
+Gilles en train de découper des PCB
+
+<img width="234" height="414" alt="image" src="https://github.com/user-attachments/assets/296c01a1-d539-4d29-aa5f-5b685632c29b" />
+
+
 # chargeur de pile arduino avec impulsions
 
 Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
