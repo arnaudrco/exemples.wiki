@@ -25,6 +25,16 @@ la dernière ligne "Ready to fly"
 
 # kits du marché
 
+## M5
+
+<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/82e69f20-8e97-498f-acf9-1a993fadb214" />
+
+
+## Micro Bit
+
+<img width="1706" height="887" alt="image" src="https://github.com/user-attachments/assets/f9bad5d9-59a1-44ed-a08b-1b1596a37922" />
+
+
 # méthode de réflexion
 
 Projet Anumby [Drone](https://github.com/arnaudrco/exemples/wiki/Drone)
