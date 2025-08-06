@@ -27,6 +27,11 @@
 
 Étape 4 Conserver sur GitHub l’ensemble de la documentation
 
+Merci Jérôme pour la carte "mind" https://framindmap.org/c/maps/1529032/public
+
+<img width="943" height="338" alt="image" src="https://github.com/user-attachments/assets/39938a68-7469-4ca1-8433-cf7cec1e3545" />
+
+
 
 # Documentation
 
