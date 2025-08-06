@@ -26,8 +26,4 @@ la dernière ligne "Ready to fly"
 
 Projet Anumby [Drone](https://github.com/arnaudrco/exemples/wiki/Drone)
 
-Pages connexes :
-
-1. [Drone](https://github.com/arnaudrco/exemples/wiki/Drone)
-
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
