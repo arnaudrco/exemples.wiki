@@ -2,6 +2,11 @@ Il existe une multitude de drones et ils sont malheureusement présents de plus 
 
 # kits du marché
 
+voici le circuit imprimé tout prêt 
+
+<img width="419" height="421" alt="image" src="https://github.com/user-attachments/assets/c8aa2b85-835e-48f2-a11c-7d5834397326" />
+
+
 # méthode de réflexion
 
 # montage du drone
