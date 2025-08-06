@@ -24,3 +24,9 @@ la dernière ligne "Ready to fly"
 
 <img width="977" height="407" alt="image" src="https://github.com/user-attachments/assets/96fb3d7f-f745-4c72-b989-f28dd1b6286a" />
 
+
+Pages connexes :
+
+1. [Drone](https://github.com/arnaudrco/exemples/wiki/Drone)
+
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
