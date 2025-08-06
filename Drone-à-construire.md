@@ -1,6 +1,7 @@
 Il existe une multitude de drones et ils sont malheureusement présents de plus en plus dans l'actualité. J'ai voulu réaliser un "drone à construire" à partir de kits DIY. C'est finalement facile et c'est une bonne expérience pédagogique
 
-# kits du marché
+<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/1e35a9e0-0371-40b1-9387-89315e187117" />
+
 
 voici le circuit imprimé tout prêt 
 
@@ -21,6 +22,7 @@ la dernière ligne "Ready to fly"
 
 <img width="977" height="407" alt="image" src="https://github.com/user-attachments/assets/96fb3d7f-f745-4c72-b989-f28dd1b6286a" />
 
+# kits du marché
 
 # méthode de réflexion
 
