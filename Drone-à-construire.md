@@ -27,9 +27,13 @@ la dernière ligne "Ready to fly"
 
 ## M5 Stack
 
+J'avais déjà utilisé les caméras ; très complet en fonctionnalités
+
 <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/82e69f20-8e97-498f-acf9-1a993fadb214" />
 
 ## Micro Bit
+
+l'environnement de programmation est pratique
 
 <img width="1706" height="887" alt="image" src="https://github.com/user-attachments/assets/f9bad5d9-59a1-44ed-a08b-1b1596a37922" />
 
