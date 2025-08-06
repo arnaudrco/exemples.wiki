@@ -65,9 +65,10 @@ https://github.com/Circuit-Digest/ESP-Drone
 
 https://github.com/espressif/esp-drone
 
+Lire le [drone à construire](https://github.com/arnaudrco/exemples/wiki/Drone-%C3%A0-construire)
+
 Pages connexes :
 
-1. [Drone à construire](https://github.com/arnaudrco/exemples/wiki/Drone-%C3%A0-construire)
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
