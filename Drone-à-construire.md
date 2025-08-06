@@ -25,10 +25,9 @@ la dernière ligne "Ready to fly"
 
 # kits du marché
 
-## M5
+## M5 Stack
 
 <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/82e69f20-8e97-498f-acf9-1a993fadb214" />
-
 
 ## Micro Bit
 
