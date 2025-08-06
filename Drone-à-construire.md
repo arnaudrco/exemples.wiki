@@ -11,9 +11,6 @@ Les fils d'alimentation sont mal indiqués. Le fil "rouge" n'est pas soudé sur 
 <img width="777" height="342" alt="image" src="https://github.com/user-attachments/assets/12538dc1-e35a-4038-b51c-f144086f58d2" />
 
 
-
-# méthode de réflexion
-
 # montage du drone
 
 lorsque le drone est connecté sur une prise USB 
@@ -24,6 +21,10 @@ la dernière ligne "Ready to fly"
 
 <img width="977" height="407" alt="image" src="https://github.com/user-attachments/assets/96fb3d7f-f745-4c72-b989-f28dd1b6286a" />
 
+
+# méthode de réflexion
+
+Projet Anumby [Drone](https://github.com/arnaudrco/exemples/wiki/Drone)
 
 Pages connexes :
 
