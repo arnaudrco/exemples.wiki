@@ -1,6 +1,7 @@
 Il existe une multitude de drones et ils sont malheureusement présents de plus en plus dans l'actualité. J'ai voulu réaliser un "drone à construire" à partir de kits DIY. C'est finalement facile et c'est une bonne expérience pédagogique
 
-<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/1e35a9e0-0371-40b1-9387-89315e187117" />
+<img width="303" height="337" alt="image" src="https://github.com/user-attachments/assets/c9228d50-553a-4414-8d5f-7ee2b6daee2d" />
+
 
 
 voici le circuit imprimé tout prêt 
