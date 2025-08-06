@@ -6,6 +6,11 @@ voici le circuit imprimé tout prêt
 
 <img width="419" height="421" alt="image" src="https://github.com/user-attachments/assets/c8aa2b85-835e-48f2-a11c-7d5834397326" />
 
+Les fils d'alimentation sont mal indiqués. Le fil "rouge" n'est pas soudé sur le "+" du circuit. Le mode d'emploi est simple 
+
+<img width="777" height="342" alt="image" src="https://github.com/user-attachments/assets/12538dc1-e35a-4038-b51c-f144086f58d2" />
+
+
 
 # méthode de réflexion
 
