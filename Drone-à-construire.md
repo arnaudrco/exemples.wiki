@@ -27,6 +27,9 @@ Pour mettre à jour le logiciel, j'ai pris esptool
 
 esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 ESP32Drone_Firmware_FlashdownloadTool_0x00.bin
 
+<img width="656" height="469" alt="image" src="https://github.com/user-attachments/assets/ae083073-3705-4dc1-9aa4-bc0aa383535d" />
+
+
 # kits du marché
 
 ## M5 Stack
