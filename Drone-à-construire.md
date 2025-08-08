@@ -28,7 +28,7 @@ la dernière ligne "Ready to fly"
 
 <img width="977" height="407" alt="image" src="https://github.com/user-attachments/assets/96fb3d7f-f745-4c72-b989-f28dd1b6286a" />
 
-Pour mettre à jour le logiciel, j'ai pris esptool
+Pour mettre à jour le logiciel, j'ai pris esptool ; je n'ai pas le bon numéro de chip avec le logiciel fourni
 
 esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 ESP32Drone_Firmware_FlashdownloadTool_0x00.bin
 
