@@ -21,7 +21,7 @@ il existe des supports pour avoir un circuit imprimé plus simple à réaliser
 <img width="357" height="365" alt="image" src="https://github.com/user-attachments/assets/20a0b469-600a-4d40-b222-6c2370d6b55a" />
 
 ref https://circuitdigest.com/news/another-take-on-diy-esp32-drone-now-with-popsicle-sticks
-# montage du drone
+# logiciel  du drone
 
 lorsque le drone est connecté sur une prise USB 
 
