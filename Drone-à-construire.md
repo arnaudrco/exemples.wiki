@@ -12,6 +12,11 @@ Les fils d'alimentation sont mal indiqués. Le fil "rouge" n'est pas soudé sur 
 
 <img width="777" height="342" alt="image" src="https://github.com/user-attachments/assets/12538dc1-e35a-4038-b51c-f144086f58d2" />
 
+montage des fils pour voler
+
+<img width="310" height="392" alt="image" src="https://github.com/user-attachments/assets/afd8fc1e-26aa-48be-b38e-ccb521da92d9" />
+
+
 
 # montage du drone
 
