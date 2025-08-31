@@ -2,7 +2,7 @@
 
 # Lave vaisselle
 
-Le lave vaisselle ne chauffe plus est fréquent. Une résistance sert pour le chauffage ( de l'ordre de 50 ohms ). Le remplacement de la pièce a été réalisé avec succès
+Le "lave vaisselle ne chauffe plus" est une panne fréquente. Une résistance sert pour le chauffage ( de l'ordre de 50 ohms ). Le remplacement de la pièce a été réalisé avec succès
 
 <img width="535" height="757" alt="image" src="https://github.com/user-attachments/assets/eaed8f2a-2c7e-43cc-b921-2f13ac026b25" />
 
