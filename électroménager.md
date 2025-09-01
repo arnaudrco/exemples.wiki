@@ -6,6 +6,9 @@ Le "lave vaisselle ne chauffe plus" est une panne fréquente. Une résistance se
 
 <img width="535" height="757" alt="image" src="https://github.com/user-attachments/assets/eaed8f2a-2c7e-43cc-b921-2f13ac026b25" />
 
+Pour démonter et surtout remonter les tuyaux de la résistance chauffante il faut une pince coudée spéciale. En général il y a peu de place pour y accéder et j'ai pris un serre joint.
+
+<img width="460" height="416" alt="image" src="https://github.com/user-attachments/assets/ad5c7525-fe7e-4725-80a2-a5a1cc85d907" />
 
 
 # Réparation de téléviseurs
