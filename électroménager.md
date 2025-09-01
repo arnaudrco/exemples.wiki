@@ -10,6 +10,11 @@ Pour démonter et surtout remonter les tuyaux de la résistance chauffante il fa
 
 <img width="460" height="416" alt="image" src="https://github.com/user-attachments/assets/ad5c7525-fe7e-4725-80a2-a5a1cc85d907" />
 
+Le modèle vendu en pièce détaché est souvent fourni avec un  serre joint à vis
+
+<img width="150" height="218" alt="image" src="https://github.com/user-attachments/assets/c9adc20d-2f0c-48bc-a6df-913f8ff55166" />
+
+
 
 # Réparation de téléviseurs
 
