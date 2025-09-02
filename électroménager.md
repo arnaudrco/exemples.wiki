@@ -2,7 +2,8 @@
 
 dans la base de données des réparations les réparateurs du Repair Café Orsay ont accès à un retour d'expérience  ; j'ai commencé à documenter un wiki ; souvent des réparations sont très simples une fois le démontage effectué comme pour ce fusible  
 
-<img width="972" height="736" alt="image" src="https://github.com/user-attachments/assets/708a77a1-03a6-4ffc-a69d-2d43338a7eeb" />
+<img width="718" height="544" alt="image" src="https://github.com/user-attachments/assets/27fd5656-eee9-4c38-aff1-975b2bf866f4" />
+
 
 
 # Lave vaisselle
