@@ -1,6 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organisation et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+dans la base de données des réparations les réparateurs du Repair Café Orsay ont accès à un retour d'expérience  ; j'ai commencé à documenter un wiki ; souvent des réparations sont très simples une fois le démontage effectué comme pour ce fusible  
+
+<img width="972" height="736" alt="image" src="https://github.com/user-attachments/assets/708a77a1-03a6-4ffc-a69d-2d43338a7eeb" />
+
+
 # Lave vaisselle
+
+Commentaire de Jacques lors d'un echange à distance : Vérifier que l'eau arrive bien Hum! Pour l'arrivée d'eau, certains lave-vaisselles ont un système anti fuite ou débordement sur le tuyau d'arrivée d'eau. Regarder  si le problème ne viendrait pas de là ? quel code défaut est affiché, si l'ordre d'ouverture fermeture de l'électrovanne arrive bien . Vérifier que l'électrovanne fonctionne ou pas [...]
 
 Le "lave vaisselle ne chauffe plus" est une panne fréquente. Une résistance sert pour le chauffage ( de l'ordre de 50 ohms ). Le remplacement de la pièce a été réalisé avec succès
 
