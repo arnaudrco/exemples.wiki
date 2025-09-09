@@ -10,6 +10,12 @@ Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un
 
 <img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/c03104a8-e0d2-40fa-aa85-a004c5a5ddd3" />
 
+# Montage d'une assistance poussette. 
+Ce système s’achète en kit, à monter soi même, 
+et les réglages sont assez délicats: 
+
+<img width="536" height="706" alt="image" src="https://github.com/user-attachments/assets/988405d3-be26-4e31-8b17-22b49d79b7e2" />
+
 
 
 https://github.com/arnaudrco/visio/wiki/Changer-les-usages
