@@ -123,7 +123,7 @@ Ca marche bien.
 
 Magimix première génération, fuyant depuis des années. 
 Le démontage a été laborieux. 
-
+https://github.com/arnaudrco/exemples/wiki/Jeux-anciens
 <img width="511" height="600" alt="image" src="https://github.com/user-attachments/assets/da3ee5d6-faa1-4218-bda9-5615e1c6b830" />
 
 Mais reparti comme neuf après démontage et nettoyage pour le plus grand bonheur de sa propriétaire. 
@@ -151,9 +151,15 @@ https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-pe
 
 https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer
 
-Ou de nombreux appareils 
+https://github.com/arnaudrco/exemples/wiki/Jeux-anciens
+
+Ou de nombreux appareils Machine-à-coudre, Machine-à-café, électroménager ...
 
 https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager
+
+https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre
+
+https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9
 
 nos actions sur le climat
 
