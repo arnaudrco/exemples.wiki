@@ -10,6 +10,14 @@ Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un
 
 <img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/c03104a8-e0d2-40fa-aa85-a004c5a5ddd3" />
 
+## générateurs de signaux et mesures 
+
+https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures
+
+https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux
+
+<img width="1085" height="727" alt="image" src="https://github.com/user-attachments/assets/0a6e542b-863c-4919-9aa7-f037bd3caa19" />
+
 # assistance électrique pour vélo
 
 Que faire lorsqu'un "Kit assistance électrique" tombe en panne ? Je n'aime pas le mot de vélo musculaire qui fait pensait à un instrument de torture ou de gymnastique. Faire du vélo est une plaisir et Laurent a transformé un simple vélo classique en vélo électrique à l'aide du kit  Yose Power. 
@@ -36,14 +44,38 @@ et les réglages sont assez délicats:
 
 <img width="536" height="706" alt="image" src="https://github.com/user-attachments/assets/988405d3-be26-4e31-8b17-22b49d79b7e2" />
 
+# Liens
 
+Les freins à la réparation sont nombreux. Ce n'est pas une fatalité lire Changer-les-usages 
 
-https://github.com/arnaudrco/visio/wiki/Changer-les-usages
+https://github.com/arnaudrco/visio/wiki/Changer-les-usages 
+
+Les motifs pour ne pas réparer
 
 https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer
 
+En parcourant les wikis vous trouverez de nombreuses références de jouets réparés qui paraissaient impossibles 
+
+https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit
+
+https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer
+
+Ou de nombreux appareils 
+
+https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager
+
+nos actions sur le climat
+
 https://github.com/arnaudrco/visio/wiki/CLIMAT
+
+notre participation à des Prix
 
 https://github.com/arnaudrco/visio/wiki/OLYMPIADE
 
+La coopération avec les autres repair cafés pour la transmission des savoirs
+
 https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
+
+# références
+
+https://www.repaircafe-orsay.org/pas-a-pas/
