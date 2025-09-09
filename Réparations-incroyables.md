@@ -46,6 +46,91 @@ et les réglages sont assez délicats:
 
 <img width="536" height="706" alt="image" src="https://github.com/user-attachments/assets/988405d3-be26-4e31-8b17-22b49d79b7e2" />
 
+# Machine à pain
+Pièce en "cochonium" cassée d'une machine à pain. (entraînement extérieur de la cuve) 
+
+<img width="731" height="431" alt="image" src="https://github.com/user-attachments/assets/50f7e3b9-b46e-41bb-8117-39a90405241b" />
+
+remplacée par une soudure sur l'axe d'une rondelle et d'un clou.
+
+<img width="489" height="412" alt="image" src="https://github.com/user-attachments/assets/e6c8f33a-541b-4386-a910-2d5397c3b28e" />
+
+
+ça marche mieux qu'avant... 
+Je prévois un changement dans une dizaine d'année car cela a tendance à rouiller. 
+
+# cafetières encrassées
+
+les cafetières encrassées, c'est parfois cela: 
+la chimie ne suffit plus dans cet état (vinaigre ou acide). L'opération s'impose: 
+
+<img width="808" height="680" alt="image" src="https://github.com/user-attachments/assets/b85b80c2-38f9-484e-9ebb-d70bf9ffe10c" />
+
+Démontage
+
+<img width="516" height="618" alt="image" src="https://github.com/user-attachments/assets/3443de6d-8dd5-4fa0-b51a-fa4a4c06c9e5" />
+
+puis remontage
+
+<img width="457" height="375" alt="image" src="https://github.com/user-attachments/assets/6a49288a-c741-4609-8a31-92ebc626f261" />
+
+# embobineur d’aspirateur
+
+Un embobineur d’aspirateur, un peu moins commun que les  modèles sans satellites. 
+Pas facile de remonter le tout dans le bon sens sans réfléchir un peu, ou faire de nombreux essais. 
+
+<img width="813" height="482" alt="image" src="https://github.com/user-attachments/assets/327734f9-2024-4121-a0e1-0bfc0338cbd8" />
+
+Ne pas hésiter à tout dérouler et redresser avec un pince.
+Précaution: être seul, dans une grande pièce, lunettes, prêt à bondir si le ressort se rebiffe.
+
+# micro onde
+
+Démontage et stockage de pièces d'un micro onde dont le magnétron était HS.
+Hors carcasse , toutes les pièces tiennent dans un carton. 
+Les personnes me disaient avoir plusieurs micro ondes de ce type. Je crois que ces pièces ont déjà été utilisées.. 
+
+<img width="728" height="587" alt="image" src="https://github.com/user-attachments/assets/d4b7cdc5-c3da-46ff-a3ab-3d226c34c3b4" />
+
+# Mixeur
+
+Mixeur avec transfo coupé. Certainement après une chute, la carcasse du transfo est cassée. 
+
+<img width="283" height="699" alt="image" src="https://github.com/user-attachments/assets/d5c10c96-dafd-46ff-9a06-965a5aeb40e4" />
+
+
+En déroulant une spire, nous avons pu ressouder. 
+ 
+<img width="400" height="395" alt="image" src="https://github.com/user-attachments/assets/0eb8c40b-03c5-4730-8fb2-360b53c877b3" />
+
+# Statuette  
+
+Statuette recollée à la superglu après une chute. 
+Ce collage ne tient pas, et la superglu abime le bois. 
+Bricolage consistant à mettre une broche (en bois), à recoller avec une colle adaptée, 
+et à corriger au mieux les dégâts de l'ancien collage.
+
+<img width="277" height="668" alt="image" src="https://github.com/user-attachments/assets/dd58b1b6-9fcd-49c8-98c1-6705ae81c45d" />
+
+# Protection de chaîne vélo
+
+Protection de chaîne en plastique tout cassé, remplacé par un équivalent en plexiglas. 
+Ca marche bien. 
+
+<img width="832" height="649" alt="image" src="https://github.com/user-attachments/assets/63964ae2-d545-4dab-93d4-a226b9c8fc0f" />
+
+# Magimix
+
+Magimix première génération, fuyant depuis des années. 
+Le démontage a été laborieux. 
+
+<img width="511" height="600" alt="image" src="https://github.com/user-attachments/assets/da3ee5d6-faa1-4218-bda9-5615e1c6b830" />
+
+Mais reparti comme neuf après démontage et nettoyage pour le plus grand bonheur de sa propriétaire. 
+
+<img width="764" height="638" alt="image" src="https://github.com/user-attachments/assets/564e23b8-035d-4d06-8cab-0d8bd011e4c2" />
+
+
 # Liens
 
 Les freins à la réparation sont nombreux. Ce n'est pas une fatalité lire Changer-les-usages 
