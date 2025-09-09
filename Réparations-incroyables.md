@@ -133,6 +133,10 @@ Mais reparti comme neuf après démontage et nettoyage pour le plus grand bonheu
 
 # Liens
 
+Une pièce est introuvable ? regarder ce que nous avons réalisé en impression-3D
+
+https://github.com/arnaudrco/exemples/wiki/Impression-3D
+
 Les freins à la réparation sont nombreux. Ce n'est pas une fatalité lire Changer-les-usages 
 
 https://github.com/arnaudrco/visio/wiki/Changer-les-usages 
