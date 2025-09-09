@@ -16,8 +16,18 @@ Que faire lorsqu'un "Kit assistance électrique" tombe en panne ? Je n'aime pas 
 
 Défaillance d'un Mosfet après un an d'usage. 
 Mauvaise surprise, l’électronique est noyée dans un gel...
-Remplacement 'à la barbare',
+Remplacement 'à la barbare'
+
 <img width="364" height="586" alt="image" src="https://github.com/user-attachments/assets/47a967ef-57c2-4c79-8f21-84de69797fdf" />
+
+Diagnostique immédiat, in situ,  à l'aide de l'oscillo en Testeur de composant. 
+
+<img width="818" height="593" alt="image" src="https://github.com/user-attachments/assets/83f7198e-d934-4669-8e2d-c91837d83c48" />
+
+Pattes du composant coupées à raz, et soudure 'dans le gel' du nouveau composant. 
+Ce n'est pas beau mais ça marche. 
+
+<img width="821" height="586" alt="image" src="https://github.com/user-attachments/assets/a10d184a-3755-4bb6-9a43-4ddbe36c1d1b" />
 
 
 # Montage d'une assistance poussette. 
