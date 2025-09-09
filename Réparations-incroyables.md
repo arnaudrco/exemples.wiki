@@ -12,6 +12,8 @@ Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un
 
 ## générateurs de signaux et mesures 
 
+Les prix des instruments de mesure font peur ? c'est rapide de monter un équipement personnel économique et performant
+
 https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures
 
 https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux
