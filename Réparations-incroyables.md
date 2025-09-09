@@ -10,6 +10,16 @@ Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un
 
 <img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/c03104a8-e0d2-40fa-aa85-a004c5a5ddd3" />
 
+# assistance électrique pour vélo
+
+Que faire lorsqu'un "Kit assistance électrique" tombe en panne ? Je n'aime pas le mot de vélo musculaire qui fait pensait à un instrument de torture ou de gymnastique. Faire du vélo est une plaisir et Laurent a transformé un simple vélo classique en vélo électrique à l'aide du kit  Yose Power. 
+
+Défaillance d'un Mosfet après un an d'usage. 
+Mauvaise surprise, l’électronique est noyée dans un gel...
+Remplacement 'à la barbare',
+<img width="364" height="586" alt="image" src="https://github.com/user-attachments/assets/47a967ef-57c2-4c79-8f21-84de69797fdf" />
+
+
 # Montage d'une assistance poussette. 
 Ce système s’achète en kit, à monter soi même, 
 et les réglages sont assez délicats: 
