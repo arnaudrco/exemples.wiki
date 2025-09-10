@@ -1,6 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
 # Atelier à la ressourcerie de Saclay
+
+<img width="506" height="746" alt="image" src="https://github.com/user-attachments/assets/a0ec21cf-9f1d-496a-bf73-a6bca46db884" />
+
+En savoir plus https://www.repaircafe-orsay.org/atelier-repair-cafe-a-la-ressourcerie/
+
+https://www.repaircafe-orsay.org/nouvelle-application-testee-a-la-ressourcerie/
+
 ## bilan de l'été 2025 
 
 Au total, on a enregistré 58 objets en 6 séances (près de 10 objets par séance, pour seulement 5 réparateurs par séance… on a parfois été un peu débordés…)
