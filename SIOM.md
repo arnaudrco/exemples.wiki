@@ -1,5 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Atelier à la ressourcerie de Saclay
+## bilan de l'été 2025 
+
+Au total, on a enregistré 58 objets en 6 séances (près de 10 objets par séance, pour seulement 5 réparateurs par séance… on a parfois été un peu débordés…)
+
+23 objets complètement réparés (40 %)
+5 objets qu'on ne pourra pas réparer (9 % :1 four de 2013, dont le fabriquant (ELECTROLUX) n'assure plus la fourniture en pièces détachées alors que le problème est mineur (le panneau de commande se décolle, empêchant d'utiliser les commandes…; 1 machine à laver avec faux contact non réparable ; 1 machine à café NESCAFE dont le démontage était plus risqué que le bénéfice, elle fonctionnait encore raisonnablement ; 1 grille-pain SYLVERCREST non réparable ; 1 aspirateur MIELE non réparable, accès au moteur nécessaire et trop compliqué). 
+30 objets (52 %) dont on a diagnostiqué la panne et qui nécessitent une pièce de rechange (ou dont on n'a pas pris le temps de notifier le devenir dans l'application, parce qu'on a été assez souvent débordés…)
+
+<img width="402" height="1393" alt="image" src="https://github.com/user-attachments/assets/79f9b533-2b23-41ba-901b-f6a05499cce5" />
+
+
 # Le Repair Café à la ressourcerie de Saclay 
 
 ![image](https://github.com/user-attachments/assets/738ee9a9-4074-4c27-b81a-9ebdb29cc9a4)
