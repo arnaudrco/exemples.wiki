@@ -10,7 +10,10 @@ Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un
 
 <img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/c03104a8-e0d2-40fa-aa85-a004c5a5ddd3" />
 
-Les composants ont souvent plusieurs broches ; en mode XY une résitance donne une belle droite bien linéaire ; une diode présente un coude ; une capacité va donner une ellipse ...
+Les composants ont souvent plusieurs broches ; en mode XY une résistance donne une belle droite bien linéaire ; une diode présente un coude ; une capacité va donner une ellipse ...
+
+<img width="630" height="149" alt="image" src="https://github.com/user-attachments/assets/1e23b45d-b365-43d2-91ce-ff7fc0820d10" />
+
 
 Pour une diode ( cercle vert )
 
