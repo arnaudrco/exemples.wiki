@@ -6,6 +6,8 @@
 
 Est-ce que je peux facilement transformer mon portable PC, ma tablette ou mon téléphone sous Linux ? A la base Android est construit à partir de Linux. J'utilise pour les systèmes linux les listes de matériels compatibles
 
+Commentaire de Fred : Pour la tablette, j'ai installé ubuntu classique (gnome) sur une tablette thomson, et moi qui déteste l'interface ubuntu, là j'ai grandement apprécié gnome. Trop bien pour une tablette. C'est christophe qui l'a maintenant. Difficulté pour accéder au bios, mais ensuite ca a été après plusieurs essais pour démarrer ubuntu de la clé. Installation sans difficulté
+
 ## Matériels compatibles
 
 Le choix est vaste. liste accessible lineageos ici https://wiki.lineageos.org/devices/
