@@ -12,6 +12,7 @@ Le choix est vaste. liste accessible lineageos ici https://wiki.lineageos.org/de
 
 <img width="912" height="279" alt="image" src="https://github.com/user-attachments/assets/2ee9e528-bf7c-4757-88bf-eb0bce90bbf6" />
 
+Michel m'a fourni de nombreuses références 
 
 <img width="356" height="276" alt="image" src="https://github.com/user-attachments/assets/571c3db0-3111-41ea-8110-ea44064d7109" />
 
