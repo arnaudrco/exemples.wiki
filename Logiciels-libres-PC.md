@@ -8,6 +8,11 @@ Est-ce que je peux facilement transformer mon portable PC, ma tablette ou mon t�
 
 Commentaire de Fred : Pour la tablette, j'ai installé ubuntu classique (gnome) sur une tablette thomson, et moi qui déteste l'interface ubuntu, là j'ai grandement apprécié gnome. Trop bien pour une tablette. C'est christophe qui l'a maintenant. Difficulté pour accéder au bios, mais ensuite ca a été après plusieurs essais pour démarrer ubuntu de la clé. Installation sans difficulté
 
+Testez les distributions Linux en ligne sur https://distrosea.com/fr/
+
+<img width="1031" height="409" alt="image" src="https://github.com/user-attachments/assets/60e54d2f-eada-45ca-93fb-139e2bee98ea" />
+
+
 ## Matériels compatibles
 
 Le choix est vaste. liste accessible lineageos ici https://wiki.lineageos.org/devices/
