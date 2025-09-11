@@ -97,6 +97,10 @@ Avec une capacité
 
 <img width="280" height="196" alt="image" src="https://github.com/user-attachments/assets/ede8d2e0-2dbe-4696-81ef-56c0c407780b" />
 
+Avec deux sorties du générateur sinus et carré !
+
+<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/212ab2ea-ad40-4049-ba45-17983c0d0e6b" />
+
 
 ## générateurs de signaux et mesures 
 
