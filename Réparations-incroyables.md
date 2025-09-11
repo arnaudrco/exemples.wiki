@@ -33,6 +33,12 @@ https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures
 
 https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux
 
+Oscilloscope maison
+
+<img width="648" height="555" alt="image" src="https://github.com/user-attachments/assets/d0848baf-87f4-44fb-9f4a-e35dd570feaa" />
+
+https://github.com/arnaudrco/exemples/wiki/Oscilloscope
+
 <img width="1085" height="727" alt="image" src="https://github.com/user-attachments/assets/0a6e542b-863c-4919-9aa7-f037bd3caa19" />
 
 # assistance électrique pour vélo
