@@ -88,6 +88,16 @@ channel.
 Push the DISPLAY button to see the Display menu.
 7.
 Push the Format option button and select XY.
+
+Avec une résistance 
+
+<img width="336" height="469" alt="image" src="https://github.com/user-attachments/assets/0279f741-8c8f-40c1-acd3-8503d074922f" />
+
+Avec une capacité
+
+<img width="280" height="196" alt="image" src="https://github.com/user-attachments/assets/ede8d2e0-2dbe-4696-81ef-56c0c407780b" />
+
+
 ## générateurs de signaux et mesures 
 
 Les prix des instruments de mesure font peur ? c'est rapide de monter un équipement personnel économique et performant
