@@ -42,6 +42,15 @@ Comment réparer des appareils lorsque les pièces sont introuvables ? Un blende
 
 Lire l'article https://www.repaircafe-orsay.org/impression-en-3d/
 
+# COVID
+
+Un médecin réanimateur m'a demandé pour un hôpital des adaptateurs pour des respirateurs.  Nous sommes plusieurs au sein de l’association REPAIR CAFE a avoir utilisé nos imprimantes 3D pour réaliser des protections et des respirateurs. 
+
+## protections
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/a2f79d37-9b57-46f1-9dcd-8306239d33d9" />
+
+
 Pages connexes :
 * [ Réalisations 3D](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
