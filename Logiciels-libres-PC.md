@@ -166,6 +166,12 @@ Pour ajouter des effets comme au cinéma, ShotCut est complexe  des initiations 
 
 https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations
 
+pour le montage video j'utilise openshot, et je ne trouve pas ca complexe
+
+losslesscut est excellent pour juste couper un morceau de video
+
+handbrake permet de convertir des videos en 2 clics. Très efficace et simple
+
 # traitement de texte
 
 Nous apprenons à utiliser des logiciels comme LibreOffice https://framalibre.org/
