@@ -10,7 +10,9 @@ Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un
 
 <img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/c03104a8-e0d2-40fa-aa85-a004c5a5ddd3" />
 
-Par exemple, pour une diode ( cercle vert )
+Les composants ont souvent plusieurs broches ; en mode XY une résitance donne une belle droite bien linéaire ; une diode présente un coude ; une capacité va donner une ellipse ...
+
+Pour une diode ( cercle vert )
 
 <img width="582" height="285" alt="image" src="https://github.com/user-attachments/assets/fcc96644-86ba-4561-8144-93748c0827f5" />
 
@@ -18,6 +20,7 @@ Il faut avec accés au mode XY. Un oscilloscope réglé en mode XY devient un ex
 
 <img width="317" height="159" alt="image" src="https://github.com/user-attachments/assets/b21f270d-6ed5-48f4-a8bc-daab8a48a85e" />
 
+Lire plus https://cpge-paradise.com/pdf/notice-oscilloscope.pdf
 
 ## générateurs de signaux et mesures 
 
