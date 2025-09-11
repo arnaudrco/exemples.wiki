@@ -6,7 +6,7 @@ Beaucoup de réparations paraissent impossibles. Avec Laurent, cela fait longtem
 
 ## Oscillo en mode XY : traceur de caractéristiques
 
-Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un oscillo, un vieux transfo et une résistance et Laurent a construit un traceur de caractéristiques pour connaitre tout de suite un composant défectueux
+Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un oscillo, un vieux transfo et une résistance et Laurent a construit un traceur de caractéristiques pour connaitre le comportement d'un composant défectueux
 
 <img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/c03104a8-e0d2-40fa-aa85-a004c5a5ddd3" />
 
