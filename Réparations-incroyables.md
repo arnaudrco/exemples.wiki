@@ -96,6 +96,8 @@ https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures
 
 https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux
 
+construire son alimentation https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck
+
 Oscilloscope [maison](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 
 <img width="648" height="555" alt="image" src="https://github.com/user-attachments/assets/d0848baf-87f4-44fb-9f4a-e35dd570feaa" />
