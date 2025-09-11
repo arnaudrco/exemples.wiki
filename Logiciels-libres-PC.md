@@ -12,6 +12,10 @@ Testez les distributions Linux en ligne sur https://distrosea.com/fr/
 
 <img width="1031" height="409" alt="image" src="https://github.com/user-attachments/assets/60e54d2f-eada-45ca-93fb-139e2bee98ea" />
 
+11.6% de Linux en France ! Pas mal et d'autant plus étonnant que l'on ne trouve pas beaucoup d'ordinateur équipé de Linux à l'achat. Pour SNL Orsay avec un accompagnement tous les PC donnés sont linux et le retour de panne est très faible
+
+<img width="1280" height="720" alt="StatCounter-os_combined-FR-monthly-202408-202508" src="https://github.com/user-attachments/assets/420721c2-6336-400f-aeb6-7c085f35d21a" />
+
 
 ## Matériels compatibles
 
