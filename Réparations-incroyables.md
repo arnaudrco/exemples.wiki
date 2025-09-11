@@ -60,8 +60,34 @@ aussi petit montage (Masse Oscillo, entréeX, entrée Y, DUT1, DUT2, alimentatio
 Ce montage, et l'affichage était souvent intégré dans les oscillos analogiques. 
 Avec un oscillo numérique, l'affichage est parfois un peu moins joli, mais on peut figer, faire des mesures. 
 Attention avec certains oscillos numériques, le mode XY est très pauvre (triggers, echantillonage non reglables) 
-et on ne voit rien, ou alors uniquement au bout de quelques secondes, ce qui rend ce mode non utilisable. 
+et on ne voit rien, ou alors uniquement au bout de quelques secondes, ce qui rend ce mode non utilisable.
 
+### Passage en mode XY
+
+<img width="721" height="431" alt="image" src="https://github.com/user-attachments/assets/1ff71284-dc92-4ab5-9fdb-8c83da401f91" />
+ 
+Using X-Y Mode
+
+Viewing Phase Differences between Two Channel Signals
+For example, you need to measure the change in a phase across a circuit network.
+Connect the oscilloscope with circuitry and view the input and output of the circuit in XY mode.
+Follow the steps below.
+1.
+First, prepare two oscilloscope probes and set the switches to 10X on both probes.
+2.
+Push the CH1 MENU button and set the Probe option attenuation to 10X; push the CH2
+MENU button and set the Probe option attenuation to 10X.
+3.
+Connect the CH1 probe to the input of the network, and connect the CH2 probe to the output.
+4.
+Push the AUTOSET button.
+5.
+Turn the VOLTS/DIV knobs to display approximately the same amplitude signals on each
+channel.
+6.
+Push the DISPLAY button to see the Display menu.
+7.
+Push the Format option button and select XY.
 ## générateurs de signaux et mesures 
 
 Les prix des instruments de mesure font peur ? c'est rapide de monter un équipement personnel économique et performant
