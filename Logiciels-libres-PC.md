@@ -27,6 +27,12 @@ Libérer son portable pour passer à une version Linux Ubuntu https://ubports.co
 
 <img width="580" height="424" alt="image" src="https://github.com/user-attachments/assets/b9ca2fc6-4a38-4d57-9e76-66383418b235" />
 
+## Campagne installation Linux à l'occasion de la fin du support de Windows 10
+
+<img width="595" height="314" alt="image" src="https://github.com/user-attachments/assets/506f7d9c-6e97-4cf8-a853-f1cb0f0ab3a7" />
+https://endof10.org/
+
+La campagne installation Linux a pour but de recenser les lieux où il est possible pour le public de migrer vers Linux, à l'occasion de la fin du support de Windows 10.
 
 # Mémoire RAM
 
