@@ -2,6 +2,23 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Passage à Linux 
+
+## Matériels compatibles
+
+https://wiki.lineageos.org/devices/
+
+<img width="912" height="279" alt="image" src="https://github.com/user-attachments/assets/2ee9e528-bf7c-4757-88bf-eb0bce90bbf6" />
+
+
+
+
+https://e.foundation/get-e-os/ 
+
+https://postmarketos.org/ 
+
+https://ubports.com/
+
 # Mémoire RAM
 
 Une mémoire défaillante soudée sur un ordinateur portable ; impossible à réparer ? MEMTEST86 a permis de sauver cette machine !
