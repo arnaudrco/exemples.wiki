@@ -25,6 +25,43 @@ Il faut avec accés au mode XY. Un oscilloscope réglé en mode XY devient un ex
 
 Lire plus https://cpge-paradise.com/pdf/notice-oscilloscope.pdf
 
+
+Le principe est d'alimenter un composant à tester (dut, Design Under Test) avec une source de tension sinusoïdale. 
+et de mesurer le courant qui traverse le composant.
+
+En X, l'entrée Tension aux bornes du montage
+En Y, l'entrée Courant passant dans le montage. 
+
+On a directement sur l’écran en XY la caractéristique Tension Courant.  
+On peut régler la sensibilité sur l'oscillo du X et du Y pour zoomer sur une partie des courbes, tension et ou courant. 
+
+montage : il faut en sortie du transfo une ou plusieurs résistances pour limiter la tension à vide, 
+et une résistance de limitation de court circuit qui permet de mesurer le courant. 
+Et une masse commune aux deux sondes X et Y. 
+
+Laurent a fait deux montages aux deux sorties d'un petit transfo 220v -> 2x12V 
+de façon à avoir deux gammes de mesure, avec pour chacune des deux gammes: 
+- une masse
+- une entrée (sonde 1) qui délivre la tension aux bornes du DUT : la tension en X  
+- une entrée (sonde 2) qui délivre la tension aux bornes d'une résistance en série avec le DUT :le courant Y  
+- Les deux fils à appliquer au DUT. 
+
+De tête, à vérifier...   
+j'ai limité les tensions (à vide) et les courants de court circuit à respectivement 3V,  10mA   et 6V 100mA
+
+Avec ces valeurs très faibles, on ne grille strictement rien, même les entrées numériques les plus fragiles.
+
+Laurent envisage refaire un petit montage un peu plus soigné avec des bouts de fils directement à brancher sur l'oscillo. 
+et un boitier plus petit. 
+
+Ce montage est parfois appelé Octopuss sur le net, sans doute en rapport avec le nombre de fils qui sortent d'un 
+aussi petit montage (Masse Oscillo, entréeX, entrée Y, DUT1, DUT2, alimentation secteur). 
+
+Ce montage, et l'affichage était souvent intégré dans les oscillos analogiques. 
+Avec un oscillo numérique, l'affichage est parfois un peu moins joli, mais on peut figer, faire des mesures. 
+Attention avec certains oscillos numériques, le mode XY est très pauvre (triggers, echantillonage non reglables) 
+et on ne voit rien, ou alors uniquement au bout de quelques secondes, ce qui rend ce mode non utilisable. 
+
 ## générateurs de signaux et mesures 
 
 Les prix des instruments de mesure font peur ? c'est rapide de monter un équipement personnel économique et performant
