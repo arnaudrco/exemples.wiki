@@ -10,6 +10,11 @@ Les composants ne sont pas toujours dessoudables ou facilement accessibles ;  un
 
 <img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/c03104a8-e0d2-40fa-aa85-a004c5a5ddd3" />
 
+Il faut avec accés au mode XY. Un oscilloscope réglé en mode XY devient un excellent traceur de caractéristiques. Les deux sondes sont branchées sur le composant a tester. Cela donne de belles figures de Lissajous
+
+<img width="317" height="159" alt="image" src="https://github.com/user-attachments/assets/b21f270d-6ed5-48f4-a8bc-daab8a48a85e" />
+
+
 Par exemple, pour une diode ( cercle vert )
 
 <img width="582" height="249" alt="image" src="https://github.com/user-attachments/assets/57b283e6-0a24-4d91-b3c0-de90ec8f07b3" />
