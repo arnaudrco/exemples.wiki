@@ -91,7 +91,7 @@ Push the Format option button and select XY.
 
 Avec une résistance 
 
-<img width="336" height="469" alt="image" src="https://github.com/user-attachments/assets/0279f741-8c8f-40c1-acd3-8503d074922f" />
+<img width="292" height="190" alt="image" src="https://github.com/user-attachments/assets/cf7ffc9a-e37d-4ecc-85b9-7160a2968cdb" />
 
 Avec une capacité
 
