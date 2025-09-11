@@ -4,16 +4,21 @@
 
 # Passage à Linux 
 
+Est-ce que je peux facilement transformer mon portable PC, ma tablette ou mon téléphone sous Linux ? A la base ANdroid est construit à partir de Linux. J'utilise pour les systèmes linux les listes de matériels compatibles
+
 ## Matériels compatibles
 
-https://wiki.lineageos.org/devices/
+liste accessible ici https://wiki.lineageos.org/devices/
 
 <img width="912" height="279" alt="image" src="https://github.com/user-attachments/assets/2ee9e528-bf7c-4757-88bf-eb0bce90bbf6" />
 
 
+<img width="356" height="276" alt="image" src="https://github.com/user-attachments/assets/571c3db0-3111-41ea-8110-ea44064d7109" />
 
 
 https://e.foundation/get-e-os/ 
+
+<img width="534" height="332" alt="image" src="https://github.com/user-attachments/assets/872b47c5-b5e5-43e8-9a3e-2a400ac3d8f8" />
 
 https://postmarketos.org/ 
 
