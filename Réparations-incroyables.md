@@ -17,8 +17,7 @@ Il faut avec accés au mode XY. Un oscilloscope réglé en mode XY devient un ex
 
 Par exemple, pour une diode ( cercle vert )
 
-<img width="582" height="249" alt="image" src="https://github.com/user-attachments/assets/57b283e6-0a24-4d91-b3c0-de90ec8f07b3" />
-
+<img width="582" height="285" alt="image" src="https://github.com/user-attachments/assets/fcc96644-86ba-4561-8144-93748c0827f5" />
 
 ## générateurs de signaux et mesures 
 
