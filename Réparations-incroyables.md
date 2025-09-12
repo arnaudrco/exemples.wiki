@@ -241,7 +241,13 @@ Mais reparti comme neuf après démontage et nettoyage pour le plus grand bonheu
 
 # Liens
 
-SAV indélicat ? lire "ne pas réparer". Pièce impossible à coller ? Nous avons une soudeuse à batterie lithium, une soudeuse à plastique, des colles spéciales pour verre ... Une pièce est introuvable ? regarder ce que nous avons réalisé en impression-3D
+SAV indélicat ? lire "ne pas réparer". 
+
+https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer
+
+Pièce impossible à coller ? Nous avons une soudeuse à batterie lithium, une soudeuse à plastique, des colles spéciales pour verre ... Une pièce est introuvable ? regarder ce que nous avons réalisé en impression-3D
+
+https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure
 
 https://github.com/arnaudrco/exemples/wiki/Impression-3D
 
