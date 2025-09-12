@@ -3,9 +3,18 @@
 
 # broyeur noyé
 
-<img width="532" height="584" alt="image" src="https://github.com/user-attachments/assets/fcd6f7b5-c3fa-47f5-a772-85ca6295be4e" />
+Il était resté en l'état depuis un an. A lire dans
 
 https://www.repaircafe-orsay.org/rentree-2025/
+
+<img width="532" height="584" alt="image" src="https://github.com/user-attachments/assets/fcd6f7b5-c3fa-47f5-a772-85ca6295be4e" />
+
+vue de dessous
+
+<img width="343" height="471" alt="image" src="https://github.com/user-attachments/assets/97522a9d-f8d2-4feb-a1d4-b1aef3e37071" />
+
+
+
 
 # impression 3D
 
