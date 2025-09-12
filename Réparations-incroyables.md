@@ -71,6 +71,28 @@ Using X-Y Mode
 Viewing Phase Differences between Two Channel Signals
 For example, you need to measure the change in a phase across a circuit network.
 Connect the oscilloscope with circuitry and view the input and output of the circuit in XY mode.
+
+
+Avec une résistance 
+
+<img width="292" height="190" alt="image" src="https://github.com/user-attachments/assets/cf7ffc9a-e37d-4ecc-85b9-7160a2968cdb" />
+
+Avec une capacité
+
+<img width="280" height="196" alt="image" src="https://github.com/user-attachments/assets/ede8d2e0-2dbe-4696-81ef-56c0c407780b" />
+
+Avec deux sorties du générateur sinus et carré !
+
+<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/212ab2ea-ad40-4049-ba45-17983c0d0e6b" />
+
+Le passage en mode XY 
+
+<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/b04afd94-2fd0-424c-8d7f-4c215f032216" />
+
+### mode d'emploi 
+
+trouver le mode d'emploi pour passer en XY est souvent rebutant ; voici celui d'un fabricant ci après ; pour mon oscillo fnirsi il est directement accessible dans le menu ! 
+
 Follow the steps below.
 1.
 First, prepare two oscilloscope probes and set the switches to 10X on both probes.
@@ -88,20 +110,6 @@ channel.
 Push the DISPLAY button to see the Display menu.
 7.
 Push the Format option button and select XY.
-
-Avec une résistance 
-
-<img width="292" height="190" alt="image" src="https://github.com/user-attachments/assets/cf7ffc9a-e37d-4ecc-85b9-7160a2968cdb" />
-
-Avec une capacité
-
-<img width="280" height="196" alt="image" src="https://github.com/user-attachments/assets/ede8d2e0-2dbe-4696-81ef-56c0c407780b" />
-
-Avec deux sorties du générateur sinus et carré !
-
-<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/212ab2ea-ad40-4049-ba45-17983c0d0e6b" />
-
-
 ## générateurs de signaux et mesures 
 
 Les prix des instruments de mesure font peur ? c'est rapide de monter un équipement personnel économique et performant
