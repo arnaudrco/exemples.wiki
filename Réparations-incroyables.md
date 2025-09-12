@@ -66,7 +66,7 @@ et on ne voit rien, ou alors uniquement au bout de quelques secondes, ce qui ren
 
 <img width="721" height="431" alt="image" src="https://github.com/user-attachments/assets/1ff71284-dc92-4ab5-9fdb-8c83da401f91" />
  
-Using X-Y Mode
+Voici ce que donne le mode d'emploi "Using X-Y Mode"
 
 Viewing Phase Differences between Two Channel Signals
 For example, you need to measure the change in a phase across a circuit network.
@@ -91,7 +91,7 @@ Le passage en mode XY
 
 ### mode d'emploi 
 
-trouver le mode d'emploi pour passer en XY est souvent rebutant ; voici celui d'un fabricant ci après ; pour mon oscillo fnirsi il est directement accessible dans le menu ! 
+trouver le mode d'emploi pour passer en XY est souvent rebutant ; voici celui d'un fabricant ci après ; pour mon oscillo fnirsi il est directement accessible dans le menu, ne vous découragez pas et cherchez XY dans les menus ! 
 
 Follow the steps below.
 1.
