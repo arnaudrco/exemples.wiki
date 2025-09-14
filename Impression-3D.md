@@ -85,8 +85,13 @@ Issues de la présentation FABLAB Orsay
 [Printables](https://www.printables.com/?lang=fr) pour télécharger des objets 3D 
 [Resources de formation Fusion 360](https://www.autodesk.com/fr/support/technical/)
 
-[Fusion 360](https://www.autodesk.com/ca-fr/products/fusion-360/personal) (version gratuite pour un usage personnel): 
+Logiciels recommandés
+
+[Fusion 360](https://www.autodesk.com/ca-fr/products/fusion-360/personal) (version gratuite pour un usage personnel)
 [Tinkercad](https://www.tinkercad.com/3d-design) (gratuit, facile d’utilisation, sans installation à partir de votre navigateur)
+3DSlash
+Fusion 360 Autodesk
+Blender
 
 Pages connexes :
 * [ Réalisations 3D](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)
