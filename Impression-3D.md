@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay ,l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protection et de respirateurs pendant la COVID
+L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protection et de respirateurs pendant la COVID
 
 # Actions communes avec FABLAB
 
@@ -77,6 +77,16 @@ Un médecin réanimateur m'a demandé pour un hôpital des adaptateurs pour des 
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/a2f79d37-9b57-46f1-9dcd-8306239d33d9" />
 
+# Références
+
+Issues de la présentation FABLAB Orsay
+
+[Thingiverse](https://www.thingiverse.com/) pour télécharger des objets 3D
+[Printables](https://www.printables.com/?lang=fr) pour télécharger des objets 3D 
+[Resources de formation Fusion 360](https://www.autodesk.com/fr/support/technical/)
+
+[Fusion 360](https://www.autodesk.com/ca-fr/products/fusion-360/personal) (version gratuite pour un usage personnel): 
+[Tinkercad](https://www.tinkercad.com/3d-design) (gratuit, facile d’utilisation, sans installation à partir de votre navigateur)
 
 Pages connexes :
 * [ Réalisations 3D](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)
