@@ -1,5 +1,16 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Actions communes avec FABLAB
+
+activités pour les adhérents
+
+<img width="1023" height="501" alt="image" src="https://github.com/user-attachments/assets/d817dc53-75ce-4543-ba54-5c2881ca0e25" />
+
+Actions pour les scolaires et pour tous
+
+<img width="824" height="534" alt="image" src="https://github.com/user-attachments/assets/8065a05c-8a28-47ab-9c39-242647b332ce" />
+
+
 # Réparation à l'aide de pièces imprimées
 
 ## Un nettoyeur à haute pression
