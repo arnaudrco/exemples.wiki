@@ -10,6 +10,20 @@ Actions pour les scolaires et pour tous
 
 <img width="824" height="534" alt="image" src="https://github.com/user-attachments/assets/8065a05c-8a28-47ab-9c39-242647b332ce" />
 
+## Relation entre associations
+
+Nous souhaitons dévelloper les relations entre les associations et le RCO
+
+* formalisation des relations entre bureaux et/ou CA, définitions de protocoles entre associations, aide pour l'administration avec échange de bonnes pratiques , gestion des assurances pour les activités sur site
+* communication externe, rayonnement, présentations, animations, relations académiques
+* communication interne, montée en compétences des bénévoles
+
+[Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+
+
+https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
+
+
 
 # Réparation à l'aide de pièces imprimées
 
