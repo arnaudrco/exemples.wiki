@@ -2,6 +2,15 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Kit de demarrage LINUX
+
+<img width="366" height="415" alt="image" src="https://github.com/user-attachments/assets/ea0a626a-1039-45a1-bf35-d3b8a36efb55" />
+
+[kit-de-demarrage-pour-creer-votre-propre-repair-cafe-linux](https://www.repaircafe.org/fr/bientot-disponible-le-kit-de-demarrage-pour-creer-votre-propre-repair-cafe-linux/)
+
+
+
+
 # Passage à Linux 
 
 Est-ce que je peux facilement transformer mon portable PC, ma tablette ou mon téléphone sous Linux ? A la base Android est construit à partir de Linux. J'utilise pour les systèmes linux les listes de matériels compatibles
