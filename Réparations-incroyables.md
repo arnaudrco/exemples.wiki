@@ -64,10 +64,11 @@ et on ne voit rien, ou alors uniquement au bout de quelques secondes, ce qui ren
 
 ### Passage en mode XY
 
-un montage avec un générateur de fréquence ( à gauche )
+il faut un ou deux générateur de fréquence pour faire de belles figures Lissajous ; mais voici un montage avec un seul générateur de fréquence ( à gauche )
 
 <img width="496" height="562" alt="image" src="https://github.com/user-attachments/assets/fe702b1c-1be5-4cbd-bbac-a7c4d2441dc8" />
 
+J'ai réglé mon oscillo en XY
 
 <img width="721" height="431" alt="image" src="https://github.com/user-attachments/assets/1ff71284-dc92-4ab5-9fdb-8c83da401f91" />
  
