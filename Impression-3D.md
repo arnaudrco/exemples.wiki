@@ -86,6 +86,8 @@ c'est pratique il y a plein de modèle tout fait sur internet !
 
 # COVID
 
+Réalisation du tube en 3D pour le respirateur construit à partir d'un masque de plongée
+
 <img width="352" height="709" alt="image" src="https://github.com/user-attachments/assets/0f674a85-8fef-4003-96b8-42d5ea7d3723" />
 
 
@@ -94,6 +96,22 @@ Un médecin réanimateur m'a demandé pour un hôpital des adaptateurs pour des 
 ## protections
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/a2f79d37-9b57-46f1-9dcd-8306239d33d9" />
+
+# numérisation des archives photographiques
+
+J'ai entrepris la numérisation des archives photographiques familiales de mon père. J'ai presque un mètre cube entre les photos et les films. J'ai commencé par les pellicules 120 (6×6) des années 1950, mais il y a aussi du 135 (24×36) et, à ma grande surprise, d'autres formats comme du 127 (4×4).
+
+Je n'ai pas de problème avec le 120 et le 135 puisque des porte-films sont fournis avec le scanner. En passant, le problème initial était que la bibliothèque SANE de Linux n'envoie pas la commande idoine pour passer le scanner en 16 bits bien que l'UI le propose. Comme les vues sont sous-exposées, c'est impératif sinon, les ombres sont bouchées. J'ai fini par trouver une logiciel (et son driver) qui me permet de profiter de toute la puissance de mon scanner.
+
+Comme les pellicules 127 sont restées enroulées pendant 50+ ans, il est impératif de les pincer. Je ne peux pas me contenter de les poser sur la vitre et d'espérer que le couvercle fera l'affaire. Je me suis alors dit que je pourrais remplacer le volet du porte-films par une pièce guidant correctement la pellicule plus étroite que le 120. Donc me voila avec mon pied à coulisse pour relever les cotes et imaginer un volet adapté. Je pensais pouvoir utiliser l'imprimante 3D de mon fils, mais il m'a dit que son plateau ne pouvait gérer que 20×20cm, ce qui est trop petit pour la longueur du volet.
+
+Je suis aussi pris d'un doute sur la précision des imprimantes "amateur". J'ai un retrait de 0,1mm correspondant à l'épaisseur de la pellicule. Je ne suis pas sûr que les imprimantes avec fil fusible permettent une telle précision. En dehors de cette cote, il faut tabler sur 0,5mm, notamment pour la charnière du volet sur les axes du cadre du porte-film.
+
+Voici l'état de ma maquette après 3 jours de travail (ça fait si longtemps que j'ai travaillé avec FreeCAD que j'ai presque tout oublié):
+
+
+<img width="932" height="550" alt="image" src="https://github.com/user-attachments/assets/01c2cd63-4ed0-4351-b223-91aaf05c21cd" />
+
 
 # Références
 
