@@ -86,6 +86,9 @@ c'est pratique il y a plein de modèle tout fait sur internet !
 
 # COVID
 
+<img width="352" height="709" alt="image" src="https://github.com/user-attachments/assets/0f674a85-8fef-4003-96b8-42d5ea7d3723" />
+
+
 Un médecin réanimateur m'a demandé pour un hôpital des adaptateurs pour des respirateurs.  Nous sommes plusieurs au sein de l’association REPAIR CAFE a avoir utilisé nos imprimantes 3D pour réaliser des protections et des respirateurs. 
 
 ## protections
@@ -135,6 +138,8 @@ Pages connexes :
 1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+<img width="352" height="709" alt="image" src="https://github.com/user-attachments/assets/44bf0017-0261-4dd8-90bf-43080eb5af96" />
+
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 * [ Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
