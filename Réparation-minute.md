@@ -1,12 +1,14 @@
 Beaucoup de réparations paraissent impossibles. Pourtant, plus de la moitié des objets sont réparés si rapidement que nous n'osons même pas les rentrer dans notre base de donnée ! Réparation minute fait écho à [Réparation incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
 
-# 
+# aspirateur robot
 
-aspirateur robot vorwerk vr200
+aspirateur robot vorwerk vr200 en panne : il commence à s'allumer, joue une petite musique 
 
 
 <img width="467" height="549" alt="image" src="https://github.com/user-attachments/assets/35699cc7-be43-4f92-8560-63948ec8bddd" />
 
 Nous avons eu à peine le temps de faire la fiche
 
+<img width="462" height="229" alt="image" src="https://github.com/user-attachments/assets/c11a2183-7547-4b33-84da-de5b6ca6fc64" />
 
+pas d'entraînement brosse : moteur ? pignon ? reset avec touches ? non ; mise à niveau du logiciel système sur le site du fabircant : trop long ? Finalement un peu de WD40 sur les pignons de la brosse et il est reparti
