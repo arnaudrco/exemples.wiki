@@ -1,5 +1,12 @@
 Beaucoup de réparations paraissent impossibles. Pourtant, plus de la moitié des objets sont réparés si rapidement que nous n'osons même pas les rentrer dans notre base de donnée ! Réparation minute fait écho à [Réparation incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
 
+# Boite aux lettres
+
+Lorsque je suis rentré, la boite aux lettres était ouverte et le barillet cassé avec une clé à l'intérieur
+
+<img width="795" height="746" alt="image" src="https://github.com/user-attachments/assets/c17548c9-5f29-4103-a630-d4ba02811ef3" />
+
+le penne était tordu ; après redressement du penne, nettoyage et remontage du barillet, c'est réparé !
 
 # aspirateur robot
 
