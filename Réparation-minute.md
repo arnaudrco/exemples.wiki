@@ -8,6 +8,9 @@ Lorsque je suis rentré, la boite aux lettres était ouverte et le barillet cass
 
 le penne était tordu ; après redressement du penne, nettoyage et remontage du barillet, c'est réparé !
 
+<img width="703" height="606" alt="image" src="https://github.com/user-attachments/assets/a4cb8329-30eb-45ab-9603-9dfbeb878aa0" />
+
+
 # aspirateur robot
 
 aspirateur robot vorwerk vr200 en panne : il commence à s'allumer, joue une petite musique 
@@ -19,6 +22,6 @@ Nous avons eu à peine le temps de faire la fiche
 
 <img width="462" height="229" alt="image" src="https://github.com/user-attachments/assets/c11a2183-7547-4b33-84da-de5b6ca6fc64" />
 
-pas d'entraînement brosse : moteur ? pignon ? reset avec touches ? non ; mise à niveau du logiciel système sur le site du fabircant : trop long ? Finalement un peu de WD40 sur les pignons de la brosse et il est reparti
+pas d'entraînement brosse : moteur ? pignon ? reset avec touches ? non ; mise à niveau du logiciel système sur le site du fabricant : trop long ? Finalement un peu de WD40 sur les pignons de la brosse et il est reparti
 
 Lire aussi [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
