@@ -111,6 +111,13 @@ Logiciels recommandés
 Fusion 360 Autodesk
 Blender
 
+## imprimante
+
+les premières imprimantes étaient à construire ... à partir d'une imprimante. l’électronique ancienne Anet A8
+
+<img width="696" height="462" alt="image" src="https://github.com/user-attachments/assets/04223294-d185-4df5-9288-b5da32e4a89e" />
+
+
 Pages connexes :
 * [ Réalisations 3D](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
