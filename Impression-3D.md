@@ -65,7 +65,8 @@ Lire l'article https://www.repaircafe-orsay.org/impression-en-3d/
 <img width="789" height="520" alt="image" src="https://github.com/user-attachments/assets/4c934634-83c3-4cf6-8ebf-f02c1573ab90" />
 
 
-voici la pièce réalisée avec Cura
+voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimaker-cura/)
+
 
 <img width="811" height="584" alt="image" src="https://github.com/user-attachments/assets/6e500aff-ace7-45df-89f9-bf579e89eb59" />
 
@@ -74,6 +75,14 @@ voici la pièce réalisée avec Cura
 La clenche de porte coulissante a du être enlevée pour mettre un frigo ; avec un cache c'est mieux !
 
 <img width="679" height="677" alt="image" src="https://github.com/user-attachments/assets/d76afbf2-1493-42af-b18f-7b6c4094ec72" />
+
+# bouton pour cuisinière
+
+J'arrive dans un logement ; il manque les boutons pour la cuisinière ; essai d'un nouveau bouton à droite
+
+<img width="930" height="469" alt="image" src="https://github.com/user-attachments/assets/4f73d265-64dc-47d8-8fcd-6fc0a2833ed8" />
+
+c'est pratique il y a plein de modèle tout fait sur internet !
 
 # COVID
 
