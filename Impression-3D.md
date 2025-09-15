@@ -4,6 +4,10 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 # Actions communes avec FABLAB
 
+[en cours de définition]
+
+La modélisation pour imaginer la solution d'une réparation à l'aide de 3D est complexe. La mutualisation des compétences sera bénéfique. Nous disposons d'un Apple i7 avec un écran de grande taille et des imprimantes 3D. De nombreux bénévoles ont une bonne expérience 
+
 activités pour les adhérents
 
 <img width="1023" height="501" alt="image" src="https://github.com/user-attachments/assets/d817dc53-75ce-4543-ba54-5c2881ca0e25" />
@@ -54,6 +58,17 @@ Comment réparer des appareils lorsque les pièces sont introuvables ? Un blende
 ![image](https://user-images.githubusercontent.com/90700891/218245804-642dd358-bdf0-46f5-8e84-2bdc9b49c9d7.png)
 
 Lire l'article https://www.repaircafe-orsay.org/impression-en-3d/
+
+# Rambarde sans fixation
+
+
+<img width="789" height="520" alt="image" src="https://github.com/user-attachments/assets/4c934634-83c3-4cf6-8ebf-f02c1573ab90" />
+
+
+voici la pièce réalisée avec Cura
+
+<img width="811" height="584" alt="image" src="https://github.com/user-attachments/assets/6e500aff-ace7-45df-89f9-bf579e89eb59" />
+
 
 # COVID
 
