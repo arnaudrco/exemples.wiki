@@ -128,6 +128,8 @@ Logiciels recommandés
 3DSlash
 Fusion 360 Autodesk
 Blender
+[freecad 3d](https://www.freecad.org/index.php?lang=fr) pour les mathématiciens passionnes 
+
 
 ## imprimantes
 
