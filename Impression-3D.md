@@ -101,6 +101,10 @@ voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimak
 
 ## [Fonctions](https://github.com/thehans/FunctionalOpenSCAD) "built in"
 
+illustration de la somme de [minkowski](https://en.wikibooks.org/wiki/File:Openscad_minkowski_example_2a.png)
+
+<img width="250" height="187" alt="image" src="https://github.com/user-attachments/assets/aeca33bf-6f71-4210-8d50-f94116a0d559" />
+
 3D to 2D
 
     [projection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#projection)
