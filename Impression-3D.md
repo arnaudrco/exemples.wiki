@@ -2,6 +2,11 @@
 
 L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protection et de respirateurs pendant la COVID
 
+# Modélisation d'objets
+
+<img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
+
+
 # Actions communes avec FABLAB
 
 [en cours de définition]
