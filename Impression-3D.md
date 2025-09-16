@@ -6,10 +6,19 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 ## Un Lego
 
-c'est un jeu de Lego d'utiliser des fonctions  comme des sommes ou des soustractions
+c'est un jeu de Lego d'utiliser des fonctions  comme des additions ou des intersections
 
 union() : nous ajoutons des blocs 
+
+<img width="206" height="214" alt="image" src="https://github.com/user-attachments/assets/a1779213-97f0-441c-ac7f-070c6541a6fa" />
+
 difference() : nous évidons un bloc d'un autre bloc
+
+<img width="174" height="210" alt="image" src="https://github.com/user-attachments/assets/39ac6c09-6c9d-46a2-aa49-f522af2a75a4" />
+
+intersection() 
+
+<img width="173" height="182" alt="image" src="https://github.com/user-attachments/assets/d78ce04b-8a37-4991-b95e-1f2c75ee2ba3" />
 
 ## Modélisation programmable
 
