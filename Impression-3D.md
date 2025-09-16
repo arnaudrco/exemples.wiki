@@ -2,19 +2,26 @@
 
 L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protection et de respirateurs pendant la COVID
 
-# Modélisation d'objets
+# Modélisation d'objets avec Openscad
 
-Pas facile de trouver comment modéliser une pièce avec des sommes et de différences ; très mathématique ; j'aime bien la possibilité de paramétrer le nombre de bougie pour un chandelier
+## Un Lego
 
-difference()
+c'est un jeu de Lego d'utiliser des fonctions  comme des sommes ou des soustractions
 
-union()
+union() : nous ajoutons des blocs 
+difference() : nous évidons un bloc d'un autre bloc
+
+## Modélisation programmable
+
+un objet est réalisé par l’exécution d'un programme
+
+Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'aime bien la possibilité de paramétrer le nombre de bougie pour un chandelier
 
 <img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
 
-openscad a de belles [bibiothèques](https://openscad.org/libraries.html) d'objets modélisés
+## des bibliothèques 
 
-
+openscad a de belles [bibliothèques](https://openscad.org/libraries.html) d'objets modélisés
 
 # Actions communes avec FABLAB
 
