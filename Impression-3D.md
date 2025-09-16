@@ -28,7 +28,7 @@ Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'ai
 
 <img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
 
-## des bibliothèques de fonctions
+## des [bibliothèques](https://openscad.org/libraries.html) de fonctions
 
 <img width="362" height="316" alt="image" src="https://github.com/user-attachments/assets/75c6d061-8f86-413d-9a7f-81bdfce1fa4d" />
 
