@@ -6,7 +6,7 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 ## Un Lego
 
-c'est un jeu de Lego d'utiliser des fonctions  comme des additions ou des intersections
+c'est un jeu de Lego de choisir des blocs élémentaires et d'utiliser des fonctions  comme des additions ou des intersections sur les blocs
 
 union() : nous ajoutons des blocs 
 
