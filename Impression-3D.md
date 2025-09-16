@@ -99,7 +99,23 @@ voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimak
     linear_extrude(height=100, center=false, convexity=1, twist=0, slices, scale=1.0, poly)
     rotate_extrude(angle=360, offsetAngle=0, center=false, v_offset=0, i_offset=0, poly)
 
+## [Fonctions](https://github.com/thehans/FunctionalOpenSCAD) "built in"
 
+3D to 2D
+
+    [projection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#projection)
+
+Transform
+
+    [offset](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#offset)
+    [minkowski](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#minkowski)
+    [hull](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#hull)
+
+Booleans
+
+    [union](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#union)
+    [difference](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#difference)
+    [intersection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#intersection)
 
 # Actions communes avec FABLAB
 
