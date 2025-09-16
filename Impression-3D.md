@@ -21,6 +21,8 @@ Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'ai
 
 ## des bibliothèques 
 
+<img width="362" height="316" alt="image" src="https://github.com/user-attachments/assets/75c6d061-8f86-413d-9a7f-81bdfce1fa4d" />
+
 openscad a de belles [bibliothèques](https://openscad.org/libraries.html) d'objets modélisés
 
 # Actions communes avec FABLAB
