@@ -15,7 +15,7 @@ difference() : nous évidons un bloc d'un autre bloc
 
 un objet est réalisé par l’exécution d'un programme
 
-Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'aime bien la possibilité de paramétrer le nombre de bougie pour un chandelier
+Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'aime bien la possibilité de paramétrer le nombre n de bougies pour un chandelier ( n=5 ) et de voir immédiatement la réalisation de l'objet 
 
 <img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
 
