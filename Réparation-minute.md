@@ -1,5 +1,16 @@
 Beaucoup de réparations paraissent impossibles. Pourtant, plus de la moitié des objets sont réparés si rapidement que nous n'osons même pas les rentrer dans notre base de donnée ! Réparation minute fait écho à [Réparation incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
 
+# coupe-branches
+
+Cela paraissait simple, j'ai commandé un grand ressort pour remplacer celui cassé ; impossible à monter, le fabricant m'envoie un ressort ridiculement trop petit 
+
+<img width="140" height="192" alt="image" src="https://github.com/user-attachments/assets/020a36d9-0ea0-495a-8c8f-23d01df3ca92" />
+
+Jocelyn m'a trouvé aussitôt le bon modèle
+
+<img width="379" height="666" alt="image" src="https://github.com/user-attachments/assets/38a53e9a-dc71-4049-a306-23a228d378fd" />
+
+
 # Boite aux lettres
 
 Lorsque je suis rentré, la boite aux lettres était ouverte et le barillet cassé avec une clé à l'intérieur
