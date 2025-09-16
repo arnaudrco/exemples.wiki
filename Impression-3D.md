@@ -152,7 +152,7 @@ J'arrive dans un logement ; il manque les boutons pour la cuisinière ; essai d'
 
 <img width="930" height="469" alt="image" src="https://github.com/user-attachments/assets/4f73d265-64dc-47d8-8fcd-6fc0a2833ed8" />
 
-c'est pratique il y a plein de modèle tout fait sur internet !
+c'est pratique il y a un modèle tout fait sur internet !
 
 # COVID
 
