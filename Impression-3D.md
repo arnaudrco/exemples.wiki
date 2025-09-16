@@ -79,7 +79,7 @@ Lire l'article https://www.repaircafe-orsay.org/impression-en-3d/
 <img width="789" height="520" alt="image" src="https://github.com/user-attachments/assets/4c934634-83c3-4cf6-8ebf-f02c1573ab90" />
 
 
-voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimaker-cura/)
+voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimaker-cura/) et [openscad](https://openscad.org/downloads.html#linux)
 
 
 <img width="811" height="584" alt="image" src="https://github.com/user-attachments/assets/6e500aff-ace7-45df-89f9-bf579e89eb59" />
@@ -142,7 +142,9 @@ Logiciels recommandés
 3DSlash
 Fusion 360 Autodesk
 Blender
-[freecad 3d](https://www.freecad.org/index.php?lang=fr) pour les mathématiciens passionnes 
+[freecad 3d](https://www.freecad.org/index.php?lang=fr)  
+[openscad](https://openscad.org/downloads.html#linux) pour les passionnes de math
+
 
 
 ## imprimantes
