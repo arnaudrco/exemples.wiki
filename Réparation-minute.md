@@ -1,5 +1,7 @@
 Beaucoup de réparations paraissent impossibles. Pourtant, plus de la moitié des objets sont réparés si rapidement que nous n'osons même pas les rentrer dans notre base de donnée ! Réparation minute fait écho à [Réparation incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
 
+A la ressourcerie, nous étions en équipe réduite ; nous avions aussi des réparations très rapides
+
 # coupe-branches
 
 Cela paraissait simple, j'ai commandé un grand ressort pour remplacer celui cassé ; impossible à monter, le fabricant m'envoie un ressort ridiculement trop petit 
