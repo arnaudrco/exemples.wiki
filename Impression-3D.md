@@ -28,11 +28,27 @@ Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'ai
 
 <img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
 
-## des bibliothèques 
+## des bibliothèques de fonctions
 
 <img width="362" height="316" alt="image" src="https://github.com/user-attachments/assets/75c6d061-8f86-413d-9a7f-81bdfce1fa4d" />
 
-openscad a de belles [bibliothèques](https://openscad.org/libraries.html) d'objets modélisés
+openscad a de belles [bibliothèques](https://openscad.org/libraries.html) de modélisations
+
+## [Galerie](https://openscad.org/gallery.html) d'objets
+
+boitier raspberry Pi
+
+<img width="256" height="192" alt="image" src="https://github.com/user-attachments/assets/1ce83499-e533-49a9-b7ff-ec58aa5bb6ee" />
+
+et même une [imprimante 3D](https://github.com/martinbudden/BabyCube)
+
+<img width="430" height="433" alt="image" src="https://github.com/user-attachments/assets/27e33226-97f9-452c-bb95-3202a7bbfef4" />
+
+et sa réalisation
+
+<img width="1000" height="1064" alt="image" src="https://github.com/user-attachments/assets/8fcf13c7-ff2d-411a-b7d1-445e87399e24" />
+
+
 
 # Actions communes avec FABLAB
 
