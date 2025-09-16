@@ -48,6 +48,12 @@ et sa réalisation
 
 <img width="1000" height="1064" alt="image" src="https://github.com/user-attachments/assets/8fcf13c7-ff2d-411a-b7d1-445e87399e24" />
 
+## rambarde de terrasse
+
+Cela parait simple ; vous prenez deux cylindres pour tenir la plaque de protection en plexi et vous évider le passage d'une barre de protection et un autre évidemment pour faire passer un écrou pour serrer la plaque 
+
+à regarder dans [rambarde-sans-fixation](https://github.com/arnaudrco/exemples/wiki/Impression-3D#rambarde-sans-fixation)
+
 
 
 # Actions communes avec FABLAB
