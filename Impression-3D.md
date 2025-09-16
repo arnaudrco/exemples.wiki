@@ -80,6 +80,24 @@ voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimak
 
 <img width="811" height="584" alt="image" src="https://github.com/user-attachments/assets/6e500aff-ace7-45df-89f9-bf579e89eb59" />
 
+## Exemples de [fonctions](https://github.com/thehans/FunctionalOpenSCAD) de base
+
+
+2D Primitives
+
+    square(size=1, center=false, r=0)
+    circle(r=1, c=[0,0], internal=false, d)
+
+3D Primitives
+
+    cube(size=1, center=false)
+    sphere(r=1, d)
+    cylinder(h=1, r1, r2, center=false, r, d, d1, d2)
+
+2D to 3D
+
+    linear_extrude(height=100, center=false, convexity=1, twist=0, slices, scale=1.0, poly)
+    rotate_extrude(angle=360, offsetAngle=0, center=false, v_offset=0, i_offset=0, poly)
 
 
 
