@@ -32,7 +32,11 @@ Le chandelier à n branches est dans le menu des exemples ; amusez vous à progr
 
 <img width="262" height="195" alt="image" src="https://github.com/user-attachments/assets/6d30835d-25ba-49f0-bd1c-8a5a75db910c" />
 
-un peu plus difficile un [engrenage](https://www.bitsbytesandpieces.com/home/openscad-what-is-it-and-why-use-it) avec sa solution
+[un roulement à n billes](https://www.bitsbytesandpieces.com/home/openscad-what-is-it-and-why-use-it)
+
+<img width="1356" height="490" alt="image" src="https://github.com/user-attachments/assets/23f032a3-e232-4068-837f-b6ad073c8bae" />
+
+un peu plus difficile un [engrenage](https://www.bitsbytesandpieces.com/home/openscad-what-is-it-and-why-use-it) d'un moteur pas à pas avec sa solution
 
 
 <img width="1024" height="551" alt="image" src="https://github.com/user-attachments/assets/826be12a-bc6f-44fe-a63e-4c61464658bc" />
