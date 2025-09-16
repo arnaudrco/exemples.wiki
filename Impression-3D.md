@@ -101,7 +101,7 @@ voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimak
 
 ## [Fonctions](https://github.com/thehans/FunctionalOpenSCAD) "built in"
 
-illustration de la somme de [minkowski](https://en.wikibooks.org/wiki/File:Openscad_minkowski_example_2a.png)
+illustration de la somme de [minkowski](https://en.wikibooks.org/wiki/File:Openscad_minkowski_example_2a.png) d'une boite et d'un cylindre
 
 <img width="250" height="187" alt="image" src="https://github.com/user-attachments/assets/aeca33bf-6f71-4210-8d50-f94116a0d559" />
 
