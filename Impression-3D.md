@@ -2,6 +2,7 @@
 
 L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protections et de respirateurs pendant la COVID
 
+Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)-3D faites à Bures 
 
 ## rambarde de terrasse
 
