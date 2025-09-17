@@ -71,6 +71,49 @@ et sa réalisation
 <img width="1000" height="1064" alt="image" src="https://github.com/user-attachments/assets/8fcf13c7-ff2d-411a-b7d1-445e87399e24" />
 
 
+
+## Exemples de [fonctions](https://github.com/thehans/FunctionalOpenSCAD) de base
+
+
+2D Primitives
+
+    square(size=1, center=false, r=0)
+    circle(r=1, c=[0,0], internal=false, d)
+
+3D Primitives
+
+    cube(size=1, center=false)
+    sphere(r=1, d)
+    cylinder(h=1, r1, r2, center=false, r, d, d1, d2)
+
+2D to 3D
+
+    linear_extrude(height=100, center=false, convexity=1, twist=0, slices, scale=1.0, poly)
+    rotate_extrude(angle=360, offsetAngle=0, center=false, v_offset=0, i_offset=0, poly)
+
+## [Fonctions](https://github.com/thehans/FunctionalOpenSCAD) "built in"
+
+illustration de la somme de [minkowski](https://en.wikibooks.org/wiki/File:Openscad_minkowski_example_2a.png) d'une boite et d'un cylindre
+
+<img width="250" height="187" alt="image" src="https://github.com/user-attachments/assets/aeca33bf-6f71-4210-8d50-f94116a0d559" />
+
+3D to 2D
+
+[projection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#projection)
+
+Transform
+
+[offset](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#offset)
+[minkowski](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#minkowski)
+[hull](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#hull)
+
+Booleans
+
+[union](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#union)
+[difference](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#difference)
+[intersection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#intersection)
+
+
 Voir plus [Impression](https://github.com/arnaudrco/exemples/wiki/Impression-3D)-3D
 
 
