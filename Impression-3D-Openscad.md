@@ -1,0 +1,76 @@
+Impression 3D avec Openscad
+
+J'ai eu du mal à installer Fusion360 : la version gratuite est limitée dans le temps, il faut donner son téléphone obligatoirement, le téléchargement est important ; par contre je me suis très vite amusé avec Openscad, la bibliothèque est fournie et une version en ligne existe
+
+<img width="607" height="270" alt="image" src="https://github.com/user-attachments/assets/77c9ac66-cba5-4590-a120-a432fe581310" />
+
+sudo apt-get install openscad
+
+24 Mo à télécharger
+
+https://openscad.cloud/openscad/
+
+# Modélisation d'objets avec Openscad
+
+## Un Lego
+
+c'est un jeu de Lego de choisir des blocs élémentaires et d'utiliser des fonctions  comme des additions ou des intersections sur les blocs
+
+union() : nous ajoutons des blocs 
+
+<img width="206" height="214" alt="image" src="https://github.com/user-attachments/assets/a1779213-97f0-441c-ac7f-070c6541a6fa" />
+
+difference() : nous évidons un bloc d'un autre bloc
+
+<img width="174" height="210" alt="image" src="https://github.com/user-attachments/assets/39ac6c09-6c9d-46a2-aa49-f522af2a75a4" />
+
+intersection() 
+
+<img width="173" height="182" alt="image" src="https://github.com/user-attachments/assets/d78ce04b-8a37-4991-b95e-1f2c75ee2ba3" />
+
+## Modélisation programmable
+
+un objet est réalisé par l’exécution d'un programme
+
+Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'aime bien la possibilité de paramétrer le nombre n de bougies pour un chandelier ( n=5 ) et de voir immédiatement la réalisation de l'objet 
+
+<img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
+
+Le chandelier à n branches est dans le menu des exemples ; amusez vous à programmer une [hélice](https://mastering-openscad.eu/buch/example_10/) 
+
+<img width="262" height="195" alt="image" src="https://github.com/user-attachments/assets/6d30835d-25ba-49f0-bd1c-8a5a75db910c" />
+
+[un roulement à n billes](https://www.bitsbytesandpieces.com/home/openscad-what-is-it-and-why-use-it)
+
+<img width="1356" height="490" alt="image" src="https://github.com/user-attachments/assets/23f032a3-e232-4068-837f-b6ad073c8bae" />
+
+un peu plus difficile un [engrenage](https://www.bitsbytesandpieces.com/home/openscad-what-is-it-and-why-use-it) d'un moteur pas à pas avec sa solution
+
+
+<img width="1024" height="551" alt="image" src="https://github.com/user-attachments/assets/826be12a-bc6f-44fe-a63e-4c61464658bc" />
+
+
+## des [bibliothèques](https://openscad.org/libraries.html) de fonctions
+
+<img width="362" height="316" alt="image" src="https://github.com/user-attachments/assets/75c6d061-8f86-413d-9a7f-81bdfce1fa4d" />
+
+openscad a de belles [bibliothèques](https://openscad.org/libraries.html) de modélisations
+
+## [Galerie](https://openscad.org/gallery.html) d'objets
+
+boitier raspberry Pi
+
+<img width="256" height="192" alt="image" src="https://github.com/user-attachments/assets/1ce83499-e533-49a9-b7ff-ec58aa5bb6ee" />
+
+et même une [imprimante 3D](https://github.com/martinbudden/BabyCube)
+
+<img width="430" height="433" alt="image" src="https://github.com/user-attachments/assets/27e33226-97f9-452c-bb95-3202a7bbfef4" />
+
+et sa réalisation
+
+<img width="1000" height="1064" alt="image" src="https://github.com/user-attachments/assets/8fcf13c7-ff2d-411a-b7d1-445e87399e24" />
+
+
+Voir plus [Impression](https://github.com/arnaudrco/exemples/wiki/Impression-3D)-3D
+
+
