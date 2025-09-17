@@ -8,7 +8,7 @@ C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement 
 
 <img width="460" height="450" alt="image" src="https://github.com/user-attachments/assets/10a97f07-2921-4170-80e4-4d33346d9d30" />
 
-[Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
+C'est génial l'[Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour réparer rapidement
 
 # Des instruments de mesures spécifiques
 
