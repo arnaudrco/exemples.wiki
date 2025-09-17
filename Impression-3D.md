@@ -5,18 +5,15 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 ## rambarde de terrasse
 
-La rambarde est livrée sans fixation
+La rambarde est livrée sans fixation. C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse ?
 
 <img width="460" height="450" alt="image" src="https://github.com/user-attachments/assets/64840323-10a6-498d-9ba9-3f06bd067b03" />
 
-
 comment faire tenir une plaque de protection en plexi sur la rambarde ? Cela parait simple ; vous prenez deux cylindres pour tenir la plaque de protection en plexi et vous évider le passage d'une barre de protection et un autre évidemment pour faire passer un écrou pour serrer la plaque 
-
 
 <img width="789" height="520" alt="image" src="https://github.com/user-attachments/assets/4c934634-83c3-4cf6-8ebf-f02c1573ab90" />
 
-
-voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimaker-cura/) et [openscad](https://openscad.org/downloads.html#linux)
+voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimaker-cura/) et [openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
 
 
 <img width="811" height="584" alt="image" src="https://github.com/user-attachments/assets/6e500aff-ace7-45df-89f9-bf579e89eb59" />
