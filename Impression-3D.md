@@ -2,65 +2,6 @@
 
 L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protection et de respirateurs pendant la COVID
 
-# Modélisation d'objets avec Openscad
-
-## Un Lego
-
-c'est un jeu de Lego de choisir des blocs élémentaires et d'utiliser des fonctions  comme des additions ou des intersections sur les blocs
-
-union() : nous ajoutons des blocs 
-
-<img width="206" height="214" alt="image" src="https://github.com/user-attachments/assets/a1779213-97f0-441c-ac7f-070c6541a6fa" />
-
-difference() : nous évidons un bloc d'un autre bloc
-
-<img width="174" height="210" alt="image" src="https://github.com/user-attachments/assets/39ac6c09-6c9d-46a2-aa49-f522af2a75a4" />
-
-intersection() 
-
-<img width="173" height="182" alt="image" src="https://github.com/user-attachments/assets/d78ce04b-8a37-4991-b95e-1f2c75ee2ba3" />
-
-## Modélisation programmable
-
-un objet est réalisé par l’exécution d'un programme
-
-Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'aime bien la possibilité de paramétrer le nombre n de bougies pour un chandelier ( n=5 ) et de voir immédiatement la réalisation de l'objet 
-
-<img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
-
-Le chandelier à n branches est dans le menu des exemples ; amusez vous à programmer une [hélice](https://mastering-openscad.eu/buch/example_10/) 
-
-<img width="262" height="195" alt="image" src="https://github.com/user-attachments/assets/6d30835d-25ba-49f0-bd1c-8a5a75db910c" />
-
-[un roulement à n billes](https://www.bitsbytesandpieces.com/home/openscad-what-is-it-and-why-use-it)
-
-<img width="1356" height="490" alt="image" src="https://github.com/user-attachments/assets/23f032a3-e232-4068-837f-b6ad073c8bae" />
-
-un peu plus difficile un [engrenage](https://www.bitsbytesandpieces.com/home/openscad-what-is-it-and-why-use-it) d'un moteur pas à pas avec sa solution
-
-
-<img width="1024" height="551" alt="image" src="https://github.com/user-attachments/assets/826be12a-bc6f-44fe-a63e-4c61464658bc" />
-
-
-## des [bibliothèques](https://openscad.org/libraries.html) de fonctions
-
-<img width="362" height="316" alt="image" src="https://github.com/user-attachments/assets/75c6d061-8f86-413d-9a7f-81bdfce1fa4d" />
-
-openscad a de belles [bibliothèques](https://openscad.org/libraries.html) de modélisations
-
-## [Galerie](https://openscad.org/gallery.html) d'objets
-
-boitier raspberry Pi
-
-<img width="256" height="192" alt="image" src="https://github.com/user-attachments/assets/1ce83499-e533-49a9-b7ff-ec58aa5bb6ee" />
-
-et même une [imprimante 3D](https://github.com/martinbudden/BabyCube)
-
-<img width="430" height="433" alt="image" src="https://github.com/user-attachments/assets/27e33226-97f9-452c-bb95-3202a7bbfef4" />
-
-et sa réalisation
-
-<img width="1000" height="1064" alt="image" src="https://github.com/user-attachments/assets/8fcf13c7-ff2d-411a-b7d1-445e87399e24" />
 
 ## rambarde de terrasse
 
@@ -80,46 +21,8 @@ voici la pièce réalisée avec [Cura](https://ultimaker.com/fr/software/ultimak
 
 <img width="811" height="584" alt="image" src="https://github.com/user-attachments/assets/6e500aff-ace7-45df-89f9-bf579e89eb59" />
 
-## Exemples de [fonctions](https://github.com/thehans/FunctionalOpenSCAD) de base
+Lire [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
 
-
-2D Primitives
-
-    square(size=1, center=false, r=0)
-    circle(r=1, c=[0,0], internal=false, d)
-
-3D Primitives
-
-    cube(size=1, center=false)
-    sphere(r=1, d)
-    cylinder(h=1, r1, r2, center=false, r, d, d1, d2)
-
-2D to 3D
-
-    linear_extrude(height=100, center=false, convexity=1, twist=0, slices, scale=1.0, poly)
-    rotate_extrude(angle=360, offsetAngle=0, center=false, v_offset=0, i_offset=0, poly)
-
-## [Fonctions](https://github.com/thehans/FunctionalOpenSCAD) "built in"
-
-illustration de la somme de [minkowski](https://en.wikibooks.org/wiki/File:Openscad_minkowski_example_2a.png) d'une boite et d'un cylindre
-
-<img width="250" height="187" alt="image" src="https://github.com/user-attachments/assets/aeca33bf-6f71-4210-8d50-f94116a0d559" />
-
-3D to 2D
-
-[projection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#projection)
-
-Transform
-
-[offset](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#offset)
-[minkowski](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#minkowski)
-[hull](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#hull)
-
-Booleans
-
-[union](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#union)
-[difference](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#difference)
-[intersection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#intersection)
 
 # Actions communes avec FABLAB
 
