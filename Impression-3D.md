@@ -152,7 +152,9 @@ Elle se trouve encore
 
 <img width="760" height="561" alt="image" src="https://github.com/user-attachments/assets/af7695ae-6675-492c-bfc6-c76e6324ad23" />
 
-## modéliser couper imprimer
+## modéliser trancher imprimer
+
+à compléter avec stl, gcode ...
 
 <img width="563" height="351" alt="image" src="https://github.com/user-attachments/assets/7635785a-a7d0-4d86-b7e2-f178baf3c4b8" />
 
