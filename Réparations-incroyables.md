@@ -2,6 +2,14 @@ Beaucoup de réparations paraissent impossibles. Avec Laurent, cela fait longtem
 
 <img width="312" height="453" alt="image" src="https://github.com/user-attachments/assets/d69c18fd-c501-4ebf-98d8-96a2464a4912" />
 
+# Utiliser une imprimante 3D
+
+C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse
+
+<img width="460" height="450" alt="image" src="https://github.com/user-attachments/assets/10a97f07-2921-4170-80e4-4d33346d9d30" />
+
+[Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
+
 # Des instruments de mesures spécifiques
 
 ## Oscillo en mode XY : traceur de caractéristiques
