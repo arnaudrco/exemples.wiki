@@ -6,7 +6,7 @@ Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/w
 
 ## rambarde de terrasse
 
-La rambarde est livrée sans fixation. C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse ?
+La rambarde est livrée sans fixation. C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse en fixant fermement une plaque "plastique" sur les tiges métalliques ?
 
 <img width="903" height="567" alt="image" src="https://github.com/user-attachments/assets/58e85a9c-4004-4b27-be85-143a6408ae04" />
 
