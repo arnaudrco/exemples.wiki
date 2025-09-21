@@ -169,7 +169,11 @@ Elle se trouve encore
 
 ### modéliser 
 
-les objets sont décrits par un maillage de petits triangles dans un fichier [STL](https://firstmold.com/fr/tips/stl-files/)
+Le plus difficile pour moi ; l'impression est de plus en plus offerte comme un service de plus en plus courant ; les objets modélisés sont décrits par un maillage de petits triangles dans un fichier [STL](https://firstmold.com/fr/tips/stl-files/)
+
+<img width="600" height="519" alt="image" src="https://github.com/user-attachments/assets/2a0ae677-592e-42bb-9b7c-47a40782b18d" />
+
+[différences entre l'achat d'une imprimante 3D et le service d'impression 3D](https://fr.rs-online.com/web/content/blog-discovery/conception-electronique/achat-imprimante-3d-vs-service-impression-3d)
 
 à compléter gcode ...
 
