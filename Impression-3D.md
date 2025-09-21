@@ -10,7 +10,7 @@ Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/w
 
 [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game) : 12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret en résolvant des énigmes !
 
-## rambarde de terrasse
+# Rambarde de terrasse
 
 La rambarde est livrée sans fixation. C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse en fixant fermement une plaque "plastique" sur les tiges métalliques ?
 
