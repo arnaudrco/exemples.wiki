@@ -123,6 +123,12 @@ Voici l'état de ma maquette après 3 jours de travail (ça fait si longtemps qu
 <img width="932" height="550" alt="image" src="https://github.com/user-attachments/assets/01c2cd63-4ed0-4351-b223-91aaf05c21cd" />
 
 
+# imprimante
+
+<img width="215" height="235" alt="image" src="https://github.com/user-attachments/assets/e51c6e54-b2a0-4c01-ae68-219841a75510" />
+
+Commentaire d'Ambroise  : personnellement j'adore la Weedo Tina2 comme imprimante mini format.
+
 # Références
 
 Issues de la présentation FABLAB Orsay
