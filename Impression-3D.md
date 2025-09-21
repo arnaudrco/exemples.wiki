@@ -137,7 +137,7 @@ Commentaire d'Ambroise  : personnellement j'adore la Weedo Tina2 comme imprimant
 
 # Références
 
-Issues de la présentation FABLAB Orsay
+FABLAB Orsay suggère
 
 [Thingiverse](https://www.thingiverse.com/) pour télécharger des objets 3D
 [Printables](https://www.printables.com/?lang=fr) pour télécharger des objets 3D 
@@ -167,15 +167,15 @@ Elle se trouve encore
 
 ## modéliser trancher imprimer
 
-### 
+### modéliser 
 
+les objets sont décrits par un maillage de petits triangles dans un fichier [STL](https://firstmold.com/fr/tips/stl-files/)
 
-
-à compléter avec stl, gcode ...
+à compléter gcode ...
 
 <img width="563" height="351" alt="image" src="https://github.com/user-attachments/assets/7635785a-a7d0-4d86-b7e2-f178baf3c4b8" />
 
-### Création et exportation de fichiers https://firstmold.com/fr/tips/stl-files/ 
+### Création et exportation de fichiers  
 
 <img width="242" height="218" alt="image" src="https://github.com/user-attachments/assets/ba47f600-d626-425e-858b-c9c43855bbff" />
 
