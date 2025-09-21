@@ -36,7 +36,7 @@ Pas facile de trouver comment modéliser une pièce ; très mathématique ; j'ai
 
 <img width="261" height="268" alt="image" src="https://github.com/user-attachments/assets/1a5dc898-0bdb-4ef0-9b1f-385aeaa14b16" />
 
-Le chandelier à n branches est dans le menu des exemples ; amusez vous à programmer une [hélice](https://mastering-openscad.eu/buch/example_10/) 
+Le chandelier à n branches est dans le menu fichier>exemple>parametric ; amusez vous à programmer une [hélice](https://mastering-openscad.eu/buch/example_10/) 
 
 <img width="262" height="195" alt="image" src="https://github.com/user-attachments/assets/6d30835d-25ba-49f0-bd1c-8a5a75db910c" />
 
