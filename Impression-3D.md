@@ -33,7 +33,7 @@ Lire [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Opensca
 
 [en cours de définition]
 
-La modélisation pour imaginer la solution d'une réparation à l'aide de 3D est complexe. La mutualisation des compétences sera bénéfique. Nous disposons d'un Apple i7 avec un écran de grande taille et des imprimantes 3D. De nombreux bénévoles ont une bonne expérience 
+La modélisation pour imaginer la solution d'une réparation à l'aide de 3D est complexe. La mutualisation des compétences sera bénéfique. Le Repair Café dispose d'un Apple i7 avec un écran de grande taille et des imprimantes 3D. De nombreux bénévoles ont une bonne expérience 
 
 activités pour les adhérents
 
