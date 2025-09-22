@@ -6,7 +6,7 @@ Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/w
 
 # Animation en préparation
 
-objectif
+objectif :
 
 réparation
 [partage](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
@@ -18,7 +18,7 @@ présentation courte
 démo sur PC et/ou imprimante
 discussion
 
-moyens
+préalable
 
 recenser les compétences (bénévoles, autres repair café, fablab ..)
 recenser les intéressés
