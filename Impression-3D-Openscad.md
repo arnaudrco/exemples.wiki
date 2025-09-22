@@ -2,10 +2,11 @@
 
 Vous avez réalisé un beau projet et vous voulez le partager pour aider les autres ? 
 
-Partager des réalisations à [Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D), Gometz, [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D), [article](https://www.repaircafe-orsay.org/impression-en-3d/) 
+Partager des réalisations à [Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D), Gometz, [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D), 
 
-La modélisation n'est pas aisée souvent ; Openscad est un exemple de logiciel ancien mais très efficace pour paramétrer des objets
+[article](https://www.repaircafe-orsay.org/impression-en-3d/) Comment réparer des appareils lorsque les pièces sont introuvables ? Un blender en panne , un mixeur ou une tronçonneuse : il suffit quelquefois d’une seule pièce pour que l’appareil devienne inutilisable
 
+La modélisation n'est pas aisée souvent ; Openscad est un exemple de logiciel ancien mais efficace pour paramétrer un roulement à n billes ou un chandelier à n bougies !
 
 # Impression 3D avec Openscad
 
