@@ -9,7 +9,7 @@ Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/w
 objectif
 
 réparation
-partage
+[partage](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 montée en compétence
 
 ordre du jour 15H 17H
@@ -23,8 +23,6 @@ moyens
 recenser les compétences (bénévoles, autres repair café, fablab ..)
 recenser les intéressés
 proposer des dates ( framadate )
-
-partage :  https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
 
 # [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 
