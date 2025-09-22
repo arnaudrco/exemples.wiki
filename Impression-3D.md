@@ -18,7 +18,7 @@ présentation courte
 démo sur PC et/ou imprimante
 discussion
 
-préalable
+préalable :
 
 recenser les compétences (bénévoles, autres repair café, fablab ..)
 recenser les intéressés
