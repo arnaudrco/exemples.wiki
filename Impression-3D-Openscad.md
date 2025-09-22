@@ -1,4 +1,13 @@
-Impression 3D avec Openscad
+# Partager des compétences et des réalisations
+
+Vous avez réalisé un beau projet et vous voulez le partager pour aider les autres ? 
+
+Partager des réalisations à [Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D), Gometz, [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D), [article](https://www.repaircafe-orsay.org/impression-en-3d/) 
+
+La modélisation n'est pas aisée souvent ; Openscad est un exemple de logiciel ancien mais très efficace pour paramétrer des objets
+
+
+# Impression 3D avec Openscad
 
 J'ai eu du mal à installer Fusion360 : la version gratuite est limitée dans le temps, il faut donner son téléphone obligatoirement, le téléchargement est important ; par contre je me suis très vite amusé avec Openscad, la bibliothèque est fournie et une version en ligne existe
 
