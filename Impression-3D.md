@@ -4,6 +4,28 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)-3D faites à Bures 
 
+# Animation en préparation
+
+objectif
+
+réparation
+partage
+montée en compétence
+
+ordre du jour 15H 17H
+tour des participants
+présentation courte
+démo sur PC et/ou imprimante
+discussion
+
+moyens
+
+recenser les compétences (bénévoles, autres repair café, fablab ..)
+recenser les intéressés
+proposer des dates ( framadate )
+
+partage :  https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
+
 # [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 
 <img width="675" height="563" alt="image" src="https://github.com/user-attachments/assets/73effe55-964d-49fe-a90d-42c62c1efc5d" />
