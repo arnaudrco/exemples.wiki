@@ -245,7 +245,7 @@ Ca marche bien.
 
 Magimix première génération, fuyant depuis des années. 
 Le démontage a été laborieux. 
-https://github.com/arnaudrco/exemples/wiki/Jeux-anciens
+
 <img width="511" height="600" alt="image" src="https://github.com/user-attachments/assets/da3ee5d6-faa1-4218-bda9-5615e1c6b830" />
 
 Mais reparti comme neuf après démontage et nettoyage pour le plus grand bonheur de sa propriétaire. 
@@ -265,21 +265,18 @@ https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure
 
 https://github.com/arnaudrco/exemples/wiki/Impression-3D
 
-Les freins à la réparation sont nombreux. Ce n'est pas une fatalité lire Changer-les-usages 
+Les freins à la réparation sont nombreux. Ce n'est pas une fatalité lire [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages) 
 
-https://github.com/arnaudrco/visio/wiki/Changer-les-usages 
+[Des jeux anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 
-Les motifs pour ne pas réparer
+[Les motifs pour ne pas réparer](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
 
-https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer
 
 En parcourant les wikis vous trouverez de nombreuses références de jouets réparés qui paraissaient impossibles 
 
 https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit
 
 https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer
-
-https://github.com/arnaudrco/exemples/wiki/Jeux-anciens
 
 Ou de nombreux appareils Machine-à-coudre, Machine-à-café, électroménager ...
 
