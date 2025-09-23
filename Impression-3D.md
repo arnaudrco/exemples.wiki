@@ -25,6 +25,8 @@ recenser les intéressés
 recenser les [Logiciels-libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 proposer des dates ( framadate )
 
+L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes. L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence
+
 # [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 
 <img width="675" height="563" alt="image" src="https://github.com/user-attachments/assets/73effe55-964d-49fe-a90d-42c62c1efc5d" />
