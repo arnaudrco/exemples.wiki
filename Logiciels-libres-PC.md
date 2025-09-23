@@ -14,7 +14,11 @@ https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D
 
 <img width="1300" height="908" alt="image" src="https://github.com/user-attachments/assets/1b35cc9b-9270-4f6f-aa9f-68a191c5e529" />
 
-J'utilise CURA pour "trancher". A lire un modeleur pour programmer avec [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
+J'utilise [CURA](https://ultimaker.com/fr/software/ultimaker-cura/) pour "trancher". A lire un modeleur pour programmer avec [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) ou une variante de scratch [Codeblock](https://www.tinkercad.com/codeblocks)
+
+
+
+<img width="600" height="340" alt="image" src="https://github.com/user-attachments/assets/c8a06fd3-5d8b-4cc5-a0d3-d366d8c5fe4a" />
 
 # Kit de demarrage LINUX
 
