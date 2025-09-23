@@ -12,9 +12,12 @@ https://github.com/arnaudrco/exemples/wiki/Impression-3D
 
 https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D
 
-<img width="1300" height="908" alt="image" src="https://github.com/user-attachments/assets/1b35cc9b-9270-4f6f-aa9f-68a191c5e529" />
+J'utilise [CURA](https://ultimaker.com/fr/software/ultimaker-cura/) pour "trancher". Le logiciel remplit progressivement les formes à creer. C'est impressionnant de voir fonctionner l'imprimante avec les instructions "gcode" pour guider la buse d'impression
 
-J'utilise [CURA](https://ultimaker.com/fr/software/ultimaker-cura/) pour "trancher". A lire un modeleur pour programmer avec [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) ou une variante de scratch [Codeblock](https://www.tinkercad.com/codeblocks)
+<img width="344" height="301" alt="image" src="https://github.com/user-attachments/assets/5e1d0197-2e07-49ae-8b63-081701a9dc97" />
+
+
+A lire un modeleur pour programmer avec [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) ou une variante de scratch [Codeblock](https://www.tinkercad.com/codeblocks)
 
 
 
