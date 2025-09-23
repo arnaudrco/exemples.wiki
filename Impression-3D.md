@@ -22,6 +22,7 @@ préalable :
 
 recenser les compétences (bénévoles, autres repair café, fablab ..)
 recenser les intéressés
+recenser les [Logiciels-libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 proposer des dates ( framadate )
 
 # [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
