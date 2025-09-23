@@ -14,7 +14,7 @@ https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D
 
 <img width="1300" height="908" alt="image" src="https://github.com/user-attachments/assets/1b35cc9b-9270-4f6f-aa9f-68a191c5e529" />
 
-A lire un modeleur pour programmer avec [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
+J'utilise CURA pour "trancher". A lire un modeleur pour programmer avec [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
 
 # Kit de demarrage LINUX
 
