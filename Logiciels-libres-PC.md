@@ -2,6 +2,16 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Impression 3D
+
+C'est rageant d'avoir une idée de pièce à fabriquer et de ne pas savoir comment faire. L'impression 3D devient de plus en plus un service facilement accessible ; j'ai trouvé de multiples outils libres pour l'utiliser
+
+<img width="606" height="306" alt="image" src="https://github.com/user-attachments/assets/6fd63939-741e-4b6f-b637-fb6fb27f886e" />
+
+https://github.com/arnaudrco/exemples/wiki/Impression-3D
+
+https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D
+
 # Kit de demarrage LINUX
 
 <img width="366" height="415" alt="image" src="https://github.com/user-attachments/assets/ea0a626a-1039-45a1-bf35-d3b8a36efb55" />
