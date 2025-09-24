@@ -123,6 +123,13 @@ Booleans
 [difference](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#difference)
 [intersection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#intersection)
 
+# [CadQuery](https://github.com/CadQuery/cadquery?tab=readme-ov-file)
+
+CadQuery est très similaire ; il se programme en Python
+
+<img width="3486" height="2278" alt="image" src="https://github.com/user-attachments/assets/892c796b-7956-4661-a933-1d7b25e92e24" />
+
+
 
 Voir plus [Impression](https://github.com/arnaudrco/exemples/wiki/Impression-3D)-3D
 
