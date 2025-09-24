@@ -216,7 +216,11 @@ Fusion 360 : un outil populaire pour la CAO 3D, la FAO et l'IAO, est utile pour 
 
 Outre ces options, plusieurs autres outils de CAO, dont FreeCAD, SketchUp et Blender, sont également capables d'exporter des fichiers STL."
 
+# Reférences
 
+exemples [objetmaker](https://www.objetmaker.com/projets/reparation-moteur-pompe-2/)
+
+<img width="246" height="205" alt="image" src="https://github.com/user-attachments/assets/e96c6c4a-f7b9-4aa3-bf88-34e123097732" />
 
 Pages connexes :
 * [ Réalisations 3D](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)
