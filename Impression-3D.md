@@ -6,6 +6,10 @@ Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/w
 
 # Animation en préparation
 
+Sondage https://framadate.org/paGajQICk9F5tfXH
+
+Quels jours vous arrangent ou sont impossibles ? une seule date sera retenue pour 2025 mais d'autres animations sont prévues. Depuis la création du repair café Orsay et l'Anumby , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protections et de respirateurs. L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence.
+
 objectif :
 
 réparation
@@ -24,8 +28,6 @@ recenser les compétences (bénévoles, autres repair café, fablab ..)
 recenser les intéressés
 recenser les [Logiciels-libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 proposer des dates ( [framadate](https://framadate.org/paGajQICk9F5tfXH) )
-
-L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes. L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence
 
 # [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 
