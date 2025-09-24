@@ -130,6 +130,11 @@ Booleans
 # [CadQuery](https://github.com/CadQuery/cadquery?tab=readme-ov-file)
 
 CadQuery est très similaire ; il se programme en Python
+
+     python3 -m pip install --upgrade pip
+
+     pip install cadquery
+
 <img width="595" height="392" alt="image" src="https://github.com/user-attachments/assets/ef256976-d96e-4847-b9e4-c9c3719dfbdf" />
 
 Voir plus [Impression](https://github.com/arnaudrco/exemples/wiki/Impression-3D)-3D
