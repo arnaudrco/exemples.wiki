@@ -19,7 +19,10 @@ module rambarde()
       }
     }
 }
-rambarde();
+[rambarde](https://github.com/arnaudrco/exemples/blob/main/rambarde.scad)();
+
+fichier [STL](https://github.com/arnaudrco/exemples/blob/main/rambarde.stl)
+
 # Partager des compétences et des réalisations
 
 Vous avez réalisé un beau projet et vous voulez le partager pour aider les autres ? 
