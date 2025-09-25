@@ -21,7 +21,9 @@ module rambarde()
 }
 [rambarde](https://github.com/arnaudrco/exemples/blob/main/rambarde.scad)();
 
-fichier [STL](https://github.com/arnaudrco/exemples/blob/main/rambarde.stl)
+fichier [STL](https://github.com/arnaudrco/exemples/blob/main/rambarde.stl) et sa visualisation
+
+<img width="1166" height="583" alt="image" src="https://github.com/user-attachments/assets/03342108-9d97-4dbc-bf77-c8241ef13f5a" />
 
 # Partager des compétences et des réalisations
 
