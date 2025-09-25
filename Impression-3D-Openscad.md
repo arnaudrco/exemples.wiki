@@ -152,6 +152,10 @@ Booleans
 [difference](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#difference)
 [intersection](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language#intersection)
 
+# [Tinkercad](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
+
+avec [Tinkercad](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad) je peux aussi programmer en scratch 
+
 # [CadQuery](https://github.com/CadQuery/cadquery?tab=readme-ov-file)
 
 CadQuery est très similaire ; il se programme en Python
