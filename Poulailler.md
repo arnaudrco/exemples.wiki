@@ -4,7 +4,7 @@
 
 code disponible [ici]( https://github.com/arnaudrco/exemples/blob/main/lucas.ino)
 
-Le premier boîtier qui contiendra l’arduino sera fixé au toit du poulailler à côté de la porte, le deuxième boîtier contiendra le moteur pas à pas et son diver qui commandera la porte en pont-levis et enfin un troisième boîtier devant le poulailler qui contiendra les LED, le capteurs de présence et le mini au parleur pour éloigner le prédateur et si possible un esp-cam qui photographiera le prédateur et permettra de supprimer le premier boîtier qui contient l’arduino. Le tout sera branché au panneau solaire et à la batterie qui sera plus loin pour mieux capter le soleil
+Le premier boîtier qui contiendra l’arduino sera fixé au toit du poulailler à côté de la porte, le deuxième boîtier contiendra le moteur pas à pas et son pilote qui commandera la porte en pont-levis et enfin un troisième boîtier devant le poulailler qui contiendra les LED, le capteurs de présence et le mini au parleur pour éloigner le prédateur et si possible un esp-cam qui photographiera le prédateur et permettra de supprimer le premier boîtier qui contient l’arduino. Le tout sera branché au panneau solaire et à la batterie qui sera plus loin pour mieux capter le soleil
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/b9dd19f3-9409-4cfc-a8bf-8ca8b8d5165d)
 
