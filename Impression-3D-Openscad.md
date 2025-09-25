@@ -4,6 +4,8 @@ Un objet réalisé à partir d'un programme ? De nombreux outils peuvent le fair
 
 # Réalisation 5 minutes
 
+C'est une sorte de grosse rondelle bizarre pour une rambarde ; j'ai besoin d'un gros cylindre pour la rondelle un petit pour faire le trou de la vis, et une cavité pour faire passer l'attache ; j’appuie sur F5 pour voir le résultat grossier, F6 pour le rendu et F7 pour exporter en STL. Incroyable ?
+
 
 <img width="920" height="405" alt="image" src="https://github.com/user-attachments/assets/514c779d-f48c-4eea-be36-0241f3d55256" />
 
