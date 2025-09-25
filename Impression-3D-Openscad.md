@@ -2,6 +2,22 @@
 
 Un objet réalisé à partir d'un programme ? De nombreux outils peuvent le faire : FreeCAD, OpenSCAD, CADQuery ... Suivez le guide du logiciel libre de modeleur
 
+# Réalisation 5 minutes
+
+
+<img width="920" height="405" alt="image" src="https://github.com/user-attachments/assets/514c779d-f48c-4eea-be36-0241f3d55256" />
+
+module rambarde()
+{
+    difference() {     
+        cylinder(h = 20, r = 20, center = true);     
+      union() {
+        translate([0,10,10] ) cube([50, 10, 10], center = true);
+ cylinder(h = 50, r = 5, center = true);
+      }
+    }
+}
+rambarde();
 # Partager des compétences et des réalisations
 
 Vous avez réalisé un beau projet et vous voulez le partager pour aider les autres ? 
