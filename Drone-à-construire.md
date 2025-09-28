@@ -2,7 +2,26 @@ Il existe une multitude de drones et ils sont malheureusement présents de plus 
 
 <img width="303" height="337" alt="image" src="https://github.com/user-attachments/assets/c9228d50-553a-4414-8d5f-7ee2b6daee2d" />
 
+# Ligne de produit
 
+Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits commerciaux et les kits pédagogiques. Nous cherchons à tester quelques maquettes pour test. Nous voulons aussi définir une ligne de produit pour le prototype que nous développerons 
+
+
+
+## M5 Stack
+
+J'avais déjà utilisé les caméras ; très complet en fonctionnalités
+
+<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/82e69f20-8e97-498f-acf9-1a993fadb214" />
+
+## Micro Bit
+
+l'environnement de programmation est pratique
+
+<img width="1706" height="887" alt="image" src="https://github.com/user-attachments/assets/f9bad5d9-59a1-44ed-a08b-1b1596a37922" />
+
+
+## Drone esp
 
 voici le circuit imprimé tout prêt 
 
@@ -39,18 +58,6 @@ esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 E
 
 
 # kits du marché
-
-## M5 Stack
-
-J'avais déjà utilisé les caméras ; très complet en fonctionnalités
-
-<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/82e69f20-8e97-498f-acf9-1a993fadb214" />
-
-## Micro Bit
-
-l'environnement de programmation est pratique
-
-<img width="1706" height="887" alt="image" src="https://github.com/user-attachments/assets/f9bad5d9-59a1-44ed-a08b-1b1596a37922" />
 
 
 # méthode de réflexion
