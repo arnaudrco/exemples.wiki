@@ -4,7 +4,7 @@ Il existe une multitude de drones et ils sont malheureusement présents de plus 
 
 # Ligne de produit
 
-Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits commerciaux et les kits pédagogiques. Nous cherchons à tester quelques maquettes pour test. Nous voulons aussi définir une ligne de produit pour le prototype que nous développerons 
+Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits commerciaux et les kits pédagogiques. Nous cherchons à tester quelques maquettes pour test. Nous devons aussi définir une ligne de produit pour le prototype que nous développerons 
 
 
 
@@ -58,6 +58,18 @@ esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 E
 
 
 # méthode de réflexion
+
+Après analyse des produits existants nous devons  définir une ligne de produit 
+
+
+besoin collectif : 
+
+un prix raisonnable pour rester sur un équipement collectif ( pour une application service jeunesse SJ26 ou plus tadr
+drone avec caméra pour le pilotage (FPV) : Fred 
+développer une télécommande que nous maîtrisons
+
+pour la programmation : avoir plusieurs exemplaires du même type de drone pour ne pas se disperser dans la programmation. Il va être nécessaire d'acheter quelques kits de drones au nom de l'Anumby si on veut progresser sur leur programmation.
+ 
 
 Projet Anumby [Drone](https://github.com/arnaudrco/exemples/wiki/Drone)
 
