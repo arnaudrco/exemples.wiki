@@ -42,6 +42,8 @@ il existe des supports pour avoir un circuit imprimé plus simple à réaliser
 ref https://circuitdigest.com/news/another-take-on-diy-esp32-drone-now-with-popsicle-sticks
 # logiciel  du drone
 
+Le projet [chinois](https://docs.espressif.com/projects/espressif-esp-drone/en/latest/index.html) n'est pas complètement documenté. Le logiciel esp drone est libre. Pour l'instant, Gilles et moi avons testé sous l'environnement IDE 4.4 le seul a focntionné avec la maquette mais Gilles progresse rapidement pour réécrire une version Python
+
 lorsque le drone est connecté sur une prise USB 
 
 <img width="540" height="364" alt="image" src="https://github.com/user-attachments/assets/3228f3d1-f3f8-4cac-bdaa-7e32ca450410" />
