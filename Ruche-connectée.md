@@ -21,6 +21,23 @@ Photo prise à 15H00 ; les ruches sont au soleil ; la ruche de gauche est en act
 
 [Apiculture.net](https://www.apiculture.net/blog/decouvrez-la-ruche-connectee-n121)
 
+## [Detecteur-ESP32-Cam](https://github.com/Barrois/Detecteur-ESP32-Cam-Blob-Detector)
+
+détection de frelon par esp-cam
+
+Appel lancé : "nous avons formé un groupe d’une vingtaine d’apiculteurs, électroniciens, chercheurs en IA et fondu d’Arduino et de Raspi".
+
+Question détection acoustique, deux approches :
+– FFT
+– Filtres Pass-band
+Question localisation, deux approches :
+– Blob (tâche noire sur une photo en faible résolution (Esp32Cam)
+– IA avec photo et recherche sur un Seespeed
+Question riposte, plusieurs approches dont :
+– laser à visée laser
+– canon à bille à visée laser
+– etc…
+
 Autres projets
 
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
