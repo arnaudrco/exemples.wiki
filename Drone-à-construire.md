@@ -8,6 +8,13 @@ L'ensemble du projet est [ICI](https://github.com/arnaudrco/exemples/wiki/Drone)
 
 Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits commerciaux et les kits pédagogiques. Nous pouvons tester quelques maquettes pour test. Nous devons définir une ligne de produit pour le prototype que nous développerons 
 
+## Arduino
+
+Arduino commence à dater ; mais on peut bâtir un projet de drone avec 
+
+<img width="420" height="622" alt="image" src="https://github.com/user-attachments/assets/6ac31f6d-582b-4f61-89e0-f0a13f3ab96e" />
+
+
 ## M5 Stack
 
 J'avais déjà utilisé les caméras ; très complet en fonctionnalités
