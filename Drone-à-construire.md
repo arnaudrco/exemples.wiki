@@ -8,6 +8,14 @@ L'ensemble du projet est [ICI](https://github.com/arnaudrco/exemples/wiki/Drone)
 
 Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits commerciaux et les kits pédagogiques. Nous pouvons tester quelques maquettes pour test. Nous devons définir une ligne de produit pour le prototype que nous développerons 
 
+# Raspberry pico
+
+Raspberry pico n'a pas de wifi dans sa version de base ; nous sommes intéresse par la programmation en Python de ce [drone](https://timhanewich.medium.com/my-greatest-engineering-accomplishment-the-scout-flight-controller-d8937fb45b24)
+
+
+<img width="669" height="504" alt="image" src="https://github.com/user-attachments/assets/2e275521-13cf-4f4f-a6d2-4c343f99805b" />
+
+
 ## Arduino
 
 Arduino commence à dater ; mais on peut bâtir un projet de drone avec 
