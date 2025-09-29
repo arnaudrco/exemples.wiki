@@ -1,5 +1,7 @@
 Il existe une multitude de drones et ils sont malheureusement présents de plus en plus dans l'actualité. J'ai voulu réaliser un "drone à construire" à partir de kits DIY. C'est finalement facile et c'est une bonne expérience pédagogique
 
+L'ensemble du projet est [ICI](https://github.com/arnaudrco/exemples/wiki/Drone)
+
 <img width="303" height="337" alt="image" src="https://github.com/user-attachments/assets/c9228d50-553a-4414-8d5f-7ee2b6daee2d" />
 
 # Ligne de produit
