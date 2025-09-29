@@ -1,3 +1,20 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
+
+
 Ruche connectée réalisée à Viroflay par un apiculteur
 
 <img width="687" height="758" alt="image" src="https://github.com/user-attachments/assets/b95e81dd-8737-465d-a5a2-e5eb00efbd1d" />
+
+## Abeille contre frelon
+
+Photo prise à 12H00 ; un frelon asiatique est en vol stationnaire devant la ruche de gauche ; la ruche centrale est en activité modérée
+
+<img width="718" height="364" alt="image" src="https://github.com/user-attachments/assets/9db550d2-63b3-4029-ae92-c748661b6c08" />
+
+Photo prise à 15H00 ; les ruches sont au soleil ; la ruche de gauche est en activité forte pour rattraper le temps perdu
+
+<img width="749" height="381" alt="image" src="https://github.com/user-attachments/assets/b51f6fc6-5d88-4b6d-a7f6-72790a47fc6b" />
+
+
+
+
