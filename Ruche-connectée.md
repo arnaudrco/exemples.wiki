@@ -25,6 +25,9 @@ Photo prise à 15H00 ; les ruches sont au soleil ; la ruche de gauche est en act
 
 détection de frelon par esp-cam
 
+<img width="397" height="219" alt="image" src="https://github.com/user-attachments/assets/6522855c-3b0f-49ce-8c5e-05e092319e97" />
+
+
 Appel lancé : "nous avons formé un groupe d’une vingtaine d’apiculteurs, électroniciens, chercheurs en IA et fondu d’Arduino et de Raspi".
 
 Question détection acoustique, deux approches :
