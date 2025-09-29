@@ -17,7 +17,7 @@ Photo prise à 15H00 ; les ruches sont au soleil ; la ruche de gauche est en act
 
 # Références
 
-[installation-de-pièges](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#installation-de-pi%C3%A8ges)
+Malheureusement pas de solution miracle pour l'[installation-de-pièges](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#installation-de-pi%C3%A8ges)
 
 [Apiculture.net](https://www.apiculture.net/blog/decouvrez-la-ruche-connectee-n121)
 
