@@ -17,7 +17,7 @@ Photo prise à 15H00 ; les ruches sont au soleil ; la ruche de gauche est en act
 
 # Références
 
-[Apiculture](https://www.apiculture.net/blog/decouvrez-la-ruche-connectee-n121)
+[Apiculture.net](https://www.apiculture.net/blog/decouvrez-la-ruche-connectee-n121)
 
 
 
