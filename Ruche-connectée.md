@@ -19,7 +19,7 @@ Photo prise à 15H00 ; les ruches sont au soleil ; la ruche de gauche est en act
 
 [Apiculture.net](https://www.apiculture.net/blog/decouvrez-la-ruche-connectee-n121)
 
-
+Autres projets
 
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
