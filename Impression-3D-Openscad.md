@@ -33,6 +33,15 @@ fichier [STL](https://github.com/arnaudrco/exemples/blob/main/rambarde.stl) et s
 
 <img width="1166" height="583" alt="image" src="https://github.com/user-attachments/assets/03342108-9d97-4dbc-bf77-c8241ef13f5a" />
 
+Avec 2 variables vis pour la vis et tige pour l'écartement de la tige :
+
+module rambarde() { 
+    vis=6;
+    tige=4;
+    difference() {
+cylinder(h = 12, r = 25/2, center = true);
+union() { translate([0,tige,tige] ) cube([50, 10, 10], center = true); translate([0,-vis,-vis] )cylinder(h = 50, r = 5/2, center = true); } } } rambarde();
+
 # Partager des compétences et des réalisations
 
 Vous avez réalisé un beau projet et vous voulez le partager pour aider les autres ? 
