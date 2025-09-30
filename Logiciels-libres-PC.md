@@ -2,6 +2,18 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Appareils débridés
+
+[open-printer-imprimante-raspberry-pi-sans-drm](https://korben.info/open-printer-imprimante-raspberry-pi-sans-drm.html)
+
+<img width="1181" height="388" alt="image" src="https://github.com/user-attachments/assets/a2fe1768-541a-4e93-b5f7-2d68772f281d" />
+
+Découvrez avec [Ambroise](https://www.reppersdelight.spacymen.com/index.php?category/Weedo) comment ressusciter une vielle [Imprimante-3D-jouet-TINA2](https://github.com/arnaudrco/festisol/wiki/Imprimante-3D-jouet-TINA2)
+
+
+
+
+
 # Impression 3D
 
 C'est rageant d'avoir une idée de pièce à fabriquer et de ne pas savoir comment faire. L'impression 3D devient de plus en plus un service facilement accessible ; j'ai trouvé de multiples outils libres pour l'utiliser
