@@ -21,6 +21,14 @@ Malheureusement pas de solution miracle pour l'[installation-de-pièges](https:/
 
 [Apiculture.net](https://www.apiculture.net/blog/decouvrez-la-ruche-connectee-n121)
 
+## [pèse personne pour ruche](https://forum.arduino.cc/t/pese-ruche-pilotes-par-esp8266-ou-esp32-ttgo/651850)
+
+"Je suis parti d'un pèse-personne de type Teraillon équipé d'une seule jauge de contrainte. Les pressions sont réparties sur les 4 pieds au moyen de leviers de contrainte".
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/250eab7d-9d11-49e1-a0af-d35d5478866d" />
+
+
+
 ## [Detecteur-ESP32-Cam](https://github.com/Barrois/Detecteur-ESP32-Cam-Blob-Detector)
 
 détection de frelon par esp-cam
