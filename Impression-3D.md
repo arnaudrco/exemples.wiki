@@ -4,6 +4,13 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 Lire aussi [Impression](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D)-3D faites à Bures 
 
+# Impression de tous les jours
+
+Notre porte clé salle des Muses. Merci Maxime
+
+<img width="458" height="409" alt="image" src="https://github.com/user-attachments/assets/5684582d-18f1-4b3a-9ca1-d0cb003b6616" />
+
+
 # Animation en préparation
 
 Sondage https://framadate.org/paGajQICk9F5tfXH
