@@ -51,6 +51,15 @@ Voici un peu de matériel ; pour l'instant j'ai le minimum avec batteries, moteu
 
 La documentation sur les drones est complexe. Nous voulons construire notre drone et le programmer. Un peu de lecture 
 
+## drone 18650 
+
+<img width="247" height="167" alt="image" src="https://github.com/user-attachments/assets/69b1ba46-5d0e-43cd-ad9c-0b6b7be6ccd2" />
+
+[design](https://www.canva.com/design/DAG0NpuNszA/BFMO-BySDWptAa7XZzQ0gQ/edit) du drone 18650 ultra nano :
+
+<img width="500" height="523" alt="image" src="https://github.com/user-attachments/assets/a5b0c378-e3ae-4202-acab-42f7200c2095" />
+
+
 ## arduino-drone
 
 realisation-d-un-drone-a-base-d-arduino [firediy](https://www.firediy.fr/article/realisation-d-un-drone-a-base-d-arduino-chapitre-1)
