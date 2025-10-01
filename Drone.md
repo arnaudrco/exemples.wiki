@@ -55,28 +55,29 @@ La documentation sur les drones est complexe. Nous voulons construire notre dron
 
 realisation-d-un-drone-a-base-d-arduino [firediy](https://www.firediy.fr/article/realisation-d-un-drone-a-base-d-arduino-chapitre-1)
 
-
 ![image](https://github.com/user-attachments/assets/df741c47-673b-42f2-b2f4-a07dbc00e92d) 
+
+### controleur de vitesse ESC
+
+"This project provides an Arduino sketch to calibrate up to 4 Electrical Speed Controllers (ESC) at the same time. Feel free to update this sketch if you need to calibrate more than 4 ESCs".
+
+La lecture est passionnante
 
 ### chapitre 2
 
+Dans cet article, nous allons voir plus en détail l'anatomie d'un drone et comment choisir ses pièces.
+
 <img width="565" height="414" alt="image" src="https://github.com/user-attachments/assets/90e01ef3-ea1d-4636-a8cd-d3d4e36aaab8" />
-
-
-<img width="565" height="414" alt="image" src="https://github.com/user-attachments/assets/9f9c426a-1f30-4b94-b13b-1c56968d1595" />
-
 
 https://www.firediy.fr/article/realisation-d-un-drone-a-base-d-arduino-chapitre-2
 
 ### chapitre 3
 
-[calibration](https://github.com/lobodol/ESC-calibration)
-
 https://www.firediy.fr/article/calibrer-ses-esc-avec-un-arduino-drone-ch-3
 
 <img width="671" height="281" alt="image" src="https://github.com/user-attachments/assets/b642dba1-b318-4702-bda6-65bdc971de30" />
 
-
+Sur le depot [calibration](https://github.com/lobodol/ESC-calibration) les codes sont fournis
 
 ## esp drone
 
