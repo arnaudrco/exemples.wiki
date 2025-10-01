@@ -31,14 +31,6 @@ Merci Jérôme pour la carte "mind" https://framindmap.org/c/maps/1529032/public
 
 <img width="943" height="338" alt="image" src="https://github.com/user-attachments/assets/39938a68-7469-4ca1-8433-cf7cec1e3545" />
 
-
-
-# Documentation
-
-
-La documentation sur les drones est complexe. Nous voulons construire notre drone et le programmer. Merci Jérôme pour le lien
-![image](https://github.com/user-attachments/assets/df741c47-673b-42f2-b2f4-a07dbc00e92d) https://www.firediy.fr/article/realisation-d-un-drone-a-base-d-arduino-chapitre-1
-
 # Pilotage de drone 
 
 Nous n'avons pas encore fini de préparer un session spéciale pour pilotage en extérieur mais 2 drones ont été montés avec un stock de pièces de réparation au Repair café. L'autonomie est limitée : 7 à 8 minutes sur notre drone avec une batterie de 800 mAh. J'ai commencé à constituer un stock de batteries ! 
@@ -56,6 +48,29 @@ Voici un peu de matériel ; pour l'instant j'ai le minimum avec batteries, moteu
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c6017137-e232-405d-aa41-1fc8244318d1)
 
 # références
+
+La documentation sur les drones est complexe. Nous voulons construire notre drone et le programmer. Un peu de lecture 
+
+## arduino-drone
+
+realisation-d-un-drone-a-base-d-arduino [firediy](https://www.firediy.fr/article/realisation-d-un-drone-a-base-d-arduino-chapitre-1)
+
+
+
+
+![image](https://github.com/user-attachments/assets/df741c47-673b-42f2-b2f4-a07dbc00e92d) 
+
+
+
+### [calibration](https://github.com/lobodol/ESC-calibration)
+
+https://www.firediy.fr/article/calibrer-ses-esc-avec-un-arduino-drone-ch-3
+
+<img width="671" height="281" alt="image" src="https://github.com/user-attachments/assets/b642dba1-b318-4702-bda6-65bdc971de30" />
+
+
+
+## esp drone
 
 Un exemple de drone esp32 contrôlé par smartphone 
 
