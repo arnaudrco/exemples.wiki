@@ -18,6 +18,16 @@ module bouton() {
 cylinder(h = 3, r = 25/2, center = true);
 union() { translate([0,trou,trou] ) cylinder(h = 50, r = 5/2, center = true); translate([0,-trou,-trou] )cylinder(h = 50, r = 5/2, center = true); } } } bouton();
 
+Les bords du boutons sont trop durs ? J'ajoute simplement une sphère pour adoucir les bords du bouton avec une somme de minkowski ; amusant ?
+
+minkowski() {
+	bouton();
+	sphere(1);
+};
+
+<img width="366" height="296" alt="image" src="https://github.com/user-attachments/assets/64af2921-9a0c-482a-b561-a2048fd19d30" />
+
+
 # Des outils libres
 
 Un objet réalisé à partir d'un programme ? De nombreux outils peuvent le faire : FreeCAD, OpenSCAD, CADQuery ... Suivez le guide du logiciel libre de modeleur
