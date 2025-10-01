@@ -6,6 +6,18 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 [Sondage pour choisir la date](https://framadate.org/paGajQICk9F5tfXH)
 
+# Couture
+
+Pas facile à avoir la bonne taille de bouton ; il est rapidement imprimé en 3D ; 3 lignes Openscad et je visualise immédiatement mon bouton
+
+<img width="355" height="293" alt="image" src="https://github.com/user-attachments/assets/1b860786-171a-4688-abbd-d961637930e1" />
+
+module bouton() { 
+    trou=6;
+    difference() {
+cylinder(h = 3, r = 25/2, center = true);
+union() { translate([0,trou,trou] ) cylinder(h = 50, r = 5/2, center = true); translate([0,-trou,-trou] )cylinder(h = 50, r = 5/2, center = true); } } } bouton();
+
 # Des outils libres
 
 Un objet réalisé à partir d'un programme ? De nombreux outils peuvent le faire : FreeCAD, OpenSCAD, CADQuery ... Suivez le guide du logiciel libre de modeleur
