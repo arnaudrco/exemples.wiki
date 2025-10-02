@@ -4,6 +4,8 @@
 
 merci Gilles pour les développements en Python ! 
 
+https://github.com/gildeb/Drone-Anumby
+
 Conception et réalisation d'un drone quadrirotor comprenant:
 
 *     la fabrication du chassis
