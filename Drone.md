@@ -22,6 +22,12 @@ https://github.com/espressif/esp-drone
 
 https://github.com/gildeb/Drone-Anumby
 
+## développement en [python](https://github.com/gildeb/Drone-Anumby/tree/main/Micropython)
+
+L'interface Thonny est très simple 
+
+<img width="301" height="327" alt="image" src="https://github.com/user-attachments/assets/3d3b25c7-5f95-47bb-a16e-cba35d373ab6" />
+
 Le drone esp est livré avec un environnement [crazyflie](https://github.com/espressif/esp-drone/tree/master/components/core/crazyflie) très complexe. Nous repartons de zéro avec la construction des briques élémentaires :  reprise de notre projet jeunesse ( "esp now" ) refonte d'une télécommande :
 
 <img width="373" height="293" alt="image" src="https://github.com/user-attachments/assets/deab0b66-2b8b-435c-aa52-c0caba1d4580" />
