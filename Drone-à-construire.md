@@ -8,6 +8,14 @@ L'ensemble du projet est [ICI](https://github.com/arnaudrco/exemples/wiki/Drone)
 
 Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits commerciaux et les kits pédagogiques. Nous pouvons tester quelques maquettes pour test. Nous devons définir une ligne de produit pour le prototype que nous développerons 
 
+## drones commerciaux
+
+Beaucoup de drones avec des assemblages de capteurs fournis https://www.drone-fpv-racer.com/
+
+
+<img width="456" height="629" alt="image" src="https://github.com/user-attachments/assets/6f307333-276e-494c-b910-d089d5ecbf32" />
+
+
 # Raspberry pico
 
 Raspberry pico n'a pas de wifi dans sa version de base ; nous sommes intéresse par la programmation en Python de ce [drone](https://timhanewich.medium.com/my-greatest-engineering-accomplishment-the-scout-flight-controller-d8937fb45b24)
