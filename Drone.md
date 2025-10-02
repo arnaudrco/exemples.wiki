@@ -2,7 +2,31 @@
 
 # Maquette esp drone
 
+merci Gilles pour les développements en Python ! 
+
+Conception et réalisation d'un drone quadrirotor comprenant:
+
+* la fabrication du chassis
+*     la réalisation d'une carte de contrôle de vol
+*     la programmation du contrôleur (en micropython ou C) avec stabilisation d'attitude et d'altitude
+
+Dans un premier temps, afin de se familiariser avec le code du contrôleur, on utilise un esp-drone :
+
+https://docs.espressif.com/projects/espressif-esp-drone/en/latest/gettingstarted.html
+
+associé au projet open-source:
+
+https://github.com/espressif/esp-drone
+
 https://github.com/gildeb/Drone-Anumby
+
+Le drone esp est livré avec un environnement [crazyflie](https://github.com/espressif/esp-drone/tree/master/components/core/crazyflie) très complexe. Nous repartons de zéro avec la construction des briques élémentaires :  reprise de notre projet jeunesse ( "esp now" ) refonte d'une télécommande :
+
+<img width="373" height="293" alt="image" src="https://github.com/user-attachments/assets/deab0b66-2b8b-435c-aa52-c0caba1d4580" />
+
+contrôle des moteurs, , et une boucle d'asservissement avec le gyro... 
+
+
 
 # Projet collectif de l'association ANUMBY
 
