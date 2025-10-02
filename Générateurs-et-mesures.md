@@ -233,6 +233,12 @@ modèle avec générateur incorporé 2x100 MHz
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/36bc73eb-4cca-4e64-8d59-c401c0e8fff5)
 
+# Qualité de l'air
+
+détecteur de CO2 et de pollution [qaby](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D#qaby)
+
+
+
 # Références
 
 Articles scientifiques
