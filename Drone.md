@@ -28,6 +28,15 @@ Le drone esp est livré avec un environnement [crazyflie](https://github.com/esp
 
 contrôle des moteurs, , et une boucle d'asservissement avec le gyro... 
 
+## matériel
+
+protection des hélices
+
+<img width="480" height="476" alt="image" src="https://github.com/user-attachments/assets/98a48d25-8988-43e1-899b-659a069fa11b" />
+
+Fichier [STL](https://github.com/gildeb/Drone-Anumby/blob/main/Hardware/protection%20helices.stl)
+
+<img width="298" height="224" alt="image" src="https://github.com/user-attachments/assets/8ae257d3-3d1a-4b7d-bdc7-21bb53bf9412" />
 
 
 # Projet collectif de l'association ANUMBY
