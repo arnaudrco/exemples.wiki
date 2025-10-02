@@ -10,7 +10,7 @@ Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits 
 
 ## drones commerciaux
 
-Beaucoup de drones avec des assemblages de capteurs fournis https://www.drone-fpv-racer.com/
+Beaucoup de drones avec des assemblages de capteurs fournis autour d'un contrôleur de vol sophistiqué https://www.drone-fpv-racer.com/
 
 
 <img width="456" height="629" alt="image" src="https://github.com/user-attachments/assets/6f307333-276e-494c-b910-d089d5ecbf32" />
