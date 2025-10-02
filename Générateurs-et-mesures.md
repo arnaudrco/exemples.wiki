@@ -233,6 +233,26 @@ modèle avec générateur incorporé 2x100 MHz
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/36bc73eb-4cca-4e64-8d59-c401c0e8fff5)
 
+# Références
+
+Articles scientifiques
+• 1Internal Temperatures in a Honey Bee Hive, Millers Homestead LLC, 2016.
+Consultable sur
+http://www.millershomestead.com/NCBroodHeatingCooling.pdf
+• 2Monitoring of swarming sounds in bee hives for early detection of the
+swarming period, divers auteurs, 2008. Consultable sur
+https://www.researchgate.net/publication/229224190_Monitoring_of_swarm
+ing_sounds_in_bee_hives_for_early_detection_of_the_swarming_period
+• 3A Smart Sensor-Based Measurement System for Advanced Bee Hive
+Monitoring, divers auteurs - Università Politecnica delle Marche, 2020.
+Consultable sur
+https://www.researchgate.net/publication/341304426_A_Smart_Sensor-
+Based_Measurement_System_for_Advanced_Bee_Hive_Monitoring
+• 4On the Importance of the Sound Emitted by Honey Bee Hives, divers auteurs
+- Università Politecnica delle Marche, 2020. Consultable sur
+https://www.researchgate.net/publication/346499008_On_the_Importance_of
+_the_Sound_Emitted_by_Honey_Bee_Hives
+
 
 Pages connexes
 1. [Math](https://github.com/arnaudrco/exemples/wiki/Mesure-CO2)
