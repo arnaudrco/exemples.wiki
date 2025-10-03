@@ -22,6 +22,10 @@ Openscad "enlève" l'exces de matière ; voici le code
 
 <img width="533" height="218" alt="image" src="https://github.com/user-attachments/assets/a6a7f0d3-6f99-4d51-af16-a349520db70d" />
 
+Impression de la pièce 
+
+https://github.com/arnaudrco/exemples/blob/main/rabot.stl
+
 # Couture
 
 Pas facile à avoir la bonne taille de bouton ; il est rapidement imprimé en 3D ; 3 lignes Openscad et je visualise immédiatement mon bouton
