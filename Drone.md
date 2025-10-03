@@ -8,11 +8,11 @@ https://github.com/gildeb/Drone-Anumby
 
 ## Assemblage et désassemblage du programme esp-drone
 
-* Nous utilisons des briques du logiciel réécrite en Python
+<img width="441" height="314" alt="image" src="https://github.com/user-attachments/assets/2637be8d-87c7-44fe-bea5-c38170633e04" />
+
+* flèche bleue : Nous montons des briques du logiciel réécrite en Python
 
 * Le seuil de la batterie enclenchant l'arret du drone est trop haute ; nous avons modifié le logiciel grâce à nos briques  
-
-<img width="617" height="510" alt="image" src="https://github.com/user-attachments/assets/a700caa7-262a-439d-9551-29bbff559572" />
 
 ## Conception et réalisation d'un drone quadrirotor comprenant:
 
