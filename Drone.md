@@ -6,7 +6,15 @@ merci Gilles pour les développements en Python !
 
 https://github.com/gildeb/Drone-Anumby
 
-Conception et réalisation d'un drone quadrirotor comprenant:
+## Assemblage et désassemblage du programme esp-drone
+
+* Nous utilisons des briques du logiciel réécrite en Python
+
+* Le seuil de la batterie enclenchant l'arret du drone est trop haute ; nous avons modifié le logiciel grâce à nos briques  
+
+<img width="617" height="510" alt="image" src="https://github.com/user-attachments/assets/a700caa7-262a-439d-9551-29bbff559572" />
+
+## Conception et réalisation d'un drone quadrirotor comprenant:
 
 *     la fabrication du chassis
 *     la réalisation d'une carte de contrôle de vol
