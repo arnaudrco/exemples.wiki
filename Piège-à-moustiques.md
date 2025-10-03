@@ -53,6 +53,11 @@ Récupération de matériel en cours avec une version ventilateur 8 cm ( Jean-Lu
 
 ![dosage appât moustic](https://github.com/user-attachments/assets/7c44a9a9-e1a6-4094-8fbd-c2a9c2d8e8ab)
 
+# ventilateur de grande dimension
+
+Le ventilateur de 8 cm n'a pas beaucoup d'efficacité ; j'ai constuit avec [openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) un réducteur pour installer un ventilateur de grande dimension
+
+un ventilateur de 12 cm va remplacer le petit ventilateur de 8 cm ; 
 
 # références industrielles
 
