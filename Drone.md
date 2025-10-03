@@ -48,7 +48,9 @@ contrôle des moteurs, , et une boucle d'asservissement avec le gyro...
 
 ## matériel
 
-protection des hélices
+### protection des hélices
+
+La maquette commerciale est fragile ; la protection des hélices a été renforcée avec une barrière réalisée en 3D 
 
 <img width="480" height="476" alt="image" src="https://github.com/user-attachments/assets/98a48d25-8988-43e1-899b-659a069fa11b" />
 
