@@ -18,7 +18,7 @@ cylinder(h = 20, r = 80/2, center = true); } } rabot();
 
 <img width="357" height="223" alt="image" src="https://github.com/user-attachments/assets/e795820b-2009-4f44-ac2d-b5df0ba31b28" />
 
-voici le code 
+Openscad "enlève" l'exces de matière ; voici le code 
 
 <img width="533" height="218" alt="image" src="https://github.com/user-attachments/assets/a6a7f0d3-6f99-4d51-af16-a349520db70d" />
 
