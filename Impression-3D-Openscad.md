@@ -4,6 +4,23 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer" [inscription](https://framadate.org/paGajQICk9F5tfXH)
 
+# modifier des objets
+
+comment modifier des objets trouvés sur internet ? avec un glisser-déposer , je pose le fichier STL 
+
+<img width="392" height="231" alt="image" src="https://github.com/user-attachments/assets/1bc25eb4-6b86-422d-a03e-cd2b86d3377b" />
+
+
+Je veux reprendre un objet déjà réalise ; mais les dimensions du tube ne sont pas bonnes ; je réalise un "rabot" pour le mettre à la bonne dimension
+
+module rabot() { difference() {
+cylinder(h = 20, r = 120/2, center = true);
+cylinder(h = 20, r = 80/2, center = true); } } rabot();
+
+<img width="357" height="223" alt="image" src="https://github.com/user-attachments/assets/e795820b-2009-4f44-ac2d-b5df0ba31b28" />
+
+<img width="533" height="218" alt="image" src="https://github.com/user-attachments/assets/a6a7f0d3-6f99-4d51-af16-a349520db70d" />
+
 # Couture
 
 Pas facile à avoir la bonne taille de bouton ; il est rapidement imprimé en 3D ; 3 lignes Openscad et je visualise immédiatement mon bouton
