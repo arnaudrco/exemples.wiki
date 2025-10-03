@@ -42,6 +42,10 @@ Le drone esp est livré avec un environnement [crazyflie](https://github.com/esp
 
 contrôle des moteurs, , et une boucle d'asservissement avec le gyro... 
 
+    test_ADC_bat.py : affiche en continu (toutes les secondes), le voltage de la batterie (penser à connecter la batterie, CTRL-c pour interrompre))
+    test_motors.py : fait tourner les moteurs les uns à la suite des autres pendant un seconde (penser à connecter la batterie et vérifier le sens de rotation des 4 hélices)
+    test_MPU6050.py : initialise l'IMU et affiche en continu (3 fois par seconde) le pitch (tangage) et le roll (roulis) en degrés (CTRL-c pour interrompre)
+
 ## matériel
 
 protection des hélices
