@@ -12,7 +12,7 @@ https://github.com/gildeb/Drone-Anumby
 
 * flèche bleue : Nous montons des briques du logiciel réécrite en Python
 
-* Le seuil de la batterie enclenchant l'arret du drone est trop haute ; nous avons modifié le logiciel grâce à nos briques  
+* Le drone a une trop faible autonomie ; le seuil de la batterie enclenchant l'arret du drone est trop haute ; nous avons modifié le logiciel grâce à nos briques  
 
 ## Conception et réalisation d'un drone quadrirotor comprenant:
 
