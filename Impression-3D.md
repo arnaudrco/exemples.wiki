@@ -13,7 +13,7 @@ Le PETG (polyéthylène téréphtalate glycolisé) offre une meilleure résistan
 
 <img width="267" height="145" alt="image" src="https://github.com/user-attachments/assets/273e7bf8-5020-43f9-80ff-984727a994f4" />
 
-Nous utilisons du PLA 
+Nous utilisons du PLA ; Le PLA est facile à imprimer et biodégradable ; Fiche [INRS](file:///home/nano/T%C3%A9l%C3%A9chargements/POLYMERE_PLA.pdf)
 
 <img width="921" height="319" alt="image" src="https://github.com/user-attachments/assets/4859827c-a1e6-4dfd-8adc-c7cf339e635a" />
 
