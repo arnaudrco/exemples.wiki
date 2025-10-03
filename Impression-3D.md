@@ -6,6 +6,19 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) 
 
+
+# Filament
+
+Le PETG (polyéthylène téréphtalate glycolisé) offre une meilleure résistance aux chocs et à l'humidité.
+
+<img width="267" height="145" alt="image" src="https://github.com/user-attachments/assets/273e7bf8-5020-43f9-80ff-984727a994f4" />
+
+Nous utilisons du PLA 
+
+<img width="921" height="319" alt="image" src="https://github.com/user-attachments/assets/4859827c-a1e6-4dfd-8adc-c7cf339e635a" />
+
+
+
 # Impression de tous les jours
 
 Notre porte clé salle des Muses. Merci Maxime
