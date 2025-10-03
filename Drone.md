@@ -10,7 +10,7 @@ https://github.com/gildeb/Drone-Anumby
 
 <img width="441" height="314" alt="image" src="https://github.com/user-attachments/assets/2637be8d-87c7-44fe-bea5-c38170633e04" />
 
-* flèche bleue : Nous montons des briques du logiciel réécrite en Python
+* flèche bleue : Nous montons des briques du logiciel réécrites en Python
 
 * Le drone a une trop faible autonomie ; le seuil de la batterie enclenchant l'arret du drone est trop haute ; nous avons modifié le logiciel grâce à nos briques  
 
