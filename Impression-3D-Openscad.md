@@ -24,6 +24,9 @@ Openscad "enlève" l'exces de matière ; voici le code
 
 Impression de la pièce 
 
+<img width="768" height="569" alt="image" src="https://github.com/user-attachments/assets/656e6163-2c99-45f4-88f1-768a061eb1ca" />
+
+
 https://github.com/arnaudrco/exemples/blob/main/rabot.stl
 
 # Couture
