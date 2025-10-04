@@ -25,6 +25,11 @@ Notre porte clé salle des Muses. Merci Maxime
 
 <img width="458" height="409" alt="image" src="https://github.com/user-attachments/assets/5684582d-18f1-4b3a-9ca1-d0cb003b6616" />
 
+Pour protéger les fils, il se replie sur lui même 2 fois !
+
+<img width="305" height="154" alt="image" src="https://github.com/user-attachments/assets/0b591704-b006-4852-9b67-eba78cc9c70e" />
+
+
 
 # Animation en préparation
 
