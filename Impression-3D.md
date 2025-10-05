@@ -16,7 +16,9 @@ Merci Maxime
 
 <img width="465" height="269" alt="image" src="https://github.com/user-attachments/assets/f03aea27-b0e2-40c8-93bf-1539a77e7ef4" />
 
-STL [ici](https://github.com/arnaudrco/exemples/blob/main/key-hook.stl)
+STL [ici](https://github.com/arnaudrco/exemples/blob/main/key-hook.stl) ou sur [thingiverse](https://www.thingiverse.com/thing:7163299)
+
+
 
 # Filament
 
