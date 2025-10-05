@@ -8,6 +8,10 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 # Porte clés pour notre armoire
 
+Notre porte clé salle des Muses. 
+
+<img width="458" height="409" alt="image" src="https://github.com/user-attachments/assets/5684582d-18f1-4b3a-9ca1-d0cb003b6616" />
+
 Merci Maxime
 
 <img width="465" height="269" alt="image" src="https://github.com/user-attachments/assets/f03aea27-b0e2-40c8-93bf-1539a77e7ef4" />
@@ -28,15 +32,9 @@ Nous utilisons du PLA ; Le PLA est facile à imprimer et biodégradable ; Fiche 
 
 # Impression de tous les jours
 
-Notre porte clé salle des Muses. Merci Maxime
-
-<img width="458" height="409" alt="image" src="https://github.com/user-attachments/assets/5684582d-18f1-4b3a-9ca1-d0cb003b6616" />
-
 Pour protéger les fils, il se replie sur lui même 2 fois !
 
 <img width="305" height="154" alt="image" src="https://github.com/user-attachments/assets/0b591704-b006-4852-9b67-eba78cc9c70e" />
-
-
 
 # Animation en préparation
 
