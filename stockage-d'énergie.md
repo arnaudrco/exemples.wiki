@@ -4,9 +4,7 @@
 
 les batteries de stockage utilisent très souvent des montages en séries d'éléments standards de 18650 ; un seul élément en panne et l'ensemble est en panne ; un simple convertisseur fait l'affaire pour avoir une tension réglable
 
-
-<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/cbe13cce-7ca0-4e26-94e6-5b12ea4eb7ef" />
-
+<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/538736c9-0fdf-4cc5-9086-1a53a57fd3fe" />
 
 
 # Stockage amovible
