@@ -12,6 +12,12 @@ J'ai monté le mien avec  un Booster MT3608, Module élévateur DC-DC réglable 
 
 <img width="385" height="195" alt="image" src="https://github.com/user-attachments/assets/a348ae78-50a6-4881-baf5-8e64f2121077" />
 
+je peux aussi descendre la tension  avec un convertisseur de tension XL4005 (Box DC-DC stepdown)
+
+<img width="400" height="480" alt="image" src="https://github.com/user-attachments/assets/2f2c589f-1706-4909-8d49-109ab33d8433" />
+
+sur [thingiverse](https://www.thingiverse.com/thing:3235331)
+
 
 # Stockage amovible
 
