@@ -47,7 +47,7 @@ module bouton() {
 cylinder(h = 3, r = 25/2, center = true);
 union() { translate([0,trou,trou] ) cylinder(h = 50, r = 5/2, center = true); translate([0,-trou,-trou] )cylinder(h = 50, r = 5/2, center = true); } } } bouton();
 
-Les bords du boutons sont trop durs ? J'ajoute simplement une sphère pour adoucir les bords du bouton avec une somme de minkowski ; amusant ?
+Les bords du boutons sont trop durs ? J'ajoute simplement une sphère pour adoucir les bords du bouton avec une [somme de minkowski](https://github.com/anumby-source/jouets/wiki/Math) ; amusant ?
 
 minkowski() {
 	bouton();
