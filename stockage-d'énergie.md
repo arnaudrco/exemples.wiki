@@ -4,7 +4,13 @@
 
 les batteries de stockage utilisent très souvent des montages en séries d'éléments standards de 18650 ; un seul élément en panne et l'ensemble est en panne ; un simple convertisseur fait l'affaire pour avoir une tension réglable
 
-<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/538736c9-0fdf-4cc5-9086-1a53a57fd3fe" />
+il existe des produits commerciaux
+
+<img width="259" height="232" alt="image" src="https://github.com/user-attachments/assets/1c250bb0-d2f9-423f-a66d-c40bf8f35804" />
+
+J'ai monté le mien avec  un Booster MT3608, Module élévateur DC-DC réglable 2A Max 2V-24V à 5V 9V 12V 28V
+
+<img width="385" height="195" alt="image" src="https://github.com/user-attachments/assets/a348ae78-50a6-4881-baf5-8e64f2121077" />
 
 
 # Stockage amovible
