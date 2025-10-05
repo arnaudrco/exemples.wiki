@@ -12,7 +12,7 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
 
 # Piège à moustiques
 
-comment modifier des objets trouvés sur internet ? J'ai trouvé un "extracteur de fumée" qui est pratiquement ce que je cherche ; avec un glisser-déposer , je pose le fichier STL de l'objet dans openscad et l'importation est automatique !
+comment modifier des objets trouvés sur internet ? J'ai trouvé un "extracteur de fumée" qui est pratiquement ce que je cherche ; avec un glisser-déposer , je pose le fichier STL de l'objet dans openscad, j'appuie sur la touche de fonction F5 et l'importation est automatique !
 
 <img width="392" height="231" alt="image" src="https://github.com/user-attachments/assets/1bc25eb4-6b86-422d-a03e-cd2b86d3377b" />
 
