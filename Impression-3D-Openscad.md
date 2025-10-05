@@ -4,6 +4,8 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer" [inscription](https://framadate.org/paGajQICk9F5tfXH)
 
+Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il faudrait ajouter un bout d'un côté, rogner une autre partie .. J'aime bien cet outil très léger et rapide digne d'être dans la boite à outils du réparateur. Avec quelques fonctions de base, il est puissant et paramétrable. 
+
 # Piège à moustiques
 
 comment modifier des objets trouvés sur internet ? avec un glisser-déposer , je pose le fichier STL de l'objet dans openscad et l'importation est automatique !
