@@ -1,5 +1,14 @@
 Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# assistance électrique
+
+[Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+
+<img width="818" height="593" alt="image" src="https://github.com/user-attachments/assets/f0bb255c-ed8a-40b2-9eed-fcfa8b93c708" />
+
+[assistance électrique](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#assistance-%C3%A9lectrique-pour-v%C3%A9lo)
+
+
 # Pédalier qui grince
 
 Au bout d'une dizaine d'années de bons services le pédalier a beaucoup de jeu et il fait du bruit. Un tour de vis et c'est reparti !
