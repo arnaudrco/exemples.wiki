@@ -164,10 +164,11 @@ Lire le [drone à construire](https://github.com/arnaudrco/exemples/wiki/Drone-%
 essayez un vol simple avec Mission Planner
 https://linuxtut.com/fr/e07bb935e853d20da2d0/
 
-Installing Mission Planner
-Mission Planner was designed for native Windows installation. However, it is possible to use it under Linux (with some occasional issues) and there is a Beta version for Android OS.https://ardupilot.org/planner/docs/mission-planner-installation.html
+Installer [Mission Planner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
+Mission Planner was designed for native Windows installation. However, it is possible to use it under Linux (with some occasional issues) and there is a Beta version for Android OS.
 
-Using Python Scripts in Mission Planner[¶](https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html#using-python-scripts-in-mission-planner)
+[Scripts](https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html#using-python-scripts-in-mission-planner) Python 
+
 https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html
 
 # gestion des connaissances
