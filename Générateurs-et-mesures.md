@@ -4,6 +4,13 @@
 
 <img width="1051" height="580" alt="image" src="https://github.com/user-attachments/assets/0d411139-2c02-41c4-9343-45cb7e943d51" />
 
+Il me manquait une petite alimentation réglable ; jai imprimé un boitier ; elle donne de 5V à 20 V avec une simple prise USB, un convertisseur MT3608 
+
+<img width="177" height="177" alt="image" src="https://github.com/user-attachments/assets/cdb6b645-30dc-42e6-9ffc-155dc2710262" />
+
+Le boitier était tout fait Boitier pour convertisseur de tension XL4005 ; j'ai juste changé la hauteur avec [openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
+
+<img width="440" height="307" alt="image" src="https://github.com/user-attachments/assets/ab748d12-692c-410c-bf95-e432e3eee4c1" />
 
 # analyseur de son
 
