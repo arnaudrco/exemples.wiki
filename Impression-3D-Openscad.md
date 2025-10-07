@@ -10,6 +10,20 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
     F6 calcul le rendu
     F7 impression 3D
 
+# [Théorie des ensembles](https://github.com/anumby-source/jouets/wiki/Math#th%C3%A9orie-des-ensembles)
+
+Pour ceux qui aiment la [Théorie des ensembles](https://github.com/anumby-source/jouets/wiki/Math#th%C3%A9orie-des-ensembles)
+
+Ajouter un boitier et un cube
+
+<img width="682" height="381" alt="image" src="https://github.com/user-attachments/assets/477340a5-d2a8-493b-bea1-b97e3f61fa66" />
+
+Si je demande l'intersection
+
+<img width="390" height="247" alt="image" src="https://github.com/user-attachments/assets/f6acefb1-f440-467f-a308-5271864b8711" />
+
+
+
 # Piège à moustiques
 
 comment modifier des objets trouvés sur internet ? J'ai trouvé un "extracteur de fumée" qui est pratiquement ce que je cherche ; avec un glisser-déposer , je pose le fichier STL de l'objet dans openscad, j'appuie sur la touche de fonction F5 et l'importation est automatique !
