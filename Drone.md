@@ -159,6 +159,35 @@ https://github.com/espressif/esp-drone
 
 Lire le [drone à construire](https://github.com/arnaudrco/exemples/wiki/Drone-%C3%A0-construire)
 
+# Simulation
+
+essayez un vol simple avec Mission Planner
+https://linuxtut.com/fr/e07bb935e853d20da2d0/
+
+Installing Mission Planner
+Mission Planner was designed for native Windows installation. However, it is possible to use it under Linux (with some occasional issues) and there is a Beta version for Android OS.https://ardupilot.org/planner/docs/mission-planner-installation.html
+
+Using Python Scripts in Mission Planner[¶](https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html#using-python-scripts-in-mission-planner)
+https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html
+
+# gestion des connaissances
+
+Nous voulons créer un dépôt dans GITHUB avec l'arborescence suivante pour le conserver à la disposition de tous :
+ en en-tête ( racine )  : Dev. !Drone ( et sous ce répertoire les sous-répertoires suivants :
+-  gestion : commandes factures , références des composants, ...
+-  Documentation générale
+-  sous -ensemble aboutis ( de 1 à n )
+-  sous -ensemble en cours de développement ou en évolution ( de 1 à n )
+-  dépôt de chaque participant en fonction de leur proposition
+Cette structure arborescente permettra à chacun  de suivre de près l'évolution du projet et constituera une base de gestion des connaissances afin de conserver les travaux réalisés!
+
+
+# Documentation
+
+Merci Bernard pour la documentation [RÉALISATION D’UN POSTE DE TRAVAIL ET DE développement PHYTON ET C POUR LA FORMATION ET L’ENTRAÎNEMENT](https://github.com/arnaudrco/exemples/blob/main/R%C3%89ALISATION%20D%E2%80%99UN%20POSTE%20DE%20TRAVAIL%20ET%20DE%20d%C3%A9veloppement%20PHYTON%20ET%20C%20POUR%20LA%20FORMATION%20ET%20L%E2%80%99ENTRA%C3%8ENEMENT.pdf)
+
+
+
 Pages connexes :
 
 
