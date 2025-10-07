@@ -12,6 +12,8 @@ Le boitier était tout fait Boitier pour convertisseur de tension XL4005 ; j'ai 
 
 <img width="440" height="307" alt="image" src="https://github.com/user-attachments/assets/ab748d12-692c-410c-bf95-e432e3eee4c1" />
 
+Lire [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie)
+
 # analyseur de son
 
 avec un esp je réalise une transformée de Fourier (FFT )
