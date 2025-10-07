@@ -161,6 +161,9 @@ Lire le [drone à construire](https://github.com/arnaudrco/exemples/wiki/Drone-%
 
 # Simulation
 
+<img width="786" height="303" alt="image" src="https://github.com/user-attachments/assets/7241c5aa-4337-4f1e-905d-2cad6c2bf8d7" />
+
+
 essayez un vol simple avec Mission Planner
 https://linuxtut.com/fr/e07bb935e853d20da2d0/
 
@@ -185,7 +188,9 @@ Cette structure arborescente permettra à chacun  de suivre de près l'évolutio
 
 # Documentation
 
-Merci Bernard pour la documentation [RÉALISATION D’UN POSTE DE TRAVAIL ET DE développement PHYTON ET C POUR LA FORMATION ET L’ENTRAÎNEMENT](https://github.com/arnaudrco/exemples/blob/main/R%C3%89ALISATION%20D%E2%80%99UN%20POSTE%20DE%20TRAVAIL%20ET%20DE%20d%C3%A9veloppement%20PHYTON%20ET%20C%20POUR%20LA%20FORMATION%20ET%20L%E2%80%99ENTRA%C3%8ENEMENT.pdf)
+Merci Bernard pour la documentation 
+
+[RÉALISATION D’UN POSTE DE TRAVAIL ET DE développement PHYTON ET C POUR LA FORMATION ET L’ENTRAÎNEMENT](https://github.com/arnaudrco/exemples/blob/main/R%C3%89ALISATION%20D%E2%80%99UN%20POSTE%20DE%20TRAVAIL%20ET%20DE%20d%C3%A9veloppement%20PHYTON%20ET%20C%20POUR%20LA%20FORMATION%20ET%20L%E2%80%99ENTRA%C3%8ENEMENT.pdf)
 
 
 
