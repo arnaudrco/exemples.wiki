@@ -26,6 +26,8 @@ intersection(){ import("DC-DC_stepdown_XL4005.STL");
 cube([100, 100, 10], center = true);
 }
 
+Remplacer DCxxx par votre fichier et faire F5. Magique ?
+
 # Piège à moustiques
 
 comment modifier des objets trouvés sur internet ? J'ai trouvé un "extracteur de fumée" qui est pratiquement ce que je cherche ; avec un glisser-déposer , je pose le fichier STL de l'objet dans openscad, j'appuie sur la touche de fonction F5 et l'importation est automatique !
