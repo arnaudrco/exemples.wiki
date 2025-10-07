@@ -22,7 +22,9 @@ Si je demande l'intersection
 
 <img width="390" height="247" alt="image" src="https://github.com/user-attachments/assets/f6acefb1-f440-467f-a308-5271864b8711" />
 
-
+intersection(){ import("DC-DC_stepdown_XL4005.STL");
+cube([100, 100, 10], center = true);
+}
 
 # Piège à moustiques
 
