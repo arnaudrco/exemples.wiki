@@ -8,7 +8,11 @@ Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles re
 
 # RegenPile
 
+<img width="258" height="311" alt="image" src="https://github.com/user-attachments/assets/fd8257df-1765-4f9f-9896-f2461d8be309" />
+
 chargeur de pile à courant continu, projet REGENPILE Anumby
+
+Projet de fabrication à très bas coût d’une carte électronique universelle pour recharger les piles alcalines non rechargeables, tout format ! Eh oui ! elles se rechargent très bien une bonne poignée de fois. Le coût de revient de ce chargeur est de 4 € avec affichage et réglage de la tension voulue, et est compatible avec toutes les piles 1.5V rondes ou plates (genre LR44 ou CR2032), y compris les piles 9V et 12V.
 
 <img width="549" height="585" alt="image" src="https://github.com/user-attachments/assets/a2b18fc2-e438-4eb1-b47d-bef087875555" />
 
@@ -37,7 +41,7 @@ Réalisation d'un économiseur de pile jetable avec un module arduino, un écran
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8b7183fb-0098-4de1-bff0-425284a7d10f)
 
 
-Il existe des modèles commerciaux ; ils sont plus difficiles à trouver maintenant et le mien était en panne ; j'ai cherché à le réparer 
+Il existe des modèles commerciaux ; ils sont plus difficiles à trouver maintenant et le mien était en panne ; j'ai cherché à le réparer. 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/8de51f17-b3f1-4283-871d-038a5cb2e84b)
 
