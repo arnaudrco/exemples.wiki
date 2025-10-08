@@ -8,15 +8,11 @@ Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles re
 
 # RegenPile
 
-Article [anumby](https://www.anumby.org/projet-regenpile/) 
-
-chargeur de pile à courant continu
+chargeur de pile à courant continu, projet REGENPILE Anumby
 
 <img width="549" height="585" alt="image" src="https://github.com/user-attachments/assets/a2b18fc2-e438-4eb1-b47d-bef087875555" />
 
 documentation [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile/0notice%20regenpile%20V2.3.pdf)
-
-Projet REGENPILE Anumby
 
 les fichiers Gerber pour réaliser le circuit imprimer sont [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile)
 
@@ -32,6 +28,7 @@ Gilles en train de découper des PCB
 
 <img width="234" height="414" alt="image" src="https://github.com/user-attachments/assets/296c01a1-d539-4d29-aa5f-5b685632c29b" />
 
+Article [anumby](https://www.anumby.org/projet-regenpile/) 
 
 # chargeur de pile arduino avec impulsions
 
