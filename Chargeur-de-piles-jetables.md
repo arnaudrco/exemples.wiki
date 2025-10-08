@@ -39,6 +39,8 @@ Gilles en train de découper des PCB
 
 Article [anumby](https://www.anumby.org/projet-regenpile/) 
 
+<img width="469" height="191" alt="image" src="https://github.com/user-attachments/assets/ab4ef3a4-3724-415b-be14-b446bb3da52a" />
+
 # chargeur de pile arduino avec impulsions
 
 Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
