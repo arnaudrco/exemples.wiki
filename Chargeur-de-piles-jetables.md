@@ -16,6 +16,11 @@ Projet de fabrication à très bas coût d’une carte électronique universelle
 
 <img width="549" height="585" alt="image" src="https://github.com/user-attachments/assets/a2b18fc2-e438-4eb1-b47d-bef087875555" />
 
+## Composants
+
+<img width="291" height="221" alt="image" src="https://github.com/user-attachments/assets/3e0924ab-407e-4fe6-88ab-0d9c1a9e045e" />
+
+
 documentation [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile/0notice%20regenpile%20V2.3.pdf)
 
 les fichiers Gerber pour réaliser le circuit imprimé sont [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile)
