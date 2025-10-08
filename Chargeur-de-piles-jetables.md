@@ -14,7 +14,7 @@ chargeur de pile à courant continu, projet REGENPILE Anumby
 
 documentation [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile/0notice%20regenpile%20V2.3.pdf)
 
-les fichiers Gerber pour réaliser le circuit imprimer sont [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile)
+les fichiers Gerber pour réaliser le circuit imprimé sont [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile)
 
 Nous avons réalisé plusieurs circuits sur une seule plaque (PCB) puis ils ont été découpés
 
