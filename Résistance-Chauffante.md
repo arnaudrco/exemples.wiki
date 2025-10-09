@@ -2,6 +2,8 @@
 
 # Résistance Chauffante
 
+Merci à Dossonguy pour la rédaction réalisée après 
+
 <img width="360" height="333" alt="image" src="https://github.com/user-attachments/assets/aed121c3-c364-473d-bd66-79644dd38225" />
 
 Qu'est-ce qu'une Résistance Chauffante ?
@@ -54,3 +56,22 @@ Pour finir, il est important d’adopter de bonnes mesures :
 
 
 <img width="466" height="520" alt="image" src="https://github.com/user-attachments/assets/fa5db6f5-83f9-4f78-80f1-629fbee589dd" />
+
+
+1. [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+<img width="352" height="709" alt="image" src="https://github.com/user-attachments/assets/44bf0017-0261-4dd8-90bf-43080eb5af96" />
+
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
+* [ Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
+* [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
+* [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
+* [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
