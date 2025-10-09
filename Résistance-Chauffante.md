@@ -17,7 +17,8 @@ Elle est généralement constituée d'un fil résistif (souvent un alliage de ni
 Selon le matériel concerné, elle peut être :
         ◦ A l’air libre, comme sur l’image précédente, 
         ◦ Insérée dans une gaine métallique isolée électriquement de ce fil par une poudre (comme de l'oxyde de magnésium), comme dans le cas de socles chauffants de bouilloires.
-##     Fonctionnement (Effet Joule) : Lorsque le courant électrique traverse le fil résistif, ce dernier s'oppose à son passage (c'est la résistance électrique), ce qui a pour effet de le faire chauffer. La chaleur est ensuite transmise par conduction, convection ou rayonnement à l'environnement extérieur (air, eau, huile, etc.).
+##     Fonctionnement (Effet Joule) 
+Lorsque le courant électrique traverse le fil résistif, ce dernier s'oppose à son passage (c'est la résistance électrique), ce qui a pour effet de le faire chauffer. La chaleur est ensuite transmise par conduction, convection ou rayonnement à l'environnement extérieur (air, eau, huile, etc.).
 
 Comment Fonctionne le Test de la Résistance avec un Multimètre ?
 Pour vérifier l’état de la résistance, un multimètre (en mode ohmmètre) permet deux tests essentiels : la continuité et l’isolation.
