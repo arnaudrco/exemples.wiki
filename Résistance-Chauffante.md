@@ -28,7 +28,7 @@ Ce test vérifie si le circuit interne du fil résistif est d’un seul tenant c
     • Résistance Fonctionnelle : L'écran affiche une valeur en Ohms (généralement entre 10 Ω et 50 Ω, selon la puissance de l’appareil concerné). Cela indique que le fil résistif est intact et peut chauffer.
     • Résistance Défectueuse (Coupée) : L'écran affiche "1" ou "OL" (pour Over Limit / Surcharge ou Infini). Cela signifie que le fil résistif est coupé (circuit ouvert) et qu'elle ne chauffera plus.
 
-
+<img width="472" height="400" alt="image" src="https://github.com/user-attachments/assets/aa6826e6-5b03-4ce6-9131-f0cdb1000450" />
 
 Ici, notre résistance ne présente pas de défaut de continuité. Mais, pourtant, elle ne fonctionne pas. Pourquoi ? C’est l’importance du second test :
 
@@ -59,34 +59,6 @@ Pour finir, il est important d’adopter de bonnes mesures :
 -Nettoyez les bornes : Assurez-vous que les bornes de la résistance sont propres (non oxydées ou sales) pour garantir un bon contact électrique et une mesure fiable avec le multimètre.
 -Interprétation correcte du défaut d'isolement : Le fait d'obtenir une valeur numérique (et non l'infini OL) lors du test entre une borne et la carcasse (la terre) signifie un défaut. Si ce défaut est confirmé, la résistance est dangereuse et doit être remplacée.
 
-<img width="472" height="400" alt="image" src="https://github.com/user-attachments/assets/aa6826e6-5b03-4ce6-9131-f0cdb1000450" />
-
-## B. Test d'Isolement (Pour vérifier si elle fait disjoncter)
-Ce test vérifie l'absence de contact électrique entre le fil résistif et la masse métallique extérieure de la résistance. Un défaut d'isolement (ou mise à la terre/masse) signifie que le courant peut fuir vers la carcasse de l'appareil, ce qui fait généralement disjoncter l'installation électrique par le disjoncteur différentiel pour des raisons de sécurité.
-    1. Préparation :
-        ◦ Sécurité : Déconnecter impérativement la résistance de toute source d'alimentation.
-        ◦ Multimètre : Régler le multimètre sur le mode Ohmmètre (Ω) ou sur le mode de test de continuité (souvent symbolisé par une icône de haut-parleur ou de diodes). Utiliser un calibre élevé (par exemple, 200M Omega ou plus, si disponible, pour une meilleure évaluation de l'isolement, bien que le test de continuité suffise pour un diagnostic simple).
-    2. Mesure :
-        ◦ Placer une pointe de touche sur l'une des bornes d'alimentation de la résistance.
-        ◦ Placer l'autre pointe de touche sur la masse métallique de la résistance (la gaine extérieure). 
-    3. Interprétation des résultats :
-        ◦ Résistance Fonctionnelle (Bon Isolement) : L'écran affiche "1", "OL" ou l'infini (∞) ; ou, en mode continuité, aucun signal sonore n'est émis. Cela signifie qu'il n'y a pas de continuité entre le fil chauffant et la masse ; l'isolement est bon (ou suffisamment haut).
-        ◦ Résistance Défectueuse (Défaut d'Isolement) : L'écran affiche une valeur numérique (même faible, proche de 0 Ω) ou le multimètre émet un signal sonore (bip) en mode continuité.
-
-
-
-
-On voit bien que notre test d’isolement nous donne une valeur numérique : notre résistance est donc défectueuse ! 
-
-Pour finir, il est important d’adopter de bonnes mesures :
-
--Coupez TOUJOURS le courant : L'appareil doit être complètement débranché de toute source électrique au tableau général (disjoncteur sur OFF) avant de commencer. C'est la règle d'or de la sécurité électrique.
--Vérifiez l'Absence de Tension (VAT) : Utilisez le multimètre en mode Voltmètre V~ pour vous assurer qu'il y a 0 Volt aux bornes de la résistance avant de toucher aux fils ou aux bornes.
--Déconnectez la résistance : Retirez les fils de la résistance (phase, neutre et terre) pour l'isoler du circuit de l'appareil. Cela garantit que la mesure Ohmmètre (Ω) est précise et n'est pas faussée par d'autres composants.
--Utilisez le bon calibre Ohmmètre : Réglez le multimètre sur le calibre Ohms (Ω) approprié (souvent 200 Ω) pour la mesure de continuité, et sur un calibre élevé (M mega ohm ou mode continuité/bip) pour le test d'isolement à la masse.
--Ne touchez pas les pointes de mesure : Lors de la mesure de la résistance (continuité), évitez de tenir les deux pointes de touche en même temps. La résistance de votre corps pourrait fausser le résultat.
--Nettoyez les bornes : Assurez-vous que les bornes de la résistance sont propres (non oxydées ou sales) pour garantir un bon contact électrique et une mesure fiable avec le multimètre.
--Interprétation correcte du défaut d'isolement : Le fait d'obtenir une valeur numérique (et non l'infini OL) lors du test entre une borne et la carcasse (la Terre) signifie un défaut. Si ce défaut est confirmé, la résistance est dangereuse et doit être remplacée.
 
 
 <img width="466" height="520" alt="image" src="https://github.com/user-attachments/assets/fa5db6f5-83f9-4f78-80f1-629fbee589dd" />
