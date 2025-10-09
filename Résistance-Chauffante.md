@@ -18,7 +18,7 @@ Selon le matériel concerné, elle peut être :
 
 Comment Fonctionne le Test de la Résistance avec un Multimètre ?
 Pour vérifier l’état de la résistance, un multimètre (en mode ohmmètre) permet deux tests essentiels : la continuité et l’isolation.
-A. Test de Continuité (Pour vérifier si elle pourra chauffer)
+## A. Test de Continuité (Pour vérifier si elle pourra chauffer)
 Ce test vérifie si le circuit interne du fil résistif est d’un seul tenant complet (non coupé).
     1. Préparation :
         ◦ Sécurité : Déconnecter impérativement la résistance de toute source d'alimentation.
@@ -51,13 +51,13 @@ On voit bien que notre test d’isolement nous donne une valeur numérique : no
 
 Pour finir, il est important d’adopter de bonnes mesures :
 
--Coupez TOUJOURS le courant : L'appareil doit être complètement débranché de toute source électrique au tableau général (disjoncteur sur OFF) avant de commencer. C'est la règle d'or de la sécurité électrique.
--Vérifiez l'Absence de Tension (VAT) : Utilisez le multimètre en mode Voltmètre V~ pour vous assurer qu'il y a 0 Volt aux bornes de la résistance avant de toucher aux fils ou aux bornes.
--Déconnectez la résistance : Retirez les fils de la résistance (phase, neutre et terre) pour l'isoler du circuit de l'appareil. Cela garantit que la mesure Ohmmètre (Ω) est précise et n'est pas faussée par d'autres composants.
--Utilisez le bon calibre Ohmmètre : Réglez le multimètre sur le calibre Ohms (Ω) approprié (souvent 200 Ω) pour la mesure de continuité, et sur un calibre élevé (M$\Omega$ ???? ou mode continuité/bip) pour le test d'isolement à la masse.
--Ne touchez pas les pointes de mesure : Lors de la mesure de la résistance (continuité), évitez de tenir les deux pointes de touche en même temps. La résistance de votre corps pourrait fausser le résultat.
--Nettoyez les bornes : Assurez-vous que les bornes de la résistance sont propres (non oxydées ou sales) pour garantir un bon contact électrique et une mesure fiable avec le multimètre.
--Interprétation correcte du défaut d'isolement : Le fait d'obtenir une valeur numérique (et non l'infini OL) lors du test entre une borne et la carcasse (la terre) signifie un défaut. Si ce défaut est confirmé, la résistance est dangereuse et doit être remplacée.
+* -Coupez TOUJOURS le courant : L'appareil doit être complètement débranché de toute source électrique au tableau général (disjoncteur sur OFF) avant de commencer. C'est la règle d'or de la sécurité électrique.
+* -Vérifiez l'Absence de Tension (VAT) : Utilisez le multimètre en mode Voltmètre V~ pour vous assurer qu'il y a 0 Volt aux bornes de la résistance avant de toucher aux fils ou aux bornes.
+* -Déconnectez la résistance : Retirez les fils de la résistance (phase, neutre et terre) pour l'isoler du circuit de l'appareil. Cela garantit que la mesure Ohmmètre (Ω) est précise et n'est pas faussée par d'autres composants.
+* -Utilisez le bon calibre Ohmmètre : Réglez le multimètre sur le calibre Ohms (Ω) approprié (souvent 200 Ω) pour la mesure de continuité, et sur un calibre élevé (M$\Omega$ ???? ou mode continuité/bip) pour le test d'isolement à la masse.
+* -Ne touchez pas les pointes de mesure : Lors de la mesure de la résistance (continuité), évitez de tenir les deux pointes de touche en même temps. La résistance de votre corps pourrait fausser le résultat.
+* -Nettoyez les bornes : Assurez-vous que les bornes de la résistance sont propres (non oxydées ou sales) pour garantir un bon contact électrique et une mesure fiable avec le multimètre.
+* -Interprétation correcte du défaut d'isolement : Le fait d'obtenir une valeur numérique (et non l'infini OL) lors du test entre une borne et la carcasse (la terre) signifie un défaut. Si ce défaut est confirmé, la résistance est dangereuse et doit être remplacée.
 
 
 
