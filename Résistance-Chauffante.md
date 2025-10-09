@@ -2,9 +2,11 @@
 
 # Résistance Chauffante
 
-Merci à Dossonguy pour la rédaction et à José pour les ajouts 
+Beaucoup de pannes sont dues à la résistance chauffante ; quelquefois, elle est très visible comme pour cette yaourtière  :
 
-Beaucoup de pannes sont dues aux 
+<img width="564" height="436" alt="image" src="https://github.com/user-attachments/assets/7509f01b-9f13-4aad-bf94-4567d7361e1f" />
+
+Merci à Dossonguy pour la rédaction et à José pour les ajouts 
 
 <img width="360" height="333" alt="image" src="https://github.com/user-attachments/assets/aed121c3-c364-473d-bd66-79644dd38225" />
 
