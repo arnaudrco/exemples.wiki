@@ -14,7 +14,7 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
 
 Pour ceux qui aiment la [Théorie des ensembles](https://github.com/anumby-source/jouets/wiki/Math#th%C3%A9orie-des-ensembles)
 
-Ajouter un boitier et un cube
+Pas facile de réaliser un beau boîtier pour un [PowerBank](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures) toutes tensions . Ajouter un boîtier et un cube
 
 <img width="682" height="381" alt="image" src="https://github.com/user-attachments/assets/477340a5-d2a8-493b-bea1-b97e3f61fa66" />
 
