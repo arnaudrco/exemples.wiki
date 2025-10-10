@@ -1,15 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
-1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
-1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
-1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
-1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-
-
 Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet n'a plus de télécommande ? Fabriquez une nouvelle télécommande avec peu de matériel [ici](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0cfe6aad-5167-4da5-9055-d276adfc37be)
@@ -43,3 +33,22 @@ voir une réalisation sur https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3
 plein de télécommandes amusantes par wifi pour réaliser des  [jouets](https://github.com/anumby-source/jouets/wiki) ou de la [domotique](https://github.com/arnaudrco/exemples/blob/main/read-me-domotique.pdf)
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
+# Autres projets
+
+
+[télécommande vocale](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
+
+[télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+
+[diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+
+1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
+1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
+1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
