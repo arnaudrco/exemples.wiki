@@ -23,7 +23,7 @@ Effet Joule : Lorsque le courant électrique traverse le fil résistif, ce derni
 Comment Fonctionne le Test de la Résistance avec un Multimètre ?
 Pour vérifier l’état de la résistance, un multimètre (en mode ohmmètre) permet deux tests essentiels : la continuité et l’isolation.
 ## A. Test de Continuité 
-Pour vérifier si elle pourra chauffer: Ce test vérifie si le circuit interne du fil résistif est d’un seul tenant complet (non coupé).
+Pour vérifier si elle pourra chauffer: Ce test vérifie si le circuit interne du fil résistif est d’un seul tenant (non coupé).
 ###     1. Préparation :
         ◦ Sécurité : Déconnecter impérativement la résistance de toute source d'alimentation.
         ◦ Multimètre : Régler le multimètre sur le mode Ohmmètre (Ω), sur le calibre le plus bas (souvent 200 Ω).
