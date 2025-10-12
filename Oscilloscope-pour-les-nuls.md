@@ -5,6 +5,10 @@
 
 https://www.repaircafe-orsay.org/stands-jeunesses/
 
+1 mise en route
+2 choisir entre la sonde jaune ou la sonde bleue
+3 poussoir pour mode automatique 
+
 L’utilisation d’un appareil de mesure “multimètre” n’est pas évidente. Paul essaie maintenant un oscilloscope. Il manque des autocollants pour indiquer les boutons essentiels mais il a un mode automatique pour afficher. L’oscilloscope devient un jeu d’enfant !
 
 
