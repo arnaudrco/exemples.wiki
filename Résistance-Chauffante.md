@@ -99,8 +99,8 @@ La composition chimique des câbles chauffants autorégulants (ou fils chauffant
 
 # références
 
+Lire les fiches de réparation [repaircafeparis](https://www.repaircafeparis.fr/)
 
-https://www.repaircafeparis.fr/
 
 <img width="405" height="287" alt="image" src="https://github.com/user-attachments/assets/58705972-6d50-49a0-bf76-035407c73bc4" />
 
