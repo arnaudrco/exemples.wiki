@@ -97,6 +97,14 @@ La composition chimique des câbles chauffants autorégulants (ou fils chauffant
 - *Polymères fluorés (FEP, PTFE)* : Pour haute résistance thermique et chimique.
 - *Mélanges polymères conducteurs* : Technologie clé pour l'effet autorégulant.
 
+# références
+
+
+https://www.repaircafeparis.fr/
+
+<img width="405" height="287" alt="image" src="https://github.com/user-attachments/assets/58705972-6d50-49a0-bf76-035407c73bc4" />
+
+
 1. [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
