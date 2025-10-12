@@ -3,7 +3,6 @@
 
 <img width="713" height="701" alt="image" src="https://github.com/user-attachments/assets/95b8ec13-437e-4edd-81c7-a5db0b736eac" />
 
-https://www.repaircafe-orsay.org/stands-jeunesses/
 
 1. mise en route
 1. choisir entre la sonde jaune ou la sonde bleue
@@ -13,6 +12,11 @@ L’utilisation d’un appareil de mesure “multimètre” n’est pas évident
 
 
 # références
+
+lire https://www.repaircafe-orsay.org/stands-jeunesses/
+
+<img width="685" height="441" alt="image" src="https://github.com/user-attachments/assets/59c45828-2985-4b84-9236-d3ebe8cbdc87" />
+
 
 [Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 
