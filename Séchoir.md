@@ -1,0 +1,34 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
+
+# Séchoir à pull
+
+Comment faire sécher bien à plat un pull fragile ? merci José pour la construction du séchoir ; le voici réalisé :
+
+
+<img width="591" height="331" alt="image" src="https://github.com/user-attachments/assets/541f04fe-1ede-4e1f-b0b2-81b38ede8551" />
+
+vue de dessous
+
+<img width="338" height="501" alt="image" src="https://github.com/user-attachments/assets/6e35eb02-4e6c-4667-8ff6-45d2c8a09464" />
+
+
+## Matériaux
+
+Il est fait avec : 
+- Une toile à petite maille, (issue d'un sac de jute) pour le séchage du pull , 
+- Des pieds de sommier 
+- Des lattes de sommier pour les embases 
+- Des tasseaux pour le cadre 
+- quelques vis
+
+Les pieds ont une embase additionnelle qui peut se tourner autour de leur axe de fixation, ce qui permet d'adapter la largeur du séchoir aux dimensions de la table faisant office de support.
+
+Pages connexes :
+*  [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
+*  [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+*  [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
+*  [BMS pour batterie de vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+*  [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie)
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
