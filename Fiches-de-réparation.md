@@ -4,8 +4,6 @@ Une fiche de réparation aurait été bienvenue pour une plaque à induction
 
 # [plaque à induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
 
-Lire [plaque à induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
-
 ## liens commerciaux
 
 Il existe des guides comme [adepem](https://www.adepem.com/blog/depanner-reparer-reinitialiser-une-plaque-a-induction-mode-demploi/)
@@ -22,13 +20,26 @@ Voir aussi le [forum](https://forum.adepem.com/t/methode-generale-de-depannage-d
 * Pour la famille rosieres (arthur-martin,aeg, electrolux) c’est souvent les IGBT,pont et partie puissance qui sont morts, donc investissement beaucoup plus conséquent.
 * Pour démonter une plaque (quelle que soit la marque) toujours procéder de la façon suivante: poser la plaque a plat vitre vous faisant face. Enlever les 6 ou 8 vis de la périphérie et enlever la vitre. Ensuite cela dépend des marques. [...]
 
-
 ## aller plus loin
 
+Lire [plaque à induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
 
 Une fois éliminé l'alimentation 400 V nous avons essayé de trouver le bloc en panne
 
-# références
+# https://github.com/arnaudrco/visio/wiki/Références
 
 [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls)
 
+
+
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
