@@ -4,6 +4,10 @@
 
 EN COURS 
 
+
+<img width="376" height="331" alt="image" src="https://github.com/user-attachments/assets/f7813760-8323-4e42-b1c2-47f73d982d90" />
+
+
 # Panne électronique
 
 Comment tester un transistor mosfet igbt ? Excellente vidéo en référence. Étienne conseille à minima de dessouder la Gate du circuit imprimé (pour conserver les charges).
