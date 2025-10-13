@@ -4,7 +4,13 @@ Une fiche de réparation aurait été bienvenue pour une plaque à induction
 
 # plaque à induction
 
+## liens commerciaux
+
+Il existe des guides comme [adepem](https://www.adepem.com/blog/depanner-reparer-reinitialiser-une-plaque-a-induction-mode-demploi/)
+
 <img width="586" height="433" alt="image" src="https://github.com/user-attachments/assets/8c5c7ab0-d804-4ffe-86b1-e096dde733d7" />
+
+## aller plus loin
 
 
 Une fois éliminé l'alimentation 400 V nous avons essayé de trouver le bloc en panne
