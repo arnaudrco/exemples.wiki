@@ -20,8 +20,7 @@ Voir aussi le [forum](https://forum.adepem.com/t/methode-generale-de-depannage-d
 * Par exemple sur la famille Brandt sur 8 plaques, 7 avaient une soudure fondue au niveau d’un pont redresseur. Soudure refaite ( et les autres autour) et c’est reparti. Par contre je ne sais combien de temps cela va durer car cette soudure fondue signifie surchauffe locale, donc cela peut se reproduire.
 * Pour la famille Scholtes ( Ariston, indesit) le changement de tous les condensateurs chimiques ( sur la carte du haut, celle qui commande le clavier) resoud 95 % des problemes. En profiter pour faire la même chose sur la carte du bas.Ces plaques ont un problème de conception, jamais résolu: la partie alimentation de veille ( celle qui est sous tension 24h/24) chauffe enormement: jusqu’a 75 degres, ce qui fini par detriure les condensateurs chimiques. Ce probleme est accéléré si la plaque est juste au dessus d’un four.
 * Pour la famille rosieres (arthur-martin,aeg, electrolux) c’est souvent les IGBT,pont et partie puissance qui sont morts, donc investissement beaucoup plus conséquent.
-* Pour démonter une plaque (quelle que soit la marque) toujours procéder de la façon suivante: poser la plaque a plat vitre vous faisant face. Enlever les 6 ou 8 vis de la peripherie et enlever la vitre. Ensuite cela depend des marques.
-* Il y a une exception ce sont les plaques monofoyer a pas cher: démontage a l’envers, mais il vaut mieux jeter que chercher a réparer ces trucs. [...]
+* Pour démonter une plaque (quelle que soit la marque) toujours procéder de la façon suivante: poser la plaque a plat vitre vous faisant face. Enlever les 6 ou 8 vis de la périphérie et enlever la vitre. Ensuite cela dépend des marques. [...]
 
 
 ## aller plus loin
