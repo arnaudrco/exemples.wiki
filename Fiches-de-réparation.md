@@ -2,7 +2,9 @@
 
 Une fiche de réparation aurait été bienvenue pour une plaque à induction
 
-# plaque à induction
+# [plaque à induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
+
+Lire [plaque à induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
 
 ## liens commerciaux
 
