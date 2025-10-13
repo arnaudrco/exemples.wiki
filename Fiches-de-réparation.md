@@ -26,7 +26,7 @@ Lire [plaque à induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3
 
 Une fois éliminé l'alimentation 400 V nous avons essayé de trouver le bloc en panne
 
-# https://github.com/arnaudrco/visio/wiki/Références
+# [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 
 [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls)
 
