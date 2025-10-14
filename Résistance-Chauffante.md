@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Isolation 
+
+Pour les résistances chauffantes, il y a des cas où cela fonctionne au Repair Café mais pas chez la personne ! Cela provient sûrement de l'isolant qui est défectueux et qui n'assure plus son rôle d'isolant en fonction de la température. Il existe un megohmmetre haute tension
+
+<img width="177" height="177" alt="image" src="https://github.com/user-attachments/assets/f8f5958d-a5da-4f9f-b441-990c58e03235" />
+
 # Résistance Chauffante
 
 Merci à Dossonguy pour la rédaction et à José pour les ajouts. Beaucoup de pannes sont dues à la résistance chauffante ; quelquefois, elle est très visible comme pour cette yaourtière  :
