@@ -17,6 +17,15 @@ Certains éléments demande un soudage très fin. Le maniement est précis mais 
 
 ![image](https://user-images.githubusercontent.com/90700891/227153532-f5c1a6b7-20ef-41bb-af2c-01b09fa43d62.png)
 
+# Boite métallique 
+
+réparation pour Audiberti
+
+Ce n'était pas du gâteau ; mais en limant le bord cassé , j'ai soudé chaque partie indépendamment puis l'ensemble avec un simple fer
+
+<img width="635" height="345" alt="image" src="https://github.com/user-attachments/assets/6222214a-7188-4b4b-a8b5-99a65bb2c5ab" />
+
+
 # Réalisations
 
 Deux ateliers pour le soudage et le travail du bois sont dans le hangar extérieur du Proto. 
