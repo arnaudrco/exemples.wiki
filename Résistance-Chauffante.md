@@ -2,7 +2,7 @@
 
 # Isolation 
 
-Pour les résistances chauffantes, il y a des cas où cela fonctionne au Repair Café mais pas chez la personne ! Cela provient sûrement de l'isolant qui est défectueux et qui n'assure plus son rôle d'isolant en fonction de la température. Il existe un megohmmetre haute tension
+Pour les résistances chauffantes, il y a des cas où cela fonctionne au Repair Café mais pas chez la personne ! Cela provient souvent de l'isolant qui est défectueux et qui n'assure plus son rôle d'isolant en fonction de la température. Il existe un mégohmmètre haute tension
 
 <img width="177" height="177" alt="image" src="https://github.com/user-attachments/assets/f8f5958d-a5da-4f9f-b441-990c58e03235" />
 
