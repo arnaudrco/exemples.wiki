@@ -1,6 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Soudure réalisée par Arnaud sur de l'étain
+# Boite métallique 
+
+réparation pour Audiberti
+
+Ce n'était pas du gâteau ; mais en limant le bord cassé , j'ai soudé chaque partie indépendamment puis l'ensemble avec un simple fer
+
+<img width="635" height="345" alt="image" src="https://github.com/user-attachments/assets/6222214a-7188-4b4b-a8b5-99a65bb2c5ab" />
+
+Soudure réalisée par Arnaud B sur de l'étain
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/677f3ffd-7c5f-4619-80ea-4fdaa5708f69)
 
@@ -16,14 +24,6 @@ Vous avez un jouet à réparer et à ressouder ? Apportez la Cadillac qui dormai
 Certains éléments demande un soudage très fin. Le maniement est précis mais assez simple. La soudeuse-à-point-réglable-par-impulsions pour les éléments rechargeables au lithium est décrite [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie#soudeuse-%C3%A0-point-r%C3%A9glable-par-impulsions)
 
 ![image](https://user-images.githubusercontent.com/90700891/227153532-f5c1a6b7-20ef-41bb-af2c-01b09fa43d62.png)
-
-# Boite métallique 
-
-réparation pour Audiberti
-
-Ce n'était pas du gâteau ; mais en limant le bord cassé , j'ai soudé chaque partie indépendamment puis l'ensemble avec un simple fer
-
-<img width="635" height="345" alt="image" src="https://github.com/user-attachments/assets/6222214a-7188-4b4b-a8b5-99a65bb2c5ab" />
 
 
 # Réalisations
