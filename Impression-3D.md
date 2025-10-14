@@ -6,6 +6,14 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) 
 
+# Table ronde du 25 octobre 2025
+
+* Prépare un projet sur papier
+* Modifie des projets réalisés sur ordinateur
+* Trouve les objets sur internet qui lui ressemble
+* Conçoit un nouvel objet avec Pascal 
+* Imprime le avec Tina ou une autre imprimante !
+
 # Porte clés pour notre armoire
 
 Notre porte clé salle des Muses. 
