@@ -6,12 +6,16 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) 
 
-# Table ronde du [25 octobre 2025](https://github.com/arnaudrco/visio/wiki/Animations-2025#table-ronde-samedi-25-octobre-2025-impression-3d)
+# Table ronde du [25 octobre 2025](https://github.com/arnaudrco/visio/wiki/Animations-2025#table-ronde-samedi-25-octobre-2025-impression-3d) 
+
+15h 17H salle des Muses
 * Prépare un projet sur papier
 * Modifie des projets réalisés sur ordinateur
 * Trouve les objets sur internet qui lui ressemble
 * Conçoit un nouvel objet avec Pascal 
 * Imprime le avec Tina ou une autre imprimante !
+
+Pour ceux qui le souhaite, vous pouvez apporter un portable PC pour avoir le logiciel de conception 3D ou de dessin sur imprimante
 
 # Porte clés pour notre armoire
 
