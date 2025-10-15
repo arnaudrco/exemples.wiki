@@ -28,10 +28,8 @@ Une fois éliminé l'alimentation 400 V nous avons essayé de trouver le bloc en
 
 # [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 
-[oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls)
-
-
-
+1. [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+1. [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
