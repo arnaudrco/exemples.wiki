@@ -8,6 +8,9 @@
 1. choisir entre la sonde jaune ou la sonde bleue
 1. poussoir pour mode automatique 
 
+<img width="652" height="304" alt="image" src="https://github.com/user-attachments/assets/363df1e4-d410-4614-9068-0f46ff4112b5" />
+
+
 L’utilisation d’un appareil de mesure “multimètre” n’est pas évidente. Paul essaie maintenant un oscilloscope. Il manque des autocollants pour indiquer les boutons essentiels mais il a un mode automatique pour afficher. L’oscilloscope devient un jeu d’enfant !
 
 
