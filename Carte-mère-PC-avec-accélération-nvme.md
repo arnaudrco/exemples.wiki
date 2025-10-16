@@ -2,7 +2,7 @@
 
 # Sauvegarde des NVME
 
-Panne de PC ? De nombreux portables ont maintenant des disques miniatures de nouvelle génération dit NVME ; pour sauvegarder les données j'utilise souvant un boîtier de disque dur "M.2" de disque dur externe avec une interface USB C, prise en charge du protocole SATA et NVME
+Panne de PC ? De nombreux portables ont maintenant des disques miniatures de nouvelle génération dit NVME ; pour sauvegarder les données j'utilise souvent un boîtier de disque dur "M.2" de disque dur externe avec une interface USB C, prise en charge du protocole SATA et NVME
 
 <img width="370" height="303" alt="image" src="https://github.com/user-attachments/assets/c29d6255-3b78-4459-8b7f-249eaf61f0a1" />
 
