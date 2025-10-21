@@ -10,12 +10,13 @@
 Les invités doivent trouvé les indices disposés sur la table
 
 
+# version prototype
+
+
 https://github.com/user-attachments/assets/b46c3441-e761-4d3e-9b43-fa6b90ea281d
 
 
-# version prototype
-
-Il reste à réaliser les boîtiers. Détecteur de puce RFID pour l'escape game. Nous nous amusons à réaliser sans soudure et sans programmation un lecteur de puce.
+Il reste à réaliser les boîtiers. Détecteur de puce RFID pour l'escape game. 
 
 <img width="435" height="462" alt="image" src="https://github.com/user-attachments/assets/23bd19c6-5627-4df7-a4d0-77baefad6492" />
 
@@ -47,6 +48,8 @@ Code informatique ici https://github.com/arnaudrco/exemples/tree/main/escape-led
 
 
 # Préparer un escape game RFID. 
+
+Nous nous amusons à réaliser sans soudure et sans programmation un lecteur de puce.
 
 Il nous faut un mini lecteur de carte tout prêt très économique RC522, une carte sans soudure, un microprocesseur esp et un peu de fil électrique. Voici le lecteur de carte utilisé
 
