@@ -1,13 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret en résolvant des énigmes ! Comment lire à distance la position des bouteilles sur chaque table ? Pour cela, nous avons placé une puce RFID sur chaque bouteille. La puce RFID est très courante : elle équipe certaines cartes sans contact ou sert d'antivol. Nous nous amusons à réaliser sans soudure et sans programmation un lecteur de puce.
+<img width="398" height="573" alt="image" src="https://github.com/user-attachments/assets/c143d130-faed-4d82-ba4c-32a8d4e41677" />
+
+
+12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret en résolvant des énigmes ! Comment lire à distance la position des bouteilles sur chaque table ? Pour cela, nous avons placé une puce RFID sur chaque bouteille. La puce RFID est très courante : elle équipe certaines cartes sans contact ou sert d'antivol. 
+
+<img width="585" height="336" alt="image" src="https://github.com/user-attachments/assets/523a1229-69f3-41cf-aaa7-5e46bf14424b" />
+
+Les invités doivent trouvé les indices disposés sur la table
+
 
 https://github.com/user-attachments/assets/b46c3441-e761-4d3e-9b43-fa6b90ea281d
 
 
+# version prototype
 
-
-Il reste à réaliser les boîtiers. Détecteur de puce RFID pour l'escape game
+Il reste à réaliser les boîtiers. Détecteur de puce RFID pour l'escape game. Nous nous amusons à réaliser sans soudure et sans programmation un lecteur de puce.
 
 <img width="435" height="462" alt="image" src="https://github.com/user-attachments/assets/23bd19c6-5627-4df7-a4d0-77baefad6492" />
 
