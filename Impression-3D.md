@@ -80,6 +80,18 @@ proposer des dates ( [framadate](https://framadate.org/paGajQICk9F5tfXH) )
 
 [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game) : 12 bouteilles doivent être placées sur 12 tables pour ouvrir un coffret en résolvant des énigmes !
 
+## vue de dessus
+
+<img width="703" height="542" alt="image" src="https://github.com/user-attachments/assets/49144bd4-9fdc-4c7f-848c-852660c556da" />
+
+L’impression a été réalisée par Guillaume de St Étienne avec un filament double ( couleur bleue et verte : les 2 couleurs du mariage ) de 0.16 mm. Des reflets irisés apparaissent en fonction de l'orientation de la lumière !
+
+## vue de dessous
+
+<img width="521" height="541" alt="image" src="https://github.com/user-attachments/assets/3786d3cc-aa55-43d6-adeb-8d29f97259a9" />
+
+L'interrupteur est placé sous le boitier pour le RESET ( lampe bleue ) et la mise en marche ; la programmation du code ( mode triche ) n'est accessible qu'en démontant le boitier .
+
 # Rambarde de terrasse
 
 La rambarde est livrée sans fixation. C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse en fixant fermement une plaque "plastique" sur les tiges métalliques ?
