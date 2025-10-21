@@ -1,5 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpemenrcot-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+Tous les oscilloscopes sont différents mais certains boutons sont souvent les mêmes : j'utilise le mode automatique et il me donne aussitôt l'amplitude du signal et sa fréquence principale en moins d'une seconde !
+
 
 <img width="713" height="701" alt="image" src="https://github.com/user-attachments/assets/95b8ec13-437e-4edd-81c7-a5db0b736eac" />
 
@@ -11,7 +13,7 @@
 <img width="652" height="304" alt="image" src="https://github.com/user-attachments/assets/363df1e4-d410-4614-9068-0f46ff4112b5" />
 
 
-L’utilisation d’un appareil de mesure “multimètre” n’est pas évidente. Paul essaie maintenant un oscilloscope. Il manque des autocollants pour indiquer les boutons essentiels mais il a un mode automatique pour afficher. L’oscilloscope devient un jeu d’enfant !
+L’utilisation d’un appareil de mesure “multimètre” n’est pas évidente. Paul essaie maintenant un oscilloscope. Il manquait les autocollants pour indiquer les boutons essentiels mais il a un mode automatique pour afficher. L’oscilloscope devient un jeu d’enfant !
 
 
 # références
