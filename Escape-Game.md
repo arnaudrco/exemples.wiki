@@ -7,7 +7,7 @@
 
 <img width="585" height="336" alt="image" src="https://github.com/user-attachments/assets/523a1229-69f3-41cf-aaa7-5e46bf14424b" />
 
-Les invités doivent trouvé les indices disposés sur la table
+Les invités doivent trouver des indices disposés sur une table centrale
 
 
 # version prototype
