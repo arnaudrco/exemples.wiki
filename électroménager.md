@@ -8,6 +8,8 @@ La page ne contient pas de moteur de recherche mais je cherche à en œuvre un w
 
 # Base de données Orsay, Palaiseau, Saclay
 
+Lire l'article https://www.repaircafe-orsay.org/nouvelle-application-testee-a-la-ressourcerie/
+
 dans la base de données des réparations les réparateurs du Repair Café Orsay ont accès à un retour d'expérience  ; j'ai commencé à documenter un wiki ; souvent des réparations sont très simples une fois le démontage effectué comme pour ce fusible  
 
 <img width="718" height="544" alt="image" src="https://github.com/user-attachments/assets/27fd5656-eee9-4c38-aff1-975b2bf866f4" />
