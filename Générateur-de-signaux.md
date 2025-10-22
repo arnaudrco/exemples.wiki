@@ -2,6 +2,13 @@
 
 # Générateur de signaux
 
+## Générateur 
+
+réalisation sans soudure
+
+<img width="496" height="397" alt="image" src="https://github.com/user-attachments/assets/88fb389b-f2ff-42f5-aa06-9ab491fb13c7" />
+
+
 ## Générateur de basses fréquences
 
 Il y a beaucoup de kits à monter. Le kit à base de XR2206 fournit des signaux carrés, triangles et sinus. Il est économique et facile à construire 
