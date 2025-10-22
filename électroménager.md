@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organisation et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Vers un wiki de la réparation 
+
+wiki de la réparation à partir de Docu wiki
+
+La page ne contient pas de moteur de recherche mais je cherche à en œuvre un wiki de la réparation sous docu wiki avec le Repair Café [RCP5](https://rcp5.ouvaton.org/formation-documentation) et l'académie ARR de [Gif](https://www.ville-gif.fr/8-10321/agenda/fiche/ateliers-repair-cafe.htm). Docu wiki est doté d'un moteur de recherche sur toutes les fiches de réparation
+
+# Base de données Orsay, Palaiseau, Saclay
+
 dans la base de données des réparations les réparateurs du Repair Café Orsay ont accès à un retour d'expérience  ; j'ai commencé à documenter un wiki ; souvent des réparations sont très simples une fois le démontage effectué comme pour ce fusible  
 
 <img width="718" height="544" alt="image" src="https://github.com/user-attachments/assets/27fd5656-eee9-4c38-aff1-975b2bf866f4" />
