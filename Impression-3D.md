@@ -92,6 +92,12 @@ L’impression a été réalisée par Guillaume de St Étienne avec un filament 
 
 L'interrupteur est placé sous le boitier pour le RESET ( lampe bleue ) et la mise en marche ; la programmation du code ( mode triche ) n'est accessible qu'en démontant le boitier .
 
+## intérieur
+
+Le lecteur de puce est tout au fond
+
+<img width="689" height="637" alt="image" src="https://github.com/user-attachments/assets/af33a241-4faa-485f-a634-93f81bab0df4" />
+
 # Rambarde de terrasse
 
 La rambarde est livrée sans fixation. C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse en fixant fermement une plaque "plastique" sur les tiges métalliques ?
