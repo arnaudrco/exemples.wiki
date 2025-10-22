@@ -98,6 +98,12 @@ Le lecteur de puce est tout au fond
 
 <img width="689" height="637" alt="image" src="https://github.com/user-attachments/assets/af33a241-4faa-485f-a634-93f81bab0df4" />
 
+## couvercle
+
+Le boitier de piles est dans le couvercle
+
+<img width="354" height="340" alt="image" src="https://github.com/user-attachments/assets/7d6db956-bb5f-470b-af37-2f8e857d72ab" />
+
 # Rambarde de terrasse
 
 La rambarde est livrée sans fixation. C'est dangereux pour les enfants. Je dois refaire une rambarde pour un logement solidaire SNL ; comment faire des fixations pas chères rapidement pour faire une protection de la terrasse en fixant fermement une plaque "plastique" sur les tiges métalliques ?
