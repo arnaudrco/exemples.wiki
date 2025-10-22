@@ -4,7 +4,7 @@
 
 wiki de la réparation à partir de Docu wiki
 
-Le wiki actuel github ne contient pas de moteur de recherche mais je cherche à en œuvre un wiki de la réparation sous docu wiki avec le Repair Café [RCP5](https://rcp5.ouvaton.org/formation-documentation) et l'académie ARR de [Gif](https://www.ville-gif.fr/8-10321/agenda/fiche/ateliers-repair-cafe.htm). Docu wiki est doté d'un moteur de recherche sur toutes les fiches de réparation
+Le wiki actuel github ne contient pas de moteur de recherche mais je cherche à mettre en œuvre un wiki de la réparation sous docu wiki avec le Repair Café [RCP5](https://rcp5.ouvaton.org/formation-documentation) et l'académie ARR de [Gif](https://www.ville-gif.fr/8-10321/agenda/fiche/ateliers-repair-cafe.htm). Docu wiki est doté d'un moteur de recherche sur toutes les fiches de réparation
 
 # Base de données Orsay, Palaiseau, Saclay
 
