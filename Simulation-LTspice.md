@@ -3,11 +3,11 @@
 # Utilisation 
 
 Pour faire apparaître un signal dans la fenêtre de simulation, il faut:
-    - lancer la simulation,
-    - activer la fenêtre de schéma (en cliquant dans une zone vide du schéma)
-    - sélectionner un "net" sur le schéma (tu dois voir un symbole de type "probe", en rouge).
-    - Le signal correspondant doit apparaitre dans la fenêtre ".raw".
-    - ... sélectionne tous les nets que tu souhaites voir.
+* lancer la simulation,
+* activer la fenêtre de schéma (en cliquant dans une zone vide du schéma)
+* sélectionner un "net" sur le schéma (tu dois voir un symbole de type "probe", en rouge).
+* Le signal correspondant doit apparaitre dans la fenêtre ".raw".
+* sélectionne tous les nets que tu souhaites voir.
 Et pense à sauvegarder la conf de simu:
     - activer la fenêtre de simulation (en cliquant dans une zone vide de la simulation)
     - puis file -> Save
