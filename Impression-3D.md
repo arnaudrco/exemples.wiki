@@ -260,33 +260,6 @@ Elle se trouve encore
 
 <img width="760" height="561" alt="image" src="https://github.com/user-attachments/assets/af7695ae-6675-492c-bfc6-c76e6324ad23" />
 
-## modéliser trancher imprimer
-
-### modéliser 
-
-Le plus difficile pour moi ; l'impression est de plus en plus offerte comme un service de plus en plus courant ; les objets modélisés sont décrits par un maillage de petits triangles dans un fichier [STL](https://firstmold.com/fr/tips/stl-files/)
-
-<img width="600" height="519" alt="image" src="https://github.com/user-attachments/assets/2a0ae677-592e-42bb-9b7c-47a40782b18d" />
-
-[différences entre l'achat d'une imprimante 3D et le service d'impression 3D](https://fr.rs-online.com/web/content/blog-discovery/conception-electronique/achat-imprimante-3d-vs-service-impression-3d)
-
-à compléter gcode ...
-
-<img width="563" height="351" alt="image" src="https://github.com/user-attachments/assets/7635785a-a7d0-4d86-b7e2-f178baf3c4b8" />
-
-### Création et exportation de fichiers  
-
-<img width="242" height="218" alt="image" src="https://github.com/user-attachments/assets/ba47f600-d626-425e-858b-c9c43855bbff" />
-
-[Documentation](https://firstmold.com/fr/tips/stl-files/): 
-
-SolidworksLes logiciels de modélisation 3D : les plus utilisés par les ingénieurs et les professionnels de la modélisation 3D. Fournit des fonctionnalités avancées telles que des simulations et des analyses intégrées pour tester les conceptions avant l'impression. Fournit des options d'exportation STL complètes, comme le contrôle du format (ASCII ou binaire) et de la résolution.
-
-Tinkercad: Interface "glisser-déposer" pour faciliter la création de modèles 3D. Convient aux débutants et aux enseignants qui n'ont pas d'expérience préalable en matière de conception. Exportation directe au format STL.
-
-Fusion 360 : un outil populaire pour la CAO 3D, la FAO et l'IAO, est utile pour la conception de produits et l'ingénierie. Il offre de solides fonctions de modélisation, telles que la sculpture et la conception paramétrique.
-
-Outre ces options, plusieurs autres outils de CAO, dont FreeCAD, SketchUp et Blender, sont également capables d'exporter des fichiers STL."
 
 # Reférences
 
