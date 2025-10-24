@@ -20,6 +20,8 @@ pour les ordinateurs sous Linux ; recopier l'application sur le PC ( j'utilise U
 
 ## choisir une imprimante
 
+TINA2 est considérée comme faisant partie de Ultimaker
+
 <img width="655" height="451" alt="image" src="https://github.com/user-attachments/assets/f853e22b-af42-42fa-8e03-cd42b82a8e8e" />
 
 prendre dans la liste TINA2 si vous voulez imprimer au Repair Café
