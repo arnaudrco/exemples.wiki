@@ -31,7 +31,7 @@ prendre dans la liste TINA2 si vous voulez imprimer au Repair Café
 
 ## choisir les préférences
 
-cocher la case "découpage automatique"
+Je n'ai pas trouvé facilement le bouton ; cocher la case "découpage automatique" ; il faut juste attendre la fin du tranchage ("slice")
 
 <img width="417" height="211" alt="image" src="https://github.com/user-attachments/assets/29e20e80-62de-4217-bb74-4efd7a67dd68" />
 
