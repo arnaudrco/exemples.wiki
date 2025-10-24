@@ -1,5 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+# Simulation 
+
+La simulation de schémas électronique est étonnante de rapidité ; j'ai commencé par les exemples fournis avec le logiciel comme cet [amplificateur 100 W](https://github.com/arnaudrco/exemples/blob/main/LTSpice/100W.asc)
+
+<img width="756" height="500" alt="Capture d’écran 2025-06-09 160642" src="https://github.com/user-attachments/assets/20c59fbb-208e-4947-9c01-e75ac1ec1e55" />
+
+
+# Simulation d'une alimentation à découpage
+
+<img width="666" height="375" alt="alimentation" src="https://github.com/user-attachments/assets/0b5bc6e3-1b80-481d-b5ed-f63fb5025c9c" />
+
+
 # simulation d'un détecteur de métaux
 
 Un detecteur de métaux n'est pas facile à réaliser soi même ; voici un exemple de réalisation d'une "poêle a frire" avec un simple circuit logique très peu coûteux ; en avant pour la simulation
