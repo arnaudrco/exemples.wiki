@@ -5,7 +5,7 @@
 Pour faire apparaître un signal dans la fenêtre de simulation, il faut:
     - lancer la simulation,
     - activer la fenêtre de schéma (en cliquant dans une zone vide du schéma)
-    8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)- sélectionner un "net" sur le schéma (tu dois voir un symbole de type "probe", en rouge).
+    - sélectionner un "net" sur le schéma (tu dois voir un symbole de type "probe", en rouge).
     - Le signal correspondant doit apparaitre dans la fenêtre ".raw".
     - ... sélectionne tous les nets que tu souhaites voir.
 Et pense à sauvegarder la conf de simu:
