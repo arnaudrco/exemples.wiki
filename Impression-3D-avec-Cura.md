@@ -19,7 +19,12 @@ prendre dans la liste TINA2 si vous voulez imprimer au Repair Café
 <img width="453" height="171" alt="image" src="https://github.com/user-attachments/assets/b7c7977e-d036-4243-af65-661cf4847b85" />
 
 
-## 
+## choisir les préférences
+
+cocher la case "découpage automatique"
+
+<img width="417" height="211" alt="image" src="https://github.com/user-attachments/assets/29e20e80-62de-4217-bb74-4efd7a67dd68" />
+
 
 # Autres logiciels
 
