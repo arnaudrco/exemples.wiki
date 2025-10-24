@@ -13,6 +13,15 @@ A partir du composant ( LTxxx)
 
 <img width="666" height="375" alt="alimentation" src="https://github.com/user-attachments/assets/0b5bc6e3-1b80-481d-b5ed-f63fb5025c9c" />
 
+# Simulation d'un oscillateur
+Le schéma est dans les exemples "education"
+
+<img width="460" height="386" alt="colpits2" src="https://github.com/user-attachments/assets/a5199f3c-6f1d-4cb0-aa42-ad0aab47dbf7" />
+
+En appuyant sur simulation > run
+
+<img width="400" height="403" alt="colpits" src="https://github.com/user-attachments/assets/48ec1603-d69a-47c0-a9d9-c6281d91be34" />
+
 
 # simulation d'un détecteur de métaux
 
