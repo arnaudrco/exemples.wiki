@@ -4,6 +4,11 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 # Cura
 
+Il y a beaucoup de logiciels prenant un objet dessiné pour l'envoyer en un code(gcode) compréhensible pour une imprimante. J'aime bien utiliser Cura ; il a de nombreuses imprimantes préprogrammées
+
+<img width="307" height="164" alt="image" src="https://github.com/user-attachments/assets/a3313fc9-813e-472b-a034-239ca0d0a6ab" />
+
+
 ## installer Cura
 
 <img width="474" height="301" alt="image" src="https://github.com/user-attachments/assets/70b2ee8b-6df3-42ba-a816-022e292f256d" />
