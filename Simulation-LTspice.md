@@ -9,6 +9,8 @@ La simulation de schémas électronique est étonnante de rapidité ; j'ai comme
 
 # Simulation d'une alimentation à découpage
 
+A partir du composant ( LTxxx) 
+
 <img width="666" height="375" alt="alimentation" src="https://github.com/user-attachments/assets/0b5bc6e3-1b80-481d-b5ed-f63fb5025c9c" />
 
 
