@@ -57,13 +57,15 @@ Passe bas d'ordre 1 pour ne garder que les fréquences audibles sous 20 KHz# Mon
 
 http://schema-montage-electronique.blogspot.com/2012/09/un-detecteur-de-metaux-tres-sensible.html
 
+# Simulation sous LTSpice
+
 Simulation sous LTSpice réalisée par Etienne du Repair Café d'Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/179235423-2dede77b-be4b-40c9-91a4-f446927ebc59.png)
 
-# Utilisation 
+# Utilisation des bibliothèques de composants
 
-
+bibliothèque et [analyseur ICI](https://github.com/arnaudrco/exemples/blob/main/LTSpice/Analyseur.zip) 
 
 Pour faire apparaître un signal dans la fenêtre de simulation, il faut:
 * lancer la simulation,
