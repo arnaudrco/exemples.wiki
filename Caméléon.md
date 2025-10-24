@@ -57,7 +57,7 @@ R + B + V = 1
 
 Nous allons avoir un nombre limité de couleurs soigneusement choisies !
 
-Présentation sur https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf
+Présentation sur [Montages caméleon avec 3 méthodes de colorimétrie](https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf)
 
 1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
