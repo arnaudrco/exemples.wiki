@@ -4,7 +4,7 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 # Cura
 
-Il y a beaucoup de logiciels prenant un objet dessiné pour l'envoyer en un code(gcode) compréhensible pour une imprimante. J'aime bien utiliser Cura ; il a de nombreuses imprimantes préprogrammées
+Il y a beaucoup de logiciels prenant un objet dessiné (en format STL généralementà pour l'envoyer en un code (format GCODE) compréhensible pour une imprimante. J'aime bien utiliser Cura ; il a de nombreuses imprimantes préprogrammées comme notre notre imprimante jouet [TINA2](https://github.com/arnaudrco/festisol/wiki/Imprimante-3D-jouet-TINA2)
 
 <img width="307" height="164" alt="image" src="https://github.com/user-attachments/assets/a3313fc9-813e-472b-a034-239ca0d0a6ab" />
 
