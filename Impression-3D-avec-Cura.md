@@ -8,6 +8,11 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 <img width="474" height="301" alt="image" src="https://github.com/user-attachments/assets/70b2ee8b-6df3-42ba-a816-022e292f256d" />
 
+pour les ordinateurs sous Linux ; recopier l'application sur le PC ; cocher "executable" après un clic droit sur les propriétés du fichier UltiMaker-Cura-5.10.2-linux-X64.AppImage
+
+<img width="549" height="321" alt="image" src="https://github.com/user-attachments/assets/b5d2af1e-31a6-4f53-88e8-11fbe0ff19c0" />
+
+
 ## choisir une imprimante
 
 <img width="655" height="451" alt="image" src="https://github.com/user-attachments/assets/f853e22b-af42-42fa-8e03-cd42b82a8e8e" />
