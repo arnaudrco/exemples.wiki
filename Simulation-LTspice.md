@@ -2,6 +2,8 @@
 
 # Utilisation 
 
+
+
 Pour faire apparaître un signal dans la fenêtre de simulation, il faut:
 * lancer la simulation,
 * activer la fenêtre de schéma (en cliquant dans une zone vide du schéma)
@@ -14,6 +16,7 @@ Et pense à sauvegarder la conf de simu:
 
 Ci joint un exemple avec le Dview.
 
+<img width="980" height="337" alt="image" src="https://github.com/user-attachments/assets/8c4aa1e6-0587-470a-bd61-b47423df9719" />
 
 Note : (la fenêtre active a un cadre bleu plus foncé, la fenêtre inactive a un cadre bleu pâle)
 
