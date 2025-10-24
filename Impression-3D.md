@@ -4,7 +4,7 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D)[ Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D),
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
-[programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) 
+[programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) et envoyer le sur l’imprimante avec [CURA](https://github.com/arnaudrco/exemples/wiki/Impression-3D-avec-Cura)
 
 # Table ronde du [25 octobre 2025](https://github.com/arnaudrco/visio/wiki/Animations-2025#table-ronde-samedi-25-octobre-2025-impression-3d) 
 
