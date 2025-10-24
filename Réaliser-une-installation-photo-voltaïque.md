@@ -6,6 +6,14 @@ Avec un simple panneau de récupération, il est possible de réduire sa consomm
 
 ![image](https://user-images.githubusercontent.com/90700891/234210717-5b6f5959-4a94-4fc5-b290-5d7fcddb1635.png)
 
+# Réduire sa consommation électrique
+
+montage d'un panneau solaire chez Claudine
+
+Commentaire de Fred : il faut tuer les bactéries 1 fois par semaine seulement. Donc baisser la température moyenne sur 1 semaine permet beaucoup moins de perte thermique (même becs isolé). Perso en chauffant tous les 2 ou 3 j ça marche super depuis 10 ans. Mais les pertes restent supérieures à ma conso. Je reste persuadé que la meilleure solution est le CEI (chauffe-eau électrique instantané) ou au pire un petit ballon de 10L à allumer 20mn avant la douche, qui chauffe en 2kW 20mn et dont on va consommer quasi toute l'eau qu'on stockera froide. Quasi 0 perte. Et un chauffe-eau électrique instantané de 2 ou 3kW pour les lavabos
+
+# micro onduleur
+
 Essai d'un panneau 230 W de Christophe à Orsay avec un micro onduleur branché sur une rallonge
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4d265311-21b5-4e4d-9d99-ade39464c309)
