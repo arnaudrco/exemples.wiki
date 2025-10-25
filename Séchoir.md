@@ -27,6 +27,17 @@ Il est fait avec :
 
 Les pieds ont une embase additionnelle qui peut se tourner autour de leur axe de fixation, ce qui permet d'adapter la largeur du séchoir aux dimensions de la table faisant office de support.
 
+# Premiers essais
+
+<img width="177" height="177" alt="image" src="https://github.com/user-attachments/assets/a5c4ccd0-ee47-46eb-ac83-92ae6ace95f2" />
+
+
+j'ai demandé à José son efficacité par rapport à un tancarville ou un séchoir à air chaud moins écologique.
+
+Effectivement, le haut du tancarville fonctionne également, à ceci près, que le pull est marqué là où il repose sur les fils du plateau.
+C'est pour cela que mon épouse m'a demandé de faire ce séchoir.
+Quant à l'air chaud, c'est plus rapide, plus cher, mais comme j'ai fait, en laissant circuler l'air, le pull se débrouille avec ce qu'il a 🙂!
+
 Pages connexes :
 *  [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
 *  [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
