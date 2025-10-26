@@ -10,6 +10,17 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
     F6 calcul le rendu
     F7 impression 3D
 
+# Réaliser une épaulette 
+
+<img width="252" height="233" alt="image" src="https://github.com/user-attachments/assets/4eddce4c-d747-4783-89a6-5ebfb24636ed" />
+
+
+Christine a apporté un mannequin
+
+
+<img width="239" height="187" alt="image" src="https://github.com/user-attachments/assets/dd9bd56c-0f03-4379-a8c6-409a24401f0d" />
+
+
 # [Théorie des ensembles](https://github.com/anumby-source/jouets/wiki/Math#th%C3%A9orie-des-ensembles)
 
 Pour ceux qui aiment la [Théorie des ensembles](https://github.com/anumby-source/jouets/wiki/Math#th%C3%A9orie-des-ensembles)
