@@ -315,6 +315,8 @@ serial_hull() { cube(10,center=true) ; translate([10,0,0]) cube(10,center=true);
 
 ## extrusion
 
+Une vis semble compliquée à réaliser ? Je crée un cube, je le tourne de 360° en montant : c'est magique !
+
 <img width="198" height="165" alt="image" src="https://github.com/user-attachments/assets/6da9d4d8-8685-484c-8f51-76f6213d4679" />
 
    linear_extrude(10,twist=360) square(10,center=true);
