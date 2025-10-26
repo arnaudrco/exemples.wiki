@@ -6,6 +6,12 @@
 
 Beaucoup à faire ! Le vin est "le fruit de la vigne et du travail des hommes". Je demande à ceux qui connaissent le chasselas : Mildiou mosaïque a priori
 
+Je consulte [inra](http://ephytia.inra.fr/fr/C/6966/Vigne-Principaux-symptomes)
+
+<img width="907" height="365" alt="image" src="https://github.com/user-attachments/assets/9fab368c-f7f0-42f3-b305-b11eb7bf1436" />
+
+
+
 # Jardinières 
 
 Les insectes et les maladies envahissent les jardins. José adore les tomates. Les tuteurs sont réglables en hauteur jusqu'à 1.5 m. Voici quelques photos des jardinières de José
