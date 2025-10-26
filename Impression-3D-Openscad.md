@@ -22,8 +22,10 @@ il manque un embout pour le bras
 
 <img width="660" height="524" alt="image" src="https://github.com/user-attachments/assets/29120034-c55c-4f74-833c-508c94688ee8" />
 
-
 Je dessine une sphère et un cube
+
+<img width="283" height="184" alt="image" src="https://github.com/user-attachments/assets/5497accb-54d9-4ebb-be4d-4bd87d1ae60a" />
+
 
 rayon=10 ; sphere(r=rayon) ;
 translate([0,0,rayon / 2] ) cube([2 * rayon, 2 * rayon, 2 * rayon], center = true);
