@@ -4,7 +4,7 @@
 
 <img width="496" height="356" alt="image" src="https://github.com/user-attachments/assets/68f09b20-1b41-450d-8d4d-57a65144e455" />
 
-Beaucoup à faire ! Le vin est "le fruit de la vigne et du travail des hommes". Mildiou mosaïque a priori
+Beaucoup à faire ! Le vin est "le fruit de la vigne et du travail des hommes". Je demande à ceux qui connaissent le chasselas : Mildiou mosaïque a priori
 
 # Jardinières 
 
