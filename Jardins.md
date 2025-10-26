@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Vignes
+
+<img width="496" height="356" alt="image" src="https://github.com/user-attachments/assets/68f09b20-1b41-450d-8d4d-57a65144e455" />
+
+Beaucoup à faire ! Le vin est "le fruit de la vigne et du travail des hommes". Mildiou mosaïque a priori
+
 # Jardinières 
 
 Les insectes et les maladies envahissent les jardins. José adore les tomates. Les tuteurs sont réglables en hauteur jusqu'à 1.5 m. Voici quelques photos des jardinières de José
