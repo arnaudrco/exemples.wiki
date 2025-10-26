@@ -315,7 +315,7 @@ serial_hull() { cube(10,center=true) ; translate([10,0,0]) cube(10,center=true);
 
 ## extrusion
 
-<img width="673" height="480" alt="image" src="https://github.com/user-attachments/assets/0a935010-fced-4536-94c1-745c19bf3d48" />
+<img width="198" height="165" alt="image" src="https://github.com/user-attachments/assets/6da9d4d8-8685-484c-8f51-76f6213d4679" />
 
    linear_extrude(10,twist=360) square(10,center=true);
 
