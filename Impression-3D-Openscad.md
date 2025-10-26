@@ -309,16 +309,7 @@ Comment faire pour une collection d'objets ? j'utilise "children"
 
 <img width="408" height="329" alt="image" src="https://github.com/user-attachments/assets/db308890-f17a-4bf3-afee-112b7a068f7b" />
 
- module serial_hull()
-  {
-    // let i be the index of each of our children, but the last one
-    for(i=[0:$children-2])
-      hull() // we then create a hull between child i and i+1
-      {
-        children(i); 
-        children(i+1); // this shape is i in the next iteration!
-      }
-  }
+<img width="623" height="186" alt="image" src="https://github.com/user-attachments/assets/add7d653-ee61-44ca-a3e1-8da2dbf66694" />
 
 serial_hull() { cube(10,center=true) ; translate([10,0,0]) cube(10,center=true);translate([20,0,0]) sphere(10);translate([30,0,0]) cube(10,center=true);translate([40,0,0]) cube(10,center=true);};
 
