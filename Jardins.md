@@ -10,7 +10,9 @@ Je consulte [inra](http://ephytia.inra.fr/fr/C/6966/Vigne-Principaux-symptomes)
 
 <img width="907" height="365" alt="image" src="https://github.com/user-attachments/assets/9fab368c-f7f0-42f3-b305-b11eb7bf1436" />
 
+J'ai ma réponse
 
+<img width="599" height="569" alt="image" src="https://github.com/user-attachments/assets/2f8a2ca5-2b45-4036-b290-83a2b67e1e3c" />
 
 # Jardinières 
 
