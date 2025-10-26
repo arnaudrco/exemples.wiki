@@ -313,6 +313,13 @@ Comment faire pour une collection d'objets ? j'utilise "children"
 
 serial_hull() { cube(10,center=true) ; translate([10,0,0]) cube(10,center=true);translate([20,0,0]) sphere(10);translate([30,0,0]) cube(10,center=true);translate([40,0,0]) cube(10,center=true);};
 
+## aller plus loin
+
+[children](https://www.tridimake.com/2014/11/how-to-use-openscad-4-children-and.html?m=1)
+
+<img width="280" height="230" alt="image" src="https://github.com/user-attachments/assets/02ebe12e-4b8c-4060-b3eb-9657a951ebf9" />
+
+
 Voir plus [Impression](https://github.com/arnaudrco/exemples/wiki/Impression-3D)-3D
 
 
