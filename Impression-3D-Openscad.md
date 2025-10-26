@@ -14,9 +14,14 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
 
 <img width="252" height="233" alt="image" src="https://github.com/user-attachments/assets/4eddce4c-d747-4783-89a6-5ebfb24636ed" />
 
-Christine a apporté un mannequin, il manque un embout pour le bras
+Christine a apporté un mannequin, 
 
 <img width="239" height="187" alt="image" src="https://github.com/user-attachments/assets/dd9bd56c-0f03-4379-a8c6-409a24401f0d" />
+
+il manque un embout pour le bras
+
+<img width="660" height="524" alt="image" src="https://github.com/user-attachments/assets/29120034-c55c-4f74-833c-508c94688ee8" />
+
 
 Je dessine une sphère et un cube
 
