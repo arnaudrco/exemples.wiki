@@ -14,16 +14,19 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
 
 <img width="252" height="233" alt="image" src="https://github.com/user-attachments/assets/4eddce4c-d747-4783-89a6-5ebfb24636ed" />
 
-
-Christine a apporté un mannequin
+Christine a apporté un mannequin, il manque une épaulette
 
 <img width="239" height="187" alt="image" src="https://github.com/user-attachments/assets/dd9bd56c-0f03-4379-a8c6-409a24401f0d" />
 
-Avec une sphère et un cube
+Je dessine une sphère et un cube
 
-difference() { sphere(r=10) ;
-translate([0,0,5] ) cube([100, 100, 15], center = true);};
+rayon=10 ; sphere(r=rayon) ;
+translate([0,0,rayon / 2] ) cube([2 * rayon, 2 * rayon, 2 * rayon], center = true);
 
+Je fais la difference : 
+
+difference() {rayon=10 ; sphere(r=rayon) ;
+translate([0,0,rayon / 2] ) cube([2 * rayon, 2 * rayon, 2 * rayon], center = true);}
 
 # [Théorie des ensembles](https://github.com/anumby-source/jouets/wiki/Math#th%C3%A9orie-des-ensembles)
 
