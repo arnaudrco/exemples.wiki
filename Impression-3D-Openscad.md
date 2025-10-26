@@ -10,6 +10,17 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
     F6 calcul le rendu
     F7 impression 3D
 
+# Un bouton poussoir
+
+## vue de dessus
+
+<img width="368" height="260" alt="image" src="https://github.com/user-attachments/assets/17631879-48e2-45cf-b6db-b554aa5b4121" />
+
+## vue de dessous
+<img width="412" height="306" alt="image" src="https://github.com/user-attachments/assets/633efb96-6da7-47ec-8988-caa1c946b649" />
+
+code [ici](https://github.com/arnaudrco/exemples/blob/main/boutpouss.scad)
+
 # Réaliser une épaulette 
 
 <img width="252" height="233" alt="image" src="https://github.com/user-attachments/assets/4eddce4c-d747-4783-89a6-5ebfb24636ed" />
@@ -273,6 +284,43 @@ CadQuery est très similaire ; il se programme en Python
      pip install cadquery
 
 <img width="595" height="392" alt="image" src="https://github.com/user-attachments/assets/ef256976-d96e-4847-b9e4-c9c3719dfbdf" />
+
+# formes multiples
+
+## convexe
+
+Dessinons 3 objets
+
+<img width="252" height="293" alt="image" src="https://github.com/user-attachments/assets/b7036962-da56-4b11-a671-21f8e84aeacb" />
+
+cube(10,center=true);
+  translate([10,0,0] ) sphere(10);
+  translate([20,0,0]) cube(10,center=true);
+
+forme englobante ( convexe )
+
+<img width="304" height="272" alt="image" src="https://github.com/user-attachments/assets/65a9f10d-8c2d-4ac7-93f4-832de7e7fed7" />
+
+hull(){ cube(10,center=true);translate([10,0,0] ) sphere(10);translate([20,0,0]) cube(10,center=true); };
+
+## avec des enfants 
+
+Comment faire pour une collection d'objets ? j'utilise "children"
+
+<img width="408" height="329" alt="image" src="https://github.com/user-attachments/assets/db308890-f17a-4bf3-afee-112b7a068f7b" />
+
+ module serial_hull()
+  {
+    // let i be the index of each of our children, but the last one
+    for(i=[0:$children-2])
+      hull() // we then create a hull between child i and i+1
+      {
+        children(i); 
+        children(i+1); // this shape is i in the next iteration!
+      }
+  }
+
+serial_hull() { cube(10,center=true) ; translate([10,0,0]) cube(10,center=true);translate([20,0,0]) sphere(10);translate([30,0,0]) cube(10,center=true);translate([40,0,0]) cube(10,center=true);};
 
 Voir plus [Impression](https://github.com/arnaudrco/exemples/wiki/Impression-3D)-3D
 
