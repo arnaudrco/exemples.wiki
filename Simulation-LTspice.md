@@ -120,3 +120,13 @@ et les lib dans un répertoire que tu renseigneras dans le schéma par une direc
 
 Pour le numérique, on peut améliorer la fenêtre de simulation (type analyseur logique) avec des composants de type "dview".
 (= dview5, dview10, dview12) 
+
+# Autres projets
+
+## traceur de caractéristiques 
+
+traceur de caractéristiques sans désoudage des composants
+
+https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#oscillo-en-mode-xy--traceur-de-caract%C3%A9ristiques
+
+<img width="193" height="205" alt="image" src="https://github.com/user-attachments/assets/06d5d807-e412-43f9-b9c2-18f0427577d4" />
