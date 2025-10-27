@@ -307,7 +307,7 @@ forme englobante ( convexe )
 
 hull(){ cube(10,center=true);translate([10,0,0] ) sphere(10);translate([20,0,0]) cube(10,center=true); };
 
-## avec des enfants 
+## Utiliser des enfants 
 
 Comment faire pour une collection d'objets ? j'utilise "children"
 
