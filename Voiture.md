@@ -4,6 +4,17 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0848a1a3-552b-4834-89c8-7a4bfd7f7493)
 
+# Ruissellement d'eau
+
+Beaucoup de pluie et une voiture remplie d'eau à l'intérieur ? il faut démonter
+
+<img width="791" height="445" alt="image" src="https://github.com/user-attachments/assets/1061697e-8fa6-4e8f-a9b1-3a705f97e9df" />
+
+Il faut enlever la protection sous le capot en soulevant les vis plastiques
+
+<img width="143" height="142" alt="image" src="https://github.com/user-attachments/assets/ada62df7-af20-4c58-8947-2955b3e4d830" />
+
+
 # sonde OBD2 sur téléphone 
 
 Le code "1234" ouvre la connexion bluetooth. Les sondes "elm327 bluetooth android" sont économiques ; pas besoin de fil
