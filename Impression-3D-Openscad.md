@@ -12,6 +12,10 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
 
 # Un bouton poussoir
 
+Thierry n'a pas trouvé le bouton ressort pour réparer sa clé de voiture ; il existe des [boutons](https://www.thingiverse.com/thing:3594078) ; il manquait un ressort à réaliser soi-même  
+
+<img width="787" height="442" alt="image" src="https://github.com/user-attachments/assets/f8ad8393-1a92-459a-98df-93e3a4d61f41" />
+
 ## vue de dessus
 
 <img width="368" height="260" alt="image" src="https://github.com/user-attachments/assets/17631879-48e2-45cf-b6db-b554aa5b4121" />
