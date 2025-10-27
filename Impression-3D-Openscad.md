@@ -23,7 +23,7 @@ Thierry n'a pas trouvé le bouton ressort pour réparer sa clé de voiture ; il 
 ## vue de dessous
 <img width="412" height="306" alt="image" src="https://github.com/user-attachments/assets/633efb96-6da7-47ec-8988-caa1c946b649" />
 
-code [ici](https://github.com/arnaudrco/exemples/blob/main/boutpouss.scad)
+bouton poussoir pour remplacer l'appui en caoutchouc déchiré/tombé d'une coque de clé Dacia à 2 trous (modèle années 2010) : code [ici](https://github.com/arnaudrco/exemples/blob/main/boutpouss.scad)
 
 # Réaliser une épaulette 
 
