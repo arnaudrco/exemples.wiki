@@ -123,14 +123,11 @@ Pour le numérique, on peut améliorer la fenêtre de simulation (type analyseur
 
 # Sans simulation
 
-## traceur de caractéristiques 
+## [traceur de caractéristiques](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#oscillo-en-mode-xy--traceur-de-caract%C3%A9ristiques) 
 
 <img width="187" height="194" alt="image" src="https://github.com/user-attachments/assets/0bddaaec-cac2-4f9e-9b9b-8f0eea3f62c9" />
 
-
 traceur de caractéristiques sans désoudage des composants
-
-https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#oscillo-en-mode-xy--traceur-de-caract%C3%A9ristiques
 
 # [fiches de réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
 
