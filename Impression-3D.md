@@ -6,6 +6,18 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) et envoyer le sur l’imprimante avec [CURA](https://github.com/arnaudrco/exemples/wiki/Impression-3D-avec-Cura)
 
+Avez-vous réalisé des réparations à l’aide de pièces 3D ? Lors de la table ronde, nous étions nombreux à avoir des imprimantes personnelles : je note tous les projets pour partager et les rendre accessibles dans l’association.
+
+# molette
+
+Réparation d’une molette pour une chaudière avec une mini Prusa. 
+
+<img width="256" height="254" alt="image" src="https://github.com/user-attachments/assets/40bcf24b-2092-4417-a0a0-742fd2c4e1af" />
+
+# [bouton poussoir](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad#un-bouton-poussoir) pour clé de voiture
+
+<img width="368" height="260" alt="image" src="https://github.com/user-attachments/assets/5ff25702-55c3-4cd0-a690-0b543afaee07" />
+
 # Table ronde du [25 octobre 2025](https://github.com/arnaudrco/visio/wiki/Animations-2025#table-ronde-samedi-25-octobre-2025-impression-3d) 
 
 15h 17H salle des Muses
