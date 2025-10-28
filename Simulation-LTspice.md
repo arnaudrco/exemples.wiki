@@ -121,9 +121,12 @@ et les lib dans un répertoire que tu renseigneras dans le schéma par une direc
 Pour le numérique, on peut améliorer la fenêtre de simulation (type analyseur logique) avec des composants de type "dview".
 (= dview5, dview10, dview12) 
 
-# Autres projets
+# Sans simulation
 
 ## traceur de caractéristiques 
+
+<img width="187" height="194" alt="image" src="https://github.com/user-attachments/assets/0bddaaec-cac2-4f9e-9b9b-8f0eea3f62c9" />
+
 
 traceur de caractéristiques sans désoudage des composants
 
