@@ -49,7 +49,7 @@ Je fais la difference :
     difference() {rayon=10 ; sphere(r=rayon) ;
     translate([0,0,rayon / 2] ) cube([2 * rayon, 2 * rayon, 2 * rayon], center = true);}
 
-Je rajoute un pied : c'est facile de faire des vis ( voir plus bas )
+Le montage n'est pas stable si je rajoute un pied : c'est facile de faire des vis ( voir plus bas ) ou tarauder un trou aussi
 
 <img width="210" height="152" alt="image" src="https://github.com/user-attachments/assets/22719ae6-f716-44c6-8919-3dbf4c4b3202" />
 
