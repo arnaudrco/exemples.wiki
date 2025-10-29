@@ -42,12 +42,9 @@ niveau 5 : système ; éco-système, intelligence artificielle , serveur, domoti
 
 l’atelier est maintenant transféré aux Muses
 
-<div class="figure">
+<img width="793" height="1058" alt="image" src="https://github.com/user-attachments/assets/4b346238-8b14-4f54-97e2-03ff59b30071" />
 
-[[File:https://github.com/arnaudrco/exemples/blob/main/affiche.png|affiche]]
-
-</div>
-Amusez vous à monter des jouets ! Vous trouverez dans [https://github.com/anumby-source/jouets/wiki jouets] les fichiers pdf avec des explications sur les montages et les [https://github.com/arnaudrco/exemples codes]
+Amusez-vous à monter des jouets ! Vous trouverez dans [https://github.com/anumby-source/jouets/wiki jouets] les fichiers pdf avec des explications sur les montages et les [https://github.com/arnaudrco/exemples codes]
 
 Pages connexes : 1. [https://github.com/arnaudrco/exemples/wiki/Proto-204 Proto 204] 1. [[#Exemples|Exemples]] * [https://github.com/anumby-source/jouets/wiki Jouets pour petits et grands] * [https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit Jouets pour petits] * [https://github.com/arnaudrco/exemples/wiki/Jeux-anciens Jouets arduino] * [https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets Réparation de jouets] * [https://github.com/arnaudrco/exemples/wiki/Telephone-portable Réparation de smartphone] * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque Photovoltaïque] * [https://github.com/arnaudrco/exemples/wiki/Eolienne Eolienne] * [https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire Tournesol : Commande de cellule solaire] * [https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC Logiciels libres] * [https://github.com/arnaudrco/exemples/wiki/Domotique Domotique / Énergie / Objets connectés] * [https://github.com/arnaudrco/exemples/wiki/Piscine Piscine] * [https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager Electroménager] * [https://github.com/arnaudrco/exemples/wiki/Escape-Game Escape Game] * [https://github.com/arnaudrco/exemples/wiki/Tour-PC Tour PC] * [https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique Installation électrique]
 
