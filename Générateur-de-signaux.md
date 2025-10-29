@@ -8,6 +8,12 @@ réalisation sans soudure
 
 <img width="496" height="397" alt="image" src="https://github.com/user-attachments/assets/88fb389b-f2ff-42f5-aa06-9ab491fb13c7" />
 
+Brochage
+
+<img width="258" height="250" alt="image" src="https://github.com/user-attachments/assets/694bec63-8339-4483-ac00-326b5081d513" />
+
+Réalisation sur planche sans soudure
+
 
 ## Générateur de basses fréquences
 
