@@ -2,7 +2,12 @@
 
 # Générateur de signaux
 
-## Générateur 
+Il existe des générateurs de signaux dans le commerce ; comment réaliser pour encore moins cher un générateur avec de multiples sorties ? J'ai regardé avec un circuit comme ICL8038 
+
+<img width="563" height="300" alt="image" src="https://github.com/user-attachments/assets/17275f93-d9a5-4950-9c1c-cca76f3e3119" />
+
+
+## Générateur sans soudure
 
 réalisation sans soudure
 
