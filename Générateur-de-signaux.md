@@ -34,7 +34,9 @@ Réalisation  avec soudure
 
 <img width="524" height="440" alt="image" src="https://github.com/user-attachments/assets/0cc1c892-c2cf-4fa4-b1f8-2bd2efd10752" />
 
-Réalisation sur planche sans soudure
+Réalisation sur planche sans soudure : je peux en monter 3 sur la même plaque !
+
+<img width="607" height="751" alt="image" src="https://github.com/user-attachments/assets/a82d59b0-7d28-4b2a-b292-4910e6b55f00" />
 
 ## Générateur de basses fréquences
 
