@@ -8,13 +8,18 @@ Il existe des générateurs de signaux dans le commerce ; comment réaliser pour
 
 ## Générateur sans soudure
 
-Le circuit ICL8038 coûte une dizaine de centimes 
+Le circuit [ICL8038](https://www.eleccircuit.com/mini-function-generator-circuit-using-icl8038/) coûte une dizaine de centimes 
 
 <img width="563" height="300" alt="image" src="https://github.com/user-attachments/assets/17275f93-d9a5-4950-9c1c-cca76f3e3119" />
 
 réalisation sans soudure en ajoutant une capacité et des résistances
 
 <img width="496" height="397" alt="image" src="https://github.com/user-attachments/assets/88fb389b-f2ff-42f5-aa06-9ab491fb13c7" />
+
+le circuit monte jusqu'à 300 KHz. La fréquence f :
+
+<img width="215" height="67" alt="image" src="https://github.com/user-attachments/assets/7b5cc521-8b97-4e66-b1cc-ebece53e40e8" />
+
 
 Brochage
 
