@@ -6,10 +6,9 @@
 
 Article [3D ICI](https://www.repaircafe-orsay.org/table-ronde-impression-3d/) un samedi après midi.
 
-Attention : L'atelier a déménagé aux Muses
+L'atelier 204 a déménagé aux Muses depuis octobre 2024.
 
 ![image](https://github.com/user-attachments/assets/fa12ee9b-0035-442c-8a0f-397b6935551a)
-
 
 1. [Ateliers](#Ateliers)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
@@ -39,11 +38,11 @@ Attention : L'atelier a déménagé aux Muses
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 ***
 
-Dans le proto 204 la partie garage pour le travail du bois et le stockage de matériel informatique à donner avec Corinne, Adja et Jean-Marc
+Dans le prototypage la partie garage pour le travail du bois et le stockage de matériel informatique à donner avec Corinne, Adja et Jean-Marc
 
 ![image](https://user-images.githubusercontent.com/90700891/225347885-490badee-0af0-477d-8ad7-5518688bdd61.png)
 
-L'affiche à l'entrée du Proto 204
+L'affiche à l'entrée du Proto
 
 ![image](https://user-images.githubusercontent.com/90700891/189484797-8dfc72bd-afca-4fe2-b746-b5dbc6412581.png)
 
@@ -53,7 +52,7 @@ Les ateliers sont logés le long de l'Yvette au Proto 204 Faculté d'Orsay 204 R
 ![image](https://user-images.githubusercontent.com/90700891/189873489-57a8205a-d51c-4c2a-a2a4-c31596c1507e.png)
 ![image](https://user-images.githubusercontent.com/90700891/190842982-6e7070ac-034b-428f-9f50-10ce02dfa58d.png)
 
-Ateliers numériques : Venez découvrir l'atelier du repair café au proto 204. Apportez votre ordinateur portable pour découvrir l'utilisation de logiciels libres. Vous pourrez repartir avec les nouveaux montages que vous aurez créés en participant à des commandes groupées. Nous proposons des ateliers numériques pour monter des petits projets à partir de composants économiques, sans développer de code"
+Ateliers numériques : Venez découvrir les ateliers du repair café aux Muses. Apportez votre ordinateur portable pour découvrir l'utilisation de logiciels libres. Vous pourrez repartir avec les nouveaux montages que vous aurez créés en participant à des commandes groupées. Nous proposons des ateliers numériques pour monter des petits projets à partir de composants économiques, sans développer de code"
 
 
 Ateliers textile : chemises, pulls, tee-shirts, pantalons, jupes, vestes, serviettes... Venez réparer avec nous vos objets textiles ! Vous trouverez au proto 204 une machine à coudre, du matériel de réparation (boutons de rechange, fils et aiguilles...) et des compétences si vous avez besoin d'aide. Et pourquoi pas customiser... ou créer à partir de vieux tissus ? 
