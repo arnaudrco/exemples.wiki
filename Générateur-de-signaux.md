@@ -25,8 +25,11 @@ Brochage
 
 <img width="258" height="250" alt="image" src="https://github.com/user-attachments/assets/694bec63-8339-4483-ac00-326b5081d513" />
 
-Réalisation sur planche sans soudure
+Réalisation  avec soudure
 
+<img width="524" height="440" alt="image" src="https://github.com/user-attachments/assets/0cc1c892-c2cf-4fa4-b1f8-2bd2efd10752" />
+
+Réalisation sur planche sans soudure
 
 ## Générateur de basses fréquences
 
