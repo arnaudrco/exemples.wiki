@@ -12,7 +12,7 @@ Le circuit ICL8038 coûte une dizaine de centimes
 
 <img width="563" height="300" alt="image" src="https://github.com/user-attachments/assets/17275f93-d9a5-4950-9c1c-cca76f3e3119" />
 
-réalisation sans soudure
+réalisation sans soudure en ajoutant une capacité et des résistances
 
 <img width="496" height="397" alt="image" src="https://github.com/user-attachments/assets/88fb389b-f2ff-42f5-aa06-9ab491fb13c7" />
 
