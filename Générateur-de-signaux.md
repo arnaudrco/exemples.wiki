@@ -20,6 +20,11 @@ le circuit monte jusqu'à 300 KHz. La fréquence f :
 
 <img width="215" height="67" alt="image" src="https://github.com/user-attachments/assets/7b5cc521-8b97-4e66-b1cc-ebece53e40e8" />
 
+Valeur de la capacité C1
+* 1Hz – 100Hz	1uF
+* 100Hz-1KHz	0.1uF
+* 1KHz-10KHz	0.01uF
+* 10KHz-100KHz	0.001uF
 
 Brochage
 
