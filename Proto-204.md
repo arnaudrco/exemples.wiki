@@ -4,7 +4,7 @@
 
 <img width="960" height="658" alt="image" src="https://github.com/user-attachments/assets/265ade50-91b2-4d95-82a0-7d4686c12fd2" />
 
-Animation [3D](https://www.repaircafe-orsay.org/table-ronde-impression-3d/) samedi après midi
+Article [3D ICI](https://www.repaircafe-orsay.org/table-ronde-impression-3d/) un samedi après midi.
 
 Attention : L'atelier a déménagé aux Muses
 
