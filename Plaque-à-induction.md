@@ -31,6 +31,11 @@ Une des plaques ne fonctionne plus
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/de4959e9-9921-40d6-9589-675b376bdd42)
 
+## tester les transistors
+
+[Fiche repaircafeparis](https://www.academie.repaircafeparis.fr/index.php/reparer/electromenager/reparer-cuisine/44-plaques-de-cuisson/183-rca-89-une-plaque-a-induction-avec-un-transistor-defaillant) 
+
+<img width="1233" height="628" alt="image" src="https://github.com/user-attachments/assets/0504ddf5-28dd-46ad-9126-a6cd3a7e0346" />
 
 
 # Sauver ma plaque à induction
