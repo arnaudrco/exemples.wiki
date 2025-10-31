@@ -105,7 +105,6 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL Afficheur-LVGL]
 * [https://github.com/arnaudrco/exemples/wiki/servomoteurs Actionneurs]
 * [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures Instruments]
-* [https://github.com/anumby-source/raspberry-pico/wiki Processeur]
 * [https://github.com/anumby-source/raspberry-pico/wiki Controleur]
 
 <span id="autres-projets"></span>
