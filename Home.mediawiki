@@ -22,6 +22,8 @@ Vous allez me répondre que vous n’y connaissez rien, que c’est trop compliq
 <span id="wiki-reparation"></span>
 = wiki de la réparation =
 
+Le site contient plus de 300 fiches ; certaines sont plus orientées sur des réalisations de projets de réparateurs ; découvrez en quelques unes au fil de votre lecture et venez au repair café pour réparer, apprendre et partager.
+
 <span id="fiches"></span>
 == Fiches ==
 
