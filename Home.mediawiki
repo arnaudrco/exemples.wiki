@@ -4,9 +4,6 @@
 
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/6f6e1e24-cfca-4c0d-b578-dd81a6d80122" />
 
-<img width="1726" height="160" alt="image" src="https://github.com/user-attachments/assets/9c6ce1d7-43ac-437e-8523-0801f24c83f6" />
-
-
 __TOC__
 
 Découvrez le [https://github.com/arnaudrco/exemples/wiki/Proto-204 Proto], l’[https://github.com/arnaudrco/exemples/wiki/Atelier-Textile Atelier-Textile]…
