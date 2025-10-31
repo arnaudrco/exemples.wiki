@@ -87,13 +87,9 @@ Corinne, Erno et Madeleine au Proto
 
 Nous voulons développer des formations aux Muses, des cours de couture au Proto et une Repair Académie à Gometz. Corinne, Erno et Madeleine de l'association FILATATI sont venues au Proto 204 avec plein d'idées de cours sur les ourlets, des réparations ornementales et des créations "wabi sabi"
 
-
-![image](https://github.com/arnaudrco/festisol/assets/90700891/587b033d-0ea5-45e9-9a95-8625343eaa3d)
-
 https://www.repaircafe-orsay.org/reparations-et-rayonnement/
 
 # référence
-
 
 https://www.mjctati.fr/club-filatati/
 
