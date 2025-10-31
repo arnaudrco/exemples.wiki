@@ -8,7 +8,7 @@ Il existe des générateurs de signaux dans le commerce ; comment réaliser pour
 
 ## Générateur sans soudure
 
-Le circuit [ICL8038](https://www.eleccircuit.com/mini-function-generator-circuit-using-icl8038/) coûte une dizaine de centimes 
+Le circuit [ICL8038](https://www.eleccircuit.com/mini-function-generator-circuit-using-icl8038/) coûte quelques dizaines de centimes 
 
 <img width="563" height="300" alt="image" src="https://github.com/user-attachments/assets/17275f93-d9a5-4950-9c1c-cca76f3e3119" />
 
