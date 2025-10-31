@@ -78,6 +78,25 @@ Finies !
 
 ![image](https://user-images.githubusercontent.com/90700891/217850040-7f2f5c3f-9b4d-4962-a222-46277d4e4bf7.png)
 
+# Couture 
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/72cf8405-9bd8-4c77-a1ef-2c13d424d2ab)
+
+Corinne, Erno et Madeleine au Proto 
+
+
+Nous voulons développer des formations aux Muses, des cours de couture au Proto et une Repair Académie à Gometz. Corinne, Erno et Madeleine de l'association FILATATI sont venues au Proto 204 avec plein d'idées de cours sur les ourlets, des réparations ornementales et des créations "wabi sabi"
+
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/587b033d-0ea5-45e9-9a95-8625343eaa3d)
+
+https://www.repaircafe-orsay.org/reparations-et-rayonnement/
+
+# référence
+
+
+https://www.mjctati.fr/club-filatati/
+
 
 Pages connexes :
 1. [Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre)
