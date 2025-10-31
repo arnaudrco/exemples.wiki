@@ -121,13 +121,6 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e Robot éclairé Festisol 2021]
 
 
-<span id="affiche-de-latelier-mjc"></span>
-= Affiche de l’atelier MJC =
-
-l’atelier est maintenant transféré aux Muses
-
-<img width="793" height="1058" alt="image" src="https://github.com/user-attachments/assets/4b346238-8b14-4f54-97e2-03ff59b30071" />
-
 Amusez-vous à monter des jouets ! Vous trouverez dans [https://github.com/anumby-source/jouets/wiki jouets] les fichiers pdf avec des explications sur les montages et les [https://github.com/arnaudrco/exemples codes]
 
 
