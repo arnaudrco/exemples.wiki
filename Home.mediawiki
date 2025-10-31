@@ -111,20 +111,12 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 == autres projets ==
 
 # [https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet Zéro déchet]
-# [https://github.com/arnaudrco/exemples/wiki/Derniers-projets Derniers projets]
-# [https://github.com/arnaudrco/visio/wiki/Visio Visio]
-
-# [https://github.com/arnaudrco/exemples/wiki/Capteurs Capteurs]
-# [https://github.com/arnaudrco/exemples/wiki/Les-afficheurs Afficheurs]
-# [https://github.com/arnaudrco/exemples/wiki/servomoteurs Actionneurs]
-# [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures Instruments]
 # [https://github.com/anumby-source/raspberry-pico/wiki Processeur]
 # [https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet Zéro déchet]
 # [https://github.com/arnaudrco/exemples/wiki/Derniers-projets Derniers projets]
 # [https://github.com/arnaudrco/visio/wiki/Visio Visio]
 # [https://github.com/arnaudrco/visio/wiki/Video Video]
 # [https://github.com/arnaudrco/exemples/wiki/Archives Archives]
-
 * [https://github.com/anumby-source/RobotServiceJeunesse2023/wiki Robot Service Jeunesse 2023]
 * [https://github.com/anumby-source/RobotServiceJeunesse2022/wiki Robot Service Jeunesse 2022]
 * [https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021 Robot tournesol Festisol 2021]
