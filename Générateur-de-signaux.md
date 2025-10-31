@@ -34,7 +34,7 @@ Réalisation  avec soudure
 
 <img width="524" height="440" alt="image" src="https://github.com/user-attachments/assets/0cc1c892-c2cf-4fa4-b1f8-2bd2efd10752" />
 
-Réalisation sur planche sans soudure ; pensez à mettre un strap entre les broches ( cercle rouge ) ; je peux en monter 3 sur la même plaque !
+Réalisation sur planche sans soudure ; pensez à mettre un strap entre les broches ( cercle rouge ) ; j'ai remplacé la résistance de 10 Ko par un petit buzzer ( en haut à gauche ) ; avec 10 nF j'ai un son audible autour 1 KHz ;je peux en monter 3 sur la même plaque !
 
 <img width="676" height="739" alt="image" src="https://github.com/user-attachments/assets/4c6d9b68-29c4-4181-a892-1f3ed35a3a9b" />
 
