@@ -6,7 +6,7 @@ Pour la réparation des cartes
 * rechercher sur internet des schémas
 * les schémas sont souvent très similaires 
 
-certains circuits sont simulés sous LTspice ou pour des circuits avec peu de composants dessinez votre schéma et réalisez la simulation 
+En suivant le schéma, cela m'a aidé à réparer ; certains circuits sont simulés sous LTspice ou pour des circuits avec peu de composants, dessinez votre schéma et réalisez la simulation 
 
 
 # Simulation 
