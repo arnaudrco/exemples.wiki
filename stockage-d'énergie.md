@@ -4,6 +4,10 @@
 
 Les [batteries](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie) de certains appareils ont 6 éléments 3,7 V soit 22,2 V (6S) 
 
+## alimentation 220 V
+
+<img width="1200" height="602" alt="image" src="https://github.com/user-attachments/assets/eecf4097-4a8d-4b6f-89c3-8334d7e68205" />
+
 ## connecteur fort courant XT90
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/1987b714-42cd-4f9b-bd82-626909f3abbf" />
