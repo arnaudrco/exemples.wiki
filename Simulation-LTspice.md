@@ -2,8 +2,8 @@
 
 Pour la réparation des cartes 
 
-* reperer les circuits intégrés 
-* rechercher sur internet des schémas
+* Repérer les circuits intégrés 
+* rechercher sur internet les schémas associés
 * les schémas sont souvent très similaires 
 
 En suivant le schéma, cela m'a aidé à réparer ; certains circuits sont simulés sous LTspice ou pour des circuits avec peu de composants, dessinez votre schéma et réalisez la simulation 
