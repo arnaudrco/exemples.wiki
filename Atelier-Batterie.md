@@ -4,14 +4,24 @@ Les batteries électriques sont de plus en plus présentes dans notre quotidien.
 
 # Equilibrage des charges par BMS
 
-une batterie au lithium mal équilibrée est souvent la cause d'une recharge insuffisante
+une batterie au lithium mal équilibrée est souvent la cause d'une recharge insuffisante ; chaque élément doit avoir une tension minimale et maximale ; un connecteur (cercle rouge) fournit cette information à une électronique de contrôle BMS
 
-<img width="502" height="453" alt="image" src="https://github.com/user-attachments/assets/6f050e64-dce6-4044-a5ae-633513015341" />
+<img width="502" height="453" alt="image" src="https://github.com/user-attachments/assets/255e0e77-528f-443d-beaa-5614a5ccbb6c" />
 
 j'ai réalisé le montage pour une batterie
 
 <img width="1106" height="563" alt="image" src="https://github.com/user-attachments/assets/c08028d1-7bb0-46e7-aa78-39848758472f" />
 
+## électronique de contrôle
+
+[source](https://zendure.fr/) 
+
+● Surveillance des cellules de la batterie : Le BMS mesure à tout moment la tension, le courant et la température de chaque cellule de la batterie. Cela permet de s’assurer que toutes les valeurs restent dans les limites autorisées et que la sécurité n’est pas remise en cause. En cas d'écart de ces valeurs, le BMS peut réagir et prendre des mesures correctives en conséquence.
+    ● Contrôle de la charge et de la décharge : Le BMS ne se contente pas de contrôler, mais commande également le processus de charge et de décharge. Cela permet d'éviter la surcharge ou la [décharge extrême](https://fr.zendure.com/blogs/news/batterie-trop-dechargee) des cellules de la batterie et d'adapter la charge de façon optimale à l'utilisation. Une charge et une décharge sous contrôle prolongent la durée de vie de la batterie et assurent la sécurité.
+    ● Équilibrage des cellules (ou balancing) : Une batterie comprend plusieurs cellules. Ces différentes cellules d'un pack de batteries présentent généralement des capacités et des états de charge différents. Ces états doivent être équilibrés. Le BMS s'en charge et assure l'équilibrage des tensions des cellules afin qu’elles soient toutes chargées et déchargées uniformément.
+    ● Gestion de la température : C’est bien connu qu’une batterie chauffe aussi bien pendant la charge que pendant la décharge. Le BMS surveille la température de la batterie (plage de fonctionnement : -40 °C à +85 °C) et active si nécessaire des systèmes de refroidissement ou de chauffage afin de maintenir la batterie dans des conditions de température optimales. Cela permet d'éviter la surchauffe et de garantir l'efficacité et la performance.
+    ● Fonctions de sécurité : Les risques de sécurité existent partout où il y’a du courant, comme les risques d'électrocution ou d'incendie. Le BMS détecte les erreurs, comme les courts-circuits, et peut alors prendre les mesures de protection appropriées. Il s'agit par exemple de déconnecter la batterie du système afin d'éviter tout dommage.
+    ● Evaluations et communication des données : Le BMS sert également d'interface pour la communication avec d'autres systèmes. Qu'il s'agisse de l'unité de commande du véhicule ou des chargeurs, le BMS d'une batterie permet de transmettre des données sur l'état de la batterie, l'état de charge, la capacité restante et les éventuels états d'erreur.
 
 # Formations Stockage de l’énergie électrique et batteries d’accumulateurs (Francis).
 
