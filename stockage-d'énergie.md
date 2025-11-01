@@ -1,5 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+# Onduleur 22 V
+
+Les [batteries](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie) de certains appareils ont 6 éléments 3,7 V soit 22,2 V (6S) 
+
+## connecteur fort courant XT90
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/1987b714-42cd-4f9b-bd82-626909f3abbf" />
+
+
 # Power Bank toutes tensions
 
 Les Power Bank ne fournissent qu'une seule tension de 5V sur USB ; les batteries de stockage utilisent très souvent des montages en séries d'éléments standards type 18650 ; un seul élément en panne et l'ensemble est en panne ; un simple convertisseur fait l'affaire pour avoir une tension réglable
