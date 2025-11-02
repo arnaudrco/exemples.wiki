@@ -83,7 +83,7 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique Vélo-générateur-électrique]
 * [https://github.com/anumby-source/jouets/wiki/instruments-de-vol instruments-de-vol]
 * [https://github.com/anumby-source/jouets/wiki/Musique Musique]
-* [https://github.com/arnaudrco/exemples/wiki/Cuisson]
+* [https://github.com/arnaudrco/exemples/wiki/Cuisson Cuisson]
 * [https://github.com/arnaudrco/exemples/wiki/BBQ Cuisson BBQ]
 * [https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on Caméléon]
 * [https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables Chargeur-de-piles-jetables]
