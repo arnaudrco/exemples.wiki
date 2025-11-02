@@ -143,7 +143,4 @@ A [https://github.com/arnaudrco/exemples/wiki/servomoteurs Actionneurs] [https:/
 
 Tous les objets et les réalisations ne sont pas référencés. En attendant le moteur de recherche préparé par Marc voici une première liste de quelques mots clés pour accéder directement à quelques unes des centaines de pages de nos 8 wikis
 
-Amusez-vous à monter des jouets ! Vous trouverez dans [https://github.com/anumby-source/jouets/wiki jouets] les fichiers pdf avec des explications sur les montages et les [https://github.com/arnaudrco/exemples codes]
-
-
-Mots [https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s clés]
+[https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration wiki-de-la-réparation]
