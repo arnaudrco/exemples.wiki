@@ -62,7 +62,9 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration Ateliers-participatifs-de-réparation]
 * [https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation Connaitre-sa-consommation]
 * [https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM Connaitre-sa-consommation -avec-un-module-PZEM]
-
+* [https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp Connaitre-sa-consommation -vec LINKY]
+* [https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque installation-photo-voltaïque]
+* [https://github.com/arnaudrco/exemples/wiki/Router-solaire Router-solaire]
 * [https://github.com/arnaudrco/exemples/wiki/Domotique Domotique]
 * [https://github.com/arnaudrco/exemples/wiki/Impression-3D Impression-3D]
 * [https://github.com/arnaudrco/exemples/wiki/Jardins Jardins]
@@ -99,8 +101,10 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/anumby-source/RobotServiceJeunesse2022/wiki Robot Service Jeunesse 2022]
 * [https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021 Robot tournesol Festisol 2021]
 * [https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e Robot éclairé Festisol 2021]
+* [https://github.com/anumby-source/jouets/blob/main/voiture-eclairee/read-me-voiture-eclairee.pdf Voiture pour suivre une ligne blanche]
 * [https://github.com/arnaudrco/exemples/wiki/S%C3%A9choir Séchoir]
 * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python Répéteur-WiFi-programmé-en-Python]
+* [https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable  Energie-renouvelable]
 * [https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie stockage-d'énergie]
 
 
@@ -111,7 +115,6 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/CROUS-micro-python Montages en python CROUS]
 * [https://github.com/arnaudrco/CROUS-micro-python/blob/main/read-me-esp-C3.pdf Montages sur esp32-C3]
 * [https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf Montages lutins pour programmer des jeux sur esp32]
-* [https://github.com/anumby-source/jouets/blob/main/voiture-eclairee/read-me-voiture-eclairee.pdf Montages voiture pour suivre une ligne blanche]
 * [https://github.com/arnaudrco/exemples/wiki/Capteurs Capteurs]
 * [https://github.com/arnaudrco/exemples/wiki/Les-afficheurs Afficheurs]
 * [https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL Afficheur-LVGL]
@@ -129,10 +132,7 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 # [https://github.com/arnaudrco/visio/wiki/Visio Visio]
 # [https://github.com/arnaudrco/visio/wiki/Video Video]
 # [https://github.com/arnaudrco/exemples/wiki/Archives Archives]
-* [https://github.com/anumby-source/RobotServiceJeunesse2023/wiki Robot Service Jeunesse 2023]
-* [https://github.com/anumby-source/RobotServiceJeunesse2022/wiki Robot Service Jeunesse 2022]
-* [https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021 Robot tournesol Festisol 2021]
-* [https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e Robot éclairé Festisol 2021]
+
 
 
 Amusez-vous à monter des jouets ! Vous trouverez dans [https://github.com/anumby-source/jouets/wiki jouets] les fichiers pdf avec des explications sur les montages et les [https://github.com/arnaudrco/exemples codes]
