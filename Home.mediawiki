@@ -32,6 +32,7 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9 Machine-à-café]
 * [https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre Machine-à-coudre]
 * [https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique Installation-électrique]
+* [https://github.com/arnaudrco/exemples/wiki/Chess-Challenge Jeu d'échec Chess-Challenge]
 * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb batterie-au-plomb]
 * [https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb batterie-au-plomb 6V]
 * [https://github.com/arnaudrco/exemples/wiki/Piscine Piscine]
@@ -60,6 +61,8 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/exemples/wiki/Atelier-Textile Atelier-Textile]
 * [https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration Ateliers-participatifs-de-réparation]
 * [https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation Connaitre-sa-consommation]
+* [https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM Connaitre-sa-consommation -avec-un-module-PZEM]
+
 * [https://github.com/arnaudrco/exemples/wiki/Domotique Domotique]
 * [https://github.com/arnaudrco/exemples/wiki/Impression-3D Impression-3D]
 * [https://github.com/arnaudrco/exemples/wiki/Jardins Jardins]
@@ -67,24 +70,30 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/visio/wiki/Ressources Ressources]
 * [https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences Références]
 * [https://github.com/arnaudrco/exemples/wiki/Simulation-LTspice Simulation-LTspice]
+* [https://github.com/arnaudrco/exemples/wiki/Camera-thermique Utiliser une Camera thermique]
+
 
 <span id="réalisations-dappareils"></span>
 == Réalisations d’appareils ==
 
+* [https://github.com/arnaudrco/exemples/wiki/Boomerang Boomerang]
 * [https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique Vélo-générateur-électrique]
 * [https://github.com/anumby-source/jouets/wiki/instruments-de-vol instruments-de-vol]
 * [https://github.com/anumby-source/jouets/wiki/Musique Musique]
-* [https://github.com/arnaudrco/exemples/wiki/BBQ BBQ]
+* [https://github.com/arnaudrco/exemples/wiki/Cuisson]
+* [https://github.com/arnaudrco/exemples/wiki/BBQ Cuisson BBQ]
 * [https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on Caméléon]
 * [https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables Chargeur-de-piles-jetables]
+* [https://github.com/arnaudrco/exemples/wiki/Drone Drone]
 * [https://github.com/arnaudrco/exemples/wiki/Eolienne Eolienne]
+* [https://github.com/arnaudrco/exemples/wiki/Escape-Game Escape-Game]
 * [https://github.com/arnaudrco/exemples/wiki/Jeux-de-simulation Jeux-de-simulation]
 * [https://github.com/arnaudrco/exemples/wiki/Jouets-amusants Jouets-amusants]
 * [https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit Jouets-à-construire-pour-tout-petit]
-* [https://github.com/arnaudrco/exemples/wiki/Escape-Game Escape-Game]
 * [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-chaos générateur-de-chaos]
 * [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateur-de-signaux générateur-de-signaux]
 * [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures générateur-et-mesures]
+* [https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck Convertisseur de tension]
 * [https://github.com/arnaudrco/exemples/wiki/Ruche-connect%C3%A9e Ruche-connectée]
 * [https://github.com/anumby-source/RobotServiceJeunesse2023/wiki Robot Service Jeunesse 2023]
 * [https://github.com/anumby-source/RobotServiceJeunesse2022/wiki Robot Service Jeunesse 2022]
@@ -94,6 +103,7 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python Répéteur-WiFi-programmé-en-Python]
 * [https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie stockage-d'énergie]
 
+
 <span id="composants"></span>
 == Composants ==
 
@@ -102,10 +112,11 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/CROUS-micro-python/blob/main/read-me-esp-C3.pdf Montages sur esp32-C3]
 * [https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf Montages lutins pour programmer des jeux sur esp32]
 * [https://github.com/anumby-source/jouets/blob/main/voiture-eclairee/read-me-voiture-eclairee.pdf Montages voiture pour suivre une ligne blanche]
-* [https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf Montages un afficheur à distance avec un vieil écran VGA]
 * [https://github.com/arnaudrco/exemples/wiki/Capteurs Capteurs]
 * [https://github.com/arnaudrco/exemples/wiki/Les-afficheurs Afficheurs]
 * [https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL Afficheur-LVGL]
+* [https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf Afficheur à distance avec un vieil écran VGA]
+* [https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique Afficheur-papier-électronique]
 * [https://github.com/arnaudrco/exemples/wiki/servomoteurs Actionneurs]
 * [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures Instruments]
 * [https://github.com/anumby-source/raspberry-pico/wiki Controleur]
