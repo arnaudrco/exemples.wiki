@@ -66,6 +66,7 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer Jouets]
 * [https://github.com/arnaudrco/visio/wiki/Ressources Ressources]
 * [https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences Références]
+* [https://github.com/arnaudrco/exemples/wiki/Simulation-LTspice Simulation-LTspice]
 
 <span id="réalisations-dappareils"></span>
 == Réalisations d’appareils ==
@@ -90,6 +91,8 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021 Robot tournesol Festisol 2021]
 * [https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e Robot éclairé Festisol 2021]
 * [https://github.com/arnaudrco/exemples/wiki/S%C3%A9choir Séchoir]
+* [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python Répéteur-WiFi-programmé-en-Python]
+* [https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie stockage-d'énergie]
 
 <span id="composants"></span>
 == Composants ==
