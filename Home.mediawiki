@@ -133,6 +133,7 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 # [https://github.com/arnaudrco/visio/wiki/Visio Visio]
 # [https://github.com/arnaudrco/visio/wiki/Video Video]
 # [https://github.com/arnaudrco/exemples/wiki/Archives Archives]
+# [https://github.com/anumby-source/jouets/wiki/Math Math]
 
 <span id="Mots clés"></span>
 = Mots clés =
