@@ -6,9 +6,23 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il faudrait ajouter un bout d'un côté, rogner une autre partie .. J'aime bien cet outil très léger et rapide digne d'être dans la boite à outils du réparateur. Avec quelques fonctions de base, il est puissant et paramétrable. 
 
+## les 3 boutons magiques
+
     F5 visualise (instantané)
     F6 calcul le rendu
     F7 impression 3D
+
+## Conseils
+
+avant de commencer des découpages ou des intersections, je commence à tracer les différents objets : c'est facile, il suffit de lister en pensant à mettre un ";" 
+
+<img width="312" height="308" alt="image" src="https://github.com/user-attachments/assets/1535a57e-644b-491e-af52-5d8f59f5b500" />
+
+    rayon=10 ;
+    sphere(r=rayon) ;
+    cube([2 * rayon, 2 * rayon, 2 * rayon], center = false);
+    cylinder(h= 8 * rayon, d1= 0, d2 = rayon, center =true);
+
 
 # Un bouton poussoir
 
