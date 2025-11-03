@@ -14,7 +14,7 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
 
 ## conseils
 
-avant de commencer des découpages ou des intersections, je commence à tracer les différents objets ; rayon est la dimension finale ; je pose une sphere, un cube et un cone ; il suffit de lister en pensant à mettre un ";" 
+avant de commencer des découpages ou des intersections, je commence à tracer les différents objets ; rayon est la dimension finale ; je pose une sphere, un cube et un cone ; il suffit de lister en pensant à mettre un ";" au bout de chaque ligne
 
 <img width="312" height="308" alt="image" src="https://github.com/user-attachments/assets/1535a57e-644b-491e-af52-5d8f59f5b500" />
 
