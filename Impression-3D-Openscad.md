@@ -12,9 +12,9 @@ Les objets 3D sur internet ont souvent mal adaptés : mauvaise dimension, il fau
     F6 calcul le rendu
     F7 impression 3D
 
-## Conseils
+## conseils
 
-avant de commencer des découpages ou des intersections, je commence à tracer les différents objets : c'est facile, il suffit de lister en pensant à mettre un ";" 
+avant de commencer des découpages ou des intersections, je commence à tracer les différents objets ; rayon est la dimension finale ; je pose une sphere, un cube et un cone ; il suffit de lister en pensant à mettre un ";" 
 
 <img width="312" height="308" alt="image" src="https://github.com/user-attachments/assets/1535a57e-644b-491e-af52-5d8f59f5b500" />
 
