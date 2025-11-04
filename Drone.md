@@ -2,6 +2,29 @@
 
 <img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/973da091-83a9-467e-8703-cb7f40e98c2a" />
 
+# Simulation avec MatLab
+
+source [mathworks](https://fr.mathworks.com/discovery/drone-simulation.html?s_tid=srchtitle_site_search_1_drone)
+
+<img width="806" height="219" alt="image" src="https://github.com/user-attachments/assets/fa097e4c-0fc7-4e9b-8fa8-3e7083d899ba" />
+
+
+La simulation constitue une étape importante dans le développement des drones. [MATLAB®](https://fr.mathworks.com/products/matlab.html) et [UAV Toolbox](https://fr.mathworks.com/help/uav/index.html) supportent la simulation drone et vous permettent de :
+
+    Comprendre la dynamique des drones et réaliser des études de compromis avant la création de prototypes
+    [Régler les paramètres et les modèles](https://fr.mathworks.com/help/uav/ug/tuning-waypoint-follower-for-fixed-wing.html) avant leur chargement dans le drone
+    Tester la robustesse des modèles et des algorithmes dans des conditions limites sans compromettre le drone
+    Créer un [environnement virtuel](https://fr.mathworks.com/help/uav/ug/uav-scenario-tutorial.html) adapté aux cas de test
+    Exécuter rapidement plusieurs scénarios et cas de test
+
+En règle générale, la création d'une [simulation drone](https://fr.mathworks.com/help/uav/scenario-simulation.html?s_tid=CRUX_lftnav) inclut les composants suivants, qui peuvent être développés dans MATLAB® et [Simulink®](https://fr.mathworks.com/products/simulink.html) :
+
+    [Le modèle dynamique du drone](https://fr.mathworks.com/help/uav/ref/guidancemodel.html) (modèle physique) composé des équations du mouvement du drone
+    [Le modèle de contrôle de vol du drone](https://fr.mathworks.com/help/uav/guidance-navigation-and-control.html) pour modéliser la logique de contrôle du drone
+    [Les modèles de capteurs](https://fr.mathworks.com/help/uav/ug/choose-a-sensor-for-3d-simulation.html) pour simuler les capteurs du drone comme le [GPS](https://fr.mathworks.com/help/uav/ref/gpssensor-system-object.html) et l'[INS](https://fr.mathworks.com/help/uav/ref/inssensor-system-object.html)
+    Les algorithmes autonomes pour [percevoir l'environnement et identifier les obstacles](https://fr.mathworks.com/help/uav/ug/depth-and-semantic-visual-with-ue4.html)
+    L'environnement de simulation, comme [Cuboid World](https://fr.mathworks.com/help/uav/ref/uavscenario.html) et [Unreal Engine®](https://fr.mathworks.com/help/uav/ug/3d-simulation-for-unmanned-aerial-vehicles.html), qui sont des environnements virtuels créés pour tester les algorithmes et visualiser le comportement du vol
+
 
 # Maquette esp drone
 
