@@ -10,6 +10,13 @@ Le programmateur est bloqué
 
 <img width="955" height="661" alt="image" src="https://github.com/user-attachments/assets/f5f5bb93-aba6-4e1e-9463-1ea168144f04" />
 
+Plein de pousssière ! Chaque broche est notée par rangée et colonne : ici K6
+
+<img width="757" height="575" alt="image" src="https://github.com/user-attachments/assets/ef97a9c8-abef-41e3-ac45-c86c5caf5187" />
+
+
+
+
 ## autres projets
 
 1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
