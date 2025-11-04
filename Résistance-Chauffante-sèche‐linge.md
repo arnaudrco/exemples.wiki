@@ -1,6 +1,6 @@
 [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Résistance Chauffante d'un sèche-linge FIRST LINE en panne ; la panne n'est pas toujours ou l'on croit ; en démontant 2 vis je regarde :le programmateur est grippé est il n'enclenche pas la résistance 
+Résistance Chauffante d'un sèche-linge FIRST LINE en panne ; la panne n'est pas toujours ou l'on croit ; en démontant 2 vis je regarde :le programmateur est grippé, il n'enclenche pas rotation et donc l'allumage de la résistance 
 
 <img width="654" height="671" alt="image" src="https://github.com/user-attachments/assets/ac5992bf-68c1-4feb-83a9-782626f38d2d" />
 
