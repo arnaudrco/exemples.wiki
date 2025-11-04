@@ -100,4 +100,4 @@ Projet Anumby [Drone](https://github.com/arnaudrco/exemples/wiki/Drone)
 
 Projet  [générateurs-et-mesures](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 
-Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
+Pour aller plus loin sur les [ateliers](https://github.com/arnaudrco/exemples/wiki/Proto-204) 
