@@ -14,7 +14,11 @@ Plein de pousssière ! Chaque broche est notée par rangée et colonne : ici K6
 
 <img width="757" height="575" alt="image" src="https://github.com/user-attachments/assets/ef97a9c8-abef-41e3-ac45-c86c5caf5187" />
 
+Les fils sont notés 
 
+<img width="667" height="746" alt="image" src="https://github.com/user-attachments/assets/a7924ba7-5e31-4cad-bf6c-117261a7e5cf" />
+
+Un peu de bombe contact et ça repart !
 
 
 ## autres projets
