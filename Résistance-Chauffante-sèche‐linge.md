@@ -1,4 +1,6 @@
-Résistance Chauffante d'un sèche-linge FIRST LINE
+[exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
+Résistance Chauffante d'un sèche-linge FIRST LINE en panne ; la panne n'est pas toujours ou l'on croit ; en démontant 2 vis le programmateur est grippé est il n'enclenche pas la résistance 
 
 <img width="654" height="671" alt="image" src="https://github.com/user-attachments/assets/ac5992bf-68c1-4feb-83a9-782626f38d2d" />
 
@@ -7,3 +9,15 @@ Résistance Chauffante d'un sèche-linge FIRST LINE
 Le programmateur est bloqué
 
 <img width="955" height="661" alt="image" src="https://github.com/user-attachments/assets/f5f5bb93-aba6-4e1e-9463-1ea168144f04" />
+
+## autres projets
+
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+
+# [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources)
+
+tutos, livres, composants, pièces détachées
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
