@@ -38,6 +38,11 @@ Réalisation sur planche sans soudure ; pensez à mettre un strap entre les broc
 
 <img width="676" height="739" alt="image" src="https://github.com/user-attachments/assets/4c6d9b68-29c4-4181-a892-1f3ed35a3a9b" />
 
+La FFT donne un résultat satisfaisant
+
+<img width="443" height="474" alt="image" src="https://github.com/user-attachments/assets/ec334a52-5c97-4769-ae51-53010af127d1" />
+
+
 ## Générateur de basses fréquences
 
 Il y a beaucoup de kits à monter. Le kit à base de XR2206 fournit des signaux carrés, triangles et sinus. Il est économique et facile à construire 
