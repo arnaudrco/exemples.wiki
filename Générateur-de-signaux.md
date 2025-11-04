@@ -4,9 +4,9 @@
 
 Il existe des générateurs de signaux dans le commerce ; comment réaliser pour encore moins cher un générateur avec de multiples sorties ? J'ai regardé avec plein de circuits 
 
-## Générateur sans soudure
-
 <img width="374" height="314" alt="image" src="https://github.com/user-attachments/assets/7eef7753-ec48-4ca7-96bf-1ff946bbb7e8" />
+
+## Générateur sans soudure
 
 Le circuit [ICL8038](https://www.eleccircuit.com/mini-function-generator-circuit-using-icl8038/) coûte quelques dizaines de centimes 
 
