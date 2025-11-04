@@ -16,7 +16,7 @@ réalisation sans soudure en ajoutant une capacité et des résistances
 
 <img width="496" height="397" alt="image" src="https://github.com/user-attachments/assets/88fb389b-f2ff-42f5-aa06-9ab491fb13c7" />
 
-le circuit monte jusqu'à 300 KHz. La fréquence f est proportionnelle à la capacité C1 et inverse de la somme des résistances R1 R2
+le circuit monte jusqu'à 300 KHz. La fréquence f est proportionnelle à la capacité C1 et inverse de la somme des résistances R1 + VR1
 
 <img width="215" height="67" alt="image" src="https://github.com/user-attachments/assets/7b5cc521-8b97-4e66-b1cc-ebece53e40e8" />
 
