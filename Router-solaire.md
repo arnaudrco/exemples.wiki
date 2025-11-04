@@ -4,7 +4,12 @@ Cette page ne présente pas d'originalité ; les montages ont été fait en suiv
 
 Les panneaux solaires ou les éoliennes produisent souvent plus que je consomme en énergie ; j'ai commencé à construire un power router en suivant les conseils de Fred et de l'association P'titWatt avec l'[utilisation-dune-sonde-de-courant-et-de-tension](https://github.com/arnaudrco/exemples/wiki/Router-solaire#utilisation-dune-sonde-de-courant-et-de-tension-simple-uxi) ; avec le site d'André Buhart, il y a encore plus simple : le LINKY fournit directement les informations de l'injection 
 
+https://www.anumby.org/pv-routeur/
+
 Prototype de routeur monté avec un arduino 
+
+<img width="300" height="169" alt="image" src="https://github.com/user-attachments/assets/d51180eb-774f-4413-b8a7-6f8c5cd5c9c8" />
+
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/6878ecd7-0ec7-49bb-8e65-26b188cc9bab)
 
