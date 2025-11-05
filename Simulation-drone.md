@@ -7,7 +7,11 @@ simulation de drone multicapteurs
 
 ## flot optique PWM3901
 
-<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/d8c70008-d3ac-4738-ac69-8616d1f2f41a" />
+<img width="506" height="387" alt="image" src="https://github.com/user-attachments/assets/feb2f013-b775-45f1-b83a-3890d9221aaa" />
+
+Architecture
+
+<img width="745" height="428" alt="image" src="https://github.com/user-attachments/assets/60e7dcdb-1709-435d-885f-c59c4c56b22c" />
 
 
 # Simulation avec MatLab
