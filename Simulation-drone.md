@@ -28,6 +28,8 @@ https://github.com/micropython-IMU/micropython-fusion
 
 ### [algo](https://ahrs.readthedocs.io/en/stable/filters/madgwick.html)
 
+C'est magique ; l'algo de Sebastian Madgwick réduit considérablement les calculs de filtrage Kalman ; il fusionne les 3 données acceleration, 3 vitesses de rotation et 3 moments magnétiques.
+
 <img width="635" height="325" alt="image" src="https://github.com/user-attachments/assets/1b56ecb5-7e94-4a37-aca7-3e24098b68dc" />
 
 
