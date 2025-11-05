@@ -1,0 +1,40 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog 
+
+# Simulation avec MatLab
+
+source [mathworks](https://fr.mathworks.com/discovery/drone-simulation.html?s_tid=srchtitle_site_search_1_drone)
+
+<img width="806" height="219" alt="image" src="https://github.com/user-attachments/assets/fa097e4c-0fc7-4e9b-8fa8-3e7083d899ba" />
+
+
+La simulation constitue une étape importante dans le développement des drones. [MATLAB®](https://fr.mathworks.com/products/matlab.html) et [UAV Toolbox](https://fr.mathworks.com/help/uav/index.html) supportent la simulation drone et vous permettent de :
+
+* Comprendre la dynamique des drones et réaliser des études de compromis avant la création de prototypes
+*  [Régler les paramètres et les modèles](https://fr.mathworks.com/help/uav/ug/tuning-waypoint-follower-for-fixed-wing.html) avant leur chargement dans le drone
+*  Tester la robustesse des modèles et des algorithmes dans des conditions limites sans compromettre le drone
+*  Créer un [environnement virtuel](https://fr.mathworks.com/help/uav/ug/uav-scenario-tutorial.html) adapté aux cas de test
+*  Exécuter rapidement plusieurs scénarios et cas de test
+
+En règle générale, la création d'une [simulation drone](https://fr.mathworks.com/help/uav/scenario-simulation.html?s_tid=CRUX_lftnav) inclut les composants suivants, qui peuvent être développés dans MATLAB® et [Simulink®](https://fr.mathworks.com/products/simulink.html) :
+
+* [Le modèle dynamique du drone](https://fr.mathworks.com/help/uav/ref/guidancemodel.html) (modèle physique) composé des équations du mouvement du drone
+* [Le modèle de contrôle de vol du drone](https://fr.mathworks.com/help/uav/guidance-navigation-and-control.html) pour modéliser la logique de contrôle du drone
+* [Les modèles de capteurs](https://fr.mathworks.com/help/uav/ug/choose-a-sensor-for-3d-simulation.html) pour simuler les capteurs du drone comme le [GPS](https://fr.mathworks.com/help/uav/ref/gpssensor-system-object.html) et l'[INS](https://fr.mathworks.com/help/uav/ref/inssensor-system-object.html)
+* Les algorithmes autonomes pour [percevoir l'environnement et identifier les obstacles](https://fr.mathworks.com/help/uav/ug/depth-and-semantic-visual-with-ue4.html)
+* L'environnement de simulation, comme [Cuboid World](https://fr.mathworks.com/help/uav/ref/uavscenario.html) et [Unreal Engine®](https://fr.mathworks.com/help/uav/ug/3d-simulation-for-unmanned-aerial-vehicles.html), qui sont des environnements virtuels créés pour tester les algorithmes et visualiser le comportement du vol
+
+
+# Simulation de vol
+
+<img width="786" height="303" alt="image" src="https://github.com/user-attachments/assets/7241c5aa-4337-4f1e-905d-2cad6c2bf8d7" />
+
+
+essayez un vol simple avec Mission Planner
+https://linuxtut.com/fr/e07bb935e853d20da2d0/
+
+Installer [Mission Planner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
+Mission Planner was designed for native Windows installation. However, it is possible to use it under Linux (with some occasional issues) and there is a Beta version for Android OS.
+
+[Scripts](https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html#using-python-scripts-in-mission-planner) Python 
+
+https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html
