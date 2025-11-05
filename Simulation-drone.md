@@ -26,6 +26,11 @@ https://github.com/micropython-IMU/micropython-fusion
 
     fuse = Fusion(read_coro)
 
+### [algo](https://ahrs.readthedocs.io/en/stable/filters/madgwick.html)
+
+<img width="635" height="325" alt="image" src="https://github.com/user-attachments/assets/1b56ecb5-7e94-4a37-aca7-3e24098b68dc" />
+
+
 ## flot optique PWM3901
 
 <img width="506" height="387" alt="image" src="https://github.com/user-attachments/assets/feb2f013-b775-45f1-b83a-3890d9221aaa" />
