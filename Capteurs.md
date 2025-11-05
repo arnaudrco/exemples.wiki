@@ -34,8 +34,6 @@ ce sont des composants très répandus, économiques et efficaces
 
 Utilisez des quaternions pour modéliser votre capteur dans l'espace
 
-![image](https://user-images.githubusercontent.com/90700891/226362008-05041786-d7ac-4458-80f5-543581e532e5.png)
-
 pour les passionnés du mathématicien irlandais [Hamilton](https://github.com/anumby-source/jouets/wiki/Math#hamilton)
 , voici la table de multiplication 
 
@@ -116,4 +114,4 @@ https://github.com/anumby-source/jouets/wiki
 * [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
 
-[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+[Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
