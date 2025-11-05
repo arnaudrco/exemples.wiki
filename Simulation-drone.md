@@ -32,12 +32,11 @@ C'est magique ; l'algo de Sebastian Madgwick réduit considérablement les calcu
 
 <img width="635" height="325" alt="image" src="https://github.com/user-attachments/assets/1b56ecb5-7e94-4a37-aca7-3e24098b68dc" />
 
-Poiur les passionnés, L'article d'origine (thèse de Madgwick):
+Pour les passionnés, l'article d'origine (thèse de Madgwick) qui précise le couplage :
 
 https://courses.cs.washington.edu/courses/cse466/14au/labs/l4/madgwick_internal_report.pdf
 
-<img width="656" height="309" alt="image" src="https://github.com/user-attachments/assets/357b6585-9391-49eb-953c-93cd3306eda7" />
-
+<img width="656" height="309" alt="image" src="https://github.com/user-attachments/assets/67eeaae9-4b4c-4e55-9ca6-13bde16f775d" />
 
 
 ## flot optique PWM3901
