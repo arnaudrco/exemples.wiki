@@ -38,3 +38,5 @@ Mission Planner was designed for native Windows installation. However, it is pos
 [Scripts](https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html#using-python-scripts-in-mission-planner) Python 
 
 https://ardupilot.org/planner/docs/using-python-scripts-in-mission-planner.html
+
+Lire [simulateur-de-vol](https://github.com/arnaudrco/exemples/wiki/simulateur-de-vol)
