@@ -13,6 +13,7 @@ source [mathworks](https://fr.mathworks.com/help/fusion/ug/Estimating-Orientatio
 
 <img width="753" height="295" alt="image" src="https://github.com/user-attachments/assets/3eafadf8-2838-4443-88df-3e8731204a9d" />
 
+Une "simple" fonction Fusion pour fusionner les données
 
 https://github.com/micropython-IMU/micropython-fusion
 
