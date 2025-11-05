@@ -5,6 +5,20 @@
 
 simulation de drone multicapteurs
 
+## Fusion de données inertielles et magnétiques
+
+https://github.com/micropython-IMU/micropython-fusion
+
+    imu = MPU9150('X')  # Instantiate IMU (default orientation)
+
+    async def read_coro():
+       imu.mag_trigger()  # Hardware dependent: trigger a nonblocking read
+       await asyncio.sleep_ms(20)  # Wait for mag to be ready
+       return imu.accel.xyz, imu.gyro.xyz, imu.mag_nonblocking.xyz
+       # Returned (ax, ay, az), (gx, gy, gz), (mx, my, mz)
+
+    fuse = Fusion(read_coro)
+
 ## flot optique PWM3901
 
 <img width="506" height="387" alt="image" src="https://github.com/user-attachments/assets/feb2f013-b775-45f1-b83a-3890d9221aaa" />
