@@ -5,7 +5,12 @@
 
 simulation de drone multicapteurs
 
-## Fusion de données inertielles et magnétiques
+## Fusion de [données inertielles et magnétiques](https://fr.mathworks.com/help/fusion/ug/Estimating-Orientation-Using-Inertial-Sensor-Fusion-and-MPU-9250.html)
+
+source [mathworks](https://fr.mathworks.com/help/fusion/ug/Estimating-Orientation-Using-Inertial-Sensor-Fusion-and-MPU-9250.html)
+
+<img width="753" height="295" alt="image" src="https://github.com/user-attachments/assets/3eafadf8-2838-4443-88df-3e8731204a9d" />
+
 
 https://github.com/micropython-IMU/micropython-fusion
 
