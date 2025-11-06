@@ -2,11 +2,21 @@
 
 # Contacteur en panne
 
+Je n'arrive plus à modifier le temps de cuisson ! Le bouton tourne "a vide".
+
+<img width="208" height="171" alt="image" src="https://github.com/user-attachments/assets/50a98982-b3d3-441b-ae32-965ce4feea72" />
+
+ la difficulté est d'accéder à la pièce : l'encodeur rotatif du micro onde est en panne
+
 <img width="408" height="398" alt="image" src="https://github.com/user-attachments/assets/86be088f-b217-4dc7-9b03-0ab18cced8b6" />
 
+zoom
 
 <img width="950" height="746" alt="image" src="https://github.com/user-attachments/assets/18506ba3-96b2-4f3f-88e9-f88b0f27ca6b" />
 
+## vue de dessus
+
+<img width="931" height="738" alt="image" src="https://github.com/user-attachments/assets/e973f059-1678-41be-8039-c75adf0c2801" />
 
 # Précautions pour réparer
 
