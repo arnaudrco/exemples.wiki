@@ -40,6 +40,9 @@ https://courses.cs.washington.edu/courses/cse466/14au/labs/l4/madgwick_internal_
 
 ### Processeur bno 055
 
+<img width="229" height="220" alt="image" src="https://github.com/user-attachments/assets/0657d499-1b33-4e2b-ba2f-9cbb4c9b9d79" />
+
+
 Le bno 055 réalise le calcul dans la puce
 
 <img width="570" height="529" alt="image" src="https://github.com/user-attachments/assets/349bdd91-a750-4d30-a5e7-9bf0083da039" />
