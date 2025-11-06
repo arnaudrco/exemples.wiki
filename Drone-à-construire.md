@@ -3,7 +3,7 @@ Il existe une multitude de drones et ils sont malheureusement présents de plus 
 
 # Projet à partir de maquette esp32s3
 
-Projet indien "litewing"
+Projet indien "[litewing](https://circuitdigest.com/litewing)"
 
 <img width="551" height="310" alt="image" src="https://github.com/user-attachments/assets/1e20b237-5845-4fb2-8505-02b89ebf56d8" />
 
