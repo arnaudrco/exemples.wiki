@@ -23,6 +23,11 @@ avant de commencer des découpages ou des intersections, je commence à tracer l
     cube([2 * rayon, 2 * rayon, 2 * rayon], center = false);
     cylinder(h= 8 * rayon, d1= 0, d2 = rayon, center =true);
 
+Et voila une belle tranche de gateau !
+
+<img width="344" height="257" alt="image" src="https://github.com/user-attachments/assets/89cfa104-64c1-472e-b094-50b99ef238f9" />
+
+    rayon=10 ; intersection(){ sphere(r=rayon) ; cube([2 * rayon, 2 * rayon, 2 * rayon], center = false); cylinder(h= 8 * rayon, d1= 0, d2 = 2 * rayon, center =true);};
 
 # Un bouton poussoir
 
