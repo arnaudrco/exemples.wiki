@@ -5,6 +5,7 @@
 Lire le rapport du SHIFT [Intelligence artificielle, données, calculs : quelles infrastructures dans un monde décarboné ?](https://theshiftproject.us2.list-manage.com/track/click?u=cbe9be2fac311a9f76c543bbd&id=324ed48b68&e=21eb08ae33)
 
 <img width="564" height="335" alt="image" src="https://github.com/user-attachments/assets/c5cbff07-69fd-4ea9-87d0-a5a9884e7098" />
+
 # IA et réparation
 
 Comment éviter le sujet ? Pourquoi l'aborder dans le cadre de la réparation ?
