@@ -6,11 +6,11 @@ Je n'arrive plus à modifier le temps de cuisson !
 
 <img width="621" height="320" alt="image" src="https://github.com/user-attachments/assets/691d7421-99dc-4b45-be3f-4b17c463957c" />
 
-Le bouton tourne "a vide". Que me disent les sites sur la [maison](https://www.guidemaison.com/micro-ondes-ne-chauffe-plus-causes-possibles-et-solutions-12129/). Allez plutôt au repair café : la pièce à changer ne coute pratiquement rien
+Le bouton tourne "a vide". Que me disent les sites sur la [maison](https://www.guidemaison.com/micro-ondes-ne-chauffe-plus-causes-possibles-et-solutions-12129/). 
 
 <img width="727" height="110" alt="image" src="https://github.com/user-attachments/assets/3b5df5f2-ff46-4b2e-9339-18aa14b7a759" />
 
-pièce à changer
+Allez plutôt au repair café : la pièce à changer ne coute pratiquement rien ; pièce à changer
 
 <img width="208" height="171" alt="image" src="https://github.com/user-attachments/assets/730aa438-9c77-4f37-a875-b6d62deff2e2" />
 
