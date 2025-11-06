@@ -112,6 +112,12 @@ https://www.youtube.com/watch?v=qCZ2UTgLM_g
 https://www.youtube.com/watch?v=DbE4PMgqp3s
 https://www.youtube.com/watch?v=-yB52SMUqKw
 
+Code bno 055
+
+[Simple_BNO055_First_Test](https://github.com/ZHomeSlice/Simple_BNO055/blob/main/Examples/Simple_BNO055_First_Test/Simple_BNO055_First_Test.ino)
+
+
+
 1. [simulateur-de-vol](https://github.com/arnaudrco/exemples/wiki/simulateur-de-vol)
 1. [instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
 1. [Telemetre](https://github.com/arnaudrco/exemples/wiki/Telemetre)
