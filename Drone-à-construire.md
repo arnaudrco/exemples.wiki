@@ -11,6 +11,11 @@ Le projet est bien documenté
 
 <img width="1080" height="201" alt="image" src="https://github.com/user-attachments/assets/5b05419d-42a9-4577-95b8-21d47b87d32d" />
 
+Il utilise le logiciel libre Pycharm
+
+<img width="342" height="147" alt="image" src="https://github.com/user-attachments/assets/f5c24c72-6f51-4d48-8757-d60f96af4737" />
+
+
 # Projet à partir de maquette esp32s2
 
 L'ensemble du projet est [ICI](https://github.com/arnaudrco/exemples/wiki/Drone)
