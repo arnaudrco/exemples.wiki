@@ -38,6 +38,13 @@ https://courses.cs.washington.edu/courses/cse466/14au/labs/l4/madgwick_internal_
 
 <img width="656" height="309" alt="image" src="https://github.com/user-attachments/assets/67eeaae9-4b4c-4e55-9ca6-13bde16f775d" />
 
+### Processeur bno 055
+
+Le bno 055 réalise le calcul dans la puce
+
+<img width="570" height="529" alt="image" src="https://github.com/user-attachments/assets/349bdd91-a750-4d30-a5e7-9bf0083da039" />
+
+
 
 ## flot optique PWM3901
 
