@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organisation et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Contacteur en panne
+
+<img width="408" height="398" alt="image" src="https://github.com/user-attachments/assets/86be088f-b217-4dc7-9b03-0ab18cced8b6" />
+
+
+<img width="950" height="746" alt="image" src="https://github.com/user-attachments/assets/18506ba3-96b2-4f3f-88e9-f88b0f27ca6b" />
+
+
 # Précautions pour réparer
 
 Mise en garde du site https://atelier.sos-accessoire.com/reparer-micro-ondes-toute-securite-precautions/
