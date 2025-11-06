@@ -10,7 +10,10 @@ Le bouton tourne "a vide". Que me disent les sites sur la [maison](https://www.g
 
 <img width="727" height="110" alt="image" src="https://github.com/user-attachments/assets/3b5df5f2-ff46-4b2e-9339-18aa14b7a759" />
 
-<img width="208" height="171" alt="image" src="https://github.com/user-attachments/assets/50a98982-b3d3-441b-ae32-965ce4feea72" />
+pièce à changer
+
+<img width="208" height="171" alt="image" src="https://github.com/user-attachments/assets/730aa438-9c77-4f37-a875-b6d62deff2e2" />
+
 
  la difficulté est d'accéder à la pièce : l'encodeur rotatif du micro onde est en panne
 
