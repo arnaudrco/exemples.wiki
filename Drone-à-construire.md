@@ -4,6 +4,15 @@ L'ensemble du projet est [ICI](https://github.com/arnaudrco/exemples/wiki/Drone)
 
 <img width="303" height="337" alt="image" src="https://github.com/user-attachments/assets/c9228d50-553a-4414-8d5f-7ee2b6daee2d" />
 
+# Projet indien "litewing"
+
+<img width="551" height="310" alt="image" src="https://github.com/user-attachments/assets/1e20b237-5845-4fb2-8505-02b89ebf56d8" />
+
+Le projet est bien documenté
+
+<img width="1080" height="201" alt="image" src="https://github.com/user-attachments/assets/5b05419d-42a9-4577-95b8-21d47b87d32d" />
+
+
 # Ligne de produit
 
 Pendant l'été 2025, nous avons beaucoup discuté sur les différents produits commerciaux et les kits pédagogiques. Nous pouvons tester quelques maquettes pour test. Nous devons définir une ligne de produit pour le prototype que nous développerons 
