@@ -245,7 +245,7 @@ https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%2
 
 ## [Sanctions américaines](https://www.union-syndicale-magistrats.org/sanctions-americaines-contre-le-juge-francais-de-la-cpi/)
 
-Notre dépendance aux sociétés américaines fait peur ; raison de plus de passer au libre
+Notre dépendance aux sociétés américaines fait peur ; je ne souhaite pas vivre le cauchemar d'un juge français du TPI ; raison de plus de passer au libre
 
 Source : Nicolas Guillou 
 "Lors du congrès de l’USM le 10 octobre 2025, Nicolas Guillou, juge français de la Cour pénale internationale (CPI), élu en décembre 2023, et présidant la Chambre préliminaire I sur la situation dans l’Etat de Palestine, est venu témoigner de sa mise sous sanctions par les États-Unis depuis août 2024. Il alerte sur les conséquences concrètes de ces sanctions et sur les menaces qu’elles font peser sur l’indépendance de la justice internationale et européenne."
