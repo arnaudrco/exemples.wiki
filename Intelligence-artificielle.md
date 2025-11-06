@@ -65,6 +65,13 @@ Les usages de l’intelligence artificielle d'Olivier Ezratty
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/99ede8f9-7450-42a9-8942-a11bb0db89b5)
 
+# application dans l'industrie
+
+Extrait du rapport CFTC n°182 de Thomas Panouillé
+
+<img width="801" height="684" alt="image" src="https://github.com/user-attachments/assets/c77574c1-5914-4c18-bd8a-8b235e004546" />
+
+
 # Liens 
 
 * [Commande vocale Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
