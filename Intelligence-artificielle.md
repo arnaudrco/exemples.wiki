@@ -1,5 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+# Data Center
+
+Lire le rapport du SHIFT [Intelligence artificielle, données, calculs : quelles infrastructures dans un monde décarboné ?](https://theshiftproject.us2.list-manage.com/track/click?u=cbe9be2fac311a9f76c543bbd&id=324ed48b68&e=21eb08ae33)
+
+<img width="564" height="335" alt="image" src="https://github.com/user-attachments/assets/c5cbff07-69fd-4ea9-87d0-a5a9884e7098" />
+# IA et réparation
+
 Comment éviter le sujet ? Pourquoi l'aborder dans le cadre de la réparation ?
 
 donner des références, un dictionnaire pour comprendre les termes souvent en anglais , dans le cadre repair académie des formations internes ou ouvertes au public
