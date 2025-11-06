@@ -38,7 +38,9 @@ https://courses.cs.washington.edu/courses/cse466/14au/labs/l4/madgwick_internal_
 
 <img width="656" height="309" alt="image" src="https://github.com/user-attachments/assets/67eeaae9-4b4c-4e55-9ca6-13bde16f775d" />
 
-### Processeur bno 055
+### implantation matérielle
+
+de nouvelles puces intègre le calcul comme bno 055
 
 <img width="229" height="220" alt="image" src="https://github.com/user-attachments/assets/0657d499-1b33-4e2b-ba2f-9cbb4c9b9d79" />
 
