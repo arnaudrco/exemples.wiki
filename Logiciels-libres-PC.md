@@ -100,7 +100,7 @@ Merci Michel pour cette documentation pour réparer des mémoires RAM défaillan
 
 https://github.com/arnaudrco/exemples/blob/main/2025-07-16_PC%20%E2%80%93%20Probl%C3%A8mes%20RAM.pdf
 
-# Cloud et IA 
+# Cloud et [IA](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle#data-center) 
 
 Dimanche soir le directeur de BPI notait : "la bataille du cloud est perdue pour l'Europe". Guillaume Poupard « Si on considère que la bataille du Cloud est perdue en Europe , cela veut dire que l'on perd également celle de l'intelligence artificielle"
 
@@ -111,6 +111,7 @@ Post de Guillaume Poupard : https://fr.linkedin.com/posts/guillaume-poupard-3604
 
 merci pour les vidéos viméo .. sans pub : on peut se préserver des espaces de liberté  en s'adaptant en changeant google contre qwant , linux plutôt que microsoft, ou les outils libres que la suite 365 qui vient d'augmenter de 30% cette année
 
+Lire aussi rapport SHIFT [Data Center](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle#data-center)
 
 # Logiciels libres PC
 
