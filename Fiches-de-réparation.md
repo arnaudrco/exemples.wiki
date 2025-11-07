@@ -1,5 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+Comment réparer ? Comment aussi savoir dire "je ne sais pas, mais je vais regarder" ?
+
+
 Nous commençons à rédiger des fiches sur les appareils comme [Résistance-Chauffante](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante). Une fiche de réparation aurait été bienvenue pour une plaque à induction pour capitaliser l'expérience acquise 
 
 # [plaque à induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
