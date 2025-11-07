@@ -14,6 +14,9 @@ Allez plutôt au repair café : la pièce à changer ne coute pratiquement rien 
 
 <img width="208" height="171" alt="image" src="https://github.com/user-attachments/assets/730aa438-9c77-4f37-a875-b6d62deff2e2" />
 
+La référence du modèle est souvent noté sur la plaque d'identification 
+
+<img width="605" height="321" alt="image" src="https://github.com/user-attachments/assets/489a9e11-6c2d-4ba7-a714-f94115458c73" />
 
  la difficulté est d'accéder à la pièce : l'encodeur rotatif du micro onde est en panne
 
@@ -26,6 +29,8 @@ zoom
 ## vue de dessus
 
 <img width="931" height="738" alt="image" src="https://github.com/user-attachments/assets/e973f059-1678-41be-8039-c75adf0c2801" />
+
+Je n'ai pas eu besoin de changer le composant : un peu de bombe "contact" et la molette remarche !
 
 # Précautions pour réparer
 
