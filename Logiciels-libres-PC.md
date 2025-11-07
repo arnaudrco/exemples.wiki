@@ -2,6 +2,12 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Jeux sous Linux
+
+[90%-des-jeux-windows-sont-desormais-compatibles-avec-linux](https://www.lesnumeriques.com/appli-logiciel/nouveau-record-90-des-jeux-windows-sont-desormais-compatibles-avec-linux-n244532.html)
+
+"Le jeu sous Linux franchit une nouvelle étape. Une analyse récente basée sur les rapports de compatibilité de ProtonDB (la base de données communautaire de Valve) confirme que la compatibilité des jeux Windows sur le système d'exploitation libre n'a jamais été aussi élevée."
+
 # Appareils débridés
 
 [open-printer-imprimante-raspberry-pi-sans-drm](https://korben.info/open-printer-imprimante-raspberry-pi-sans-drm.html)
