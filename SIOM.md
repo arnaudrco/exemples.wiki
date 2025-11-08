@@ -2,7 +2,13 @@
 
 # Bilan octobre 2025
 
+un bilan quantitatif des ateliers menés par le Repair Café Orsay au SIOM de Saclay en 2025.
+ 
+Au total sur l’année 2025, près de 230 kg de déchets évités. 58 visiteurs différents sur les séances de juillet, août, septembre, octobre, pour 66 objets traités. Jusqu’à 15 objets apportés par séance (le 19-07), on a été débordés et on n’a pas pu tous les traiter... C'est un succès
+
 <img width="740" height="265" alt="image" src="https://github.com/user-attachments/assets/c622055d-a368-4ce0-a1a4-c3aee130452a" />
+
+[Bilan 2025](https://github.com/arnaudrco/exemples/blob/main/SIOM%20bilan%202025.pdf)
 
 
 # [FêteRécup'15](https://github.com/arnaudrco/visio/wiki/Animations-2025#f%C3%AAter%C3%A9cup15)
