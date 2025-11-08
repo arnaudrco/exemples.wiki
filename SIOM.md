@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Bilan octobre 2025
+
+<img width="740" height="265" alt="image" src="https://github.com/user-attachments/assets/c622055d-a368-4ce0-a1a4-c3aee130452a" />
+
+
 # [FêteRécup'15](https://github.com/arnaudrco/visio/wiki/Animations-2025#f%C3%AAter%C3%A9cup15)
 
 <img width="598" height="359" alt="image" src="https://github.com/user-attachments/assets/ae470ae8-7003-4bfe-877d-013dcfedeb6f" />
