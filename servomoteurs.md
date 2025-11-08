@@ -4,6 +4,13 @@ Avec un module esp nous montons une [électronique-de-voiture](https://github.co
 
 Avec un module mpu9250 nous avons un servomoteur asservi en angle https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
 
+# Interrupteurs 
+
+Avec un transistor CMOS et une résistance photovoltaique
+
+<img width="253" height="182" alt="image" src="https://github.com/user-attachments/assets/30b45f07-2f58-4310-9d1e-edc594224e81" />
+
+
 # servomoteurs
 
 les  [servomoteurs](http://www.lirtex.com/fr/robotics/servo-motors-information-and-control) sont controlés par une longueur d'impulsion de 1 ms à 2 ms pour parcourir un angle de 0 à 180°
