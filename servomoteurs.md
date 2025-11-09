@@ -6,10 +6,13 @@ Avec un module mpu9250 nous avons un servomoteur asservi en angle https://github
 
 # Interrupteurs 
 
+<img width="334" height="151" alt="image" src="https://github.com/user-attachments/assets/068d26ce-7246-4ec7-9cc6-47fd499fa031" />
+
+
 <img width="264" height="191" alt="image" src="https://github.com/user-attachments/assets/332edd6f-c8de-4b10-9f9b-2083a044ffdf" />
 
 
-Avec un transistor CMOS et une résistance photovoltaique
+Avec un transistor MOSFET et une résistance photovoltaique
 
 <img width="253" height="182" alt="image" src="https://github.com/user-attachments/assets/30b45f07-2f58-4310-9d1e-edc594224e81" />
 
