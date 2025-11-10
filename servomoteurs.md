@@ -1,8 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) 
+Ce n'est pas facile de passer de l'idée à la réalisation ; actionner un servo moteur ou mettre en route un appareil électrique se fait sans problème avec un interrupteur qui un simple transistor  !
 
-Avec un module mpu9250 nous avons un servomoteur asservi en angle https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
+Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) . Avec un module mpu9250 nous avons un servomoteur asservi en angle https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
 
 # Interrupteurs 
 
