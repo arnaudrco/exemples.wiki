@@ -107,7 +107,8 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python Répéteur-WiFi-programmé-en-Python]
 * [https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable  Energie-renouvelable]
 * [https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie stockage-d'énergie]
-
+* [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python WiFi Répéteur]
+* [https://github.com/arnaudrco/exemples/wiki/Serveur-WIFI WiFi Serveur]
 
 <span id="composants"></span>
 == Composants ==
