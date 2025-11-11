@@ -12,6 +12,8 @@ Les invités doivent trouver des indices disposés sur une table centrale. Un [s
 
 # [Boitier en impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D#escape-game)
 
+il manquait un superbe boitier réalisé avec un fil assorti bleu et vert ; c'est fait ! 
+
 Lire aussi [Openscad](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
 
 # version prototype
