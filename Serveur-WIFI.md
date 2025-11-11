@@ -1,34 +1,35 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
 
- Installation du site (sans HTTPS)
-1) Installer les dépendances système
+# Installation du site (sans HTTPS)
+## Installer les dépendances système
 
-sudo apt update
-sudo apt install python3 python3-venv nginx -y
+    sudo apt update
+    sudo apt install python3 python3-venv nginx -y
 
-2) Récupérer le projet
+## Récupérer le projet
 
 git clone https://gitlab.com/x/escape-game.git
 cd escape-game
 
-3) Créer l’environnement Python
+## Créer l’environnement Python
 
 python3 -m venv venv
 source venv/bin/activate
 pip install flask gunicorn
 
-4) Tester l’application en local
+## Tester l’application en local
 
-python escape_game.py
+    python escape_game.py
 
-5) Lancer en mode production avec Gunicorn
+## Lancer en mode production avec Gunicorn
 
 gunicorn -w 1 -b 127.0.0.1:5000 escape_game:app
 
-6) Configurer Nginx (reverse proxy)
+## Configurer Nginx (reverse proxy)
 Créer la config :
 
-sudo nano /etc/nginx/sites-available/escape_game
+    sudo nano /etc/nginx/sites-available/escape_game
 
 Contenu :
 
@@ -49,7 +50,7 @@ sudo ln -s /etc/nginx/sites-available/escape_game /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl reload nginx
 
-7) (Optionnel) Démarrage automatique au boot
+## (Optionnel) Démarrage automatique au boot
 Créer le service :
 
 sudo nano /etc/systemd/system/escape_game.service
