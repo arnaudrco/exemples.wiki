@@ -7,7 +7,9 @@
 
 <img width="585" height="336" alt="image" src="https://github.com/user-attachments/assets/523a1229-69f3-41cf-aaa7-5e46bf14424b" />
 
-Les invités doivent trouver des indices disposés sur une table centrale
+Les invités doivent trouver des indices disposés sur une table centrale. Un [serveur WIFI](https://github.com/arnaudrco/exemples/wiki/Serveur-WIFI) a aussi été mis en place pour centraliser les réponses 
+
+
 
 
 # version prototype
