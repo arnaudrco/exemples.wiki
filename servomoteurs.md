@@ -2,7 +2,7 @@
 
 Ce n'est pas facile de passer de l'idée à la réalisation ; actionner un servo moteur ou mettre en route un appareil électrique se fait sans problème avec un interrupteur qui un simple transistor  !
 
-Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) . Avec un module mpu9250 nous avons un servomoteur asservi en angle https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur
+Avec un module esp nous montons une [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture) . Avec un module [mpu9250](https://github.com/anumby-source/jouets/tree/main/mpu9250-servomoteur) nous avons un servomoteur asservi en angle 
 
 # Interrupteurs 
 
