@@ -34,28 +34,13 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/escape/escape_game.py
     gunicorn -w 1 -b 127.0.0.1:5000 escape_game:app
 
 ## Configurer Nginx (reverse proxy)
-Créer la config :
-
-    sudo nano /etc/nginx/sites-available/escape_game
-
-Contenu :
-
-server {
-    listen 80;
-    server_name _;
-
-    location / {
-        proxy_pass http://127.0.0.1:5000;
-        proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-    }
-}
+<img width="469" height="350" alt="image" src="https://github.com/user-attachments/assets/59ecabbf-ac58-40d9-b1d4-a89d607f894a" />
 
 Activer et recharger :
 
-sudo ln -s /etc/nginx/sites-available/escape_game /etc/nginx/sites-enabled/
-sudo nginx -t
-sudo systemctl reload nginx
+    sudo ln -s /etc/nginx/sites-available/escape_game /etc/nginx/sites-enabled/
+    sudo nginx -t
+    sudo systemctl reload nginx
 
 ## (Optionnel) Démarrage automatique au boot
 Créer le service :
