@@ -47,17 +47,7 @@ Créer le service :
 
     sudo nano /etc/systemd/system/escape_game.service
 
-[Unit]
-Description=Escape Game Flask App
-After=network.target
-
-[Service]
-User=pi
-WorkingDirectory=/home/pi/escape-game
-ExecStart=/home/pi/escape-game/venv/bin/gunicorn -w 1 -b 127.0.0.1:5000 escape_game:app
-
-[Install]
-WantedBy=multi-user.target
+<img width="840" height="255" alt="image" src="https://github.com/user-attachments/assets/33eefa54-f7d0-4a44-853e-105c5abb8c5f" />
 
 Activer :
 
