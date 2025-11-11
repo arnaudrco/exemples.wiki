@@ -2,7 +2,7 @@
 
 Comment réaliser un serveur pour faire tourner un jeu ? J'avais déjà réalisé un [Répéteur WiFi programmé en Python](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python). Le serveur a été créé par Arthur d'Aix pour faire tourner le jeu [escape game](https://github.com/arnaudrco/exemples/wiki/Escape-Game) en python sur un raspberry pi 5
 
-code [ICI](https://github.com/arnaudrco/exemples/blob/main/escape/escape_game.py)
+code [ICI](https://github.com/arnaudrco/exemples/blob/main/escape/escape_game.py) explications [ICI](https://github.com/arnaudrco/exemples/tree/main/escape)
 
 <img width="184" height="182" alt="image" src="https://github.com/user-attachments/assets/26e36f54-be57-429b-8f45-7f913044257e" />
 
