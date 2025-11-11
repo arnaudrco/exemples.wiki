@@ -10,7 +10,9 @@
 Les invités doivent trouver des indices disposés sur une table centrale. Un [serveur WIFI](https://github.com/arnaudrco/exemples/wiki/Serveur-WIFI) a aussi été mis en place pour centraliser les réponses 
 
 
+# Boitier en impression 3D
 
+[3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad)
 
 # version prototype
 
