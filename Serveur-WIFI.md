@@ -1,5 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+Le serveur a été créé par Arthur d'Aix pour faire tourner le jeu escape game en python
+
+code [ICI](https://github.com/arnaudrco/exemples/blob/main/escape/escape_game.py)
+
 
 # Installation du site (sans HTTPS)
 ## Installer les dépendances système
@@ -9,14 +13,14 @@
 
 ## Récupérer le projet
 
-git clone https://gitlab.com/x/escape-game.git
-cd escape-game
+    git clone https://gitlab.com/x/escape-game.git
+    cd escape-game
 
 ## Créer l’environnement Python
 
-python3 -m venv venv
-source venv/bin/activate
-pip install flask gunicorn
+    python3 -m venv venv
+    source venv/bin/activate
+    pip install flask gunicorn
 
 ## Tester l’application en local
 
@@ -24,7 +28,7 @@ pip install flask gunicorn
 
 ## Lancer en mode production avec Gunicorn
 
-gunicorn -w 1 -b 127.0.0.1:5000 escape_game:app
+    gunicorn -w 1 -b 127.0.0.1:5000 escape_game:app
 
 ## Configurer Nginx (reverse proxy)
 Créer la config :
@@ -53,7 +57,7 @@ sudo systemctl reload nginx
 ## (Optionnel) Démarrage automatique au boot
 Créer le service :
 
-sudo nano /etc/systemd/system/escape_game.service
+    sudo nano /etc/systemd/system/escape_game.service
 
 [Unit]
 Description=Escape Game Flask App
@@ -69,4 +73,22 @@ WantedBy=multi-user.target
 
 Activer :
 
-sudo systemctl enable --now escape_game
+    sudo systemctl enable --now escape_game
+
+# Logiciel en python
+
+le jeu consiste à associer des villes avec un code secret
+
+VILLES = [
+    {"nom": "Viroflay", "mdp": "eiffel", "chiffre": "I"},
+    {"nom": "Agon-Coutainville", "mdp": "fourviere", "chiffre": "L"},
+    {"nom": "Aix-en-Provence", "mdp": "vieuxport", "chiffre": "9"},
+    {"nom": "Gradignan", "mdp": "vin", "chiffre": "7"},
+    {"nom": "Gardanne", "mdp": "violette", "chiffre": "O"},
+    {"nom": "Stuttgart", "mdp": "promenade", "chiffre": "3"},
+    {"nom": "Wageningen", "mdp": "elephant", "chiffre": "V"},
+    {"nom": "Hossegor", "mdp": "friterie", "chiffre": "1"},
+    {"nom": "Kourou", "mdp": "cathedrale", "chiffre": "E"},
+    {"nom": "Montpellier", "mdp": "moutarde", "chiffre": "0"},
+    {"nom": "Pessac", "mdp": "alpes", "chiffre": "U"},
+]
