@@ -34,7 +34,13 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/escape/escape_game.py
     gunicorn -w 1 -b 127.0.0.1:5000 escape_game:app
 
 ## Configurer Nginx (reverse proxy)
-<img width="469" height="350" alt="image" src="https://github.com/user-attachments/assets/59ecabbf-ac58-40d9-b1d4-a89d607f894a" />
+
+Créer la config :
+
+    sudo nano /etc/nginx/sites-available/escape_game
+
+<img width="421" height="207" alt="image" src="https://github.com/user-attachments/assets/ba023e94-4c44-4f9c-b37a-9d1fc94e2a13" />
+
 
 Activer et recharger :
 
