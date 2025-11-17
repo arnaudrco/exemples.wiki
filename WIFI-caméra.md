@@ -2,6 +2,11 @@
 
 # serveur WIFI avec caméra
 
+Image prise avec la caméra OV2640
+
+<img width="644" height="620" alt="image" src="https://github.com/user-attachments/assets/07fab3d1-30a2-4a97-8ce8-db4fa39cdba4" />
+
+
 il existe des montages très simples
 
 <img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/976435f6-f552-434b-9052-46800280ec32" />
