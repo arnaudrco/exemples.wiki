@@ -2,6 +2,8 @@
 
 # serveur WIFI avec caméra
 
+[mode d'emploi ](https://docs.freenove.com/projects/fnk0060/en/latest/fnk0060/codes/Python/30_Camera_Web_Server.html)
+
 Image prise avec la caméra OV2640
 
 <img width="644" height="620" alt="image" src="https://github.com/user-attachments/assets/07fab3d1-30a2-4a97-8ce8-db4fa39cdba4" />
