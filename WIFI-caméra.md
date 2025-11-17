@@ -20,16 +20,17 @@ il existe des montages très simples
 
 # [caméra thermique](https://www.makerfabs.com/blog/post/diy-a-thermal-imaging-monitor)
 
+certains esp ont aussi un écran intégré
 
+<img width="431" height="305" alt="image" src="https://github.com/user-attachments/assets/e57e02ee-4e5d-4826-96fb-dcedadae1dc0" />
+
+en montant une camera IR [MLX90640](https://www.makerfabs.com/mabee-mlx90640.html)
 
 <img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/8f34b495-a481-4fd8-8fca-4365aaa306b1" />
 
+# références connexes
 
-[répéteur](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
-
-
-Pages connexes :
-
+* [répéteur](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
