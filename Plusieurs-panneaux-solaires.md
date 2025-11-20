@@ -1,5 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Panneau solaire sur balcon
+
+le montage de plusieurs panneaux semble compliqué ; installation de Claudine avec 2 panneaux en série ; dans la même résidence une installation avec 8 panneaux a été réalisée !
+
+<img width="859" height="666" alt="image" src="https://github.com/user-attachments/assets/60170d95-eb22-41ce-bbcf-fe53dc2a5378" />
+
+
 # Kit Panneaux solaires pour maison
 
 Kit de 2 panneaux solaires avec un micro onduleur installé en Touraine
