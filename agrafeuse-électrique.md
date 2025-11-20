@@ -14,8 +14,6 @@
 
 La pression est énorme ; l'embout est soumis à de fortes contraintes ; comment réparer des agrafeuses électriques ?
 
-<img width="999" height="614" alt="image" src="https://github.com/user-attachments/assets/d6b7fdaf-8cf4-404c-98c7-23e7250b5348" />
-
 ## embout métallique
 
 <img width="351" height="346" alt="image" src="https://github.com/user-attachments/assets/57887c11-a6f0-423d-b0c1-419adf21bd68" />
@@ -25,6 +23,12 @@ La pression est énorme ; l'embout est soumis à de fortes contraintes ; comment
 <img width="625" height="486" alt="image" src="https://github.com/user-attachments/assets/124429c0-66f5-45c6-bece-5030f832cee5" />
 
 la lame ne tenait plus ; Laurent a [brasé](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure) un écrou en récupérant celui d'un chassis de tour PC ; il est fixé directement dans un trou percé dans la lame
+
+## résultat final
+
+
+<img width="999" height="614" alt="image" src="https://github.com/user-attachments/assets/d6b7fdaf-8cf4-404c-98c7-23e7250b5348" />
+
 
 # [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 1. [Atelier-soudure-brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
