@@ -6,6 +6,11 @@
 
 # agrafeuse électrique
 
+## Anatomie de la lame
+
+<img width="567" height="685" alt="image" src="https://github.com/user-attachments/assets/f0ab688d-d552-433c-9cab-50370833b41f" />
+
+
 
 La pression est énorme ; l'embout est soumis à de fortes contraintes ; comment réparer des agrafeuses électriques ?
 
