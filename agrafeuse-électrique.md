@@ -24,10 +24,10 @@ La pression est énorme ; l'embout est soumis à de fortes contraintes ; comment
 
 <img width="625" height="486" alt="image" src="https://github.com/user-attachments/assets/124429c0-66f5-45c6-bece-5030f832cee5" />
 
-la lame ne tenait plus ; Laurent a brassé un écrou en récupérant celui d'un chassis de tour PC ; il est fixé directement dans un trou percé dans la lame
+la lame ne tenait plus ; Laurent a [brasé](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure) un écrou en récupérant celui d'un chassis de tour PC ; il est fixé directement dans un trou percé dans la lame
 
 # [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
-
+1. [Atelier-soudure-brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
 1. [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 1. [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
