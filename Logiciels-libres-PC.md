@@ -2,6 +2,15 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# disque portable
+
+<img width="390" height="259" alt="image" src="https://github.com/user-attachments/assets/8c3c0d32-c5ee-4045-95ef-1cc95a9efa61" />
+
+
+Le format exFat (Extended File Allocation Table) n'est pas toujours reconnu sous Linux
+
+    sudo apt install exfatprogs
+
 # Jeux sous Linux
 
 [90%-des-jeux-windows-sont-desormais-compatibles-avec-linux](https://www.lesnumeriques.com/appli-logiciel/nouveau-record-90-des-jeux-windows-sont-desormais-compatibles-avec-linux-n244532.html)
