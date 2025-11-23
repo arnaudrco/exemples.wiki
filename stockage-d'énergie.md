@@ -6,6 +6,14 @@ Un [interrupteur](https://github.com/arnaudrco/exemples/wiki/servomoteurs#interr
 
 <img width="368" height="343" alt="image" src="https://github.com/user-attachments/assets/8b2e50a1-8b60-4869-b00b-f72623097f47" />
 
+Un panneau solaire recharge la batterie de jour ; un module MT transforme en 28 V la tension de la batterie pour allumer une guirlande lumineuse placée  tout le long du chemin 
+
+<img width="295" height="220" alt="image" src="https://github.com/user-attachments/assets/2b24f4a5-34e7-4e89-b0b0-1e7c04f28d25" />
+
+
+
+le boitier est ouvert. 
+<img width="920" height="682" alt="image" src="https://github.com/user-attachments/assets/a5f0f6a5-646a-43a0-91e7-87bd4f3ea5de" />
 
 # Onduleur 22 V
 
