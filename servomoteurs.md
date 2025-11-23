@@ -6,6 +6,7 @@ Ce n'est pas facile de passer de l'idée à la réalisation ; actionner un servo
 
 <img width="334" height="151" alt="image" src="https://github.com/user-attachments/assets/068d26ce-7246-4ec7-9cc6-47fd499fa031" />
 
+## Interrupteur solaire
 
 <img width="264" height="191" alt="image" src="https://github.com/user-attachments/assets/332edd6f-c8de-4b10-9f9b-2083a044ffdf" />
 
