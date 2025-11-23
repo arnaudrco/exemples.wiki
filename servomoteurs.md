@@ -21,8 +21,7 @@ Une petite plaque epoxy sert de support. La resistance sensible à la lumière e
 
 ## Schéma électrique
 
-<img width="156" height="132" alt="image" src="https://github.com/user-attachments/assets/f97eb0cf-984a-4712-8c6d-fc8729b11dde" />
-
+<img width="370" height="213" alt="image" src="https://github.com/user-attachments/assets/cc20ef14-5a2d-4083-8de7-d969e703be15" />
 
 # servomoteurs
 
