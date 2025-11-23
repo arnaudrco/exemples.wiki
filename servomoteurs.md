@@ -19,6 +19,11 @@ Une petite plaque epoxy sert de support. La resistance sensible à la lumière e
 
 <img width="722" height="405" alt="image" src="https://github.com/user-attachments/assets/9b923ae9-5f95-42f0-b6cd-f1770879eec1" />
 
+## Schéma électrique
+
+<img width="156" height="132" alt="image" src="https://github.com/user-attachments/assets/f97eb0cf-984a-4712-8c6d-fc8729b11dde" />
+
+
 # servomoteurs
 
 les  [servomoteurs](http://www.lirtex.com/fr/robotics/servo-motors-information-and-control) sont controlés par une longueur d'impulsion de 1 ms à 2 ms pour parcourir un angle de 0 à 180°
