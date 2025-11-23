@@ -10,6 +10,10 @@ image thermique RX 500 : La porte d'une pièce non chauffée est ouverte. Le poi
 
 <img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
 
+Caractéristiques
+
+<img width="271" height="180" alt="image" src="https://github.com/user-attachments/assets/895dff26-66e0-4680-a270-6c928931f4ed" />
+
 
 # Mesure de température
 
