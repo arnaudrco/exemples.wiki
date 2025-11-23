@@ -8,6 +8,9 @@ Ce n'est pas facile de passer de l'idée à la réalisation ; actionner un servo
 
 ## Interrupteur solaire
 
+Comment [éclairer-un-chemin-de-nuit](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#batterie-pour-%C3%A9clairer-un-chemin-de-nuit) sans secteur 220 V ?
+
+
 <img width="264" height="191" alt="image" src="https://github.com/user-attachments/assets/332edd6f-c8de-4b10-9f9b-2083a044ffdf" />
 
 
@@ -22,6 +25,8 @@ Une petite plaque epoxy sert de support. La resistance sensible à la lumière e
 ## Schéma électrique
 
 <img width="370" height="213" alt="image" src="https://github.com/user-attachments/assets/cc20ef14-5a2d-4083-8de7-d969e703be15" />
+
+Un potentiomètre de 100 K ohms règle la sensibilité à la lumière ; le montage a été réalisé dans une boite hermétique 
 
 # servomoteurs
 
