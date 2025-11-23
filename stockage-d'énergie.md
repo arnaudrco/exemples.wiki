@@ -12,8 +12,13 @@ Un panneau solaire recharge la batterie de jour ; un module MT transforme en 28 
 
 
 
-le boitier est ouvert. 
+le boîtier est ouvert. 
 <img width="920" height="682" alt="image" src="https://github.com/user-attachments/assets/a5f0f6a5-646a-43a0-91e7-87bd4f3ea5de" />
+
+## montage électrique
+
+<img width="1172" height="676" alt="image" src="https://github.com/user-attachments/assets/4c1694b1-377e-4a5c-b7a2-e728fd2e8b32" />
+
 
 # Onduleur 22 V
 
