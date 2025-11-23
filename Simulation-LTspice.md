@@ -8,6 +8,11 @@ Pour la réparation des cartes
 
 En suivant le schéma, cela m'a aidé à réparer ; certains circuits sont simulés sous LTspice ou pour des circuits avec peu de composants, dessinez votre schéma et réalisez la simulation 
 
+# Simulation avec Kicad
+
+<img width="680" height="411" alt="image" src="https://github.com/user-attachments/assets/8ad81d3b-3af3-494c-ab4c-1109d69474f5" />
+
+
 
 # Simulation 
 
