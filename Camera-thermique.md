@@ -14,7 +14,59 @@ Caractéristiques
 
 <img width="271" height="180" alt="image" src="https://github.com/user-attachments/assets/895dff26-66e0-4680-a270-6c928931f4ed" />
 
+Mode：RX-500
 
+Infrared resolution：256x192（49152Pixels）
+
+FOV：56°(H) ×42°(V)
+
+Spectral response band：8～l4um
+
+Pixel size：12um
+
+NETD：≤50mK
+
+Frame rate：25Hz
+
+Temperature measurement range：-20℃ ～ +550℃(-4℉ ～ +1022℉)
+
+Measurement accuracy：(-15℃～+550℃)±2℃or±2%；(-20℃～-15℃)±4℃or±4%
+
+Measurement units : ℃/℉
+
+Lens focal length：3.2mm
+
+Emissivity setting：Adjustable from 0.01～1.00
+
+Measurable distance range : 0m～3m
+
+Best measurable distance range : 0.5～1.2m
+
+Focus mode：Free focus
+
+Temperature measurement mode：Center point/hot and cold spot tracking
+
+Color palette：Rainbow, iron, cold color, white hot,black hot
+
+Display screen size：2.8inch(240×320)
+
+lmage display mode：lnfrared/visible light/dual light fusion
+
+Lighting system：LED fill light
+
+Device storage：Built-in 4G eMMC (user availablestorage space is about 3G)
+
+Storage lmage/Video Format：JPG/MP4
+
+lmagelvideo export method：USB connection to computer export
+
+lmage analysis function：Support offline analysis on PC
+
+Battery Type：Removable Rechargeable LithiumBattery (18650)
+
+Battery capacity：2200mAh
+
+Working time：2～3 hours
 # Mesure de température
 
 La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante.
