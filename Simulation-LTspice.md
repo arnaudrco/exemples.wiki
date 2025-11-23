@@ -10,8 +10,9 @@ En suivant le schéma, cela m'a aidé à réparer ; certains circuits sont simul
 
 # Simulation avec Kicad
 
-<img width="680" height="411" alt="image" src="https://github.com/user-attachments/assets/8ad81d3b-3af3-494c-ab4c-1109d69474f5" />
+KiCAD est pratique pour faire des schémas. À partir de KiCAD v8, vous pouvez importer des schémas LTSpice dans KiCAD, ça marche plutôt bien. LTSpice est ma recommandation.
 
+<img width="680" height="411" alt="image" src="https://github.com/user-attachments/assets/8ad81d3b-3af3-494c-ab4c-1109d69474f5" />
 
 
 # Simulation 
