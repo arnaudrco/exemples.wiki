@@ -14,6 +14,9 @@ Avec un transistor MOSFET et une résistance photovoltaique
 
 <img width="253" height="182" alt="image" src="https://github.com/user-attachments/assets/30b45f07-2f58-4310-9d1e-edc594224e81" />
 
+Une petite plaque epoxy sert de support. La resistance sensible à la lumière est à droite 
+
+<img width="722" height="405" alt="image" src="https://github.com/user-attachments/assets/9b923ae9-5f95-42f0-b6cd-f1770879eec1" />
 
 # servomoteurs
 
