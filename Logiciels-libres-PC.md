@@ -2,7 +2,9 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-# disque portable
+# disque portable Windows
+
+Certains disques ne fonctionnent pas sous Linux ; il faut installer le pilote pour le vieux format de Windows (exFAT) ; depuis 2025 Linux Ubuntu le prend en charge de façon native 
 
 <img width="390" height="259" alt="image" src="https://github.com/user-attachments/assets/8c3c0d32-c5ee-4045-95ef-1cc95a9efa61" />
 
