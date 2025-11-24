@@ -2,16 +2,17 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-# disque portable Windows
+# disque portable Windows "exFAT"
 
-Certains disques ne fonctionnent pas sous Linux ; il faut installer le pilote pour le vieux format de Windows (exFAT) ; depuis 2025 Linux Ubuntu le prend en charge de façon native 
+J'ai failli jeter un disque en voulant le formater. Certains disques amovibles ne fonctionnent pas tout de suite sous Linux ; il faut installer un pilote pour le vieux format de Windows (exFAT) ; depuis 2025 Linux Ubuntu et ses dérivés le prend en charge de façon native.  
 
 <img width="390" height="259" alt="image" src="https://github.com/user-attachments/assets/8c3c0d32-c5ee-4045-95ef-1cc95a9efa61" />
 
-
-Le format exFat (Extended File Allocation Table) n'est pas toujours reconnu sous Linux
+Le format exFat (Extended File Allocation Table) est reconnu sous Linux avec "exfatprogs"
 
     sudo apt install exfatprogs
+
+Il existe de nombreux tutos expliquant le montage
 
 # Jeux sous Linux
 
