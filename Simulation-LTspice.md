@@ -14,13 +14,6 @@ KiCAD est pratique pour faire des schémas. À partir de KiCAD v8, vous pouvez i
 
 <img width="680" height="411" alt="image" src="https://github.com/user-attachments/assets/8ad81d3b-3af3-494c-ab4c-1109d69474f5" />
 
-
-# Simulation 
-
-La simulation de schémas électronique est étonnante de rapidité ; j'ai commencé par les exemples fournis avec le logiciel comme cet [amplificateur 100 W](https://github.com/arnaudrco/exemples/blob/main/LTSpice/100W.asc)
-
-<img width="756" height="500" alt="Capture d’écran 2025-06-09 160642" src="https://github.com/user-attachments/assets/20c59fbb-208e-4947-9c01-e75ac1ec1e55" />
-
 ## dessin de schéma
 
 Commentaire d'Etienne pour le schéma simplifié 
@@ -28,6 +21,13 @@ Pour placer les éléments :
 Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
 (sinon tu peux utiliser le menu : Placer -> Tracer fil)
 (ou encore la touche "w" comme wire) 
+
+# Simulation 
+
+La simulation de schémas électronique est étonnante de rapidité ; j'ai commencé par les exemples fournis avec le logiciel comme cet [amplificateur 100 W](https://github.com/arnaudrco/exemples/blob/main/LTSpice/100W.asc)
+
+<img width="756" height="500" alt="Capture d’écran 2025-06-09 160642" src="https://github.com/user-attachments/assets/20c59fbb-208e-4947-9c01-e75ac1ec1e55" />
+
 
 # Simulation d'une alimentation à découpage
 
