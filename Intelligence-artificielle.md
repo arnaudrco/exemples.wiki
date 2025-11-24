@@ -10,6 +10,13 @@ Lire le rapport du SHIFT [Intelligence artificielle, données, calculs : quelles
 
 <img width="564" height="335" alt="image" src="https://github.com/user-attachments/assets/c5cbff07-69fd-4ea9-87d0-a5a9884e7098" />
 
+## souveraineté
+
+C'est très inquiétant selon le rapport Oliver Wyman. Lire [92-des-donnees-europeennes-sont-stockees-aux-etats-unis](https://dcmag.fr/une-question-de-souverainete-92-des-donnees-europeennes-sont-stockees-aux-etats-unis/)
+
+<img width="511" height="280" alt="image" src="https://github.com/user-attachments/assets/c8e3644f-dbd9-4b5f-a345-9b3042b99bfc" />
+
+
 # IA et réparation
 
 Comment éviter le sujet ? Pourquoi l'aborder dans le cadre de la réparation ?
