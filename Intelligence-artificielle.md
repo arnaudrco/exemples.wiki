@@ -16,8 +16,7 @@ C'est très inquiétant selon le rapport Oliver Wyman. Lire [92-des-donnees-euro
 
 <img width="511" height="280" alt="image" src="https://github.com/user-attachments/assets/c8e3644f-dbd9-4b5f-a345-9b3042b99bfc" />
 
-
-La France a des atouts avec [ASN](https://www.lemonde.fr/economie/article/2024/11/04/asn-fabricant-strategique-de-cables-telecoms-sous-marins-nationalise-par-l-etat_6376070_3234.html) ( 30% des câbles sous marin), l'Europe avec le programme IRIS2 ( 264 satellites)...
+La France a des atouts avec [ASN](https://www.lemonde.fr/economie/article/2024/11/04/asn-fabricant-strategique-de-cables-telecoms-sous-marins-nationalise-par-l-etat_6376070_3234.html) ( 30% des câbles sous marin), en data center avec Scaleway ou OVH, l'Europe avec le programme IRIS2 ( 264 satellites)
 
 <img width="556" height="371" alt="image" src="https://github.com/user-attachments/assets/396fe007-6125-4f0b-a8b3-fe1aa303ea1f" />
 
