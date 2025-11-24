@@ -30,7 +30,7 @@ Une petite plaque epoxy sert de support. La resistance sensible à la lumière e
 
 <img width="361" height="413" alt="image" src="https://github.com/user-attachments/assets/15a0181e-c18f-41e6-8d10-3f8824e3caa8" />
 
-Un potentiomètre de 100 K ohms règle la sensibilité à la lumière ; le montage a été réalisé dans une boite hermétique 
+Un potentiomètre de 100 K ohms règle la sensibilité à la lumière ; le montage a été réalisé dans une boite hermétique. Merci Étienne pour le schéma simplifié 
 
 # servomoteurs
 
