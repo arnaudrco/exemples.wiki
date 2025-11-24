@@ -6,7 +6,7 @@ Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Ma�
 
 # Caméra thermique à l'essai
 
-image thermique RX 500 : La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 21° à l'extérieure. La pièce est à 16°. Peu de fuite thermique par la porte en bois qui reste froide 
+image thermique RX 500 : La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 21° à l'extérieur. La pièce est à 16°. Peu de fuite thermique par la porte en bois qui reste froide 
 
 <img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
 
