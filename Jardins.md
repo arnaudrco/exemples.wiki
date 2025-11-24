@@ -14,6 +14,11 @@ J'ai ma réponse
 
 <img width="599" height="569" alt="image" src="https://github.com/user-attachments/assets/2f8a2ca5-2b45-4036-b290-83a2b67e1e3c" />
 
+# références
+
+<img width="759" height="784" alt="image" src="https://github.com/user-attachments/assets/efab65f3-6dce-4cfe-b3de-9dc7a9fed61a" />
+
+
 # Jardinières 
 
 Les insectes et les maladies envahissent les jardins. José adore les tomates. Les tuteurs sont réglables en hauteur jusqu'à 1.5 m. Voici quelques photos des jardinières de José
