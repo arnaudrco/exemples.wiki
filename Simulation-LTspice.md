@@ -21,6 +21,13 @@ La simulation de schémas électronique est étonnante de rapidité ; j'ai comme
 
 <img width="756" height="500" alt="Capture d’écran 2025-06-09 160642" src="https://github.com/user-attachments/assets/20c59fbb-208e-4947-9c01-e75ac1ec1e55" />
 
+## dessin de schéma
+
+Commentaire d'Etienne pour le schéma simplifié 
+Pour placer les éléments : 
+Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
+(sinon tu peux utiliser le menu : Placer -> Tracer fil)
+(ou encore la touche "w" comme wire) 
 
 # Simulation d'une alimentation à découpage
 
