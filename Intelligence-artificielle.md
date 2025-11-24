@@ -10,11 +10,6 @@ Lire le rapport du SHIFT [Intelligence artificielle, données, calculs : quelles
 
 <img width="564" height="335" alt="image" src="https://github.com/user-attachments/assets/c5cbff07-69fd-4ea9-87d0-a5a9884e7098" />
 
-
-
-<img width="556" height="371" alt="image" src="https://github.com/user-attachments/assets/80ab178c-2362-46e7-940c-31cd7dfdd052" />
-
-
 ## souveraineté
 
 C'est très inquiétant selon le rapport Oliver Wyman. Lire [92-des-donnees-europeennes-sont-stockees-aux-etats-unis](https://dcmag.fr/une-question-de-souverainete-92-des-donnees-europeennes-sont-stockees-aux-etats-unis/)
