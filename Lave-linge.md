@@ -18,3 +18,22 @@ sur les sites de réparation, la pièce coûte plus de 150 euros
 En fait, le programmateur est réparable. La panne est trouvée !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/91601f81-e69c-4b32-a931-898f631963d5)
+
+Pages connexes :
+
+* [ Réparer-un-micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
+* [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
+* [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
+* [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+* [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
