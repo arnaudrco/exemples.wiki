@@ -14,6 +14,20 @@ Le format exFat (Extended File Allocation Table) est reconnu sous Linux avec "ex
 
 Il existe de nombreux tutos expliquant le montage
 
+## [formater_une_partition_en_exfat](https://doc.ubuntu-fr.org/exfat#formater_une_partition_en_exfat)
+ 
+exFAT est toutefois plus limité, moins fiable, moins performant et moins sécurisé que les systèmes de fichiers UNIX, tels que [ext4](https://doc.ubuntu-fr.org/ext4) et [Btrfs](https://doc.ubuntu-fr.org/btrfs), privilégiés sur Linux (lui-même étant basé sur UNIX) :
+
+    il ne gère pas de droit d'accès par utilisateur (les fichiers sont accessibles à toute personne ayant accès au support)
+    il ne peut pas être redimensionné
+    il n'accepte pas les caractères spéciaux dans les noms de fichiers ou de répertoires
+    il ne distingue pas majuscules et minuscules dans les noms de fichiers ou de répertoires
+    il n'implémente pas de journalisation (il est donc moins fiable car moins tolérant aux incidents et aux coupures intempestives)
+    il ne propose pas de chiffrement
+    il ne défragmente pas à la volée, et peut finir après de nombreux cycles écriture / effacement par être très fragmenté, ce qui réduit les vitesses d'accès sur les disques durs mais n'a pas d'incidence sur la mémoire flash.
+
+Jusqu'au 27 août 2019, exFAT était la propriété de Microsoft qui percevait des royalties lors de son implémentation. Microsoft a ensuite transféré la propriété de ses brevets à [Open invention network](https://fr.wikipedia.org/wiki/Open%20invention%20network) qui en a libéré l'utilisation. L'implémentation Linux est donc désormais libre.
+
 # Jeux sous Linux
 
 [90%-des-jeux-windows-sont-desormais-compatibles-avec-linux](https://www.lesnumeriques.com/appli-logiciel/nouveau-record-90-des-jeux-windows-sont-desormais-compatibles-avec-linux-n244532.html)
