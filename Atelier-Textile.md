@@ -3,14 +3,11 @@
 
 
 
-# Raccommodage ornemental. 
+# [Raccommodage](https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental) ornemental. 
 
 ## la couture activité scientifique ? 
 
-
-la couture est-elle une activité scientifique ? "La couture, c'est de la géométrie dans l'espace avec une forte notion de floue (contrairement à la charpente, par exemple). Mais le raccommodage visible, je ne saurais dire, je vais y réfléchir"
-
-Prochain atelier : un mercredi par mois dates [ICI]( https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental)
+C'est une plaisanterie entre nous sur le travail manuel ; lorsque nous discutions de réparation pour le Proto, j'avais toujours l'impression d'être un sous homme faisant du travail néandertalien ! La couture est-elle une activité scientifique ? "La couture, c'est de la géométrie dans l'espace avec une forte notion de floue (contrairement à la charpente, par exemple). Mais le raccommodage visible, je ne saurais dire, je vais y réfléchir"
 
 https://www.repaircafe-orsay.org/atelier-couture-au-proto/
 
