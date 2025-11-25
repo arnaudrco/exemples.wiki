@@ -1,7 +1,14 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+
+
 # Raccommodage ornemental. 
+
+## la couture activité scientifique ? 
+
+
+la couture est-elle une activité scientifique ? "La couture, c'est de la géométrie dans l'espace avec une forte notion de floue (contrairement à la charpente, par exemple). Mais le raccommodage visible, je ne saurais dire, je vais y réfléchir"
 
 Prochain atelier : un mercredi par mois dates [ICI]( https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental)
 
