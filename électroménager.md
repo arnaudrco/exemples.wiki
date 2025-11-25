@@ -153,24 +153,6 @@ Voici le tournevis à employer
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/cd041a22-f3e2-4c2b-afbf-ff07b79855bd)
 
 
-# Réparer l'irréparable
-
-Il y a un an, ce lave linge était tombé en panne. Le propriétaire fait appel à un professionnel qui se déplace, démonte la machine et la laisse en plan, facture son déplacement et annonce qu'il reviendra parce qu'il faut changer la pièce. Il n'est jamais revenu
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/b3e412c3-ee43-475e-80bf-64c7a1fac67e)
-
-Le programmateur du lave linge
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/1432e8fc-6a2a-426a-9f8d-6f58172eed6d)
-
-sur les sites de réparation, la pièce coûte plus de 150 euros
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/fd68e579-532c-4e7d-893c-93f10797e046)
-
-En fait, le programmateur est réparable. La panne est trouvée !
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/91601f81-e69c-4b32-a931-898f631963d5)
-
 ## La loi AGEC.
 
 
@@ -442,4 +424,4 @@ Pages connexes :
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 * [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 
-liste des ateliers [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+liste des ateliers [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
