@@ -18,8 +18,6 @@ question : "En terme de modèle, est-ce que c’est un modèle dédié électron
 
 La caméra choisie est suivant les caractéristiques constructeurs pour l'imagerie thermique, affichage HD thermographique pour Circuit PCB, réparation, détection de canalisations ... Elle est utilisable pour les réparations et les diagnostics
 
-<img width="271" height="180" alt="image" src="https://github.com/user-attachments/assets/895dff26-66e0-4680-a270-6c928931f4ed" />
-
 Mode：RX-500
 
 * Infrared resolution：256x192（49152Pixels）
