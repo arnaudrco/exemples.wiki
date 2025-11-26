@@ -6,6 +6,14 @@ Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Ma�
 
 # Caméra thermique à l'essai
 
+## Caméra thermique pour les réparations
+
+En terme d’usage, si on décidait d’en avoir une au repair café, quel est l’apport réel pour les réparations? Est-ce qu’on a des exemples de réparations qu’on aurait réussies, ou fait plus vite si on en avait eu une?
+
+Le repair café de Bures l'utilise toutes les semaines : samedi dernier ( novembre 2025) la caméra a été utilisée pour un grand téléviseur et a servi à diagnostiquer un condensateur défectueux. Très pratique de pouvoir faire une mesure "à chaud" sur des composants sous tension.
+
+## modèle dédié électronique
+
 image thermique RX 500 : La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 21° à l'extérieur. La pièce est à 16°. Peu de fuite thermique par la porte en bois qui reste froide 
 
 <img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
@@ -16,57 +24,19 @@ image thermique RX 500 : La porte d'une pièce non chauffée est ouverte. Le poi
 
 Mode：RX-500
 
-Infrared resolution：256x192（49152Pixels）
+* Infrared resolution：256x192（49152Pixels）
+* FOV：56°(H) ×42°(V)
+* Spectral response band：8～l4um
+* Pixel size：12um
+* NETD：≤50mK
+* Temperature measurement range：-20℃ ～ +550℃(-4℉ ～ +1022℉)
+* Measurement accuracy：(-15℃～+550℃)±2℃or±2%；(-20℃～-15℃)±4℃or±4%
+* Emissivity setting：Adjustable from 0.01～1.00
+* Measurable distance range : 0m～3m
+* Best measurable distance range : 0.5～1.2m
 
-FOV：56°(H) ×42°(V)
+La résolution réelle est nécessaire pour éviter la pixélisation ; la distance de mesure (0-3m) est adaptée pour une pièce ; la meilleure résulution est obtenue pour une distance compatible avec des appareils posés sur une table.
 
-Spectral response band：8～l4um
-
-Pixel size：12um
-
-NETD：≤50mK
-
-Frame rate：25Hz
-
-Temperature measurement range：-20℃ ～ +550℃(-4℉ ～ +1022℉)
-
-Measurement accuracy：(-15℃～+550℃)±2℃or±2%；(-20℃～-15℃)±4℃or±4%
-
-Measurement units : ℃/℉
-
-Lens focal length：3.2mm
-
-Emissivity setting：Adjustable from 0.01～1.00
-
-Measurable distance range : 0m～3m
-
-Best measurable distance range : 0.5～1.2m
-
-Focus mode：Free focus
-
-Temperature measurement mode：Center point/hot and cold spot tracking
-
-Color palette：Rainbow, iron, cold color, white hot,black hot
-
-Display screen size：2.8inch(240×320)
-
-lmage display mode：lnfrared/visible light/dual light fusion
-
-Lighting system：LED fill light
-
-Device storage：Built-in 4G eMMC (user availablestorage space is about 3G)
-
-Storage lmage/Video Format：JPG/MP4
-
-lmagelvideo export method：USB connection to computer export
-
-lmage analysis function：Support offline analysis on PC
-
-Battery Type：Removable Rechargeable LithiumBattery (18650)
-
-Battery capacity：2200mAh
-
-Working time：2～3 hours
 # Mesure de température
 
 La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante.
