@@ -33,7 +33,7 @@ Mode：RX-500
 
 image thermique RX 500 : La résolution réelle est nécessaire pour éviter la pixélisation ; la distance de mesure (0-3m) est adaptée pour une pièce ; la meilleure résulution est obtenue pour une distance compatible avec des appareils posés sur une table.
 
-## l'utilisation est_elle réservée au professionnel ? 
+## l'utilisation est-elle réservée au professionnel ? 
 
 question : "J’ai la sensation que sous couvert d’acheter une caméra pour un usage relativement restreint pour les réparations, on achète une caméra pour faire joujou sur les bâtiments, ce qui d’une part est en dehors du Champ du RCO, d’autre part ne sert a rien si on n’est pas un minimum formé à son utilisation, et si on n’est pas un minimum compétent en architecture et en bâtiment.
 L’usage d’une caméra thermique en bâtiment est très efficace quand elle est utilisée par un professionnel qui fait un projet de rénovation globale sur un bâtiment mais pas autre chose."
