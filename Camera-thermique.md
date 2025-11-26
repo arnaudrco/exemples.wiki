@@ -12,13 +12,9 @@ En terme d’usage, si on décidait d’en avoir une au repair café, quel est l
 
 Le repair café de Bures l'utilise toutes les semaines : samedi dernier ( novembre 2025) la caméra a été utilisée pour un grand téléviseur et a servi à diagnostiquer un condensateur défectueux. Très pratique de pouvoir faire une mesure "à chaud" sur des composants sous tension.
 
-## modèle dédié électronique
+## modèle dédié électronique ?
 
-image thermique RX 500 : La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 21° à l'extérieur. La pièce est à 16°. Peu de fuite thermique par la porte en bois qui reste froide 
-
-<img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
-
-## Caractéristiques constructeurs
+La caméra choisie est suivant les caractéristiques constructeurs pour l'imagerie thermique, affichage HD thermographique pour Circuit PCB, réparation, détection de canalisations ... Elle est utilisable pour les réparations et des diagnostics
 
 <img width="271" height="180" alt="image" src="https://github.com/user-attachments/assets/895dff26-66e0-4680-a270-6c928931f4ed" />
 
@@ -35,9 +31,21 @@ Mode：RX-500
 * Measurable distance range : 0m～3m
 * Best measurable distance range : 0.5～1.2m
 
-La résolution réelle est nécessaire pour éviter la pixélisation ; la distance de mesure (0-3m) est adaptée pour une pièce ; la meilleure résulution est obtenue pour une distance compatible avec des appareils posés sur une table.
+image thermique RX 500 : La résolution réelle est nécessaire pour éviter la pixélisation ; la distance de mesure (0-3m) est adaptée pour une pièce ; la meilleure résulution est obtenue pour une distance compatible avec des appareils posés sur une table.
 
-# Mesure de température
+## l'utilisation est_elle réservée au professionnel ? 
+
+question : "J’ai la sensation que sous couvert d’acheter une caméra pour un usage relativement restreint pour les réparations, on achète une caméra pour faire joujou sur les bâtiments, ce qui d’une part est en dehors du Champ du RCO, d’autre part ne sert a rien si on n’est pas un minimum formé à son utilisation, et si on n’est pas un minimum compétent en architecture et en bâtiment.
+L’usage d’une caméra thermique en bâtiment est très efficace quand elle est utilisée par un professionnel qui fait un projet de rénovation globale sur un bâtiment mais pas autre chose."
+
+Ce n'est pas "réservé aux professionnels", il est important de comprendre sa consommation énergétique 
+
+La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 21° à l'extérieur. La pièce est à 16°. Peu de fuite thermique par la porte en bois qui reste froide 
+
+<img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
+
+
+# Mesure de température avec une caméra miniature
 
 La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante.
  
