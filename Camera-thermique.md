@@ -40,7 +40,9 @@ L’usage d’une caméra thermique en bâtiment est très efficace quand elle e
 
 Ce n'est pas "réservé aux professionnels", il est important de comprendre sa consommation énergétique 
 
-La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 21° à l'extérieur. La pièce est à 16°. Peu de fuite thermique par la porte en bois qui reste froide 
+Comment consommer moins ? L'association Repair Café Orsay a dans ses objectifs de promouvoir une consommation responsable, transmettre aux utilisateurs un savoir-faire et elle développera tous les moyens qu’elle jugera appropriés. Comment atteindre un public qui ne vient pas naturellement au Repair Café ? Les visiteurs viennent d'abord pour des raisons économiques. Nous avons déjà réalisé des opérations de prêt de matériel OWL pour mieux connaitre sa consommation ; l'imagerie thermique comme tous les appareils de mesure demande un accompagnement pour interpréter les résultats. Nous en avons à Orsay ou à Bures ! 
+
+La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 21° à l'extérieur. La pièce est à 16°. Peu de fuite thermique par la porte en bois qui reste froide : l'interprétation est simple dès le premier contact.
 
 <img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
 
