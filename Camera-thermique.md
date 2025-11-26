@@ -8,13 +8,15 @@ Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Ma�
 
 ## Caméra thermique pour les réparations
 
-En terme d’usage, si on décidait d’en avoir une au repair café, quel est l’apport réel pour les réparations? Est-ce qu’on a des exemples de réparations qu’on aurait réussies, ou fait plus vite si on en avait eu une?
+Question : "En terme d’usage, si on décidait d’en avoir une au repair café, quel est l’apport réel pour les réparations? Est-ce qu’on a des exemples de réparations qu’on aurait réussies, ou fait plus vite si on en avait eu une?"
 
 Le repair café de Bures l'utilise toutes les semaines : samedi dernier ( novembre 2025) la caméra a été utilisée pour un grand téléviseur et a servi à diagnostiquer un condensateur défectueux. Très pratique de pouvoir faire une mesure "à chaud" sur des composants sous tension.
 
-## modèle dédié électronique ?
+## modèle pour électronique 
 
-La caméra choisie est suivant les caractéristiques constructeurs pour l'imagerie thermique, affichage HD thermographique pour Circuit PCB, réparation, détection de canalisations ... Elle est utilisable pour les réparations et des diagnostics
+question : "En terme de modèle, est-ce que c’est un modèle dédié électronique? "
+
+La caméra choisie est suivant les caractéristiques constructeurs pour l'imagerie thermique, affichage HD thermographique pour Circuit PCB, réparation, détection de canalisations ... Elle est utilisable pour les réparations et les diagnostics
 
 <img width="271" height="180" alt="image" src="https://github.com/user-attachments/assets/895dff26-66e0-4680-a270-6c928931f4ed" />
 
