@@ -17,7 +17,7 @@ un transistor MOSFET sert d'interrupteur pour du courant continu : N ou P suivan
 
 Voir la réalisation dans [éclairer-un-chemin-de-nuit](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#batterie-pour-%C3%A9clairer-un-chemin-de-nuit) sans secteur 220 V 
 
-Avec un transistor MOSFET et une résistance photovoltaique
+La tension d'entée est de 24 volts ; pour le test j'ai pris 2 ampoules de 12V en série ; réalisation sur une plaquette sans soudure avec un transistor MOSFET et une résistance photovoltaique :
 
 <img width="253" height="182" alt="image" src="https://github.com/user-attachments/assets/30b45f07-2f58-4310-9d1e-edc594224e81" />
 
