@@ -13,10 +13,7 @@ un transistor MOSFET sert d'interrupteur pour du courant continu : N ou P suivan
 
 ## Interrupteur solaire
 
-Comment [éclairer-un-chemin-de-nuit](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#batterie-pour-%C3%A9clairer-un-chemin-de-nuit) sans secteur 220 V ?
-
-
-
+Voir la réalisation dans [éclairer-un-chemin-de-nuit](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#batterie-pour-%C3%A9clairer-un-chemin-de-nuit) sans secteur 220 V 
 
 Avec un transistor MOSFET et une résistance photovoltaique
 
