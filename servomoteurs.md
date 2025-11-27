@@ -4,6 +4,8 @@ Ce n'est pas facile de passer de l'idée à la réalisation ; actionner un servo
 
 # Interrupteurs 
 
+Les micro contrôleurs ont des tensions très faibles et ne peuvent pas commander des moteurs ou des fortes lampes ; il existe des familles de transistors magiques qui commutent de très forts courants avec une entrée ne réclamant aucune puissance ; découvrons les MOSFETs !
+
 <img width="334" height="151" alt="image" src="https://github.com/user-attachments/assets/068d26ce-7246-4ec7-9cc6-47fd499fa031" />
 
 un transistor MOSFET sert d'interrupteur pour du courant continu : N ou P suivant la polarité
