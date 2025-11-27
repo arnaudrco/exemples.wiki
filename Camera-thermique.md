@@ -50,6 +50,15 @@ voici la même image en couleur dans le visible
 
 <img width="247" height="301" alt="image" src="https://github.com/user-attachments/assets/b6935571-a658-46fa-b556-f77bbeee966c" />
 
+### fusion IR visible
+
+<img width="391" height="448" alt="image" src="https://github.com/user-attachments/assets/b8b8cd0f-2015-4b82-9f27-01e7df742088" />
+
+en utilisant les flèches ( rond vert ) je change le mode de fusion
+
+<img width="246" height="302" alt="image" src="https://github.com/user-attachments/assets/5dc7f003-fad6-4265-92b3-4c1f663138f9" />
+
+
 # Mesure de température avec une caméra miniature
 
 La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante.
