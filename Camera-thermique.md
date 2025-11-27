@@ -35,10 +35,9 @@ image thermique RX 500 : La résolution réelle est nécessaire pour éviter la 
 
 ## l'utilisation est-elle réservée au professionnel ? 
 
-question : "J’ai la sensation que sous couvert d’acheter une caméra pour un usage relativement restreint pour les réparations, on achète une caméra pour faire joujou sur les bâtiments, ce qui d’une part est en dehors du Champ du RCO, d’autre part ne sert a rien si on n’est pas un minimum formé à son utilisation, et si on n’est pas un minimum compétent en architecture et en bâtiment.
-L’usage d’une caméra thermique en bâtiment est très efficace quand elle est utilisée par un professionnel qui fait un projet de rénovation globale sur un bâtiment mais pas autre chose."
+question : "J’ai la sensation que sous couvert d’acheter une caméra pour un usage relativement restreint pour les réparations, on achète une caméra pour faire joujou sur les bâtiments, ce qui d’une part est en dehors du Champ du RCO, d’autre part ne sert a rien si on n’est pas un minimum formé à son utilisation, et si on n’est pas un minimum compétent en architecture et en bâtiment. L’usage d’une caméra thermique en bâtiment est très efficace quand elle est utilisée par un professionnel qui fait un projet de rénovation globale sur un bâtiment mais pas autre chose."
 
-Ce n'est pas "réservé aux professionnels", il est important de comprendre sa consommation énergétique 
+De nombreux professionnels donnent des conseils juducieux. Mais "ce n'est pas "réservé aux professionnels" comme autrefois l'évangile était reservé aux prêtres, il est important de comprendre sa consommation énergétique 
 
 Comment consommer moins ? L'association Repair Café Orsay a dans ses objectifs de promouvoir une consommation responsable, transmettre aux utilisateurs un savoir-faire et elle développera tous les moyens qu’elle jugera appropriés. Comment atteindre un public qui ne vient pas naturellement au Repair Café ? Les visiteurs viennent d'abord pour des raisons économiques. Nous avons déjà réalisé des opérations de prêt de matériel OWL pour mieux connaitre sa consommation ; l'imagerie thermique comme tous les appareils de mesure demande un accompagnement pour interpréter les résultats. Nous en avons à Orsay ou à Bures ! 
 
@@ -46,7 +45,7 @@ La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 2
 
 <img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
 
-voici la même image en couleur dans le visible
+voici la même image en couleur dans le visible ; la moquette rouge est très visible !
 
 <img width="247" height="301" alt="image" src="https://github.com/user-attachments/assets/b6935571-a658-46fa-b556-f77bbeee966c" />
 
@@ -54,14 +53,13 @@ voici la même image en couleur dans le visible
 
 <img width="391" height="448" alt="image" src="https://github.com/user-attachments/assets/b8b8cd0f-2015-4b82-9f27-01e7df742088" />
 
-en utilisant les flèches ( rond vert ) je change le mode de fusion
+en utilisant les flèches ( rond vert ) je change le mode de fusion. La photo a été prise a un autre moment : la porte est restée ouverte longtemps et la température de la pièce et du couloir sont maintenant semblables ; le mur derrière la porte est resté chaud grace au radiateur électrique à gauche.
 
 <img width="246" height="302" alt="image" src="https://github.com/user-attachments/assets/5dc7f003-fad6-4265-92b3-4c1f663138f9" />
 
-
 # Mesure de température avec une caméra miniature
 
-La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante.
+Une caméra miniature donne aussi des renseignements précieux. La température des parois a une grande influence sur la température ressentie ; c'est la moyenne entre la température des parois et la température ambiante.
  
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/691dff8f-5776-4f4d-9352-2a703a2bc2ac)
 
