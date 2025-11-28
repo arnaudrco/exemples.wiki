@@ -26,7 +26,7 @@ Comment modifier le voltage d'une alimentation existante ? J'ai des batteries de
 
 <img width="192" height="177" alt="image" src="https://github.com/user-attachments/assets/e37df3c3-2998-4bf1-87bc-be14741c1c86" />
 
-Pour calculer la tension j'utilise le [calculateur](https://electronicsguruji.com/tl431-calculator/) 2.5  × (R2 / (R1 + R2)) Volts
+Pour calculer la tension j'utilise le [calculateur](https://electronicsguruji.com/tl431-calculator/) 2.5  × (R1 + R2) / R2 en Volts
 
 <img width="435" height="615" alt="image" src="https://github.com/user-attachments/assets/0e2c356d-8604-4a3d-8c8e-21d001381eb7" />
 
