@@ -22,7 +22,7 @@ Le circuit intégré est souvent en panne sur les "booster"
 
 ## modifier le voltage d'une alimentation
 
-Le TL431 est un amplificateur opérationnel avec un transistor en sortie et dont l'entrée inverseuse est connectée à une référence de tension VRef=2.5V
+Comment modifier le voltage d'une alimentation existante ? J'ai des batteries de 6 cellules donnant une tension de 22,2 Volts et des onduleurs de 24 V. La tension de l'onduleur est réglée par un circtui :  TL431  un amplificateur opérationnel avec un transistor en sortie et dont l'entrée inverseuse est connectée à une référence de tension 2.5V
 
 <img width="192" height="177" alt="image" src="https://github.com/user-attachments/assets/e37df3c3-2998-4bf1-87bc-be14741c1c86" />
 
