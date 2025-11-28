@@ -14,6 +14,13 @@
 
 # Construire son alimentation
 
+## réparer son alimentation
+
+Le circuit intégré est souvent en panne sur les "booster"
+
+<img width="414" height="190" alt="image" src="https://github.com/user-attachments/assets/4b5f6f1b-d453-4544-b17f-d036ff7245c2" />
+
+
 Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à gâteau de récupération pour réaliser une alimentation réglable en tension et en courant.
 
 ![image](https://github.com/user-attachments/assets/cb330c82-ad07-4735-9193-41055a7a5854)
