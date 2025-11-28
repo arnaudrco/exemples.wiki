@@ -26,6 +26,11 @@ Comment modifier le voltage d'une alimentation existante ? J'ai des batteries de
 
 <img width="192" height="177" alt="image" src="https://github.com/user-attachments/assets/e37df3c3-2998-4bf1-87bc-be14741c1c86" />
 
+Pour calculer la tension
+
+<img width="435" height="615" alt="image" src="https://github.com/user-attachments/assets/0e2c356d-8604-4a3d-8c8e-21d001381eb7" />
+
+
 ## alimentation maison
 
 Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à gâteau de récupération pour réaliser une alimentation réglable en tension et en courant.
