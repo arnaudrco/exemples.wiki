@@ -30,6 +30,11 @@ Pour calculer la tension j'utilise le [calculateur](https://electronicsguruji.co
 
 <img width="435" height="615" alt="image" src="https://github.com/user-attachments/assets/0e2c356d-8604-4a3d-8c8e-21d001381eb7" />
 
+Lire [calculateur](https://electronicsguruji.com/tl431-calculator/) 
+
+<img width="591" height="297" alt="image" src="https://github.com/user-attachments/assets/730efb00-a00b-49b4-b443-d599e477a258" />
+
+
 ## alimentation maison
 
 Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à gâteau de récupération pour réaliser une alimentation réglable en tension et en courant.
