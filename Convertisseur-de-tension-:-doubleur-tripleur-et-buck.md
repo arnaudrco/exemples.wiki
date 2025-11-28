@@ -20,6 +20,11 @@ Le circuit intégré est souvent en panne sur les "booster"
 
 <img width="414" height="190" alt="image" src="https://github.com/user-attachments/assets/4b5f6f1b-d453-4544-b17f-d036ff7245c2" />
 
+## modifier le voltage d'une alimentation
+
+Le TL431 est un amplificateur opérationnel avec un transistor en sortie et dont l'entrée inverseuse est connectée à une référence de tension VRef=2.5V
+
+<img width="192" height="177" alt="image" src="https://github.com/user-attachments/assets/e37df3c3-2998-4bf1-87bc-be14741c1c86" />
 
 Pour quelques euros, j'utilise un ancien transformateur de PC et une boite à gâteau de récupération pour réaliser une alimentation réglable en tension et en courant.
 
