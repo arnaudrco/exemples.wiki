@@ -14,7 +14,7 @@
 
 # Construire son alimentation
 
-Dans un jardin ou sans secteur 220V, j'ai construit un alimentation [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#montage-%C3%A9lectrique)
+Dans un jardin ou sans secteur 220V, j'ai construit une alimentation avec [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#montage-%C3%A9lectrique)
 
 ## réparer son alimentation
 
