@@ -10,6 +10,13 @@ EN COURS
 
 # Panne électronique
 
+Très intéressant de lire les feuilles "[datasheet](https://www.alldatasheet.fr/)"
+
+<img width="684" height="109" alt="image" src="https://github.com/user-attachments/assets/6092d0b8-defa-4df2-a94d-5248d033d64c" />
+
+
+## IGBT
+
 Comment tester un transistor mosfet igbt ? Excellente vidéo en référence. Étienne conseille à minima de dessouder la Gate du circuit imprimé (pour conserver les charges).
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/7726ec55-63c4-4c10-80fd-9896e89fb5d0)
