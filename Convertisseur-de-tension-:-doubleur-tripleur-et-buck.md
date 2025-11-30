@@ -14,6 +14,8 @@
 
 # Construire son alimentation
 
+Dans un jardin ou sans secteur 220V, j'ai construit un alimentation [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#montage-%C3%A9lectrique)
+
 ## réparer son alimentation
 
 Le circuit intégré est souvent en panne sur les "booster"
