@@ -54,13 +54,17 @@ voici la même image en couleur dans le visible ; la moquette rouge est très vi
 
 <img width="247" height="301" alt="image" src="https://github.com/user-attachments/assets/b6935571-a658-46fa-b556-f77bbeee966c" />
 
+La photo a été prise le soir : la porte est restée ouverte longtemps et la température de la pièce et du couloir sont maintenant semblables ; le mur derrière la porte est resté chaud grâce au radiateur électrique à gauche.
+
+<img width="246" height="302" alt="image" src="https://github.com/user-attachments/assets/5dc7f003-fad6-4265-92b3-4c1f663138f9" />
+
 ### fusion IR visible
 
 <img width="391" height="448" alt="image" src="https://github.com/user-attachments/assets/b8b8cd0f-2015-4b82-9f27-01e7df742088" />
 
-en utilisant les flèches ( rond vert ) je change le mode de fusion. La photo a été prise a un autre moment : la porte est restée ouverte longtemps et la température de la pièce et du couloir sont maintenant semblables ; le mur derrière la porte est resté chaud grace au radiateur électrique à gauche.
+en utilisant les flèches ( rond vert ) je change le mode de fusion.
 
-<img width="246" height="302" alt="image" src="https://github.com/user-attachments/assets/5dc7f003-fad6-4265-92b3-4c1f663138f9" />
+
 
 # Mesure de température avec une caméra miniature
 
