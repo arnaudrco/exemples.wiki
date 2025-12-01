@@ -2,6 +2,18 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Disques frauduleux
+
+Malheureusement, des visiteurs arrivent avec des disques ou des clés USB qui "ne marchent pas"
+
+<img width="405" height="159" alt="image" src="https://github.com/user-attachments/assets/4e837c47-8db1-4c97-9dab-726f4d6316b5" />
+
+Un disque est vendu pour 2To (2000 Go)  ; il en contient en fait seulement 62 ; le test est facile à faire [test](https://www.grc.com/validrive.htm)
+
+<img width="409" height="328" alt="image" src="https://github.com/user-attachments/assets/efba1c2a-c0cf-409d-8100-2435ae846f59" />
+
+
+
 # disque portable Windows "exFAT"
 
 J'ai failli jeter un disque en voulant le formater. Certains disques amovibles ne fonctionnent pas tout de suite sous Linux ; il faut installer un pilote pour le vieux format de Windows (exFAT) ; depuis 2025 Linux Ubuntu et ses dérivés le prend en charge de façon native.  
