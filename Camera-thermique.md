@@ -35,6 +35,11 @@ image thermique RX 500 : La résolution réelle est nécessaire pour éviter la 
 
 ## l'utilisation est-elle réservée au professionnel ? 
 
+Travaux dans un logement SNL : un seul radiateur électrique dans une pièce mal isolée coute cher : connaître sa consommation électrique et de détecter les défauts d'isolations dans chaque pièce est utile pour le locataire et les bénévoles qui s'en occupe !
+
+<img width="288" height="373" alt="image" src="https://github.com/user-attachments/assets/b8be46b4-7003-410d-ba03-3f109cf72fe0" />
+
+
 question : "J’ai la sensation que sous couvert d’acheter une caméra pour un usage relativement restreint pour les réparations, on achète une caméra pour faire joujou sur les bâtiments, ce qui d’une part est en dehors du Champ du RCO, d’autre part ne sert a rien si on n’est pas un minimum formé à son utilisation, et si on n’est pas un minimum compétent en architecture et en bâtiment. L’usage d’une caméra thermique en bâtiment est très efficace quand elle est utilisée par un professionnel qui fait un projet de rénovation globale sur un bâtiment mais pas autre chose."
 
 De nombreux professionnels donnent des conseils juducieux. Mais "ce n'est pas "réservé aux professionnels" comme autrefois l'évangile était reservé aux prêtres, il est important de comprendre sa consommation énergétique 
