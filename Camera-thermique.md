@@ -50,7 +50,7 @@ La porte d'une pièce non chauffée est ouverte. Le point le plus chaud est à 2
 
 <img width="246" height="298" alt="image" src="https://github.com/user-attachments/assets/dd02f17f-b2f8-4018-9b4d-e31ef9855d25" />
 
-voici la même image en couleur dans le visible ; la moquette rouge est très visible !
+voici la même image en couleur dans le visible ; la moquette rouge est très visible ! L'image thermique est complètement différente de celle en lumière visible
 
 <img width="247" height="301" alt="image" src="https://github.com/user-attachments/assets/b6935571-a658-46fa-b556-f77bbeee966c" />
 
