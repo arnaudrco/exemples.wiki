@@ -4,7 +4,7 @@
 
 # Mieux réparer
 
-Un condensateur chauffait ; il a sauté avec un bruit de claquement
+Un condensateur chauffe : il faut le changer avant la panne
 
 <img width="385" height="406" alt="image" src="https://github.com/user-attachments/assets/c5b6423b-90e6-4f01-bd02-48eee3e86ee5" />
 
