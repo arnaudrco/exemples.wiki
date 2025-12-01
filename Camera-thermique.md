@@ -11,7 +11,7 @@ Un condensateur chauffe : il faut le changer avant la panne
 
 # Moins consommer
 
-Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Maîtrise de l'Energie (ADEME), le toit est responsable d'une grande partie des pertes thermiques. Je me suis amusé à faire des mesures avec une caméra thermique
+Comment réduire sa consommation ? Pour l'Agence de l'Environnement et de la Maîtrise de l'Energie (ADEME), le toit est responsable d'une grande partie des pertes thermiques. Je peux faire des mesures avec une caméra thermique pour connaitre les fuites thermiques dans les pièces.
 
 # Caméra thermique à l'essai
 
