@@ -70,8 +70,11 @@ Michel a été le premier du groupe à mettre un panneau rigide sur le toit, et 
 Nous avons réalisé un achat groupé de 16 panneaux de seconde main avec Philippe, Pascale, Francis, Nicolas, Hervé, Francis, Jean-Louis en suivant l'annonce d'un site d'achat
 ![image](https://user-images.githubusercontent.com/90700891/206903186-9fd4320c-d418-4b81-83df-f4eed37f6c38.png)
 
+Installation de Arnaud B. à Orsay avec une station de stockage d'énergie commerciale. Pour l'installation d'Arnaud, la station dispose de 2 entrées dont une est reliée au panneau Sanyo.
 
-# Énergie renouvelable installée
+![image](https://user-images.githubusercontent.com/90700891/207316535-16e2896e-4869-418e-9048-2c981667402f.png)
+
+# installations à Bures
 
 Panneau solaire de Michel R.
 
@@ -85,9 +88,7 @@ Installation sous Domoticz de Fred
 
 ![image](https://user-images.githubusercontent.com/90700891/206900359-d1856857-139c-4ae0-8815-8eac698bb99f.png)
 
-Installation de Arnaud B. à Orsay avec une station de stockage d'énergie commerciale. Pour l'installation d'Arnaud, la station dispose de 2 entrées dont une est reliée au panneau Sanyo.
 
-![image](https://user-images.githubusercontent.com/90700891/207316535-16e2896e-4869-418e-9048-2c981667402f.png)
 
 
 * [batterie-de-vélo-électrique](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#batterie-de-v%C3%A9lo-%C3%A9lectrique)
