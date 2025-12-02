@@ -4,9 +4,6 @@
 
 # [Plusieurs-panneaux-solaires](https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
-https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires
-
-
 # Panneau solaire sur balcon
 
 le montage de plusieurs panneaux semble compliqué ; installation de Claudine avec 2 panneaux en série ; dans la même résidence une installation avec 8 panneaux a été réalisée !
