@@ -33,7 +33,9 @@ Un potentiomètre de 100 K ohms règle la sensibilité à la lumière ; le monta
 
 ## commande de moteur
 
+<img width="360" height="247" alt="image" src="https://github.com/user-attachments/assets/3a2198e0-95d0-4b84-9a30-342995f8b862" />
 
+Les moteurs sont très intéressants avec une commande de hachage  appelée PWM : le cours d'électricité donne une belle illustration des modes de fonctionnement pour faire varier le régime
 
 <img width="650" height="518" alt="image" src="https://github.com/user-attachments/assets/bbb9f4b5-32bf-453a-ac04-427fc759b211" />
 
