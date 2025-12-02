@@ -4,7 +4,14 @@ Résistance Chauffante d'un sèche-linge FIRST LINE en panne ; la panne n'est pa
 
 <img width="654" height="671" alt="image" src="https://github.com/user-attachments/assets/ac5992bf-68c1-4feb-83a9-782626f38d2d" />
 
+# Connexion
 
+Le plus difficile a été d'atteindre la résistance tout au fond de l'appareil
+
+<img width="882" height="524" alt="image" src="https://github.com/user-attachments/assets/504aaed0-5604-4765-a62e-2be590f6f087" />
+
+
+# Programmateur
 
 Le programmateur est bloqué
 
