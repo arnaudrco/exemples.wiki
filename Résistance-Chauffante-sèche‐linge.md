@@ -14,7 +14,7 @@ voici la résistance qui fait 10 cm de long environ
 
 <img width="918" height="454" alt="image" src="https://github.com/user-attachments/assets/e2622455-37fb-49ba-a413-fe625103614d" />
 
-
+pour le connecteur j'ai coupé les fils noirs de masse ; ils sont insérés dans un domino pour electricité "wago"
 
 <img width="725" height="519" alt="image" src="https://github.com/user-attachments/assets/1e3ba364-582a-4743-8a5e-1117ce73de92" />
 
