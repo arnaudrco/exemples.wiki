@@ -2,9 +2,6 @@
 
 Un chauffe eau élecrique est un gouffre en énergie ; il consomme même sans prendre un seul bain par ses pertes thermique ; comment réduire sa consommations en installant plusieurs panneaux solaire ?
 
-# chauffe eau thermodynamique
-
-<img width="218" height="232" alt="image" src="https://github.com/user-attachments/assets/ea23ef94-d7ca-4763-ab71-f4253be76a63" />
 
 # analyser sa consommation électrique 
 
@@ -12,6 +9,12 @@ Un chauffe eau élecrique est un gouffre en énergie ; il consomme même sans pr
 La consommation électrique d'une maison est composée de nombreux appareils dont un petit nombre consomme l'essentiel. Ici j'ai relevé sur une journée d'été une forte consommation à 18H pour l'allumage du chauffe eau et d'un lave vaisselle. L'unité est en KWh sur le graphique. Avec plusieurs panneaux solaires, je peux chauffer l'eau pendant la journée et stocker de l'énergie très facilement pour réduire le nombre de barres à droite !
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/aab80b11-4918-407e-9a34-74396ec27302)
+
+# chauffe eau thermodynamique
+
+<img width="218" height="232" alt="image" src="https://github.com/user-attachments/assets/ea23ef94-d7ca-4763-ab71-f4253be76a63" />
+
+L'installation est difficile ; pour l'instant je n'ai pas encore investi ; je stocke l'énergie solaire 
 
 Il est possible d'avoir plusieurs panneaux solaires : j'ai testé le mélange de 2 panneaux solaires ( polycristallin et monocristallin) 
 
