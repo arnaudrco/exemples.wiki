@@ -31,6 +31,12 @@ Une petite plaque epoxy sert de support. La resistance sensible à la lumière e
 
 Un potentiomètre de 100 K ohms règle la sensibilité à la lumière ; le montage a été réalisé dans une boite hermétique. Merci Étienne pour le schéma simplifié 
 
+## commande de moteur
+
+
+
+<img width="650" height="518" alt="image" src="https://github.com/user-attachments/assets/bbb9f4b5-32bf-453a-ac04-427fc759b211" />
+
 # servomoteurs
 
 les  [servomoteurs](http://www.lirtex.com/fr/robotics/servo-motors-information-and-control) sont controlés par une longueur d'impulsion de 1 ms à 2 ms pour parcourir un angle de 0 à 180°
