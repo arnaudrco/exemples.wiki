@@ -21,7 +21,7 @@ pour le connecteur j'ai coupé les fils noirs de masse ; ils sont insérés dans
 
 # Programmateur
 
-Le programmateur est bloqué
+Le programmateur était bloqué
 
 <img width="955" height="661" alt="image" src="https://github.com/user-attachments/assets/f5f5bb93-aba6-4e1e-9463-1ea168144f04" />
 
