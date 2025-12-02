@@ -1,50 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# Panneau solaire sur balcon
-
-le montage de plusieurs panneaux semble compliqué ; installation de Claudine avec 2 panneaux en série ; dans la même résidence une installation avec 8 panneaux a été réalisée !
-
-<img width="859" height="666" alt="image" src="https://github.com/user-attachments/assets/60170d95-eb22-41ce-bbcf-fe53dc2a5378" />
-
-
-# Kit Panneaux solaires pour maison
-
-Kit de 2 panneaux solaires avec un micro onduleur installé en Touraine
-
-<img width="360" height="384" alt="image" src="https://github.com/user-attachments/assets/92ddf4c2-5396-4339-946a-a6a5dda7d81c" />
-
-# Panneau solaire de jardin
-
-La pose d'un panneau solaire de jardin est soumise à des ombres partielles défavorables à un bon rendement. Nouveau support en hauteur : Puissance doublée grâce a 2 planches de récupération, 4 écrous, un bout de corde. C'est un montage low tech.
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/91da8e3e-ebc3-4a38-b539-a0b920ad0bf0)
-
-# Panneau solaire pour parking
-
-Comment trouver un emplacement pour un panneau solaire ? Partout ! J'ai même vu un modèle pour parking
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/328dd87d-358f-4518-a485-a3ed69cfd942)
-
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/9fe219b5-04a5-4bde-abf5-a62ec75a7aa5)
-
-climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
-
-# Plusieurs expositions avec un seul panneau 
-
-Avec un bout de tapis de plage, j'ai un beau miroir
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/69976978-361f-4e82-997f-d1f6d35e8fa5)
-
-# panneau souple ou panneau rigide
-
-Test comparatif entre monocristallin en support plastique et en support rigide : j'ai testé les deux ! Ils étaient équivalent s en plein soleil au début de la mesure : le rendement est très sensible à la chaleur. Les deux panneaux donnent 300 mA sur un ampèremètre pour le rigide et 100 mA pour le support plastique qui devient chaud
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/6912bc23-9ef8-49fe-ab4a-29afde8a80d9)
-
-Les panneaux standards font 2 m2 environ. Ils sont plus difficiles à poser pour une [installation-sur-le-toit](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable#installation-sur-le-toit). En associant deux panneaux rigides de 50 cm, la puissance produite est de 150 à 200 W
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/79a03aae-2209-40b4-b211-905e014f032e)
 
 # analyser sa consommation électrique 
 
