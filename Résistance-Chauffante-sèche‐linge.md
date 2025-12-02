@@ -10,6 +10,9 @@ Le plus difficile a été d'atteindre la résistance tout au fond de l'appareil
 
 <img width="882" height="524" alt="image" src="https://github.com/user-attachments/assets/504aaed0-5604-4765-a62e-2be590f6f087" />
 
+voici la résistance qui fait 10 cm de long environ
+
+<img width="918" height="454" alt="image" src="https://github.com/user-attachments/assets/e2622455-37fb-49ba-a413-fe625103614d" />
 
 # Programmateur
 
