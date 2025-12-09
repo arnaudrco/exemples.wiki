@@ -2,6 +2,12 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# Comprendre 
+
+nous étions à [Centrale-Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec) avec des enfants et Maxime avait apporté sa caméra : ils ont adoré et un groupe a même voulu mesurer la température de l'azote liquide du stand scientifique à côté de nous
+
+
+
 # Mieux réparer
 
 Un condensateur chauffe : il faut le changer avant la panne
