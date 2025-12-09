@@ -8,7 +8,7 @@ nous étions à [Centrale-Supelec](https://github.com/arnaudrco/visio/wiki/Centr
 
 <img width="261" height="222" alt="image" src="https://github.com/user-attachments/assets/8a0973f9-d064-4b80-8a41-ed33c820a46c" />
 
-Les enfants ont cherché à comprendre les drôles d'images qu'ils voyaient ; nous ne voulions pas utiliser de vocabulaire incompréhensible pour eux ; l'image laissée par la main de Maxime sur la table après l'avoir retirée les a impressionnés !
+Les enfants ont cherché à comprendre les drôles d'images qu'ils voyaient ; nous ne voulions pas utiliser de vocabulaire incompréhensible pour eux ; l'image laissée par la main de Maxime sur la table après l'avoir retirée les a impressionnés!
 
 <img width="270" height="148" alt="image" src="https://github.com/user-attachments/assets/a724593e-1eb4-454d-a0c0-b811a5e6ef54" />
 
