@@ -10,6 +10,10 @@ nous étions à [Centrale-Supelec](https://github.com/arnaudrco/visio/wiki/Centr
 
 Les enfants ont cherché à comprendre les drôles d'images qu'ils voyaient ; nous ne voulions pas utiliser de vocabulaire incompréhensible pour eux ; l'image laissée par la main de Maxime sur la table après l'avoir retirée les a impressionnés!
 
+<img width="280" height="277" alt="image" src="https://github.com/user-attachments/assets/d74a47e7-33e3-4ec6-92e4-4c3ec2c88dfb" />
+
+Image d'une empreinte thermique
+
 <img width="270" height="148" alt="image" src="https://github.com/user-attachments/assets/a724593e-1eb4-454d-a0c0-b811a5e6ef54" />
 
 
