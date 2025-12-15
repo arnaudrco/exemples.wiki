@@ -4,7 +4,7 @@ Maintenez Votre Puissance de Freinage : L'Importance de la Purge des Freins Hydr
 
 Si vous ressentez une sensation spongieuse ou molle au niveau de vos leviers de frein de vélo, il y a de fortes chances que votre système de freinage hydraulique ait besoin d'une purge.
 
-# Qu'est-ce que la Purge et Pourquoi est-elle Nécessaire ?
+# Qu'est-ce que la purge et pourquoi est-elle nécessaire ?
 
 Un système de freinage hydraulique transmet la force du levier à l'étrier via un liquide incompressible (comme l'huile minérale ou le liquide DOT). Ce liquide doit être sans bulles pour fonctionner efficacement.
 
