@@ -47,6 +47,9 @@ MAX98357A (sortie haut parleur 3W) ou PCM5102a (sortie jack)
 
 # Références
 
+<img width="493" height="317" alt="image" src="https://github.com/user-attachments/assets/657ab3cf-1375-4c01-a3fb-20fef5d4b56a" />
+
+
 https://github.com/schreibfaul1/ESP32-audioI2S
 
 
