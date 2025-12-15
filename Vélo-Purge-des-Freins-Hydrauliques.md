@@ -47,8 +47,6 @@ Attention à l’ordre d’ouverture des points de purge
 
 Utiliser la seringue pour injecter le liquide neuf dans le système, chassant ainsi le vieux liquide et les bulles d'air.
 
- ( l’huile de frein ) 
-
 <img width="384" height="512" alt="image" src="https://github.com/user-attachments/assets/52fcb564-86b0-449f-8095-1afcbc0efcf9" />
 
 
@@ -60,5 +58,10 @@ Les bulles d'air remonteront et sortiront par le réservoir du levier de frein v
 Retirer les outils (attention à l’ordre) : refermer les points de purge, et nettoyer l'excès de liquide.
 Une purge réussie est identifiable par la récupération d'un point de contact franc et constant au levier.
 
+l’huile de frein 
+
 <img width="567" height="755" alt="image" src="https://github.com/user-attachments/assets/62e92797-1930-47d0-af0a-2f247722c74f" />
+
+
+
 
