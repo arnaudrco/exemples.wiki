@@ -8,14 +8,15 @@ Si vous ressentez une sensation spongieuse ou molle au niveau de vos leviers de 
 
 Un système de freinage hydraulique transmet la force du levier à l'étrier via un liquide incompressible (comme l'huile minérale ou le liquide DOT). Ce liquide doit être sans bulles pour fonctionner efficacement.
 
-    • Le Problème : L'Air. 
+## Le Problème : L'Air. 
 
 L'air s’introduit dans le système qui n’est jamais parfaitement étanche. Contrairement au liquide, l'air est compressible.
-    • La Conséquence : Le Frein Spongieux. 
+
+## La Conséquence : Le Frein Spongieux. 
 
 Lorsque vous pressez le levier, l'énergie comprime l'air au lieu d'actionner les pistons de l'étrier. Le freinage devient inefficace.
 
-    • L'Objectif de la Purge : 
+## L'Objectif de la Purge : 
 
 Remplacer le vieux liquide potentiellement contaminé par un liquide neuf et expulser toutes les bulles d'air du circuit pour retrouver une sensation de levier ferme et précise.
 
