@@ -44,8 +44,12 @@ Stations ici
 
 Télécharger avant audioI2S le [zip](https://github.com/schreibfaul1/ESP32-audioI2S) avant ; code [testé](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
 
+<img width="594" height="360" alt="image" src="https://github.com/user-attachments/assets/dfe13865-6c5a-4aff-8496-ab67b1e28831" />
 
-[otronic-wifi-radio](https://github.com/arnaudrco/CROUS-micro-python/blob/main/otronic-wifi-radio.zip)
+
+## logiciel
+
+<img width="670" height="517" alt="image" src="https://github.com/user-attachments/assets/73171380-597b-42af-b751-1974e4cf4b02" />
 
 MAX98357A (sortie haut parleur 3W) ou PCM5102a (sortie jack)
 
