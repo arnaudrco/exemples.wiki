@@ -37,7 +37,9 @@ Stations ici
 
 <img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
 
-code non testé [ICI](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
+code non [testé](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.tar.gz)
+
+J'avais une erreur gpio_hal_iomux_func_sel' was not declared in this scope
 
 [otronic-wifi-radio](https://github.com/arnaudrco/CROUS-micro-python/blob/main/otronic-wifi-radio.zip)
 
