@@ -75,6 +75,11 @@ https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.zip
 
 [macsbug](https://macsbug.wordpress.com/2022/08/20/web-radio-esp32-2432s028-i2s/)
 
+Les interfaces I2S sont nombreuses 
+
+<img width="372" height="406" alt="image" src="https://github.com/user-attachments/assets/e191d93b-4513-40eb-9f97-53a2fd038774" />
+
+
 ## accès au réseau
 
 mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
