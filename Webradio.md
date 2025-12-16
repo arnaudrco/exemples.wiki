@@ -39,7 +39,7 @@ Stations ici
 
 code non [testé](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.tar.gz)
 
-J'avais une erreur gpio_hal_iomux_func_sel' was not declared in this scope
+Il reste une erreur sur la compilation avec la définition PSRAM dans unique_ptr.h
 
 [otronic-wifi-radio](https://github.com/arnaudrco/CROUS-micro-python/blob/main/otronic-wifi-radio.zip)
 
