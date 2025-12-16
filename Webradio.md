@@ -69,6 +69,11 @@ https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.zip
 
 <img width="493" height="317" alt="image" src="https://github.com/user-attachments/assets/657ab3cf-1375-4c01-a3fb-20fef5d4b56a" />
 
+## montage de l'interface jack ou HP
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/ca031230-d520-4913-a0e3-292c785b8f98" />
+
+
 ## accès au réseau
 
 mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
