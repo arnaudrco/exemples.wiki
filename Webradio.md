@@ -79,6 +79,13 @@ Les interfaces I2S sont nombreuses
 
 <img width="372" height="406" alt="image" src="https://github.com/user-attachments/assets/e191d93b-4513-40eb-9f97-53a2fd038774" />
 
+les fils relient les broches 17, 22
+
+<img width="126" height="215" alt="image" src="https://github.com/user-attachments/assets/d48bbae0-a772-4177-993e-11ae23aff698" />
+
+
+<img width="498" height="294" alt="image" src="https://github.com/user-attachments/assets/6717ae3a-bf4e-4749-91aa-b38bb39a8678" />
+
 
 ## accès au réseau
 
