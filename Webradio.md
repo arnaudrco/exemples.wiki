@@ -86,6 +86,9 @@ les fils relient les broches 17, 22
 
 <img width="498" height="294" alt="image" src="https://github.com/user-attachments/assets/6717ae3a-bf4e-4749-91aa-b38bb39a8678" />
 
+arrière de la carte
+
+<img width="451" height="769" alt="image" src="https://github.com/user-attachments/assets/82d08937-835d-4367-88d0-eb2fdbb8e58e" />
 
 ## accès au réseau
 
