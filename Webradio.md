@@ -71,8 +71,9 @@ https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.zip
 
 ## montage de l'interface jack ou HP
 
-<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/ca031230-d520-4913-a0e3-292c785b8f98" />
+<img width="460" height="270" alt="image" src="https://github.com/user-attachments/assets/f9488290-c2d2-4169-bfdc-c1dd36e5aee7" />
 
+[macsbug](https://macsbug.wordpress.com/2022/08/20/web-radio-esp32-2432s028-i2s/)
 
 ## accès au réseau
 
