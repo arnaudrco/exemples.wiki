@@ -71,7 +71,7 @@ https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.zip
 
 ## accès au réseau
 
-mettre à jour le SSID
+mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
 
 <img width="207" height="47" alt="image" src="https://github.com/user-attachments/assets/90c04e22-d4ef-4927-8a71-05e45f5e3307" />
 
