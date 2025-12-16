@@ -55,19 +55,18 @@ MAX98357A (sortie haut parleur 3W) ou PCM5102a (sortie jack)
 
 Pas facile d'utiliser la sortie série I2S ! Il faut absolument tester cette bibliothèque : elle est géniale et avec un [wiki](https://github.com/schreibfaul1/ESP32-audioI2S/wiki)
 
+https://github.com/schreibfaul1/ESP32-audioI2S
+
 <img width="676" height="107" alt="image" src="https://github.com/user-attachments/assets/10f447ec-ab11-46eb-8fff-f4f9506d7a64" />
 
-
-
-
-[WebRadio_ESP32](https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.tar.gz)
+https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.zip
 
 
 
 <img width="493" height="317" alt="image" src="https://github.com/user-attachments/assets/657ab3cf-1375-4c01-a3fb-20fef5d4b56a" />
 
 
-https://github.com/schreibfaul1/ESP32-audioI2S
+
 
 
 1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
