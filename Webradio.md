@@ -37,9 +37,8 @@ Stations ici
 
 <img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
 
-code non [testé](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.tar.gz)
+Télécharger avant audioI2S le [zip](https://github.com/schreibfaul1/ESP32-audioI2S) avant ; code [testé](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
 
-Il reste une erreur sur la compilation avec la définition PSRAM dans unique_ptr.h
 
 [otronic-wifi-radio](https://github.com/arnaudrco/CROUS-micro-python/blob/main/otronic-wifi-radio.zip)
 
@@ -54,7 +53,7 @@ Pas facile d'utiliser la sortie série I2S ! Il faut absolument tester cette bib
 <img width="676" height="107" alt="image" src="https://github.com/user-attachments/assets/10f447ec-ab11-46eb-8fff-f4f9506d7a64" />
 
 
-https://github.com/schreibfaul1/ESP32-audioI2S
+
 
 [WebRadio_ESP32](https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.tar.gz)
 
