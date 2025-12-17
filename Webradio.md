@@ -100,6 +100,9 @@ alimentation de la carte jack par le connecteur d'extension
 
 <img width="649" height="451" alt="image" src="https://github.com/user-attachments/assets/1ce6dcc3-d252-4e1e-9fd7-af20e0305eb0" />
 
+de même pour GPOI 27
+
+<img width="649" height="451" alt="image" src="https://github.com/user-attachments/assets/55ffc53f-a51d-4ea4-b25b-68d930aa07df" />
 
 ## accès au réseau
 
