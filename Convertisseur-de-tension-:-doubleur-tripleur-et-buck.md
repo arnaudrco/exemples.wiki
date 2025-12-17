@@ -22,6 +22,8 @@ Le circuit intégré est souvent en panne sur les "booster"
 
 <img width="414" height="190" alt="image" src="https://github.com/user-attachments/assets/4b5f6f1b-d453-4544-b17f-d036ff7245c2" />
 
+[soudure](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-circuits)
+
 ## modifier le voltage d'une alimentation
 
 Comment modifier le voltage d'une alimentation existante ? J'ai des batteries de 6 cellules donnant une tension de 22,2 Volts et des onduleurs de 24 V. La tension de l'onduleur est réglée par un circtui :  TL431  un amplificateur opérationnel avec un transistor en sortie et dont l'entrée inverseuse est connectée à une référence de tension 2.5V
