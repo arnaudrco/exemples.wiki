@@ -16,6 +16,13 @@ Image d'une empreinte thermique
 
 <img width="270" height="148" alt="image" src="https://github.com/user-attachments/assets/a724593e-1eb4-454d-a0c0-b811a5e6ef54" />
 
+## tester une isolation
+
+Jacques a testé la caméra après une initiation à la maison 
+
+* échelle de fausses couleurs est trompeuse
+* grande variation de température
+* très pratique pour vérifier l'isolation de laine de verre
 
 # Mieux réparer
 
