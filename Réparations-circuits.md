@@ -14,6 +14,14 @@ En suivant le schéma, cela m'a aidé à réparer
 
 <img width="500" height="308" alt="image" src="https://github.com/user-attachments/assets/b77719d4-aa21-4d7d-996c-dcb2dc535d4f" />
 
+Une partie du schéma
+
+<img width="266" height="308" alt="image" src="https://github.com/user-attachments/assets/4b9e17ee-129a-411c-b443-31e3d6539973" />
+
+Lire [réparation-de-téléviseurs](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager#r%C3%A9paration-de-t%C3%A9l%C3%A9viseurs)
+
+
+
 # micro soudure
 
 Changement du circuit B628 d'un convertisseur de tension
