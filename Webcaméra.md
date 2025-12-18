@@ -30,6 +30,49 @@ il existe des montages très simples
 
 <img width="557" height="845" alt="image" src="https://github.com/user-attachments/assets/8c963305-162e-40c1-80ac-d40b9941e18b" />
 
+JPEG -- 4
+  YUV422 -- 1
+  GRAYSCALE -- 3
+  RGB565 -- 0
+  FRAME_96X96 -- 0
+  FRAME_QQVGA -- 1
+  FRAME_QCIF -- 2
+  FRAME_HQVGA -- 3
+  FRAME_240X240 -- 4
+  FRAME_QVGA -- 5
+  FRAME_CIF -- 6
+  FRAME_HVGA -- 7
+  FRAME_VGA -- 8
+  FRAME_SVGA -- 9
+  FRAME_XGA -- 10
+  FRAME_HD -- 11
+  FRAME_SXGA -- 12
+  FRAME_UXGA -- 13
+  FRAME_FHD -- 14
+  FRAME_P_HD -- 15
+  FRAME_P_3MP -- 16
+  FRAME_QXGA -- 17
+  FRAME_QHD -- 18
+  FRAME_WQXGA -- 19
+  FRAME_P_FHD -- 20
+  FRAME_QSXGA -- 21
+  FRAME_QSXGA -- 21
+  WB_NONE -- 0
+  WB_SUNNY -- 1
+  WB_CLOUDY -- 2
+  WB_OFFICE -- 3
+  WB_HOME -- 4
+  EFFECT_NONE -- 0
+  EFFECT_NEG -- 1
+  EFFECT_BW -- 2
+  EFFECT_RED -- 3
+  EFFECT_GREEN -- 4
+  EFFECT_BLUE -- 5
+  EFFECT_RETRO -- 6
+  XCLK_10MHz -- 10000000
+  XCLK_20MHz -- 20000000
+  DRAM -- 1
+  PSRAM -- 0
 
 # [caméra thermique](https://www.makerfabs.com/blog/post/diy-a-thermal-imaging-monitor)
 
