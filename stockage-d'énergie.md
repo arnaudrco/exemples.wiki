@@ -6,7 +6,7 @@ Le chemin était très sombre la nuit ; avec une guirlande et une vieille batter
 
 # Batterie pour éclairer un chemin de nuit
 
-Un [interrupteur](https://github.com/arnaudrco/exemples/wiki/servomoteurs#interrupteur-solaire) éteint l'éclairage de jour. 
+Un [interrupteur solaire](https://github.com/arnaudrco/exemples/wiki/Interrupteur-et-variateur) éteint l'éclairage de jour. 
 
 <img width="368" height="343" alt="image" src="https://github.com/user-attachments/assets/8b2e50a1-8b60-4869-b00b-f72623097f47" />
 
@@ -113,7 +113,7 @@ J'utilise mon balon d'eau chaude en le chauffant avec [Plusieurs-panneaux-solair
 
 
 pour aller plus loin lire l'article https://www.anumby.org/vous-avez-dit-low-tech/ ou https://www.anumby.org/mix-energetique-a-lanumby/
-
+* [interrupteur](https://github.com/arnaudrco/exemples/wiki/Interrupteur-et-variateur)
 * [batterie-de-vélo-électrique](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#batterie-de-v%C3%A9lo-%C3%A9lectrique)
 * [Réalisations à Bures](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
 * [Photovoltaïque : 3 installations à Orsay](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
