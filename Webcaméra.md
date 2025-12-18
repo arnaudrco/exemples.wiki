@@ -8,6 +8,11 @@ avoir une caméra embarquée ? j'avais réalisé des montages esp-cam ; essai av
 
 <img width="745" height="458" alt="image" src="https://github.com/user-attachments/assets/7a1391de-e009-4a15-9828-604eb1aad0ba" />
 
+## installation micropython
+
+le seul logiciel qui marche est celui du constructeur !
+
+<img width="631" height="429" alt="image" src="https://github.com/user-attachments/assets/7240f5be-82cc-45be-8495-132cbeeeac63" />
 
 Image prise avec la caméra OV2640
 
