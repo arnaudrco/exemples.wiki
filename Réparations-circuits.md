@@ -14,7 +14,7 @@ En suivant le schéma, cela m'a aidé à réparer
 
 <img width="500" height="308" alt="image" src="https://github.com/user-attachments/assets/b77719d4-aa21-4d7d-996c-dcb2dc535d4f" />
 
-L'alimentation 17pw20 se trouve facilement sur internet. Une partie du schéma
+L'alimentation à résonnance 17pw20 se trouve sur internet. Une partie du schéma
 
 <img width="266" height="308" alt="image" src="https://github.com/user-attachments/assets/4b9e17ee-129a-411c-b443-31e3d6539973" />
 
