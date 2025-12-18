@@ -26,7 +26,7 @@ il existe des montages très simples
 
 [code](https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes/15.1_Camera_WebServer) 
 
-### installation camera et st7789
+### installation camera et afficheur st7789
 
 <img width="557" height="845" alt="image" src="https://github.com/user-attachments/assets/8c963305-162e-40c1-80ac-d40b9941e18b" />
 
