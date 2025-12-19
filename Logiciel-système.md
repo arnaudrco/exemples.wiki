@@ -24,4 +24,6 @@ je tape plusieurs fois sur le numéro de version
 
 <img width="384" height="357" alt="image" src="https://github.com/user-attachments/assets/8a892f65-4f8e-4d96-8761-c68b96f932f2" />
 
+Ce n'est pas fini : un nouveau menu "développeur" apparait ; j'autorise le déboggage USB
+
 
