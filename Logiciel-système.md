@@ -12,12 +12,16 @@ Le PC doit avoir adb et fastboot ; instructions [ICI](https://wiki.lineageos.org
 
 sur le PC, je lance adb 
 
-adb -d reboot bootloader
+    adb -d reboot bootloader
 
-    error: no devices found
+error: no devices found
 
-
-sans succès ; il faut passer en mode développeur 
+il faut passer en mode développeur 
 
 <img width="649" height="56" alt="image" src="https://github.com/user-attachments/assets/f6a29d4c-89e1-4667-aea2-6a2bd1f80d8f" />
+
+je tape plusieurs fois sur le numéro de version
+
+<img width="384" height="357" alt="image" src="https://github.com/user-attachments/assets/8a892f65-4f8e-4d96-8761-c68b96f932f2" />
+
 
