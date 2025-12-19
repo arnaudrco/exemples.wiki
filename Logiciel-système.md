@@ -37,3 +37,6 @@ adb me donne cette fois
     
     Aucun fichier ou dossier de ce nom
 
+### ROM
+
+https://sourceforge.net/projects/razadroidproject/files/X00P/lineageos/
