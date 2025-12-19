@@ -26,4 +26,11 @@ je tape plusieurs fois sur le numéro de version
 
 Ce n'est pas fini : un nouveau menu "développeur" apparait ; j'autorise le déboggage USB
 
+remplacer nano par votre nom d'utilisateur
+
+    sudo usermod -aG plugdev nano
+
+<img width="682" height="445" alt="image" src="https://github.com/user-attachments/assets/a11b82dd-bf62-414b-b117-20c685cac276" />
+
+
 
