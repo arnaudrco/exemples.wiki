@@ -3,3 +3,9 @@
 Les téléphones et les tablettes "intelligentes" ne sont pas maintenus longtemps ; c'était le cas de mon ASUS "MAX" ; essayons la version Android de [lineageOS](https://wiki.lineageos.org/devices/)
 
 <img width="590" height="212" alt="image" src="https://github.com/user-attachments/assets/adfc8aa1-978a-41b0-8ed5-d9e53de79616" />
+
+## outils d'installation
+
+Le PC doit avoir adb et fastboot ; instructions [ICI](https://wiki.lineageos.org/adb_fastboot_guide.html#installing-adb-and-fastboot).
+
+<img width="572" height="228" alt="image" src="https://github.com/user-attachments/assets/d4f30024-538b-46d0-802f-9dccc31a4e5b" />
