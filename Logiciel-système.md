@@ -9,3 +9,15 @@ Les téléphones et les tablettes "intelligentes" ne sont pas maintenus longtemp
 Le PC doit avoir adb et fastboot ; instructions [ICI](https://wiki.lineageos.org/adb_fastboot_guide.html#installing-adb-and-fastboot).
 
 <img width="572" height="228" alt="image" src="https://github.com/user-attachments/assets/d4f30024-538b-46d0-802f-9dccc31a4e5b" />
+
+sur le PC, je lance adb 
+
+adb -d reboot bootloader
+
+    error: no devices found
+
+
+sans succès ; il faut passer en mode développeur 
+
+<img width="649" height="56" alt="image" src="https://github.com/user-attachments/assets/f6a29d4c-89e1-4667-aea2-6a2bd1f80d8f" />
+
