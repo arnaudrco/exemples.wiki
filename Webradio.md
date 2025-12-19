@@ -104,6 +104,13 @@ de même pour GPOI 27
 
 <img width="649" height="451" alt="image" src="https://github.com/user-attachments/assets/55ffc53f-a51d-4ea4-b25b-68d930aa07df" />
 
+## correction pour DAC
+
+souder les ponts 
+
+<img width="478" height="149" alt="image" src="https://github.com/user-attachments/assets/313ea941-236b-482d-855d-006b7942771c" />
+
+
 ## accès au réseau
 
 mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
