@@ -32,5 +32,8 @@ remplacer nano par votre nom d'utilisateur
 
 <img width="682" height="445" alt="image" src="https://github.com/user-attachments/assets/a11b82dd-bf62-414b-b117-20c685cac276" />
 
+adb me donne cette fois
 
+    
+    Aucun fichier ou dossier de ce nom
 
