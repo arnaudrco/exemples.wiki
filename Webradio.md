@@ -108,6 +108,8 @@ de même pour GPOI 27
 
 # Test [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
 
+http://kvbstreams.dyndns.org:8000/wkvi-am
+
 le son est haché avec ce montage ancien esp8266 très simple ; très pratique pour tester le convertisseur I2S
 
 * RX  Din
