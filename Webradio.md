@@ -7,6 +7,12 @@ https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
 
 montage avec un esp8266
 
+RX  Din
+D4  Lrc
+D8  Bck
+
+Sck est relié à la masse
+
 <img width="625" height="404" alt="image" src="https://github.com/user-attachments/assets/0195704f-6132-4e48-ad60-53ae1c8e25a2" />
 
 une page internet
