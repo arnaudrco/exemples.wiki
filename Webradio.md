@@ -3,6 +3,15 @@
 
 https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
 
+# [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
+
+montage avec un esp8266
+
+<img width="625" height="404" alt="image" src="https://github.com/user-attachments/assets/0195704f-6132-4e48-ad60-53ae1c8e25a2" />
+
+une page internet
+
+<img width="708" height="382" alt="image" src="https://github.com/user-attachments/assets/e85d70b9-2ebc-400c-8e0e-0c96ca3fd661" />
 
 
 # Recevoir la radio par internet
