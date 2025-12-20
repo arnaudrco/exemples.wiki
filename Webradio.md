@@ -34,24 +34,24 @@ La réception de la bande FM est mauvaise ? Vous voulez une "webradio" qui n’e
 
 Stations France Inter
 
-    https://stream.radiofrance.fr/franceinter/franceinter.m3u8?id=radiofranceBose
-    https://stream.radiofrance.fr/franceinterlamusiqueinter/franceinterlamusiqueinter.m3u8?id=radiofranceBose
+    https://stream.radiofrance.fr/franceinter/franceinter.m3u8
+    https://stream.radiofrance.fr/franceinterlamusiqueinter/franceinterlamusiqueinter.m3u8?
 
 Stations Mon Petit France Inter
 
-    https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter.m3u8?id=radiofranceBose
+    https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter.m3u8
 
 Stations franceinfo
 
-    https://stream.radiofrance.fr/franceinfo/franceinfo.m3u8?id=radiofranceBose
+    https://stream.radiofrance.fr/franceinfo/franceinfo.m3u8?
 
 Stations France Culture
 
-    https://stream.radiofrance.fr/franceculture/franceculture.m3u8?id=radiofranceBose
+    https://stream.radiofrance.fr/franceculture/franceculture.m3u8?
 
 Stations ici
 
-    https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?id=radiofranceBose
+    https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?
 
 ## construction en cours
 
