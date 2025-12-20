@@ -3,22 +3,6 @@
 
 https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
 
-# [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
-
-le son est haché ; montage avec un esp8266 très simple ; très pratique pour tester le convertisseur I2S
-
-* RX  Din
-* D4  Lrc
-* D8  Bck
-
-Sck est relié à la masse
-
-<img width="625" height="404" alt="image" src="https://github.com/user-attachments/assets/0195704f-6132-4e48-ad60-53ae1c8e25a2" />
-
-une page internet
-
-<img width="708" height="382" alt="image" src="https://github.com/user-attachments/assets/e85d70b9-2ebc-400c-8e0e-0c96ca3fd661" />
-
 
 # Recevoir la radio par internet
 
@@ -118,6 +102,24 @@ alimentation de la carte jack par le connecteur d'extension
 de même pour GPOI 27
 
 <img width="649" height="451" alt="image" src="https://github.com/user-attachments/assets/55ffc53f-a51d-4ea4-b25b-68d930aa07df" />
+
+
+# Test [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
+
+le son est haché avec ce montage ancien esp8266 très simple ; très pratique pour tester le convertisseur I2S
+
+* RX  Din
+* D4  Lrc
+* D8  Bck
+
+Sck est relié à la masse
+
+<img width="383" height="483" alt="image" src="https://github.com/user-attachments/assets/f4da8055-e58a-4825-90ea-16a20f01c2a0" />
+
+une page internet
+
+<img width="708" height="382" alt="image" src="https://github.com/user-attachments/assets/e85d70b9-2ebc-400c-8e0e-0c96ca3fd661" />
+
 
 ## correction pour DAC
 
