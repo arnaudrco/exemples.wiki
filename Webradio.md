@@ -5,11 +5,11 @@ https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
 
 # [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
 
-montage avec un esp8266
+le son est haché ; montage avec un esp8266 très simple ; très pratique pour tester le convertisseur I2S
 
-RX  Din
-D4  Lrc
-D8  Bck
+* RX  Din
+* D4  Lrc
+* D8  Bck
 
 Sck est relié à la masse
 
