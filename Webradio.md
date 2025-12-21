@@ -146,8 +146,7 @@ pour un esp32, les broches 22, 25 et 26
 
 souder les ponts 
 
-<img width="478" height="149" alt="image" src="https://github.com/user-attachments/assets/313ea941-236b-482d-855d-006b7942771c" />
-
+<img width="478" height="149" alt="image" src="https://github.com/user-attachments/assets/c259ec79-9ecb-4ba3-99ea-a2e075b08582" />
 
 ## accès au réseau
 
