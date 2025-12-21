@@ -135,16 +135,16 @@ une page internet
 
 pour un esp32, les broches 22, 25 et 26 
 
-* 22 D (din)
-* 25 L 
-* 26 B
+* GPIO 22 Din
+* GPIO 25 Lrc 
+* GPIO 26 Bck
 
 <img width="455" height="392" alt="image" src="https://github.com/user-attachments/assets/48f19002-14a6-4e67-a444-cb1a4d0cd050" />
 
 
-## correction pour DAC
+## correction pour le convertisseur PCM
 
-souder les ponts 
+souder les ponts ( cercle rouge )
 
 <img width="478" height="149" alt="image" src="https://github.com/user-attachments/assets/c259ec79-9ecb-4ba3-99ea-a2e075b08582" />
 
