@@ -48,7 +48,7 @@ https://sourceforge.net/projects/razadroidproject/files/X00P/lineageos/
 * fastboot: error: Command failed
 
 
-    fastboot flashall -w
+     fastboot flashall -w
 * --------------------------------------------
 * Bootloader Version...: ZB555KL-20200619
 * Baseband Version.....: 
