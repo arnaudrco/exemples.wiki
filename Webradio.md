@@ -108,7 +108,16 @@ de même pour GPOI 27
 
 # Test [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
 
-http://kvbstreams.dyndns.org:8000/wkvi-am
+mode d'emploi
+
+* In Arduino add the ESP8266 Board Manger, discussed here: https://github.com/esp8266/Arduino/blob/master/README.md#using-git-version
+* In Arduino, add the library ESP8266Audio
+* In Arduino, select the sample code File –> Examples –> ESP8266Audio –> WebRadio
+* In Arduino, set the CPU Frequency to 160 MHz Tools –> CPU Frequency
+* Set your STASSID and STAPSK in the code
+* Upload the code to your ESP then open the serial monitor
+* Open your browser to the URL provided in the serial monitor
+* In the web browser, type the URL for an MP3 file, such as http://kvbstreams.dyndns.org:8000/wkvi-am as shown below
 
 le son est haché avec ce montage ancien esp8266 très simple ; très pratique pour tester le convertisseur I2S
 
