@@ -30,7 +30,12 @@ remplacer nano par votre nom d'utilisateur
 
     sudo usermod -aG plugdev nano
 
-### ROM
+### [ROM](https://www.xda-developers.com/tag/custom-rom/)
+
+<img width="577" height="237" alt="image" src="https://github.com/user-attachments/assets/397e00e5-31a0-47dc-adcf-06e399d8bb9c" />
+
+
+https://www.xda-developers.com/tag/custom-rom/
 
 https://sourceforge.net/projects/razadroidproject/files/X00P/lineageos/
 
