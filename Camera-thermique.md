@@ -24,6 +24,25 @@ Jacques a testé la caméra après une initiation à la maison
 * grande variation de température
 * très pratique pour vérifier l'isolation de laine de verre
 
+Comme évoqué, l'utilisation de la caméra est intéressante pour identifier les variations de température entre 2 zones contiguës.
+Sur la photo angle sud, on note que mon bardage perd de l'énergie au niveau de la jonction de ce dernier avec le mur originel de la maison.
+
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/c68090a8-f90b-4c88-a21e-adc22bd6ed63" />
+
+Également sur la photo bas fenêtre, on voit clairement le pont thermique induit par une plaque métallique sous la fenêtre.
+
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/119a6978-72c6-4f78-b319-5c8cb0005294" />
+
+Il faut cependant bien faire attention à la lecture des données et aux couleurs indiquées par l'appareil. Les variations sont indiquées par des couleurs allant de bleu (froid) à rouge (chaud) mais uniquement dans la fenêtre d'observation. Ainsi, une variation d'1° de température entre 2 zones d'un même mur fera apparaître une couleur rouge et bleue pour les zones de températures différentes. Ceci, même si l'écart entre les 2 températures est minime. Les mêmes couleurs seront utilisées pour des variations plus importantes observées comme sur le bas de la fenêtre où la variation va de 9.1° à 13.1° 
+
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/0f3a82ae-868e-40e4-8632-9419ea74fbf0" />
+
+Dans ce dernier cas de figure, la variation de couleur est utile pour constater un défaut. Il faut donc, en plus d'observer les couleurs, pointer le laser de mesure de température sur la zone contiguë à la zone la plus froide, pour observer si celle-ci a une faible ou forte variation.
+
+![Uploading image.png…]()
+
+
+
 # Mieux réparer
 
 Un condensateur chauffe : il faut le changer avant la panne
