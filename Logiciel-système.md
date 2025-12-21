@@ -40,3 +40,23 @@ adb me donne cette fois
 ### ROM
 
 https://sourceforge.net/projects/razadroidproject/files/X00P/lineageos/
+
+### [déverrouillage](https://source.android.com/docs/setup/test/running?hl=fr) 
+
+    fastboot flashing unlock
+* FAILED (remote: 'oem unlock is not allowed')
+* fastboot: error: Command failed
+
+
+    fastboot flashall -w
+* --------------------------------------------
+* Bootloader Version...: ZB555KL-20200619
+* Baseband Version.....: 
+* Serial Number........: JBAXKN037979GDX
+* --------------------------------------------
+* fastboot: error: ANDROID_PRODUCT_OUT not set
+
+<img width="742" height="500" alt="image" src="https://github.com/user-attachments/assets/4343ab38-cecd-4378-99e4-6b0cb0c49e90" />
+
+
+
