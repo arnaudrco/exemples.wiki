@@ -133,6 +133,14 @@ une page internet
 
 <img width="708" height="382" alt="image" src="https://github.com/user-attachments/assets/e85d70b9-2ebc-400c-8e0e-0c96ca3fd661" />
 
+pour un esp32, les broches 22, 25 et 26 
+
+* 22 D (din)
+* 25 L 
+* 26 B
+
+<img width="455" height="392" alt="image" src="https://github.com/user-attachments/assets/48f19002-14a6-4e67-a444-cb1a4d0cd050" />
+
 
 ## correction pour DAC
 
