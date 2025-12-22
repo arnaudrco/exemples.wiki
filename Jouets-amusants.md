@@ -3,18 +3,10 @@
 En 2021, la part des jeux et jouets fabriqués  en France  est d'environ 14 % ; meme pour des jouets français sont rapidement obsolescent ; faites vous même vos jouets
 
 # [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
-
-
-
-1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
-1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
-1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
-1. [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-1. [Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
-1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+# [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+# [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+# [Boîtes à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
+# [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 
 ![image](https://user-images.githubusercontent.com/90700891/204152667-83e9dcde-9f9e-46e6-971c-226f0e9de10b.png)
 
