@@ -24,8 +24,9 @@ Jacques a testé la caméra après une initiation à la maison
 * grande variation de température
 * très pratique pour vérifier l'isolation de laine de verre
 
-Comme évoqué, l'utilisation de la caméra est intéressante pour identifier les variations de température entre 2 zones contiguës.
-Sur la photo angle sud, on note que mon bardage perd de l'énergie au niveau de la jonction de ce dernier avec le mur originel de la maison.
+partage de connaissances avec la caméra thermique. Jacques a qui j'ai prêté ma camera m'a rendu un rapport complet sur ce qu'il avait vu : c'est vraiment bien et j'ai mis un extrait ici 
+
+Commentaire de Jacques. Comme évoqué, l'utilisation de la caméra est intéressante pour identifier les variations de température entre 2 zones contiguës. Sur la photo angle sud, on note que mon bardage perd de l'énergie au niveau de la jonction de ce dernier avec le mur originel de la maison.
 
 <img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/c68090a8-f90b-4c88-a21e-adc22bd6ed63" />
 
