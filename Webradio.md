@@ -161,9 +161,26 @@ PASSWORD = "gletipopotheinixo0tt"     # Enter your WiFi password
 
 Le montage est difficile : il remplace les anciens montages avec un "gros" rasberry ; suppose d'avoir suffisamment de mémoire et un convertisseur ; très économique. Je propose de tester d'abord le convertisseur (I2S) en fin de page ; avec l'ajout d'une mémoire rapide ([PSRAM](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)), le son est "stocké" et la restitution plus fluide 
 
-### RAM
+### RAM "psram"
+
+Pas facile de savoir si la mémoire est présente ; pour le module esp32 n16r8 selectionnez OPI ; le code indique la présence de la mémoire
+
+[code](https://github.com/arnaudrco/exemples/blob/main/SPI-RAM/SPI-RAM.ino) 
 
 <img width="766" height="183" alt="image" src="https://github.com/user-attachments/assets/a4f4a1ae-1769-42b6-b1aa-b6babb44fdc6" />
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x116c
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x3108
+entry 0x403c88b8
+
+    La PSRAM est correctement initialisée
+
 
 ## logiciel
 
