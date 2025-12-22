@@ -1,8 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-Montage difficile : il remplace les anciens montages avec un "gros" rasberry ; suppose d'avoir suffisamment de mémoire et un convertisseur ; très économique. Je propose de tester d'abord le convertisseur (I2S) en fin de page ; avec l'ajout d'une mémoire rapide (PSRAM), le son est "stocké" et la restitution plus fluide 
-
-
 https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
 
 
@@ -108,7 +105,7 @@ de même pour GPOI 27
 
 # Test [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
 
-mode d'emploi
+mode d'emploi en anglais
 
 * In Arduino add the ESP8266 Board Manger, discussed here: https://github.com/esp8266/Arduino/blob/master/README.md#using-git-version
 * In Arduino, add the library ESP8266Audio
@@ -119,7 +116,7 @@ mode d'emploi
 * Open your browser to the URL provided in the serial monitor
 * In the web browser, type the URL for an MP3 file, such as http://kvbstreams.dyndns.org:8000/wkvi-am as shown below
 
-le son est haché avec ce montage ancien esp8266 très simple ; très pratique pour tester le convertisseur I2S
+le son est haché avec ce montage ancien esp8266 très simple ; esp8266 est très pratique pour tester le convertisseur I2S
 
 * RX  Din
 * D4  Lrc
@@ -133,7 +130,7 @@ une page internet
 
 <img width="708" height="382" alt="image" src="https://github.com/user-attachments/assets/e85d70b9-2ebc-400c-8e0e-0c96ca3fd661" />
 
-pour un esp32, les broches 22, 25 et 26 
+le son est bien meilleur avec un esp32, les broches 22, 25 et 26 
 
 * GPIO 22 Din
 * GPIO 25 Lrc 
@@ -158,6 +155,19 @@ mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
 SSID = "SFR_ED28"         # Enter your WiFi name
 PASSWORD = "gletipopotheinixo0tt"     # Enter your WiFi password
 
+# Comprendre le fonctionnement
+
+## matériel
+
+Le montage est difficile : il remplace les anciens montages avec un "gros" rasberry ; suppose d'avoir suffisamment de mémoire et un convertisseur ; très économique. Je propose de tester d'abord le convertisseur (I2S) en fin de page ; avec l'ajout d'une mémoire rapide (PSRAM), le son est "stocké" et la restitution plus fluide 
+
+## logiciel
+
+plusieurs environnements 
+* arduino version 1 : attention aux versions des bibliothèques compilation rapide
+* arduino version 2 : malheureusement pour des raisons commerciales il a du mal à reconnaître les cartes "espressif" 
+* IDE espressif :  il faut prendre garde au numéro de version ( 1.44 seule marche pour le projet de drone ) ; idéale pour produits esp 
+* PlatformIO : moins intuitive
 
 1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
