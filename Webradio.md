@@ -161,11 +161,17 @@ PASSWORD = "gletipopotheinixo0tt"     # Enter your WiFi password
 
 Le montage est difficile : il remplace les anciens montages avec un "gros" rasberry ; suppose d'avoir suffisamment de mémoire et un convertisseur ; très économique. Je propose de tester d'abord le convertisseur (I2S) en fin de page ; avec l'ajout d'une mémoire rapide ([PSRAM](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)), le son est "stocké" et la restitution plus fluide 
 
-### RAM "psram"
+### RAM "[psram](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)"
 
-Pas facile de savoir si la mémoire est présente ; pour le module esp32 n16r8 selectionnez OPI ; le code indique la présence de la mémoire
+Pas facile de savoir si la mémoire est présente ; pour le module esp32 n16r8 selectionnez OPI et la carte ESP32 S3 DEV ; le code indique la présence de la mémoire
+
+<img width="596" height="704" alt="image" src="https://github.com/user-attachments/assets/2437466f-f28f-4f36-b503-6e1806ed74d3" />
+
 
 [code](https://github.com/arnaudrco/exemples/blob/main/SPI-RAM/SPI-RAM.ino) 
+
+<img width="596" height="704" alt="image" src="https://github.com/user-attachments/assets/65ce9df2-8952-4b75-a97f-946a6673b709" />
+
 
 <img width="766" height="183" alt="image" src="https://github.com/user-attachments/assets/a4f4a1ae-1769-42b6-b1aa-b6babb44fdc6" />
 
@@ -180,6 +186,8 @@ load:0x403cb700,len:0x3108
 entry 0x403c88b8
 
     La PSRAM est correctement initialisée
+
+<img width="407" height="97" alt="image" src="https://github.com/user-attachments/assets/44f27aa7-5873-4502-a24c-694c1e812647" />
 
 
 ## logiciel
