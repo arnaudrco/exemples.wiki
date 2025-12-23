@@ -121,14 +121,9 @@ Le montage est difficile : il remplace les anciens montages avec un "gros" rasbe
 ### RAM "[psram](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)"
 
 Pas facile de savoir si la mémoire est présente ; pour le module esp32 n16r8 selectionnez OPI et la carte ESP32 S3 DEV ; le code indique la présence de la mémoire
-
-<img width="596" height="704" alt="image" src="https://github.com/user-attachments/assets/2437466f-f28f-4f36-b503-6e1806ed74d3" />
-
+<img width="596" height="704" alt="image" src="https://github.com/user-attachments/assets/957ddc22-787e-44e6-a2b5-d01a8194f17f" />
 
 [code](https://github.com/arnaudrco/exemples/blob/main/SPI-RAM/SPI-RAM.ino) 
-
-<img width="596" height="704" alt="image" src="https://github.com/user-attachments/assets/65ce9df2-8952-4b75-a97f-946a6673b709" />
-
 
 <img width="766" height="183" alt="image" src="https://github.com/user-attachments/assets/a4f4a1ae-1769-42b6-b1aa-b6babb44fdc6" />
 
