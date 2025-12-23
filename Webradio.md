@@ -188,13 +188,16 @@ le son est bien meilleur avec un esp32, les broches 22, 25 et 26
 
 plusieurs environnements sont disponibles ; ma préférence va dans l'orde
 
-* arduino version 2 : malheureusement pour des raisons commerciales il a du mal à reconnaître les cartes "espressif" 
+* [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) version 2 : malheureusement pour des raisons commerciales il a du mal à reconnaître les cartes "espressif" 
 
 pensez à ajouter les cartes esp ; j'ai pris 
+
      https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
      https://github.com/handledexception/platform-espressif32/blob/esp32-s3-devkitc-1-n16r8v/boards/esp32-s3-devkitc-1-n16r8v.json
      https://espressif.github.io/arduino-esp32/package_esp32_index.json
-* arduino version 1 : attention aux versions des bibliothèques compilation rapide
+     http://arduino.esp8266.com/stable/package_esp8266com_index.json
+
+* [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) version 1 : attention aux versions des bibliothèques compilation rapide
 * IDE espressif :  il faut prendre garde au numéro de version ( 1.44 seule marche pour le projet de drone ) ; idéale pour produits esp 
 * PlatformIO : moins intuitive
 
