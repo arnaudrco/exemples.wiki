@@ -3,3 +3,5 @@
 # [Les différents afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 # [Afficheur-LVGL](https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL)
 # [Afficheurs-autonomes](https://github.com/anumby-source/developpement-voiture/wiki/Afficheurs-autonomes)
+# [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
+
