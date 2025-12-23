@@ -2,6 +2,7 @@
 
 En 2021, la part des jeux et jouets fabriqués  en France  était d'environ 14 % ; même pour les jouets français sont rapidement obsolescent s'ils sont connectés avec un logiciel propriétaire comme de plus en plus d'appareils électronique [connectés](https://github.com/arnaudrco/exemples/wiki/Domotique) ; souvent il est possible de refaire des jouets ou d'en inventer d'autres !
 
+# [Jouets](https://github.com/anumby-source/jouets/wiki)
 # [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 # [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 # [télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
