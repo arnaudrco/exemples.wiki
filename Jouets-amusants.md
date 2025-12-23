@@ -1,12 +1,15 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-En 2021, la part des jeux et jouets fabriqués  en France  est d'environ 14 % ; meme pour des jouets français sont rapidement obsolescent ; faites vous même vos jouets
+En 2021, la part des jeux et jouets fabriqués  en France  était d'environ 14 % ; même pour les jouets français sont rapidement obsolescent s'ils sont connectés avec un logiciel propriétaire comme de plus en plus d'appareils électronique [connectés](https://github.com/arnaudrco/exemples/wiki/Domotique) ; souvent il est possible de refaire des jouets ou d'en inventer d'autres !
 
 # [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 # [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 # [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 # [Boîtes à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
 # [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+# [Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+
+
 
 ![image](https://user-images.githubusercontent.com/90700891/204152667-83e9dcde-9f9e-46e6-971c-226f0e9de10b.png)
 
