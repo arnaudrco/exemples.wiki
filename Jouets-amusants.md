@@ -4,7 +4,7 @@ En 2021, la part des jeux et jouets fabriqués  en France  était d'environ 14 %
 
 # [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 # [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-# [télécommande IR pour tractopelle](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+# [télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 # [Boîtes à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
 # [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 # [Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
