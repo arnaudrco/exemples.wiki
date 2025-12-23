@@ -187,12 +187,16 @@ le son est bien meilleur avec un esp32, les broches 22, 25 et 26
 
 <img width="455" height="392" alt="image" src="https://github.com/user-attachments/assets/48f19002-14a6-4e67-a444-cb1a4d0cd050" />
 
-
 ## logiciel
 
-plusieurs environnements 
-* arduino version 1 : attention aux versions des bibliothèques compilation rapide
+plusieurs environnements sont disponibles ; ma préférence va dans l'orde
+
 * arduino version 2 : malheureusement pour des raisons commerciales il a du mal à reconnaître les cartes "espressif" 
+
+pensez à ajouter les cartes esp 
+    https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+
+* arduino version 1 : attention aux versions des bibliothèques compilation rapide
 * IDE espressif :  il faut prendre garde au numéro de version ( 1.44 seule marche pour le projet de drone ) ; idéale pour produits esp 
 * PlatformIO : moins intuitive
 
