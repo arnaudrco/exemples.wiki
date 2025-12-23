@@ -192,10 +192,10 @@ plusieurs environnements sont disponibles ; ma préférence va dans l'orde
 
 pensez à ajouter les cartes esp ; j'ai pris 
 
-     https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
-     https://github.com/handledexception/platform-espressif32/blob/esp32-s3-devkitc-1-n16r8v/boards/esp32-s3-devkitc-1-n16r8v.json
-     https://espressif.github.io/arduino-esp32/package_esp32_index.json
-     http://arduino.esp8266.com/stable/package_esp8266com_index.json
+      https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+      https://github.com/handledexception/platform-espressif32/blob/esp32-s3-devkitc-1-n16r8v/boards/esp32-s3-devkitc-1-n16r8v.json
+      https://espressif.github.io/arduino-esp32/package_esp32_index.json
+      http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
 * [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) version 1 : attention aux versions des bibliothèques compilation rapide
 * IDE espressif :  il faut prendre garde au numéro de version ( 1.44 seule marche pour le projet de drone ) ; idéale pour produits esp 
