@@ -152,7 +152,7 @@ Certains convertisseurs ne fonctionnent pas du premier coup ; il faut souder les
 
 <img width="478" height="149" alt="image" src="https://github.com/user-attachments/assets/c259ec79-9ecb-4ba3-99ea-a2e075b08582" />
 
-## Test [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) 
+## [radio par internet](https://kevinsaye.wordpress.com/2021/03/03/using-an-esp8266-pcm5102a-for-an-mp3-internet-radio/) simple
 
 Le mode d'emploi est en anglais mais cette petite radio sans écran est facile à installer ; avec un esp32 à la place de esp8266 les performances sont correctes
 
