@@ -115,16 +115,25 @@ PASSWORD = "gletipopotheinixo0tt"     # Enter your WiFi password
 
 # Comprendre le fonctionnement
 
-## matériel
+que faire si cela ne marche pas ? Comment fonctionne chacun des éléments ? 
+
+## [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs)
+
+J'ai préparé une rubrique afficheurs avec un module arduino ou esp et des programmes de test bien pratiques ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt sur des "bancs de test"
+
+## [montage](https://github.com/anumby-source/jouets/wiki/Montages)
 
 Le montage est difficile : il remplace les anciens montages avec un "gros" rasberry ; suppose d'avoir suffisamment de mémoire et un convertisseur ; très économique. Je propose de tester d'abord le convertisseur (I2S) en fin de page ; avec l'ajout d'une mémoire rapide ([PSRAM](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)), le son est "stocké" et la restitution plus fluide 
 
-### RAM "[psram](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)"
+### RAM "[psram](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)" 
 
-Pas facile de savoir si la mémoire est présente ; pour le module esp32 n16r8 selectionnez OPI et la carte ESP32 S3 DEV ; le code indique la présence de la mémoire
+
+
+Pas facile de savoir si la mémoire (  pseudo statique RAM ) est présente ; pour le module esp32 n16r8 sélectionnez OPI et la carte ESP32 S3 DEV ; le code indique la présence de la mémoire
+
 <img width="596" height="704" alt="image" src="https://github.com/user-attachments/assets/957ddc22-787e-44e6-a2b5-d01a8194f17f" />
 
-[code](https://github.com/arnaudrco/exemples/blob/main/SPI-RAM/SPI-RAM.ino) 
+[code perso de test ICI](https://github.com/arnaudrco/exemples/blob/main/SPI-RAM/SPI-RAM.ino) 
 
 <img width="766" height="183" alt="image" src="https://github.com/user-attachments/assets/a4f4a1ae-1769-42b6-b1aa-b6babb44fdc6" />
 
