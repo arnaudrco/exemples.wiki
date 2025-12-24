@@ -1,13 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec l'automate. Heureusement, la documentation est abondante. Nous proposons des montages simples pour les tester ou les utiliser dans des [exemples-ludiques](https://github.com/arnaudrco/exemples) ou en choisissant dans le chapitre ses [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+Les afficheurs sont souvent complexes à utiliser à cause du grand nombre de connexions ou une communication difficile avec le microcontrôleur. Heureusement, la documentation est abondante. Nous proposons des montages simples pour les tester ou les utiliser dans des [exemples-ludiques](https://github.com/arnaudrco/exemples) ou en choisissant dans le chapitre ses [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 
 # Tester les afficheurs
 
-les afficheurs que j'ai reçus depuis quelques années ne sont pas fiables ; un module arduino ou esp avec un programme de test est bien pratique ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt
-
-Les branchements sont souvent complexes ; je peux supprimer des fils : dans le code, en notant la broche -1 je n'ai plus besoin de ce fil ; pour un esp32 , j'utilise uniquement 3 fils   
+Les branchements sont souvent difficiles ; je peux supprimer des fils : dans le code, en notant la broche -1 je n'ai plus besoin de ce fil ; pour un esp32 , j'utilise uniquement 3 fils   
 
     #define TFT_MOSI 23  // SDA Pin on ESP32
     #define TFT_SCLK 18  // SCL Pin on ESP32
