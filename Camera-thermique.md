@@ -16,6 +16,11 @@ Image d'une empreinte thermique
 
 <img width="270" height="148" alt="image" src="https://github.com/user-attachments/assets/a724593e-1eb4-454d-a0c0-b811a5e6ef54" />
 
+Une bouilloire en image thermique ; l'interprétation est lisible
+
+<img width="360" height="441" alt="image" src="https://github.com/user-attachments/assets/15c664c7-22cb-47ce-9e4b-f399b98cd059" />
+
+
 ## tester une isolation
 
 Jacques a testé la caméra après une initiation à la maison 
