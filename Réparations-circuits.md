@@ -14,7 +14,7 @@ En suivant le schéma, cela m'a aidé à réparer
 
 <img width="500" height="308" alt="image" src="https://github.com/user-attachments/assets/b77719d4-aa21-4d7d-996c-dcb2dc535d4f" />
 
-L'alimentation à résonnance 17pw20 se trouve sur internet. Une partie du schéma
+L'alimentation à résonance 17pw20 se trouve sur internet. Une partie du schéma
 
 <img width="266" height="308" alt="image" src="https://github.com/user-attachments/assets/4b9e17ee-129a-411c-b443-31e3d6539973" />
 
@@ -26,14 +26,18 @@ Lire [réparation-de-téléviseurs](https://github.com/arnaudrco/exemples/wiki/%
 
 Changement du circuit B628 d'un convertisseur de tension
 
-Cela paraissait impossible ; j'ai testé de nombreux circuits d'alimentation à découpage ; souvent la panne est dans un micro circuit soudé en surface miniaturisé à l'extrême. Nous nous sommes entrainés sur des convertisseurs de tension 
+Cela paraissait impossible ; j'ai testé de nombreux circuits d'alimentation à découpage ; souvent la panne est dans un micro circuit soudé en surface miniaturisé à l'extrême. Nous nous sommes entraînés sur des convertisseurs de tension 
 
 ### réparation de Fred
 
 avec un peu de tresse à dessouder, un fer chauffé à 500° à panne très fine cela marche
 
-
 <img width="915" height="618" alt="image" src="https://github.com/user-attachments/assets/2428cc3f-d8ca-4bee-b23a-de27ff94b42c" />
+
+Les circuits intégrés sont vendus en bandes 
+
+<img width="1150" height="611" alt="image" src="https://github.com/user-attachments/assets/95ae5f6f-27c7-4c38-ad5b-32d19df67448" />
+
 
 [Convertisseur-de-tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 
