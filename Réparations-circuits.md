@@ -24,17 +24,17 @@ Lire [réparation-de-téléviseurs](https://github.com/arnaudrco/exemples/wiki/%
 
 # micro soudure
 
-Changement du circuit B628 d'un convertisseur de tension
+Le circuit est très fragile : un court circuit suffit ; changement du circuit B628 d'un convertisseur de tension
 
 Cela paraissait impossible ; j'ai testé de nombreux circuits d'alimentation à découpage ; souvent la panne est dans un micro circuit soudé en surface miniaturisé à l'extrême. Nous nous sommes entraînés sur des convertisseurs de tension 
 
 ### réparation de Fred
 
-avec un peu de tresse à dessouder, un fer chauffé à 500° à panne très fine cela marche
+avec un peu de tresse à dessouder, un fer chauffé à 500° à panne très fine cela marche 
 
-<img width="915" height="618" alt="image" src="https://github.com/user-attachments/assets/2428cc3f-d8ca-4bee-b23a-de27ff94b42c" />
+<img width="718" height="485" alt="image" src="https://github.com/user-attachments/assets/1b9e61b7-9d90-44fe-8cb9-58b0411bde2f" />
 
-Les circuits intégrés sont vendus en bandes 
+Les circuits intégrés sont vendus en bandes ; ici mes régulateurs de tension 3.3 V
 
 <img width="1150" height="611" alt="image" src="https://github.com/user-attachments/assets/95ae5f6f-27c7-4c38-ad5b-32d19df67448" />
 
