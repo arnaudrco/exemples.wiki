@@ -8,3 +8,10 @@ outils commerciaux
 [alternatives](https://www.zdnet.com/article/meet-hackbat-an-open-source-more-powerful-flipper-zero-alternative/)
 
 <img width="628" height="326" alt="image" src="https://github.com/user-attachments/assets/8f8d2661-d1ac-491a-a753-4a5019820fcd" />
+
+avec esp32
+
+<img width="337" height="448" alt="image" src="https://github.com/user-attachments/assets/de3ca3d0-eafc-458e-8082-de74a98812de" />
+
+
+https://capibarazero.com/docs/esp32_s3/boards/ESP32S3
