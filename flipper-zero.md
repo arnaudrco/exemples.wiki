@@ -1,5 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+Le flipper est un outil de "hacker" . Il existe de multiples outils indépendant de test pour différentes gammes RFID, IR, WIFI .. Mais ici tout est regroupé. Pour faire des doubles de télécommande c'est pratique.  Merci à Franco pour son aide. 
+
+
 outils à monter [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
 
 <img width="821" height="462" alt="image" src="https://github.com/user-attachments/assets/7152348b-987f-4b6f-90d7-366916f00ed1" />
