@@ -4,12 +4,14 @@ Le flipper est un outil de "hacker" . Il existe de multiples outils indépendant
 
 # Bancs de test
 
-* IR
-* 433 MHz
-* rfid et nfc ( 13.56 MHz, 125 KHz )
-* I2C
-* oscilloscope
-* afficheurs 
+Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facilement construire un montage adapté pour différentes bande de réception 
+
+* IR voir [télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR) 
+* 433 MHz 
+* rfid et nfc ( 13.56 MHz, 125 KHz ) voir [escape game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
+* I2C [banc de test BNO](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
+* [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
+* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
 
 [I2C](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 
