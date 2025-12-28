@@ -12,6 +12,8 @@ Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facileme
 * [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
 
+Comment connaître le code émis par cette télécommande ? un ecran, un arduino et un récepteur 433 MHz suffisent 
+
 <img width="859" height="636" alt="image" src="https://github.com/user-attachments/assets/2f2a55b7-f3eb-4d21-8649-a47d50d484e9" />
 
 Code [scanner](https://github.com/anumby-source/developpement-voiture/tree/main/scanner) 433MHz 
