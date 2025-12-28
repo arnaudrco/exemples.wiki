@@ -2,6 +2,15 @@
 
 Le flipper est un outil de "hacker" . Il existe de multiples outils indépendant de test pour différentes gammes RFID, IR, WIFI .. Mais ici tout est regroupé. Pour faire des doubles de télécommande c'est pratique.  Merci à Franco pour son aide. 
 
+# Bancs de test
+
+* IR
+* 433 MHz
+* rfid et nfc ( 13.56 MHz, 125 KHz )
+* I2C
+* oscilloscope
+* afficheurs 
+
 
 outils à monter [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
 
