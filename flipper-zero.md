@@ -13,8 +13,6 @@ Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facileme
 * [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
 
-[I2C](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
-
 # outils [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
 
 <img width="821" height="462" alt="image" src="https://github.com/user-attachments/assets/7152348b-987f-4b6f-90d7-366916f00ed1" />
