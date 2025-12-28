@@ -4,7 +4,7 @@ Le flipper est un outil de "hacker" . Il existe de multiples outils indépendant
 
 # Bancs de test
 
-Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facilement construire un montage adapté pour différentes bande de réception 
+Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facilement construire un montage adapté pour différentes bande de réception ou tester des matériels comme les [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs)
 
 * IR voir [télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR) 
 * rfid et nfc ( 13.56 MHz, 125 KHz ) voir [escape game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
