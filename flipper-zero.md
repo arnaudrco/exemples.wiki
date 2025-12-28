@@ -12,7 +12,7 @@ Le flipper est un outil de "hacker" . Il existe de multiples outils indépendant
 * afficheurs 
 
 
-outils à monter [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
+# outils [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
 
 <img width="821" height="462" alt="image" src="https://github.com/user-attachments/assets/7152348b-987f-4b6f-90d7-366916f00ed1" />
 
