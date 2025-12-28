@@ -11,6 +11,7 @@ Le flipper est un outil de "hacker" . Il existe de multiples outils indépendant
 * oscilloscope
 * afficheurs 
 
+[I2C](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 
 # outils [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
 
