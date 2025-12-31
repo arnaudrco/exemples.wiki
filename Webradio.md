@@ -36,7 +36,7 @@ Stations France Culture
 Stations ici
 
     https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?
-
+afficheurs
 ## construction en cours
 
 <img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
@@ -119,7 +119,7 @@ que faire si cela ne marche pas ? Comment fonctionne chacun des éléments ?
 
 ## [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs)
 
-J'ai préparé une rubrique afficheurs avec un module arduino ou esp et des programmes de test bien pratiques ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt sur des "bancs de test"
+J'ai préparé une rubrique [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) avec un module arduino ou esp et des programmes de test bien pratiques ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt sur des "bancs de test"
 
 ## [montage](https://github.com/anumby-source/jouets/wiki/Montages)
 
