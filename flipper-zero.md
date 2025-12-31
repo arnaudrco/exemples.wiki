@@ -18,11 +18,13 @@ Comment connaître le code émis par cette télécommande ? un ecran, un arduino
 
 Code [scanner](https://github.com/anumby-source/developpement-voiture/tree/main/scanner) 433MHz 
 
-2 autres exemples d'utilisations des bibliothèques arduino pour commander un servomoteur ou des interrupteurs
+2 exemples d'utilisations des bibliothèques arduino pour commander un servomoteur ou des interrupteurs
 
-[IRremote](https://github.com/anumby-source/developpement-voiture/tree/main/IR_servo9_IR10) 
+[IRremote](https://github.com/anumby-source/developpement-voiture/tree/main/IR_servo9_IR10) est capable de lire et d'envoyer tous les signaux IR des protocoles Sharp, JVC, LG / LG2, NEC / Onkyo / Apple, Panasonic / Kaseikyo, RC5, RC6, Samsung, Sony, (Pronto), BangOlufsen, BoseWave, Lego, Whynter, FAST, MagiQuest, Velux, Universal Pulse Distance and Pulse Width.
 
-[RCswitch](https://github.com/anumby-source/developpement-voiture/tree/main/RCswitch) 
+https://docs.arduino.cc/libraries/irremote/
+
+[RCswitch](https://github.com/anumby-source/developpement-voiture/tree/main/RCswitch) utilise tous les appareils 433/315Mhz sur Arduino, ESP8266/ESP32 ou Raspberry Pi
 
 
 # outils [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
