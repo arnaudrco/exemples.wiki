@@ -221,6 +221,13 @@ Pour notre application I2S audio rythmé par une horloge (signal "clock" SCK de 
 
 <img width="1075" height="293" alt="image" src="https://github.com/user-attachments/assets/97e53814-d6db-4c6b-8476-04c0d4b5aad3" />
 
+avec un oscilloscope à 2 entrées, je visualise Lrc et Din
+
+<img width="438" height="467" alt="image" src="https://github.com/user-attachments/assets/5d9f710c-9291-4272-9814-882dfb9d5999" />
+
+De même avec Lrc et Bck
+
+<img width="443" height="384" alt="image" src="https://github.com/user-attachments/assets/eab6046b-8b10-43e3-9d79-eb1ae03c5633" />
 
 # Autres pages
 
