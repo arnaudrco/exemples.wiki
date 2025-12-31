@@ -211,6 +211,17 @@ pensez à ajouter les cartes esp ; j'ai pris
 * IDE espressif :  il faut prendre garde au numéro de version ( 1.44 seule marche pour le projet de drone ) ; idéale pour produits esp 
 * PlatformIO : moins intuitive
 
+## avec un oscilloscope
+
+Le bus I2S a un [fonctionnement](file:///home/nano/T%C3%A9l%C3%A9chargements/an5086-i2s-protocol-emulation-on-stm32l0-series-microcontrollers-using-a-standard-spi-peripheral-stmicroelectronics.pdf)  
+
+<img width="515" height="153" alt="image" src="https://github.com/user-attachments/assets/43b8b76b-4cb5-4669-835d-0c53b60a0b7e" />
+
+Pour notre application I2S audio 
+
+<img width="1075" height="293" alt="image" src="https://github.com/user-attachments/assets/97e53814-d6db-4c6b-8476-04c0d4b5aad3" />
+
+
 # Autres pages
 
 1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
