@@ -6,7 +6,7 @@ Les téléphones et les tablettes "intelligentes" ne sont pas maintenus longtemp
 
 Je suis bloqué par le fabricant ; il a "décommissionné" le serveur d'un téléphone qu'il ne vend plus ; suite de la réparation en cours 
 
-fastboot flashing unlock
+A la commande "fastboot flashing unlock" il répond :
 * FAILED (remote: 'oem unlock is not allowed')
 
 
