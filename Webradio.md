@@ -221,11 +221,11 @@ Pour notre application I2S audio rythmé par une horloge (signal "clock" SCK de 
 
 <img width="1075" height="293" alt="image" src="https://github.com/user-attachments/assets/97e53814-d6db-4c6b-8476-04c0d4b5aad3" />
 
-avec un oscilloscope à 2 entrées, je visualise Lrc et Din
+Tout le monde n'a pas d'analyseur numérique à 3 voies ; avec un oscilloscope plus simple à 2 entrées, je visualise Lrc (courbe jaune) et Din (bleu)
 
 <img width="438" height="467" alt="image" src="https://github.com/user-attachments/assets/5d9f710c-9291-4272-9814-882dfb9d5999" />
 
-De même avec Lrc et Bck
+De même avec Lrc (courbe jaune) et Bck (bleu)
 
 <img width="435" height="467" alt="image" src="https://github.com/user-attachments/assets/603ec99e-6267-454e-a7e4-4db0a16dc442" />
 
