@@ -10,17 +10,16 @@ Comment écouter ou reproduire tous les signaux de commande ou de communication 
 * [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
 
-Comment connaître le code émis par cette télécommande ? un écran, un arduino et un récepteur 433 MHz suffisent ; après un test des polices de caractères ("DEADBEEF") , il imprime la valeur lue en décimal "1364" pour la touche et le protocole utilisé par la bibliotthèque
+Comment connaître le code émis par cette télécommande ? un écran, un arduino et un récepteur 433 MHz suffisent ; après un test des polices de caractères ("DEADBEEF") , il imprime la valeur lue en décimal "1364" pour la touche et le protocole utilisé par la bibliothèque ( à gauche l’émetteur ; à droite le récepteur pour arduino )
 
 <img width="722" height="532" alt="image" src="https://github.com/user-attachments/assets/ad1d2a2d-d810-4219-a8ec-357aafb8a533" />
-
 
 
 Code [scanner](https://github.com/anumby-source/developpement-voiture/tree/main/scanner) 433MHz 
 
 2 exemples d'utilisations des bibliothèques arduino pour commander un servomoteur ou des interrupteurs
 
-[IRremote](https://github.com/anumby-source/developpement-voiture/tree/main/IR_servo9_IR10) est capable de lire et d'envoyer tous les signaux IR des protocoles Sharp, JVC, LG / LG2, NEC / Onkyo / Apple, Panasonic / Kaseikyo, RC5, RC6, Samsung, Sony, (Pronto), BangOlufsen, BoseWave, Lego, Whynter, FAST, MagiQuest, Velux, Universal Pulse Distance and Pulse Width.
+[IRremote](https://github.com/anumby-source/developpement-voiture/tree/main/IR_servo9_IR10) est capable de lire et d'envoyer tous les signaux IR des protocoles Sharp, JVC, LG / LG2, NEC / Onkyo / Apple, Panasonic / Kaseikyo, RC5, RC6, Samsung, Sony, (Pronto), BangOlufsen, BoseWave, Lego, Whynter, FAST, MagiQuest, Velux, Universal Pulse Distance, Pulse Width.
 
 https://docs.arduino.cc/libraries/irremote/
 
