@@ -10,9 +10,11 @@ Comment écouter ou reproduire tous les signaux de commande ou de communication 
 * [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
 
-Comment connaître le code émis par cette télécommande ? un écran, un arduino et un récepteur 433 MHz suffisent 
+Comment connaître le code émis par cette télécommande ? un écran, un arduino et un récepteur 433 MHz suffisent ; après un test des polices de caractères ("DEADBEEF") , il imprime la valeur lue en décimal "1364" pour la touche et le protocole utilisé par la bibliotthèque
 
-<img width="859" height="636" alt="image" src="https://github.com/user-attachments/assets/2f2a55b7-f3eb-4d21-8649-a47d50d484e9" />
+<img width="722" height="532" alt="image" src="https://github.com/user-attachments/assets/ad1d2a2d-d810-4219-a8ec-357aafb8a533" />
+
+
 
 Code [scanner](https://github.com/anumby-source/developpement-voiture/tree/main/scanner) 433MHz 
 
