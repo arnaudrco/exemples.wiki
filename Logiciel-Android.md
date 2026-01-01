@@ -62,5 +62,12 @@ https://sourceforge.net/projects/razadroidproject/files/X00P/lineageos/
 
 <img width="742" height="500" alt="image" src="https://github.com/user-attachments/assets/4343ab38-cecd-4378-99e4-6b0cb0c49e90" />
 
+# Expérience en cours 
+
+passer à un système complètement Linux sur un téléphone Android
+
+Utilisation du mode EDL (Emergency Download ) pour flasher LineageOS avec un câble spécial
+
+<img width="319" height="173" alt="image" src="https://github.com/user-attachments/assets/eae87799-1f47-47a0-ae92-ee9b5ddb527e" />
 
 
