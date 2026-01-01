@@ -217,7 +217,7 @@ Le bus I2S a un [fonctionnement](file:///home/nano/T%C3%A9l%C3%A9chargements/an5
 
 <img width="515" height="153" alt="image" src="https://github.com/user-attachments/assets/43b8b76b-4cb5-4669-835d-0c53b60a0b7e" />
 
-Pour notre application I2S audio rythmé par une horloge (signal "clock" SCK de synchronisation )  pour transmettre des mots ( WS) composé de bits ( most significant bit MSB ou least LSB ) 
+Pour notre application I2S audio rythmé par une horloge (signal "clock" SCK de synchronisation )  pour transmettre des mots ( WS) composé de bits ( most significant bit MSB ou least significant LSB ) 
 
 <img width="1075" height="293" alt="image" src="https://github.com/user-attachments/assets/97e53814-d6db-4c6b-8476-04c0d4b5aad3" />
 
@@ -227,7 +227,7 @@ avec un oscilloscope à 2 entrées, je visualise Lrc et Din
 
 De même avec Lrc et Bck
 
-<img width="443" height="384" alt="image" src="https://github.com/user-attachments/assets/eab6046b-8b10-43e3-9d79-eb1ae03c5633" />
+<img width="435" height="467" alt="image" src="https://github.com/user-attachments/assets/603ec99e-6267-454e-a7e4-4db0a16dc442" />
 
 # Autres pages
 
