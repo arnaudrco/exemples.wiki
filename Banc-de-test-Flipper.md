@@ -1,7 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-Le flipper est un outil de "hacker" . Il existe de multiples outils indépendant de test pour différentes gammes RFID, IR, WIFI .. Mais ici tout est regroupé. Pour faire des doubles de télécommande c'est pratique.  Merci à Franco pour son aide. 
-
 # Bancs de test
 
 Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facilement construire un montage adapté pour différentes bande de réception ou tester des matériels comme les [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs)
@@ -29,6 +27,8 @@ https://docs.arduino.cc/libraries/irremote/
 
 # outils [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
 
+Le flipper zéro est un outil de "hacker" . Il existe de multiples outils indépendants de test pour différentes gammes RFID, IR, WIFI .. Mais ici tout est regroupé. Pour faire des doubles de télécommande, c'est pratique.  Merci à Franco pour son aide. 
+
 <img width="821" height="462" alt="image" src="https://github.com/user-attachments/assets/7152348b-987f-4b6f-90d7-366916f00ed1" />
 
 [alternatives](https://www.zdnet.com/article/meet-hackbat-an-open-source-more-powerful-flipper-zero-alternative/)
@@ -37,7 +37,7 @@ https://docs.arduino.cc/libraries/irremote/
 
 outil Marauder avec esp32
 
- Marauder est le micrologiciel qui équipe les cartes de dev qui se pluguent sur le gpio du flipper.
+ Marauder est le micrologiciel qui équipe les cartes de dev qui se "pluguent" sur les broches GPIO du flipper.
 
 <img width="337" height="448" alt="image" src="https://github.com/user-attachments/assets/de3ca3d0-eafc-458e-8082-de74a98812de" />
 
