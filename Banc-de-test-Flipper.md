@@ -2,7 +2,7 @@
 
 # Bancs de test
 
-Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facilement construire un montage adapté pour différentes bande de réception ou tester des matériels comme les [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs)
+Comment écouter ou reproduire tous les signaux de commande ou de communication ? Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facilement construire un montage adapté pour différentes bande de réception ou tester des matériels comme les [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs)
 
 * IR voir [télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR) 
 * rfid et nfc ( 13.56 MHz, 125 KHz ) voir [escape game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
@@ -10,7 +10,7 @@ Pas d'unique solution ; arduino a des bibliothèques fournies ; on peut facileme
 * [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
 
-Comment connaître le code émis par cette télécommande ? un ecran, un arduino et un récepteur 433 MHz suffisent 
+Comment connaître le code émis par cette télécommande ? un écran, un arduino et un récepteur 433 MHz suffisent 
 
 <img width="859" height="636" alt="image" src="https://github.com/user-attachments/assets/2f2a55b7-f3eb-4d21-8649-a47d50d484e9" />
 
