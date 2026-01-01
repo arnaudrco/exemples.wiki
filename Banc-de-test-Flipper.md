@@ -31,7 +31,9 @@ https://docs.arduino.cc/libraries/irremote/
 
 Le flipper zéro est un outil de "hacker" . Il existe de multiples outils indépendants de test pour différentes gammes RFID, IR, WIFI .. Mais ici tout est regroupé. Pour faire des doubles de télécommande, c'est pratique.  Merci à Franco pour son aide. 
 
-<img width="821" height="462" alt="image" src="https://github.com/user-attachments/assets/7152348b-987f-4b6f-90d7-366916f00ed1" />
+<img width="778" height="429" alt="image" src="https://github.com/user-attachments/assets/21561dc5-285b-47ca-8996-97b5c631578e" />
+
+https://boutique.ed-diamond.com/home/1668-hackable-magazine-51.html
 
 [alternatives](https://www.zdnet.com/article/meet-hackbat-an-open-source-more-powerful-flipper-zero-alternative/)
 
