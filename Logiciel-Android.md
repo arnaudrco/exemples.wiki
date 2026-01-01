@@ -4,7 +4,7 @@ Les téléphones et les tablettes "intelligentes" ne sont pas maintenus longtemp
 
 <img width="590" height="212" alt="image" src="https://github.com/user-attachments/assets/adfc8aa1-978a-41b0-8ed5-d9e53de79616" />
 
-Je suis bloqué par le fabricant ; il a "décommissionné" le serveur d'un téléphone qu'il ne vend plus ; suite de la réparation en cours 
+Je suis bloqué par le fabricant ; il a "décommissionné" en 2023 le serveur fournissant l'application officielle ; je conseille donc de "débloquer" tant que le fabricant l'autorise son téléphone  
 
 A la commande "fastboot flashing unlock" il répond :
 * FAILED (remote: 'oem unlock is not allowed')
