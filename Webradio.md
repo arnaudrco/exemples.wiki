@@ -13,8 +13,6 @@ La réception de la bande FM est mauvaise ? Vous voulez une "webradio" qui n’e
 
 <img width="659" height="300" alt="image" src="https://github.com/user-attachments/assets/6de56067-c9ba-469d-9c38-2c3ac3713c87" />
 
-## 
-
 
 ## adresse URL
 
@@ -231,6 +229,12 @@ Tout le monde n'a pas d'analyseur numérique à 3 voies ; avec un oscilloscope p
 De même avec Lrc (courbe jaune) et Bck (bleu)
 
 <img width="435" height="467" alt="image" src="https://github.com/user-attachments/assets/603ec99e-6267-454e-a7e4-4db0a16dc442" />
+
+## radio simple 
+
+J'ai pris un module esp32S2 avec de la mémoire PSRAM
+
+https://github.com/arnaudrco/exemples/tree/main/jack3
 
 # Autres pages
 
