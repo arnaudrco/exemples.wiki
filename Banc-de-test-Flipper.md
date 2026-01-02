@@ -8,7 +8,10 @@ Comment écouter ou reproduire tous les signaux de commande ou de communication 
 * rfid et nfc ( 13.56 MHz, 125 KHz ) voir [escape game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 * I2C [banc de test BNO](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 * [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
+* [Télémètre](https://github.com/arnaudrco/exemples/wiki/Telemetre) à partir de capteurs (VL53L0X)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
+
+Un [Télémètre](https://github.com/arnaudrco/exemples/wiki/Telemetre) VL53L0X par calcul de temps de vol a des distances de mesure maximales très différentes : 50 cm à 2 m suivant les modèles
 
 Comment connaître le code émis par cette télécommande ? un écran, un arduino et un récepteur 433 MHz suffisent ; après un test des polices de caractères ("DEADBEEF") , il imprime la valeur lue en décimal "1364" pour la touche et le protocole utilisé par la bibliothèque ( à gauche l’émetteur ; à droite le récepteur pour arduino )
 
