@@ -11,7 +11,7 @@ Comment écouter ou reproduire tous les signaux de commande ou de communication 
 * [Télémètre](https://github.com/arnaudrco/exemples/wiki/Telemetre) à partir de capteurs (VL53L0X ou autres)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
 
-Un [Télémètre](https://github.com/arnaudrco/exemples/wiki/Telemetre) VL53L0X par calcul de temps de vol a des distances de mesure maximales très différentes : 50 cm à 2 m suivant les modèles
+Un [Télémètre](https://github.com/arnaudrco/exemples/wiki/Telemetre) VL53L0X par calcul de temps de vol a des distances de mesure maximales très différentes : 50 cm à 2 m suivant les modèles ; le banc de test affiche directement la distance sur un écran OLED
 
 Comment connaître le code émis par cette télécommande ? un écran, un arduino et un récepteur 433 MHz suffisent ; après un test des polices de caractères ("DEADBEEF") , il imprime la valeur lue en décimal "1364" pour la touche et le protocole utilisé par la bibliothèque ( à gauche l’émetteur ; à droite le récepteur pour arduino )
 
