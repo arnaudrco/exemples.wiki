@@ -232,9 +232,11 @@ De même avec Lrc (courbe jaune) et Bck (bleu)
 
 ## radio simple 
 
-J'ai pris un module esp32S2 avec de la mémoire PSRAM
+J'ai pris un module [esp32S2](https://github.com/arnaudrco/CROUS-micro-python/wiki/esp32-S2-ou-S3) avec de la mémoire PSRAM
 
 https://github.com/arnaudrco/exemples/tree/main/jack3
+
+https://github.com/arnaudrco/CROUS-micro-python/wiki/esp32-S2-ou-S3
 
 # Autres pages
 
