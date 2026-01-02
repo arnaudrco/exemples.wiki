@@ -112,7 +112,7 @@ mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
 
 
 SSID = "SFR_ED28"         # Enter your WiFi name
-PASSWORD = "gletipopotheinixo0tt"     # Enter your WiFi password
+PASSWORD = "xxx"     # Enter your WiFi password
 
 # Comprendre le fonctionnement
 
