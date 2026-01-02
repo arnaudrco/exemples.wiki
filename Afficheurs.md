@@ -7,3 +7,15 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 # [Afficheurs-autonomes](https://github.com/anumby-source/developpement-voiture/wiki/Afficheurs-autonomes)
 # [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 
+## installation sur S3 
+
+Montage d'un écran S3-1732s019 avec IO
+
+Tuto https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
+
+    git clone https://github.com/OttoMeister/ESP32-1732S019
+    cd ESP32-1732S019/
+    platformio run 
+    platformio run --upload-port  /dev/ttyUSB0 -t upload
+    platformio run --monitor-port /dev/ttyUSB0 -t monitor
+
