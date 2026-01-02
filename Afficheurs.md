@@ -22,3 +22,6 @@ Tuto https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Disp
     platformio run --upload-port  /dev/ttyUSB0 -t upload
     platformio run --monitor-port /dev/ttyUSB0 -t monitor
 
+Pour avoir la météo locale, mettre à jour le code de l'aeroport le plus proche ( LFPO pour Orly par exemple )
+ 
+    const char* metar = "https://aviationweather.gov/api/data/metar?ids=LFPO&format=json";// LFPO = Orly (France)
