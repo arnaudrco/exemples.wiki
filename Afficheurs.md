@@ -7,7 +7,10 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 # [Afficheurs-autonomes](https://github.com/anumby-source/developpement-voiture/wiki/Afficheurs-autonomes)
 # [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 
-## installation sur S3 
+## installation sur S3 d'une station météo
+
+<img width="652" height="529" alt="image" src="https://github.com/user-attachments/assets/479dadb4-b3f2-4a2b-b0e8-85b71629cf24" />
+
 
 Montage d'un écran S3-1732s019 avec IO
 
