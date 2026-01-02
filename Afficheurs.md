@@ -12,7 +12,7 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 <img width="652" height="529" alt="image" src="https://github.com/user-attachments/assets/479dadb4-b3f2-4a2b-b0e8-85b71629cf24" />
 
 
-Montage d'un écran S3-1732s019 avec IO
+Montage d'un écran S3-1732s019 avec platformio
 
 Tuto https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
 
