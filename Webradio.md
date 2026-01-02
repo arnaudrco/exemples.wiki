@@ -230,6 +230,8 @@ De même avec Lrc (courbe jaune) et Bck (bleu)
 
 <img width="435" height="467" alt="image" src="https://github.com/user-attachments/assets/603ec99e-6267-454e-a7e4-4db0a16dc442" />
 
+Comment reconnaitre les sorties avec la fréquence ? le signal "Bck" est celui à la fréquence le plus élevée (700 KHz à 1.5 MHz), le signal "Din" la plus basse (20 KHz )
+
 ## radio simple 
 
 J'ai pris un module [esp32S2](https://github.com/arnaudrco/CROUS-micro-python/wiki/esp32-S2-ou-S3) avec de la mémoire PSRAM
