@@ -70,4 +70,5 @@ Utilisation du mode EDL (Emergency Download ) pour flasher LineageOS avec un câ
 
 <img width="319" height="173" alt="image" src="https://github.com/user-attachments/assets/eae87799-1f47-47a0-ae92-ee9b5ddb527e" />
 
+[debloquer-telephone-brique](https://drfone.wondershare.fr/google-frp-unlock/edl-mode-debloquer-telephone-brique.html)
 
