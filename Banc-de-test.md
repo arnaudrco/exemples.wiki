@@ -27,4 +27,3 @@ Code [scanner](https://github.com/anumby-source/developpement-voiture/tree/main/
 https://docs.arduino.cc/libraries/irremote/
 
 [RCswitch](https://github.com/anumby-source/developpement-voiture/tree/main/RCswitch) utilise tous les appareils 433/315Mhz sur Arduino, ESP8266/ESP32 ou Raspberry Pi
-
