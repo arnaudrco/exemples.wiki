@@ -9,17 +9,14 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 
 ## affichage météo 
 
+<img width="592" height="446" alt="image" src="https://github.com/user-attachments/assets/260685e7-fcd1-4aa0-b615-77dc2050124f" />
+
 Voulez vous avoir l'information météo des aeroports ? l'affichage est intégré à un esp32S3 
 
 <img width="652" height="529" alt="image" src="https://github.com/user-attachments/assets/479dadb4-b3f2-4a2b-b0e8-85b71629cf24" />
 
 
-Montage d'un écran S3-1732s019 avec platformio
-
-<img width="1068" height="552" alt="image" src="https://github.com/user-attachments/assets/03ab08aa-b750-4fcc-b26e-0d54add7b4b9" />
-
-
-Tuto https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
+Montage d'un écran S3-1732s019 avec platformio https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
 
     git clone https://github.com/OttoMeister/ESP32-1732S019
     cd ESP32-1732S019/
@@ -32,3 +29,8 @@ Pour avoir la météo locale, mettre à jour le code de l'aeroport le plus proch
     const char* metar = "https://aviationweather.gov/api/data/metar?ids=LFPO&format=json";// LFPO = Orly (France)
 
 code [ICI](https://github.com/arnaudrco/exemples/blob/main/ESP32-1732S019-main/ESP32-1732S019_Display1.ino)
+
+## comprendre la météo
+
+    Response received:    [{"icaoId":"LFPO","receiptTime":"2026-01-02T19:02:25.907Z","obsTime":1767380400,"reportTime":"2026-01-02T19:00:00.000Z","temp":1,"dewp":-1,"wdir":280,"wspd":5,"visib":"6+","altim":1009,"qcField":2,"metarType":"METAR","rawOb":"METAR LFPO 021900Z AUTO 28005KT CAVOK 01/M01 Q1009","lat":48.717,"lon":2.384,"elev":88,"name":"Paris/Orly Fld, ID, FR","cover":"CAVOK","clouds":[],"fltCat":"VFR"}]
+Temperature: 1
