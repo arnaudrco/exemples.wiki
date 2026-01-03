@@ -11,7 +11,7 @@ Voulez vous avoir l'information météo des aéroports ? l'affichage est intégr
 
 <img width="652" height="529" alt="image" src="https://github.com/user-attachments/assets/479dadb4-b3f2-4a2b-b0e8-85b71629cf24" />
 
-## avec l'outil platformio
+## logiciel platformio
 
 <img width="562" height="541" alt="image" src="https://github.com/user-attachments/assets/b222a8f7-1533-4adc-8121-747ffd8c58fc" />
 
