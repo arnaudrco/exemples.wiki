@@ -196,7 +196,11 @@ pensez à ajouter les cartes esp ; j'ai pris
 
 * [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) version 1 : attention aux versions des bibliothèques compilation rapide
 * IDE espressif :  il faut prendre garde au numéro de version ( 1.44 seule marche pour le projet de drone ) ; idéale pour produits esp 
-* PlatformIO : moins intuitive
+* PlatformIO : moins intuitive, le type de carte doit être ecrit explicitement dans un fichier PlatformIO.ini 
+
+<img width="1074" height="802" alt="image" src="https://github.com/user-attachments/assets/f5416f36-7411-46de-a6c1-92f9f846c158" />
+
+voir [Afficheur-meteo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo) un exemple de programme
 
 ## visalisation I2S par oscilloscope
 
