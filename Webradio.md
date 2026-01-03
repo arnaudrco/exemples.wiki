@@ -8,8 +8,9 @@ https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
 
 La réception de la bande FM est mauvaise ? Vous voulez une "webradio" qui n’existe pas sur DAB+ ? La réalisation est possible pour quelques euros
 
-[comment-ecouter-radio-france](https://www.radiofrance.fr/comment-ecouter-radio-france)
+[comment-ecouter-radio-france](https://www.radiofrance.fr/comment-ecouter-radio-france). Sur un navigateur web, entrez 
 
+    https://icecast.radiofrance.fr/monpetitfranceinter-midfi.mp3
 
 <img width="659" height="300" alt="image" src="https://github.com/user-attachments/assets/6de56067-c9ba-469d-9c38-2c3ac3713c87" />
 
