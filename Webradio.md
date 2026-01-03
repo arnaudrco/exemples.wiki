@@ -13,32 +13,7 @@ La réception de la bande FM est mauvaise ? Vous voulez une "webradio" qui n’e
 
 <img width="659" height="300" alt="image" src="https://github.com/user-attachments/assets/6de56067-c9ba-469d-9c38-2c3ac3713c87" />
 
-
-## adresse URL
-
-
-Stations France Inter
-
-    https://stream.radiofrance.fr/franceinter/franceinter.m3u8
-    https://stream.radiofrance.fr/franceinterlamusiqueinter/franceinterlamusiqueinter.m3u8?
-
-Stations Mon Petit France Inter
-
-    https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter.m3u8
-
-Stations franceinfo
-
-    https://stream.radiofrance.fr/franceinfo/franceinfo.m3u8?
-
-Stations France Culture
-
-    https://stream.radiofrance.fr/franceculture/franceculture.m3u8?
-
-Stations ici
-
-    https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?
-afficheurs
-## construction en cours
+## construction 
 
 <img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
 
@@ -239,6 +214,47 @@ J'ai pris un module [esp32S2](https://github.com/arnaudrco/CROUS-micro-python/wi
 https://github.com/arnaudrco/exemples/tree/main/jack3
 
 https://github.com/arnaudrco/CROUS-micro-python/wiki/esp32-S2-ou-S3
+
+
+## changer de station
+
+Le code doit être modifié ; la commande est "connecttohost" avec l'adresse URL ; pour mettre FIP pour avoir du jazz :
+
+  audio.connecttohost("http://icecast.radiofrance.fr/fipjazz-midfi.mp3");
+  //audio.connecttohost("http://icecast.radiofrance.fr/fipworld-midfi.mp3");
+  //audio.connecttohost("http://icecast.radiofrance.fr/fip-midfi.mp3");
+  //audio.connecttohost("http://icecast.radiofrance.fr/franceinfo-midfi.mp3");
+  //audio.connecttohost("http://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3");
+
+
+Lite d'adresse URL
+
+Stations France Inter
+
+    https://stream.radiofrance.fr/franceinter/franceinter.m3u8
+    https://stream.radiofrance.fr/franceinterlamusiqueinter/franceinterlamusiqueinter.m3u8?
+
+Stations Mon Petit France Inter
+
+    https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter.m3u8
+
+Stations franceinfo
+
+    https://stream.radiofrance.fr/franceinfo/franceinfo.m3u8?
+
+Stations France Culture
+
+    https://stream.radiofrance.fr/franceculture/franceculture.m3u8?
+
+Stations ici
+
+    https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?
+afficheurs
+
+### choix du débit
+
+<img width="613" height="460" alt="image" src="https://github.com/user-attachments/assets/59ecb4e5-3aab-4af7-b10c-6a546f13b54f" />
+
 
 # Autres pages
 
