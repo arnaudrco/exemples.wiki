@@ -267,7 +267,7 @@ pas facile de comprendre les applications "API" ; j'envoie une question (requete
 
 Les stations de radio sont "rangées" par marque. Il est possible de récupérer l'ensemble de ces marques avec la requête suivante :
 
-    {
+{
   brands {
     id
     title
@@ -279,7 +279,9 @@ Les stations de radio sont "rangées" par marque. Il est possible de récupérer
   }
 }
 
-https://developers.radiofrance.fr/doc
+pour les curieux https://developers.radiofrance.fr/doc
+
+radiofrance donne même un tuto https://developers.radiofrance.fr/doc/tutorial-by-example/list-brands
 
 pour les curieux, je fais pareil pour la météo 
 
