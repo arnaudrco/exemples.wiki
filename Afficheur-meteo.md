@@ -11,8 +11,13 @@ Voulez vous avoir l'information météo des aéroports ? l'affichage est intégr
 
 <img width="652" height="529" alt="image" src="https://github.com/user-attachments/assets/479dadb4-b3f2-4a2b-b0e8-85b71629cf24" />
 
+## avec l'outil platformio
 
-Montage d'un écran S3-1732s019 avec platformio https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
+<img width="562" height="541" alt="image" src="https://github.com/user-attachments/assets/b222a8f7-1533-4adc-8121-747ffd8c58fc" />
+
+pas simple d'utilisation ; prenez l'exemple et suivez le tuto https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
+
+Montage d'un écran S3-1732s019 avec platformio en 3 étapes : indiquez le dossier (1) ou se trouve les fichiers (2) puis utiliser (3) pour compiler et télécharger
 
     git clone https://github.com/OttoMeister/ESP32-1732S019
     cd ESP32-1732S019/
