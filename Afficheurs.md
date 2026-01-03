@@ -32,5 +32,14 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/ESP32-1732S019-main/E
 
 ## comprendre la météo
 
-    Response received:    [{"icaoId":"LFPO","receiptTime":"2026-01-02T19:02:25.907Z","obsTime":1767380400,"reportTime":"2026-01-02T19:00:00.000Z","temp":1,"dewp":-1,"wdir":280,"wspd":5,"visib":"6+","altim":1009,"qcField":2,"metarType":"METAR","rawOb":"METAR LFPO 021900Z AUTO 28005KT CAVOK 01/M01 Q1009","lat":48.717,"lon":2.384,"elev":88,"name":"Paris/Orly Fld, ID, FR","cover":"CAVOK","clouds":[],"fltCat":"VFR"}]
-Temperature: 1
+Comment avoir une météo fiable ? Regarder  METAR ! Observations et prévisions météorologiques de plus de 4000 aéroports (messages METAR et TAF). Les stations disponibles sont représentées par des disques jaunes
+
+https://fr.allmetsat.com/metar-taf/france.php?icao=LFPN
+
+<img width="452" height="596" alt="image" src="https://github.com/user-attachments/assets/6ac22fd0-3911-49ec-82fb-b5a8728beba2" />
+
+
+    Response received:    [{"icaoId":"LFPO","receiptTime":"2026-01-02T19:02:25.907Z","obsTime":1767380400,"reportTime":"2026-01-02T19:00:00.000Z","temp":1,"dewp":-1,"wdir":280,"wspd":5,"visib":"6+","altim":1009,"qcField":2,"metarType":"METAR","rawOb":"METAR LFPO 021900Z AUTO 28005KT CAVOK 01/M01 Q1009","lat":48.717,"lon":2.384,"elev":88,"name":"Paris/Orly Fld, ID, FR","cover":"CAVOK","clouds":[],"fltCat":"VFR"}] Temperature: 1 
+
+<img width="346" height="424" alt="image" src="https://github.com/user-attachments/assets/0647bf06-d12b-405c-a047-cba50002bf16" />
+
