@@ -256,6 +256,8 @@ afficheurs
 
 ### choix du débit
 
+Lire https://fluxradios.blogspot.com/2014/07/flux-url-france-inter.html
+
 <img width="613" height="460" alt="image" src="https://github.com/user-attachments/assets/59ecb4e5-3aab-4af7-b10c-6a546f13b54f" />
 
 ## posez des questions
