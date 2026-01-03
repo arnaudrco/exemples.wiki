@@ -18,6 +18,10 @@ Les appareils de type radio K7 n'ont pas toujours de prise audion externe jack .
 
 <img width="595" height="528" alt="image" src="https://github.com/user-attachments/assets/a3c58532-e124-4731-b8a7-daf3ad9fbf62" />
 
+Vous ne voulez pas d'écran ? un modèle rudimentaire (esp32 sans mémoire ram supplémentaire dans la rubrique en fin de page "comprendre") utilise une adresse internet pour changer la station ou le volume
+
+<img width="481" height="287" alt="image" src="https://github.com/user-attachments/assets/dc60fe8c-250f-455d-a124-3943a7624996" />
+
 
 ## construction 
 
