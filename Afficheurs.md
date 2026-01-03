@@ -6,40 +6,8 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 # [Afficheur-LVGL](https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL)
 # [Afficheurs-autonomes](https://github.com/anumby-source/developpement-voiture/wiki/Afficheurs-autonomes)
 # [Afficheur papier électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
+# [Afficheur-meteo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo)
+# [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 
-## affichage météo 
-
-<img width="592" height="446" alt="image" src="https://github.com/user-attachments/assets/260685e7-fcd1-4aa0-b615-77dc2050124f" />
-
-Voulez vous avoir l'information météo des aeroports ? l'affichage est intégré à un esp32S3 
-
-<img width="652" height="529" alt="image" src="https://github.com/user-attachments/assets/479dadb4-b3f2-4a2b-b0e8-85b71629cf24" />
-
-
-Montage d'un écran S3-1732s019 avec platformio https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
-
-    git clone https://github.com/OttoMeister/ESP32-1732S019
-    cd ESP32-1732S019/
-    platformio run 
-    platformio run --upload-port  /dev/ttyUSB0 -t upload
-    platformio run --monitor-port /dev/ttyUSB0 -t monitor
-
-Pour avoir la météo locale, mettre à jour le code de l'aeroport le plus proche ( LFPO pour Orly par exemple )
- 
-    const char* metar = "https://aviationweather.gov/api/data/metar?ids=LFPO&format=json";// LFPO = Orly (France)
-
-code [ICI](https://github.com/arnaudrco/exemples/blob/main/ESP32-1732S019-main/ESP32-1732S019_Display1.ino)
-
-## comprendre la météo
-
-Comment avoir une météo fiable ? Regarder  METAR ! Observations et prévisions météorologiques de plus de 4000 aéroports (messages METAR et TAF). Les stations disponibles sont représentées par des disques jaunes
-
-https://fr.allmetsat.com/metar-taf/france.php?icao=LFPN
-
-<img width="452" height="596" alt="image" src="https://github.com/user-attachments/assets/6ac22fd0-3911-49ec-82fb-b5a8728beba2" />
-
-
-    Response received:    [{"icaoId":"LFPO","receiptTime":"2026-01-02T19:02:25.907Z","obsTime":1767380400,"reportTime":"2026-01-02T19:00:00.000Z","temp":1,"dewp":-1,"wdir":280,"wspd":5,"visib":"6+","altim":1009,"qcField":2,"metarType":"METAR","rawOb":"METAR LFPO 021900Z AUTO 28005KT CAVOK 01/M01 Q1009","lat":48.717,"lon":2.384,"elev":88,"name":"Paris/Orly Fld, ID, FR","cover":"CAVOK","clouds":[],"fltCat":"VFR"}] Temperature: 1 
-
-<img width="346" height="424" alt="image" src="https://github.com/user-attachments/assets/0647bf06-d12b-405c-a047-cba50002bf16" />
+Et plein d'autres projets 
 
