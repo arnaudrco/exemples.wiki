@@ -258,6 +258,29 @@ afficheurs
 
 <img width="613" height="460" alt="image" src="https://github.com/user-attachments/assets/59ecb4e5-3aab-4af7-b10c-6a546f13b54f" />
 
+## posez des questions
+
+pas facile de comprendre les applications "API" ; j'envoie une question (requete) et le site me répond ; c'est très bien expliqué pour radiofrance 
+
+
+Les stations de radio sont "rangées" par marque. Il est possible de récupérer l'ensemble de ces marques avec la requête suivante :
+    {
+  brands {
+    id
+    title
+    baseline
+    description
+    websiteUrl
+    playerUrl
+    liveStream
+  }
+}
+
+https://developers.radiofrance.fr/doc
+
+pour les curieux, je fais pareil pour la météo 
+
+https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo
 
 # Autres pages
 
