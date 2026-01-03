@@ -31,7 +31,9 @@ MAX98357A (sortie haut parleur 3W) ou PCM5102a (sortie jack)
 
 <img width="354" height="216" alt="image" src="https://github.com/user-attachments/assets/396b09ae-e90e-4480-ba76-0d340b9fba5f" />
 
-# Références
+# Comprendre le montage
+
+Le tuto le plus détaillé est en chinois ! Lire [macsbug](https://macsbug.wordpress.com/2022/08/20/web-radio-esp32-2432s028-i2s/) ; j'ai ajouté des explications pour le cablage
 
 Pas facile d'utiliser la sortie série I2S ! Il faut absolument tester cette bibliothèque : elle est géniale et avec un [wiki](https://github.com/schreibfaul1/ESP32-audioI2S/wiki)
 
@@ -49,7 +51,7 @@ https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.zip
 
 <img width="460" height="270" alt="image" src="https://github.com/user-attachments/assets/f9488290-c2d2-4169-bfdc-c1dd36e5aee7" />
 
-## câblage  [macsbug](https://macsbug.wordpress.com/2022/08/20/web-radio-esp32-2432s028-i2s/)
+## câblage  
 
 Les interfaces I2S sont nombreuses 
 
