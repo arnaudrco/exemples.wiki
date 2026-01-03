@@ -14,6 +14,11 @@ La réception de la bande FM est mauvaise ? Vous voulez une "webradio" qui n’e
 
 <img width="659" height="300" alt="image" src="https://github.com/user-attachments/assets/6de56067-c9ba-469d-9c38-2c3ac3713c87" />
 
+Les appareils de type radio K7 n'ont pas toujours de prise audion externe jack . Un petit France Inter peut en cacher un autre ! Version sans prise jack installée dans une ancienne enceinte
+
+<img width="595" height="528" alt="image" src="https://github.com/user-attachments/assets/a3c58532-e124-4731-b8a7-daf3ad9fbf62" />
+
+
 ## construction 
 
 <img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
