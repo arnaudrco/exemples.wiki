@@ -173,6 +173,10 @@ une page internet
 
 <img width="708" height="382" alt="image" src="https://github.com/user-attachments/assets/e85d70b9-2ebc-400c-8e0e-0c96ca3fd661" />
 
+en changeant l'adresse
+
+<img width="573" height="271" alt="image" src="https://github.com/user-attachments/assets/ad1f07b6-2d06-41a3-87f7-b19e71445d6c" />
+
 le son est bien meilleur avec un esp32, les broches 22, 25 et 26 
 
 * GPIO 22 Din
