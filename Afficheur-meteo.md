@@ -67,15 +67,17 @@ https://fr.allmetsat.com/metar-taf/france.php?icao=LFPN
 
 # station météo simple
 
+Le vieux projet ne semble plus disponible sur le site du créateur ; heureusement j'avais gardé les sources ; un peu de carton, un montage rustique sur une plaque d'époxy et quelques composants courants suffisent
+
 <img width="391" height="545" alt="image" src="https://github.com/user-attachments/assets/3c066328-d33b-49ef-98b2-9c9c5bc4c01e" />
 
-Le projet est ancien ; les composants sont réduits à un esp8266 et un écran 
+Le projet est ancien ; les composants sont réduits à un esp8266 et un écran ; l'afficheur doit être relié sur esp en mode SPI 
 
 <img width="818" height="441" alt="image" src="https://github.com/user-attachments/assets/c1ae52f3-e5d1-4e21-82c6-a38468d2f01e" />
 
 [PDF](https://github.com/anumby-source/jouets/tree/main/clique-et-connect/esp8266-weather-station-StEtienne) 
 
-écran d'accueil 
+écran d'accueil en attendant la connexion WIFI
 
 <img width="620" height="678" alt="image" src="https://github.com/user-attachments/assets/88d1634c-da53-4037-800d-657f1c34674b" />
 
