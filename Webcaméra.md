@@ -89,7 +89,17 @@ en montant une camera IR [MLX90640](https://www.makerfabs.com/mabee-mlx90640.htm
 
 <img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/8f34b495-a481-4fd8-8fca-4365aaa306b1" />
 
-# références connexes
+# robot avec webcamera
+
+Les modules esp32-cam sont "anciens"
+
+<img width="131" height="160" alt="image" src="https://github.com/user-attachments/assets/0d166268-d122-41bb-b3f5-405684b60d9f" />
+
+Avec un robot à assembler ; a lire sur https://github.com/gildeb/FPV-car
+
+<img width="547" height="379" alt="image" src="https://github.com/user-attachments/assets/18346e27-8c7b-4289-873b-61643159923e" />
+
+# références 
 
 * [répéteur](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
