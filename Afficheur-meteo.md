@@ -65,3 +65,12 @@ https://fr.allmetsat.com/metar-taf/france.php?icao=LFPN
 
 <img width="346" height="424" alt="image" src="https://github.com/user-attachments/assets/0647bf06-d12b-405c-a047-cba50002bf16" />
 
+# station météo simple
+
+Le projet est ancien ; les composants sont réduits à un esp8266 et un écran 
+
+<img width="818" height="441" alt="image" src="https://github.com/user-attachments/assets/c1ae52f3-e5d1-4e21-82c6-a38468d2f01e" />
+
+https://github.com/anumby-source/jouets/tree/main/clique-et-connect/esp8266-weather-station-StEtienne
+
+
