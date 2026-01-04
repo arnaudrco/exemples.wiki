@@ -89,6 +89,21 @@ la partie logicielle est complexe ; il faut récupérer une clé (API) sur openw
 // Sign up here to get an API key: https://docs.thingpulse.com/how-tos/openweathermap-key/
 String OPEN_WEATHER_MAP_APP_ID = "xxxxxxxxxxxxxxxxxxxxxxxxxxxx" ; // <<<< A METTRE A JOUR 
 
+<img width="671" height="452" alt="image" src="https://github.com/user-attachments/assets/714fa08e-6f6c-4a0e-9eb3-a68d1b8dc39a" />
+
+
+
+1. [Jouets](https://github.com/anumby-source/jouets/wiki)
+1. [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
+1. [Webcaméra](https://github.com/arnaudrco/exemples/wiki/Webcam%C3%A9ra)
+1. [Station météo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo)
+1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+1. [télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [Boîtes à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
+1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+1. [Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+
+
 
 
 
