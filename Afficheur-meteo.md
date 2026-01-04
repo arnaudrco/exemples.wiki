@@ -81,6 +81,14 @@ Le projet est ancien ; les composants sont réduits à un esp8266 et un écran ;
 
 <img width="620" height="678" alt="image" src="https://github.com/user-attachments/assets/88d1634c-da53-4037-800d-657f1c34674b" />
 
+## initialisation 
+
+la partie logicielle est complexe ; il faut récupérer une clé (API) sur openweathermap ; la clé est à mettre dans le fichier "settings"
+
+// OpenWeatherMap Settings
+// Sign up here to get an API key: https://docs.thingpulse.com/how-tos/openweathermap-key/
+String OPEN_WEATHER_MAP_APP_ID = "xxxxxxxxxxxxxxxxxxxxxxxxxxxx" ; // <<<< A METTRE A JOUR 
+
 
 
 
