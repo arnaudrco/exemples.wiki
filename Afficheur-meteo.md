@@ -73,4 +73,6 @@ Le projet est ancien ; les composants sont réduits à un esp8266 et un écran
 
 https://github.com/anumby-source/jouets/tree/main/clique-et-connect/esp8266-weather-station-StEtienne
 
+![meteo-suisse](https://github.com/user-attachments/assets/d5c7e530-03ae-4694-83f4-3506334d9453)
+
 
