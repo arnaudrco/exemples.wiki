@@ -26,7 +26,7 @@ https://github.com/micropython-IMU/micropython-fusion
 
     fuse = Fusion(read_coro)
 
-### [algo](https://ahrs.readthedocs.io/en/stable/filters/madgwick.html)
+### [algo](https://ahrs.readthedocs.io/en/stable/filters/madgwick.html)banc de test [boussole-gyroscope-BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 
 C'est magique ; l'algo de Sebastian Madgwick réduit considérablement les calculs de filtrage Kalman ; il fusionne les 3 données acceleration, 3 vitesses de rotation et 3 moments magnétiques.
 
@@ -116,8 +116,9 @@ Code bno 055
 
 [Simple_BNO055_First_Test](https://github.com/ZHomeSlice/Simple_BNO055/blob/main/Examples/Simple_BNO055_First_Test/Simple_BNO055_First_Test.ino)
 
+Sur le site
 
-
+1. [boussole-gyroscope-BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 1. [simulateur-de-vol](https://github.com/arnaudrco/exemples/wiki/simulateur-de-vol)
 1. [instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
 1. [Telemetre](https://github.com/arnaudrco/exemples/wiki/Telemetre)
