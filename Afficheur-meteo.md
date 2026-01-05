@@ -5,6 +5,11 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 
 # affichage météo simple
 
+
+sur un écran 320x240 
+
+https://github.com/arnaudrco/exemples/tree/main/ESP32-2432S028R-main
+
 <img width="592" height="446" alt="image" src="https://github.com/user-attachments/assets/260685e7-fcd1-4aa0-b615-77dc2050124f" />
 
 Voulez vous avoir l'information météo des aéroports ? l'affichage est intégré à un esp32S3 
