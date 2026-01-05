@@ -5,14 +5,19 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 
 # affichage météo simple
 
+Comment creer un écran d'affichage ? j'utilise l'information météo des aéroports
 
-sur un écran 320x240 
+sur un écran 320x240 intégré avec esp32
+
+<img width="310" height="169" alt="image" src="https://github.com/user-attachments/assets/733f1a71-3787-4796-b5d5-82b11abfc248" />
 
 https://github.com/arnaudrco/exemples/tree/main/ESP32-2432S028R-main
 
+sur un écran 320x170
+
 <img width="592" height="446" alt="image" src="https://github.com/user-attachments/assets/260685e7-fcd1-4aa0-b615-77dc2050124f" />
 
-Voulez vous avoir l'information météo des aéroports ? l'affichage est intégré à un esp32S3 
+l'affichage est intégré à un esp32S3 
 
 <img width="652" height="529" alt="image" src="https://github.com/user-attachments/assets/479dadb4-b3f2-4a2b-b0e8-85b71629cf24" />
 
