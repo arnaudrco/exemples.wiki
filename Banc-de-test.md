@@ -27,3 +27,16 @@ Code [scanner](https://github.com/anumby-source/developpement-voiture/tree/main/
 https://docs.arduino.cc/libraries/irremote/
 
 [RCswitch](https://github.com/anumby-source/developpement-voiture/tree/main/RCswitch) utilise tous les appareils 433/315Mhz sur Arduino, ESP8266/ESP32 ou Raspberry Pi
+
+De nouveaux bancs de test en cours avec [boussole-gyroscope-BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
+
+* [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires) dans le wiki  [Festisol](https://github.com/arnaudrco/festisol/wiki)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois) dans le wiki [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
+
