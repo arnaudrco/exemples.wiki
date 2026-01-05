@@ -1,5 +1,24 @@
 [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+
+# comprendre le fonctionnement
+
+triple panne 
+
+* le programmateur est resté bloqué
+* les cables ont partiellement brulés
+* résistance électrique chauffante est rentré en mode sécurité 
+
+Pour terminer la réparation, j'ai réarmé : appui sur le bouton rouge du klixon disposé sur la résistance 
+
+<img width="714" height="495" alt="image" src="https://github.com/user-attachments/assets/4d04f5a6-696b-415c-ad17-b7b157fbcb4c" />
+
+Une belle illustration du cygne noir 
+
+<img width="245" height="354" alt="image" src="https://github.com/user-attachments/assets/8c3b13de-e29c-4b35-9836-fb60a704d91c" />
+ 
+# premier démontage
+
 Résistance Chauffante d'un sèche-linge FIRST LINE en panne ; la panne n'est pas toujours ou l'on croit ; en démontant 2 vis je regarde :le programmateur est grippé, il n'enclenche pas rotation et donc l'allumage de la résistance 
 
 <img width="654" height="671" alt="image" src="https://github.com/user-attachments/assets/ac5992bf-68c1-4feb-83a9-782626f38d2d" />
