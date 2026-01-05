@@ -2,6 +2,10 @@
 
 Fiche de réparation établie par Michel
 
+<img width="248" height="179" alt="image" src="https://github.com/user-attachments/assets/e883d481-9976-4a4a-a7a7-d038dba4d1f1" />
+
+# [Réparations-circuits](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-circuits)
+
 Pannes possibles sur un écran TV
 
 #  rechercher le manuel de service
