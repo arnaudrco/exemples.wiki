@@ -30,6 +30,7 @@ https://docs.arduino.cc/libraries/irremote/
 
 De nouveaux bancs de test en cours avec [boussole-gyroscope-BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 
+* [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires) dans le wiki  [Festisol](https://github.com/arnaudrco/festisol/wiki)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois) dans le wiki [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
