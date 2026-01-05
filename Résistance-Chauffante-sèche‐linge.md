@@ -8,7 +8,7 @@ Résistance Chauffante d'un sèche-linge FIRST LINE en panne ; la panne n'est pa
 
 <img width="654" height="671" alt="image" src="https://github.com/user-attachments/assets/ac5992bf-68c1-4feb-83a9-782626f38d2d" />
 
-# Connexion
+# Cablage
 
 Le plus difficile a été d'atteindre la résistance tout au fond de l'appareil ; c'est la prise qu'il faut changer
 
