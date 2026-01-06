@@ -79,7 +79,9 @@ un module 7789 est installé
 <img width="408" height="121" alt="image" src="https://github.com/user-attachments/assets/4c287267-34e7-47b6-8119-c57e18071590" />
 
 
-# [caméra thermique](https://www.makerfabs.com/blog/post/diy-a-thermal-imaging-monitor)
+# [caméra thermique](https://github.com/arnaudrco/exemples/wiki/Camera-thermique)
+
+https://www.makerfabs.com/blog/post/diy-a-thermal-imaging-monitor
 
 certains esp ont aussi un écran intégré
 
