@@ -55,6 +55,9 @@ Un condensateur chauffe : il faut le changer avant la panne
 
 <img width="385" height="406" alt="image" src="https://github.com/user-attachments/assets/c5b6423b-90e6-4f01-bd02-48eee3e86ee5" />
 
+comment trouver la panne ? Note de Michel pour un [téléviseur](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9viseur)
+
+les composants abimes ne sont pas toujours visibles ; avec un spray puis en regardant avec une caméra thermique, le défaut est apparu 
 
 # Moins consommer
 
