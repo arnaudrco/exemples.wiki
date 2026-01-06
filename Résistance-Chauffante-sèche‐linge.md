@@ -52,7 +52,7 @@ Pour terminer la réparation, j'ai réarmé : appui sur le bouton rouge du klixo
 
 <img width="714" height="495" alt="image" src="https://github.com/user-attachments/assets/4d04f5a6-696b-415c-ad17-b7b157fbcb4c" />
 
-Une belle illustration du cygne noir 
+Une belle illustration du [cygne noir](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9#le-cygne-noir) 
 
 <img width="245" height="354" alt="image" src="https://github.com/user-attachments/assets/8c3b13de-e29c-4b35-9836-fb60a704d91c" />
  
