@@ -197,11 +197,8 @@ sélectionnez le disque abimé et lancer la sauvergarde
 
 
 
-# PlatformIO
+# [PlatformIO](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio)
 
-Je recommande l'installation de https://platformio.org/platformio-ide
-
-![image](https://user-images.githubusercontent.com/90700891/210764132-2e332095-5003-462e-837e-8cc9216c13ac.png)
 
 # arduino
 
