@@ -23,5 +23,3 @@ outil Marauder avec esp32
 
 https://capibarazero.com/docs/esp32_s3/boards/ESP32S3
 
-<img width="266" height="384" alt="image" src="https://github.com/user-attachments/assets/7167150e-440e-46ca-a7ef-8a36f2573ccd" />
-
