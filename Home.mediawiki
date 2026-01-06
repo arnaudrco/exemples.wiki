@@ -26,6 +26,8 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 
 <span id="Réparations"></span>
 == Réparations ==
+* [https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9viseur Téléviseur]
+* [https://github.com/arnaudrco/exemples/wiki/PC-portable PC-portable]
 * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante Résistance-Chauffante]
 * [https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration Fiches-de-réparation]
 * [https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction Plaque-à-induction]
