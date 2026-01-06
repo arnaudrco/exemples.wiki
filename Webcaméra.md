@@ -99,6 +99,11 @@ Avec un robot à assembler ; a lire sur https://github.com/gildeb/FPV-car
 
 <img width="547" height="379" alt="image" src="https://github.com/user-attachments/assets/18346e27-8c7b-4289-873b-61643159923e" />
 
+le robot a construire
+
+<img width="410" height="281" alt="image" src="https://github.com/user-attachments/assets/b7b572c2-ed07-4a7f-b660-4ce114bd5e2a" />
+
+
 # références 
 
 * [répéteur](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
