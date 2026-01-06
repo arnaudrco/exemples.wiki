@@ -23,3 +23,5 @@ outil Marauder avec esp32
 
 https://capibarazero.com/docs/esp32_s3/boards/ESP32S3
 
+[BruceDevices](https://github.com/BruceDevices/firmware/tree/main)
+
