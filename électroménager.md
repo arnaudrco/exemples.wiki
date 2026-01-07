@@ -4,7 +4,7 @@
 
 lire nos articles sur le blog
 
-# Vers un wiki de la réparation 
+# [Vers un wiki de la réparation](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration) 
 
 wiki de la réparation à partir de Docu wiki
 
