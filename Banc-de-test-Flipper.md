@@ -30,3 +30,7 @@ Pour enregistrer le logiciel
     https://flash.capibarazero.com/
 
 <img width="522" height="240" alt="image" src="https://github.com/user-attachments/assets/fb69f03d-de0d-4f06-8427-85ab4932b3c1" />
+
+Pour IR
+
+<img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
