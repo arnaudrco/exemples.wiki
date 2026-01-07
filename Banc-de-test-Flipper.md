@@ -25,3 +25,8 @@ https://capibarazero.com/docs/esp32_s3/boards/ESP32S3
 
 [BruceDevices](https://github.com/BruceDevices/firmware/tree/main)
 
+Pour enregistrer le logiciel 
+
+    https://flash.capibarazero.com/
+
+<img width="522" height="240" alt="image" src="https://github.com/user-attachments/assets/fb69f03d-de0d-4f06-8427-85ab4932b3c1" />
