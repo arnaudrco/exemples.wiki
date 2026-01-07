@@ -93,11 +93,14 @@ en montant une camera IR [MLX90640](https://www.makerfabs.com/mabee-mlx90640.htm
 
 # robot avec webcamera
 
+Nous animons des séances pour utiliser l'intelligence articielle avec des enfants ; certains projets sont très simples et la construction est amusante ; merci Gilles pour tes robots qui se conduisent du doigt a lire sur https://github.com/gildeb/FPV-car
+
+
 Les modules esp32-cam sont "anciens"
 
 <img width="131" height="160" alt="image" src="https://github.com/user-attachments/assets/0d166268-d122-41bb-b3f5-405684b60d9f" />
 
-Avec un robot à assembler ; a lire sur https://github.com/gildeb/FPV-car
+Avec un robot à assembler 
 
 <img width="547" height="379" alt="image" src="https://github.com/user-attachments/assets/18346e27-8c7b-4289-873b-61643159923e" />
 
