@@ -30,6 +30,12 @@ https://docs.arduino.cc/libraries/irremote/
 
 De nouveaux bancs de test en cours avec [boussole-gyroscope-BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 
+# Test de composants
+
+<img width="696" height="669" alt="image" src="https://github.com/user-attachments/assets/ed847d1d-6d23-4651-9db3-74f111b686e3" />
+
+Lire [BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
+
 # analyseur WIFI
 
 <img width="266" height="384" alt="image" src="https://github.com/user-attachments/assets/182fb068-e027-47b8-a1f9-be48629d655b" />
