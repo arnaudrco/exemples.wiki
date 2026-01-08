@@ -2,7 +2,7 @@
 
 # [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
-Les pannes sont souvent mystérieuses ; pour accéder à de multiples capteurs je propose des réalisations simples sans soudure pour tester indépendamment 
+Les pannes sont souvent mystérieuses ; pour accéder à de multiples capteurs je propose des réalisations simples sans soudure pour les tester indépendamment 
 
 # Bancs de test
 
