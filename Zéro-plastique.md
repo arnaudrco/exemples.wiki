@@ -5,11 +5,11 @@
 Le SIOM de la Vallée de Chevreuse prépare un état des lieux des initiatives visant à rationaliser l’usage du plastique sur le territoire. L’objectif final est de structurer un plan d’actions opérationnel à l’échelle du territoire. Le Repair Café Orsay contribue à cet écosystème
 
 * aide au réemploi  ( sac réemploi, emballage , contenant réutilisable comme le verre ...)
-* amélioration du cycle de vie
 * prêt de matériels, d'outils
 * emploi de personnels
+* amélioration du cycle de vie
 
-cas d'application : commerçant de bouche très utilisateurs de plastique , entreprise évènementiel
+cas d'application : commerçant de bouche très utilisateurs de plastique , entreprises d'évènementiel
 
 Le Repair Café Orsay est impliqué dans le zéro déchet. 
 
