@@ -7,7 +7,12 @@ Le SIOM de la Vallée de Chevreuse prépare un état des lieux des initiatives v
 * aide au réemploi  ( sac réemploi, emballage , contenant réutilisable comme le verre ...)
 * amélioration du cycle de vie
 * prêt de matériels, d'outils
+* emploi de personnels
 
 cas d'application : commerçant de bouche très utilisateurs de plastique , entreprise évènementiel
 
-Le Repair Café Orsay est impliqué dans le zéro déchet. Nous réparons de multiples façons plutôt que jeter. Nous avons aussi des actions de sensibilisation. Nous regardons aussi des autres solutions pour limiter la consommation des plastiques inclus dans les objets comme les textiles...
+Le Repair Café Orsay est impliqué dans le zéro déchet. 
+
+* Nous réparons de multiples façons plutôt que jeter. 
+* Nous avons aussi des actions de sensibilisation. 
+* Nous regardons aussi des autres solutions pour limiter la consommation des plastiques inclus dans les objets comme les textiles...
