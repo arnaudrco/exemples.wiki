@@ -2,6 +2,8 @@
 
 # [banc de test PSRAM](https://github.com/arnaudrco/exemples/wiki/Webradio#ram-psram)
 
+Comment ajouter un bloc de mémoire, savoir si elle est bien présente dans un contrôleur,  savoir utiliser cette mémoire ? Exemple [ici](https://github.com/arnaudrco/exemples/wiki/Webradio#ram-psram) 
+
 <img width="655" height="278" alt="image" src="https://github.com/user-attachments/assets/6e92be3b-efbf-42de-a4b8-b50e01c74f94" />
 
 
