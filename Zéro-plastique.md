@@ -9,7 +9,7 @@ Le SIOM de la Vallée de Chevreuse prépare un état des lieux des initiatives v
 * emploi de personnels
 * amélioration du cycle de vie
 
-cas d'application : commerçant de bouche très utilisateurs de plastique , entreprises d'évènementiel
+cas d'application : commerçant de bouche très utilisateurs de plastique , entreprises d'évènementiel, les écoles
 
 Le Repair Café Orsay est impliqué dans le zéro déchet. 
 
