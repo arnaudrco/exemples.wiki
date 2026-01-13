@@ -51,6 +51,7 @@ Le site contient plus de 300 fiches ; certaines sont plus orientées sur des ré
 <span id="méthodes"></span>
 == Méthodes ==
 
+* [https://github.com/arnaudrco/exemples/wiki/Banc-de-test Banc-de-test]
 * [https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer réparer l’irréparable]
 * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute Réparation-minute]
 * [https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables Réparations-incroyables]
