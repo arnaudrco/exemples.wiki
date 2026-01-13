@@ -244,8 +244,7 @@ Détecteur gestuel 9960 …
 
 https://github.com/anumby-source/jouets/wiki
 
-
-# montage vidéo
+# [montage vidéo](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 
 avec un logiciel de gravure DVD sous Linux comme Brasero en déposant les fichiers  sur le répertoire DVD
 
@@ -279,7 +278,7 @@ De nombreux exemples de logiciels ici https://github.com/arnaudrco/CROUS-micro-p
 
 # références
 
-A lire : presentation licence libre ANUMBY
+A lire : présentation licence libre ANUMBY
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/924c8d04-eb30-4727-ac62-920013d5c3ca)
 
@@ -310,8 +309,7 @@ Nous entrons dans une nouvelle ère mondiale marquée par l’instabilité, la r
 
 
 
-
-
+* [montage vidéo](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 * [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 * [Math](https://github.com/anumby-source/jouets/wiki/Mathh#musique)
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
