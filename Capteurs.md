@@ -2,7 +2,7 @@
 
 Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes de capteurs disponibles pour arduino : nous avons regroupé les montages des exemples suivant les types de capteurs. Une résistance thermique va utiliser 2 fils. Certains n'utilisent qu'un seul fil de commande et deux fils d'alimentation, d'autres dialoguent avec l'automate avec 2 fils de commande ( emission / réception RX TX ) ou un protocole numérique 
 
-
+# [Banc-de-test](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
 # capteurs  analogiques
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/solaire.png)
