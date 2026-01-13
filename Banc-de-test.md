@@ -50,6 +50,12 @@ Comment ajouter un bloc de mémoire, savoir si elle est bien présente dans un c
 
 <img width="655" height="278" alt="image" src="https://github.com/user-attachments/assets/6e92be3b-efbf-42de-a4b8-b50e01c74f94" />
 
+Plan de montage
+
+<img width="759" height="350" alt="image" src="https://github.com/user-attachments/assets/52244c91-227e-4e06-96c6-a4ff90138bcd" />
+
+https://pcbartists.com/design/embedded/esp32-psram-schematic-notes/
+
 * [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires) dans le wiki  [Festisol](https://github.com/arnaudrco/festisol/wiki)
