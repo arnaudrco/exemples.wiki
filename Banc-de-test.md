@@ -1,12 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-# [banc de test PSRAM](https://github.com/arnaudrco/exemples/wiki/Webradio#ram-psram)
-
-Comment ajouter un bloc de mémoire, savoir si elle est bien présente dans un contrôleur,  savoir utiliser cette mémoire ? Exemple [ici](https://github.com/arnaudrco/exemples/wiki/Webradio#ram-psram) 
-
-<img width="655" height="278" alt="image" src="https://github.com/user-attachments/assets/6e92be3b-efbf-42de-a4b8-b50e01c74f94" />
-
-
 # [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 Les pannes sont souvent mystérieuses ; pour accéder à de multiples capteurs je propose des réalisations simples sans soudure pour les tester indépendamment 
@@ -51,6 +44,11 @@ Lire [BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3
 
 <img width="266" height="384" alt="image" src="https://github.com/user-attachments/assets/182fb068-e027-47b8-a1f9-be48629d655b" />
 
+# [banc de test PSRAM](https://github.com/arnaudrco/exemples/wiki/Webradio#ram-psram)
+
+Comment ajouter un bloc de mémoire, savoir si elle est bien présente dans un contrôleur,  savoir utiliser cette mémoire ? Exemple [ici](https://github.com/arnaudrco/exemples/wiki/Webradio#ram-psram) 
+
+<img width="655" height="278" alt="image" src="https://github.com/user-attachments/assets/6e92be3b-efbf-42de-a4b8-b50e01c74f94" />
 
 * [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
