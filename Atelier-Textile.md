@@ -7,7 +7,7 @@
 
 ## la couture activité scientifique ? 
 
-C'est une plaisanterie entre nous sur le travail manuel ; lorsque nous discutions de réparation pour le Proto, j'avais toujours l'impression d'être un sous homme faisant du travail néandertalien ! La couture est-elle une activité scientifique ? "La couture, c'est de la géométrie dans l'espace avec une forte notion de floue (contrairement à la charpente, par exemple). Mais le raccommodage visible, je ne saurais dire, je vais y réfléchir"
+ La couture est-elle une activité scientifique ? "La couture, c'est de la géométrie dans l'espace avec une forte notion de floue (contrairement à la charpente, par exemple). Mais le raccommodage visible, je ne saurais dire, je vais y réfléchir"
 
 https://www.repaircafe-orsay.org/atelier-couture-au-proto/
 
