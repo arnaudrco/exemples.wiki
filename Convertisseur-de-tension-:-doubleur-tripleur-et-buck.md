@@ -12,7 +12,7 @@
 * [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 ***
 
-# Construire son alimentation
+# [Construire son alimentation](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#alimentation-maison)
 
 Dans un jardin ou sans secteur 220V, j'ai construit une alimentation avec [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#montage-%C3%A9lectrique)
 
