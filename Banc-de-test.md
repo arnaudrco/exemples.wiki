@@ -1,9 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-Banc de test de Fred de Bures avec testeur de composant, alimentation variable, oscilloscope ..
+Banc de test de Fred de Bures avec testeur de composant, alimentation variable, [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope) ..
 
 <img width="718" height="481" alt="image" src="https://github.com/user-attachments/assets/038eda27-3493-49ed-a574-48c57b31ab6e" />
 
+Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developpement-voiture/wiki) des [drones](https://github.com/arnaudrco/exemples/wiki/Drone), de la [domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) : lorsque l'on monte un projet, de nombreux composants sont utilisés : télécommande, contrôleur, accéléromètre
 
 # [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
