@@ -63,3 +63,8 @@ Pour IR
 
 <img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
 
+outil flash
+
+    https://fr4nkfletcher.github.io/Adafruit_WebSerial_ESPTool/
+
+<img width="800" height="488" alt="image" src="https://github.com/user-attachments/assets/94460a3a-17c0-4e85-a65d-63fb77a2958e" />
