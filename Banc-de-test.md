@@ -2,7 +2,7 @@
 
 Boitier pour mesurer de Fred de Bures avec testeur de composants, [alimentation](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#alimentation-maison), [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope) ..
 
-<img width="718" height="481" alt="image" src="https://github.com/user-attachments/assets/038eda27-3493-49ed-a574-48c57b31ab6e" />
+<img width="338" height="237" alt="image" src="https://github.com/user-attachments/assets/52d0cf9a-bdb6-4a1a-aff1-b46054c0dbe3" />
 
 Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developpement-voiture/wiki) des [drones](https://github.com/arnaudrco/exemples/wiki/Drone), de la [domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) : lorsque l'on monte un projet, de nombreux composants sont utilisés : télécommande, contrôleur, accéléromètre
 
