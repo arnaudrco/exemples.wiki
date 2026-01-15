@@ -39,10 +39,13 @@ Pour IR
 
 # Utilisation d'une carte non dédiée
 
-Il existe des cartes spécifiques pour faire fonctionner Marauder ou Bruce ; j'utilise la commande esptool ; une simple carte avec un écran 240 x 320 pixels (2432S028) suffit !
+Il existe des cartes spécifiques pour faire fonctionner Marauder ou Bruce ; j'utilise la commande esptool ; une simple carte avec un écran 240 x 320 pixels (2432S028) suffit ! [ICI](https://github.com/arnaudrco/exemples/blob/main/Bruce-CYD-2432S028.bin)
 
     esptool.py --port /dev/ttyACM0 write_flash 0x00000 Bruce-CYD-2432S028.bin
 
 <img width="640" height="374" alt="image" src="https://github.com/user-attachments/assets/c8b2e6de-ecec-4b45-afd7-5e5ea43130f1" />
 
+pour Marauder la taille d'écran doit être adaptée
+
+<img width="1052" height="727" alt="image" src="https://github.com/user-attachments/assets/c8c868a0-9952-41d7-b0c5-9b7ca314b599" />
 
