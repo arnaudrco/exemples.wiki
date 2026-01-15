@@ -36,3 +36,13 @@ Pour enregistrer le logiciel
 Pour IR
 
 <img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
+
+# Utilisation d'une carte non dédiée
+
+Il existe des cartes spécifiques pour faire fonctionner Marauder ou Bruce ; j'utilise la commande esptool ; une simple carte avec un écran 240 x 320 pixels (2432S028) suffit !
+
+    esptool.py --port /dev/ttyACM0 write_flash 0x00000 Bruce-CYD-2432S028.bin
+
+<img width="640" height="374" alt="image" src="https://github.com/user-attachments/assets/c8b2e6de-ecec-4b45-afd7-5e5ea43130f1" />
+
+
