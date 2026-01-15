@@ -48,9 +48,6 @@ code [ICI](https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.9.1)
 
 <img width="640" height="374" alt="image" src="https://github.com/user-attachments/assets/c8b2e6de-ecec-4b45-afd7-5e5ea43130f1" />
 
-pour Marauder la taille d'écran doit être adaptée
-
-<img width="1052" height="727" alt="image" src="https://github.com/user-attachments/assets/c8c868a0-9952-41d7-b0c5-9b7ca314b599" />
 
 ## capibarazero ( en cours )
 
