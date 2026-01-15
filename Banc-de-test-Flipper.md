@@ -16,11 +16,18 @@ https://boutique.ed-diamond.com/home/1668-hackable-magazine-51.html
 
 <img width="628" height="326" alt="image" src="https://github.com/user-attachments/assets/8f8d2661-d1ac-491a-a753-4a5019820fcd" />
 
-outil Marauder avec esp32
+# outil Marauder avec esp32
 
  Marauder est le micrologiciel qui équipe les cartes de dev qui se "pluguent" sur les broches GPIO du flipper.
 
 <img width="337" height="448" alt="image" src="https://github.com/user-attachments/assets/de3ca3d0-eafc-458e-8082-de74a98812de" />
+
+installation avec webtool
+
+<img width="1095" height="453" alt="image" src="https://github.com/user-attachments/assets/ffd4cbef-84fa-4d7b-8fcc-d7df15d5d6be" />
+
+code [ICI](https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.9.1)
+
 
 
 https://capibarazero.com/docs/esp32_s3/boards/ESP32S3
