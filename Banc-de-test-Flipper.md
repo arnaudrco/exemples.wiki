@@ -1,5 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+Comment se protéger d'attaques ? Connaitre les modes d'action ? Ecouter et reproduire un signal comme flipper le dauphin pour refaire une télécommande ? 
+
+Il existe des modèles commerciaux relativement cher ( 300 € pour flipper ). Il existe des cartes spécifiques ; en utilisant simplement une carte très économique très répandue  j'ai testé les logiciels Bruce et Marauder.
+
 <img width="281" height="292" alt="image" src="https://github.com/user-attachments/assets/1f8e18eb-cf30-4091-a647-cb24aedc74c8" />
 
 # [Bancs de test](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
@@ -16,7 +20,11 @@ https://boutique.ed-diamond.com/home/1668-hackable-magazine-51.html
 
 <img width="628" height="326" alt="image" src="https://github.com/user-attachments/assets/8f8d2661-d1ac-491a-a753-4a5019820fcd" />
 
-# outil Marauder avec esp32
+# Construire son propre système
+
+Les capteurs sont à ajouter   
+
+## Marauder 
 
  Marauder est le micrologiciel qui équipe les cartes de dev qui se "pluguent" sur les broches GPIO du flipper.
 
@@ -29,10 +37,24 @@ installation avec webtool
 code [ICI](https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.9.1)
 
 
+[BruceDevices](https://github.com/BruceDevices/firmware/tree/main)
+
+
+## Bruce
+
+ j'utilise la commande esptool ; une simple carte avec un écran 240 x 320 pixels (2432S028) suffit ! [ICI](https://github.com/arnaudrco/exemples/blob/main/Bruce-CYD-2432S028.bin)
+
+    esptool.py --port /dev/ttyACM0 write_flash 0x00000 Bruce-CYD-2432S028.bin
+
+<img width="640" height="374" alt="image" src="https://github.com/user-attachments/assets/c8b2e6de-ecec-4b45-afd7-5e5ea43130f1" />
+
+pour Marauder la taille d'écran doit être adaptée
+
+<img width="1052" height="727" alt="image" src="https://github.com/user-attachments/assets/c8c868a0-9952-41d7-b0c5-9b7ca314b599" />
+
+## capibarazero ( en cours )
 
 https://capibarazero.com/docs/esp32_s3/boards/ESP32S3
-
-[BruceDevices](https://github.com/BruceDevices/firmware/tree/main)
 
 Pour enregistrer le logiciel 
 
@@ -43,16 +65,4 @@ Pour enregistrer le logiciel
 Pour IR
 
 <img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
-
-# Utilisation d'une carte non dédiée
-
-Il existe des cartes spécifiques pour faire fonctionner Marauder ou Bruce ; j'utilise la commande esptool ; une simple carte avec un écran 240 x 320 pixels (2432S028) suffit ! [ICI](https://github.com/arnaudrco/exemples/blob/main/Bruce-CYD-2432S028.bin)
-
-    esptool.py --port /dev/ttyACM0 write_flash 0x00000 Bruce-CYD-2432S028.bin
-
-<img width="640" height="374" alt="image" src="https://github.com/user-attachments/assets/c8b2e6de-ecec-4b45-afd7-5e5ea43130f1" />
-
-pour Marauder la taille d'écran doit être adaptée
-
-<img width="1052" height="727" alt="image" src="https://github.com/user-attachments/assets/c8c868a0-9952-41d7-b0c5-9b7ca314b599" />
 
