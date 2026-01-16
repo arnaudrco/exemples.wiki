@@ -23,7 +23,14 @@ https://boutique.ed-diamond.com/home/1668-hackable-magazine-51.html
 
 # Construire son propre système
 
+## capteurs (I2C)
+
 Les capteurs sont à ajouter  : pour les 2 prises I2C je peux ajouter jusqu'à 127 capteurs 
+
+## antenne GPS
+
+<img width="520" height="496" alt="image" src="https://github.com/user-attachments/assets/714b98fc-8692-4e1d-a89b-a21b93401159" />
+
 
 ## Marauder 
 
