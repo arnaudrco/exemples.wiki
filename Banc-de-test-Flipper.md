@@ -31,14 +31,20 @@ Les capteurs sont à ajouter  : pour les 2 prises I2C je peux ajouter jusqu'à 1
 
 <img width="337" height="448" alt="image" src="https://github.com/user-attachments/assets/de3ca3d0-eafc-458e-8082-de74a98812de" />
 
-installation avec webtool
+### installation logiciel
+
+espwebtool est peu pratique 
 
 <img width="1095" height="453" alt="image" src="https://github.com/user-attachments/assets/ffd4cbef-84fa-4d7b-8fcc-d7df15d5d6be" />
 
 code [ICI](https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.9.1)
 
+l'installation avec webtool fr4nkfletcher est celle que je préfère
 
-[BruceDevices](https://github.com/BruceDevices/firmware/tree/main)
+    https://fr4nkfletcher.github.io/Adafruit_WebSerial_ESPTool/
+
+<img width="800" height="488" alt="image" src="https://github.com/user-attachments/assets/94460a3a-17c0-4e85-a65d-63fb77a2958e" />
+
 
 
 ## Bruce
@@ -49,6 +55,9 @@ code [ICI](https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.9.1)
 
 <img width="640" height="374" alt="image" src="https://github.com/user-attachments/assets/c8b2e6de-ecec-4b45-afd7-5e5ea43130f1" />
 
+### Ref 
+
+BruceDevices https://github.com/BruceDevices/firmware/tree/main
 
 ## capibarazero ( en cours )
 
@@ -66,11 +75,6 @@ Pour IR
 
 <img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
 
-outil flash
-
-    https://fr4nkfletcher.github.io/Adafruit_WebSerial_ESPTool/
-
-<img width="800" height="488" alt="image" src="https://github.com/user-attachments/assets/94460a3a-17c0-4e85-a65d-63fb77a2958e" />
 
 [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 [pico](https://github.com/anumby-source/raspberry-pico/wiki)
