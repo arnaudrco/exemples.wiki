@@ -27,8 +27,7 @@ https://boutique.ed-diamond.com/home/1668-hackable-magazine-51.html
 
 Les capteurs sont à ajouter  : pour les 2 prises I2C je peux ajouter jusqu'à 127 capteurs 
 
-<img width="405" height="243" alt="image" src="https://github.com/user-attachments/assets/808d3da3-1b92-4b7d-bd3b-cf1e65fe2009" />
-
+<img width="501" height="298" alt="image" src="https://github.com/user-attachments/assets/62dfaed5-fe17-4c8d-958c-d4572d974f1b" />
 
 ## antenne GPS
 
