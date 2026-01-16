@@ -20,6 +20,7 @@ Comment écouter ou reproduire tous les signaux de commande ou de communication 
 * [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 * [Télémètre](https://github.com/arnaudrco/exemples/wiki/Telemetre) à partir de capteurs (VL53L0X ou autres)
 * [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) 
+* [GPS](https://github.com/arnaudrco/exemples/wiki/Capteurs#gps)
 
 Un [Télémètre](https://github.com/arnaudrco/exemples/wiki/Telemetre) VL53L0X par calcul de temps de vol a des distances de mesure maximales très différentes : 50 cm à 2 m suivant les modèles ; le banc de test affiche directement la distance sur un écran OLED
 
