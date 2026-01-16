@@ -75,7 +75,8 @@ Pour IR
 
 <img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
 
+# Autres liens
 
-[Montages](https://github.com/anumby-source/jouets/wiki/Montages)
-[pico](https://github.com/anumby-source/raspberry-pico/wiki)
-esp
+* [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+* [pico](https://github.com/anumby-source/raspberry-pico/wiki)
+* [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki)
