@@ -2,7 +2,7 @@
 
 Comment se protéger d'attaques ? Connaitre les modes d'action ? Ecouter et reproduire un signal comme flipper le dauphin pour refaire une télécommande ? 
 
-Il existe des modèles commerciaux relativement cher ( 300 € pour flipper ). Il existe des cartes spécifiques ( 30€ pour Marauder avec quelques capteurs ) ; en utilisant simplement une carte très économique très répandue ( moins de 10€ ) . A nous Copibara, Nemo, Bruce, Shark, Marauder, et autres !
+Il existe des modèles commerciaux relativement chers ( 300 € pour flipper ). Il existe des cartes spécifiques ( 30€ pour Marauder avec quelques capteurs ) ; en utilisant simplement une carte très économique très répandue ( moins de 10€ ) . A nous Copibara, Nemo, Bruce, Shark, Marauder, et autres !
 
 <img width="822" height="644" alt="image" src="https://github.com/user-attachments/assets/a0cb07f3-56b9-4a29-9fcf-d14003089fc4" />
 
