@@ -2,9 +2,10 @@
 
 Comment se protéger d'attaques ? Connaitre les modes d'action ? Ecouter et reproduire un signal comme flipper le dauphin pour refaire une télécommande ? 
 
-Il existe des modèles commerciaux relativement cher ( 300 € pour flipper ). Il existe des cartes spécifiques ; en utilisant simplement une carte très économique très répandue  j'ai testé les logiciels Bruce et Marauder.
+Il existe des modèles commerciaux relativement cher ( 300 € pour flipper ). Il existe des cartes spécifiques ( 30€ pour Marauder avec quelques capteurs ) ; en utilisant simplement une carte très économique très répandue ( moins de 10€ ) j'ai testé les logiciels Bruce et Marauder.
 
-<img width="281" height="292" alt="image" src="https://github.com/user-attachments/assets/1f8e18eb-cf30-4091-a647-cb24aedc74c8" />
+<img width="822" height="644" alt="image" src="https://github.com/user-attachments/assets/a0cb07f3-56b9-4a29-9fcf-d14003089fc4" />
+
 
 # [Bancs de test](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
 
@@ -22,7 +23,7 @@ https://boutique.ed-diamond.com/home/1668-hackable-magazine-51.html
 
 # Construire son propre système
 
-Les capteurs sont à ajouter   
+Les capteurs sont à ajouter  : pour les 2 prises I2C je peux ajouter jusqu'à 127 capteurs 
 
 ## Marauder 
 
@@ -51,6 +52,8 @@ code [ICI](https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.9.1)
 
 ## capibarazero ( en cours )
 
+<img width="281" height="292" alt="image" src="https://github.com/user-attachments/assets/1f8e18eb-cf30-4091-a647-cb24aedc74c8" />
+
 https://capibarazero.com/docs/esp32_s3/boards/ESP32S3
 
 Pour enregistrer le logiciel 
@@ -68,3 +71,7 @@ outil flash
     https://fr4nkfletcher.github.io/Adafruit_WebSerial_ESPTool/
 
 <img width="800" height="488" alt="image" src="https://github.com/user-attachments/assets/94460a3a-17c0-4e85-a65d-63fb77a2958e" />
+
+[Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+[pico](https://github.com/anumby-source/raspberry-pico/wiki)
+esp
