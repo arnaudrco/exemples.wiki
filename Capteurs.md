@@ -8,9 +8,17 @@ Il existe de nombreux capteurs de pression ; avec un ancien écran Nokia 5110 et
 
 <img width="632" height="579" alt="image" src="https://github.com/user-attachments/assets/7547e3d4-e9d6-4f69-8ccd-c12328308763" />
 
+
 Il faut relier arduino A4 et A7, et GND de ATH20 sur GND arduino ; c'est tout
 
+<img width="895" height="728" alt="image" src="https://github.com/user-attachments/assets/2fe09db5-e974-4515-a5a8-c048049937ec" />
+
+La précision est très importante : elle donne l'altitude d'un drone à moins du mètre 
+
 <img width="667" height="673" alt="image" src="https://github.com/user-attachments/assets/cd2361e2-7e05-4d3f-9e24-a66525d54abc" />
+
+Pression
+
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/board-AHT)
 
