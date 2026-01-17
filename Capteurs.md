@@ -2,6 +2,14 @@
 
 Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes de capteurs disponibles pour arduino : nous avons regroupé les montages des exemples suivant les types de capteurs. Une résistance thermique va utiliser 2 fils. Certains n'utilisent qu'un seul fil de commande et deux fils d'alimentation, d'autres dialoguent avec l'automate avec 2 fils de commande ( emission / réception RX TX ) ou un protocole numérique 
 
+# capteurs de pression
+
+Il existe de nombreux capteurs de pression ; avec un ancien écran Nokia 5110 et un arduino nano , je visualise les données d'un ATH20
+
+<img width="667" height="673" alt="image" src="https://github.com/user-attachments/assets/cd2361e2-7e05-4d3f-9e24-a66525d54abc" />
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/board-AHT)
+
 # [Banc-de-test](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
 # capteurs  analogiques
 
@@ -17,7 +25,7 @@ capteur de température et d'humidité DHT 11
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/dht11.png)
 
-capteur de temperature ds18b20 
+capteur de température ds18b20 
 
 ![affiche](https://github.com/arnaudrco/exemples/blob/main/ds18b20.png)
 
