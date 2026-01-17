@@ -35,6 +35,10 @@ Les capteurs sont à ajouter  : pour les 2 prises I2C je peux ajouter jusqu'à 1
 
 <img width="520" height="496" alt="image" src="https://github.com/user-attachments/assets/714b98fc-8692-4e1d-a89b-a21b93401159" />
 
+le GPS est relié avec le câble de l'afficheur ; lorsque le GPS est accroché, la LED rouge clignote 
+
+<img width="601" height="650" alt="image" src="https://github.com/user-attachments/assets/09967dfd-9e74-4c98-9ca3-89c62074d76c" />
+
 
 ## Marauder 
 
