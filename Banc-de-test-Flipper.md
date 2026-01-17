@@ -9,9 +9,11 @@ Il existe des modèles commerciaux relativement chers ( 300 € pour flipper ). 
 
 # [Bancs de test](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
 
-# outils [flipper](https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers)
+# outils flipper
 
-Le flipper zéro est un outil de "hacker" . Il existe de multiples outils indépendants de test pour différentes gammes RFID, IR, WIFI .. Mais ici tout est regroupé. Pour faire des doubles de télécommande, c'est pratique.  Merci à Franco pour son aide. 
+Le flipper zéro est un outil de "hacker" . Mais il peut aussi nous aider. Il existe de multiples outils indépendants de test pour différentes gammes RFID, IR, WIFI .. Ici tout est regroupé. Pour faire des doubles de télécommande, c'est pratique.  Merci à Franco pour son aide. 
+
+un petit tamagochi https://www.kickstarter.com/projects/flipper-devices/flipper-zero-tamagochi-for-hackers
 
 <img width="778" height="429" alt="image" src="https://github.com/user-attachments/assets/21561dc5-285b-47ca-8996-97b5c631578e" />
 
