@@ -24,6 +24,8 @@ Vous allez me répondre que vous n’y connaissez rien, que c’est trop compliq
 
 Le site contient plus de 300 fiches ; certaines sont plus orientées sur des réalisations de projets de réparateurs ; découvrez en quelques unes au fil de votre lecture et venez au repair café pour réparer, apprendre et partager.
 
+Faire un guide de réparation est complexe. Je devais expliquer des systèmes complexes. Quelle est la différence entre difficile et complexe ? Les maths sont difficiles , la cuisson des pâtes est complexe. Plein de facteurs interviennent pour les pâtes que l'on ne maitrise pas !
+
 <span id="Réparations"></span>
 == Réparations ==
 * [https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9viseur Téléviseur]
