@@ -75,6 +75,9 @@ Il est dans les exemples de capteurs sans programmation [clique-et-connect](http
 
 Les alimentations 0(fil bleu) et 5V(rouge) sont cachées en dessous du module esp ; les deux fils sortant de l'automate D1 et D2 sont les deux fils RX(jaune) et TX(vert) de commande du GPS
 
+voir aussi [Banc-de-test-Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper#antenne-gps)
+
+
 ## WebCam
 
 Une webcam est utilisée dans le projet en cours  [developpement-voiture](https://github.com/anumby-source/developpement-voiture) est sur le site anumby 
