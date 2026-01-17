@@ -6,6 +6,10 @@ Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes
 
 Il existe de nombreux capteurs de pression ; avec un ancien écran Nokia 5110 et un arduino nano , je visualise les données d'un ATH20
 
+<img width="632" height="579" alt="image" src="https://github.com/user-attachments/assets/7547e3d4-e9d6-4f69-8ccd-c12328308763" />
+
+Il faut relier arduino A4 et A6, et GND de ATH20 sur GND arduino ; c'est tout
+
 <img width="667" height="673" alt="image" src="https://github.com/user-attachments/assets/cd2361e2-7e05-4d3f-9e24-a66525d54abc" />
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/board-AHT)
