@@ -31,11 +31,13 @@ Les capteurs sont à ajouter  : pour les 2 prises I2C je peux ajouter jusqu'à 1
 
 <img width="501" height="314" alt="image" src="https://github.com/user-attachments/assets/f5ba949a-3a9a-4e17-bd69-683c8e49b1d9" />
 
-## antenne GPS
+## antenne GPS 
+
+Le capteur est branché avec le même connecteur (alimentation VCC, GND et communication RX TX)
 
 <img width="520" height="496" alt="image" src="https://github.com/user-attachments/assets/714b98fc-8692-4e1d-a89b-a21b93401159" />
 
-le GPS est relié avec le câble de l'afficheur ; lorsque le GPS est accroché, la LED rouge clignote 
+Le schéma trouvé sur le site du constructeur a une erreur : TX est le fil jaune et RX est noir ; les adresses sont modifiables dans le menu GPS de Bruce sinon ; marche parfaitement aux Muses ! Lorsque le GPS est accroché, la LED rouge clignote 
 
 <img width="601" height="650" alt="image" src="https://github.com/user-attachments/assets/09967dfd-9e74-4c98-9ca3-89c62074d76c" />
 
