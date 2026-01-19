@@ -106,6 +106,15 @@ mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
 SSID = "SFR_ED28"         # Enter your WiFi name
 PASSWORD = "xxx"     # Enter your WiFi password
 
+### auto connexion
+
+Je n'ai pas les mots de passe ? Augustin veut un appareil ; il existe une bibliothèque magique "WiFiManager" pour réaliser une auto connexion
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-HP-auto)
+
+<img width="588" height="452" alt="image" src="https://github.com/user-attachments/assets/1212a1da-9bc3-442a-a61f-c8cf5d7e6503" />
+
+
 # Comprendre le fonctionnement
 
 que faire si cela ne marche pas ? Comment fonctionne chacun des éléments ? 
