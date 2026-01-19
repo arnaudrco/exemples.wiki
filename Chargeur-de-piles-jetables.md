@@ -57,6 +57,8 @@ Il existe des modèles commerciaux ; ils sont plus difficiles à trouver mainten
 
 # méthode
 
+le brevet (ref 3) est maintenant dans le domaine public ; j'ai construit un module simplifié à impulsion ; la version à courant continue RegenPile est encore plus simple , très économique et presque aussi efficace.
+
 La méthode de "régénération" est par impulsion de charge pendant 50 ms à 100 mA, puis une décharge de 2 ms à 50 mA.
 La tension de la pile en charge est moyennée sur les 32 mesures. La quantité d'énergie est calculée en tenant compte des impulsions et des ratios charge/décharge.
 
@@ -105,13 +107,13 @@ J'ai réalisé un double bloc de charge pour l'installer dans l'ancien chargeur 
 Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/board_5110_chargeur_EVB/board_5110_chargeur_EVB.ino)
 
 
-# référence
+# références
 
-https://stockage.paleo-energetique.org/les-piles-alcalines-sont-rechargeables-de-karl-kordesch/
+1) https://stockage.paleo-energetique.org/les-piles-alcalines-sont-rechargeables-de-karl-kordesch/
 
-https://github.com/kotec-le-raleur/regenerateur_pile_alcaline
+2) https://github.com/kotec-le-raleur/regenerateur_pile_alcaline
 
-## brevet
+3) brevet
 
 https://patents.google.com/patent/WO2013126520A1
 
