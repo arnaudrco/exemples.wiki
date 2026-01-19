@@ -4,6 +4,7 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 <img width="519" height="697" alt="image" src="https://github.com/user-attachments/assets/095a6cc0-1f47-455a-b2e0-cf546e93707b" />
 
+[CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-HP-auto)
 
 Il existe de nombreux tutos sur internet pour réaliser une radio internet ; que faire si cela ne marche pas ou si je n'ai pas exactement les bons composants, ou que l'un des composants soit défectueux ? J'ai ajouté une rubrique "comprendre" en fin de page bien pratique 
 
