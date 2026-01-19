@@ -2,7 +2,11 @@
 
 Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes de capteurs disponibles pour arduino : nous avons regroupé les montages des exemples suivant les types de capteurs. Une résistance thermique va utiliser 2 fils. Certains n'utilisent qu'un seul fil de commande et deux fils d'alimentation, d'autres dialoguent avec l'automate avec 2 fils de commande ( emission / réception RX TX ) ou un protocole numérique 
 
-# capteurs de pression
+# Altimètre
+
+Comment avoir une altitude ? Nous pouvons utiliser un GPS ; avec un capteur de pression c'est facile
+
+## capteurs de pression
 
 Il existe de nombreux capteurs de pression ; avec un ancien écran Nokia 5110 et un arduino nano , je visualise les données d'un ATH20
 
@@ -17,7 +21,9 @@ La précision est très importante : elle donne l'altitude d'un drone à moins d
 
 <img width="667" height="673" alt="image" src="https://github.com/user-attachments/assets/cd2361e2-7e05-4d3f-9e24-a66525d54abc" />
 
-Pression suivant l'alitude ( Wikipédia )
+## altimétrie
+
+Pression suivant l’altitude ( Wikipédia )
 
 <img width="277" height="176" alt="image" src="https://github.com/user-attachments/assets/606ab046-feff-4396-842d-6469702cb579" />
 
