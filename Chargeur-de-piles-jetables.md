@@ -107,7 +107,15 @@ Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/boar
 
 # référence
 
+https://stockage.paleo-energetique.org/les-piles-alcalines-sont-rechargeables-de-karl-kordesch/
+
 https://github.com/kotec-le-raleur/regenerateur_pile_alcaline
+
+## brevet
+
+https://patents.google.com/patent/WO2013126520A1
+
+<img width="475" height="806" alt="image" src="https://github.com/user-attachments/assets/2846e138-6fb5-4848-8ce1-97503bda32d6" />
 
 
 Pages connexes :
