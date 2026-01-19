@@ -19,7 +19,7 @@ un petit tamagochi https://www.kickstarter.com/projects/flipper-devices/flipper-
 
 https://boutique.ed-diamond.com/home/1668-hackable-magazine-51.html
 
-[alternatives](https://www.zdnet.com/article/meet-hackbat-an-open-source-more-powerful-flipper-zero-alternative/)
+alternatives https://www.zdnet.com/article/meet-hackbat-an-open-source-more-powerful-flipper-zero-alternative/
 
 <img width="628" height="326" alt="image" src="https://github.com/user-attachments/assets/8f8d2661-d1ac-491a-a753-4a5019820fcd" />
 
