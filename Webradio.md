@@ -114,6 +114,9 @@ Je n'ai pas les mots de passe ? Augustin veut un appareil ; il existe une biblio
 
 <img width="588" height="452" alt="image" src="https://github.com/user-attachments/assets/1212a1da-9bc3-442a-a61f-c8cf5d7e6503" />
 
+et voila, le papa d'Augustin peut rentrer le mot de passe de sa box
+
+<img width="479" height="312" alt="image" src="https://github.com/user-attachments/assets/843b0e38-8c2c-43bb-830c-b946a0d86610" />
 
 # Comprendre le fonctionnement
 
