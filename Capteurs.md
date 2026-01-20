@@ -11,7 +11,7 @@ Comment avoir une altitude ? Nous pouvons utiliser un GPS ; avec un capteur de p
 
 ## capteurs de pression
 
-Il existe de nombreux capteurs de pression ; avec un ancien écran Nokia 5110 et un arduino nano , je visualise les données d'un ATH20
+Il existe de nombreux capteurs de pression comme le BMP280 inclus dans ATH20; avec un ancien écran Nokia 5110 et un arduino nano , je visualise la pression en Pascal
 
 <img width="632" height="579" alt="image" src="https://github.com/user-attachments/assets/7547e3d4-e9d6-4f69-8ccd-c12328308763" />
 
