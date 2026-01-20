@@ -108,6 +108,17 @@ le robot a construire
 
 <img width="410" height="281" alt="image" src="https://github.com/user-attachments/assets/b7b572c2-ed07-4a7f-b660-4ce114bd5e2a" />
 
+## essais
+
+Thonny se connecte sur le réseau de la maison
+
+<img width="880" height="781" alt="image" src="https://github.com/user-attachments/assets/fc7f2d6e-13ed-4cf4-8ed9-37801a099e12" />
+
+
+joystick virtuel sur le smartphone
+
+<img width="392" height="455" alt="image" src="https://github.com/user-attachments/assets/abbd1a97-3670-4059-b427-6f6ed438030a" />
+
 
 # références 
 
