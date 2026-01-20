@@ -18,7 +18,7 @@ Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, amusez 
 
 # [Jardinières](https://github.com/arnaudrco/exemples/wiki/Jardins#jardini%C3%A8res)
 
-Les pieds sont faits à partir de poteaux carrés de 7*7cm, achetés. Réemploi de dalles de plancher en chêne récupérées, bâches de récupération de l'Université : ce sont d'anciennes affiches très robustes qui trouvent ici une nouvelle vie
+Réemploi de dalles de plancher en chêne récupérées, bâches de récupération de l'Université : ce sont d'anciennes affiches très robustes qui trouvent ici une nouvelle vie
 
 # [Vélos](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 
