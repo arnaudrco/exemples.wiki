@@ -12,11 +12,11 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 Il est possible de régénérer des piles de 5 à 10 fois si la batterie n'a pas trop souffert avec une tension résiduelle suffisante.
 
-# [jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+# [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 
 Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, amusez vous à les [réparer](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) .
 
-# [jardinières](https://github.com/arnaudrco/exemples/wiki/Jardins#jardini%C3%A8res)
+# [Jardinières](https://github.com/arnaudrco/exemples/wiki/Jardins#jardini%C3%A8res)
 
 Les pieds sont faits à partir de poteaux carrés de 7*7cm, achetés. Réemploi de dalles de plancher en chêne récupérées, bâches de récupération de l'Université : ce sont d'anciennes affiches très robustes qui trouvent ici une nouvelle vie
 
