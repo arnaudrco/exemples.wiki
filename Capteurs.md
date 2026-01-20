@@ -4,7 +4,7 @@ Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes
 
 # Altimètre
 
-Comment avoir une altitude ? Nous pouvons utiliser un GPS ; avec un capteur de pression c'est facile ; Quelle est la pression atmosphérique moyenne à l'altitude de 1800 m ? La décomposition 1800 = 1500 + 300 nous amène à l'intersection de la ligne 1500 m et de la colonne 300 m où on lit la pression de 814.92 hPa.
+Comment avoir une altitude ? Nous pouvons utiliser un GPS ; avec un capteur de pression c'est facile : quelle est la pression atmosphérique moyenne à l'altitude de 1800 m ? La décomposition 1800 = 1500 + 300 nous amène à l'intersection de la ligne 1500 m et de la colonne 300 m où on lit la pression de 814.92 hPa.
 
 <img width="356" height="178" alt="image" src="https://github.com/user-attachments/assets/0f1e12d7-d3c3-4325-a623-b696a43656b8" />
 
