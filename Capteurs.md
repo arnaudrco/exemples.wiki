@@ -8,6 +8,8 @@ Comment avoir une altitude ? Nous pouvons utiliser un GPS ; avec un capteur de p
 
 <img width="356" height="191" alt="image" src="https://github.com/user-attachments/assets/8e249d4b-ec76-48c1-a002-ab29982a74c9" />
 
+source https://www.deleze.name/marcel/physique/TemperaturesEbullition/table_pression_atm.html
+
 ## capteurs de pression
 
 Il existe de nombreux capteurs de pression comme le BMP280 inclus dans ATH20; avec un ancien écran Nokia 5110 et un arduino nano , je visualise la pression en Pascal
