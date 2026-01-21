@@ -37,6 +37,8 @@ C'est un véritable Lego : tout se démonter et se répare
 
 Que de beaux meubles en bois sont détruits ; pourtant le bois est facile à travailler, découper, assembler ; regardez comment réaliser une étagère à épices ou une table basse avec une caisse en bois.
 
+# [recyclable-pc](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#recyclable-pc)
+
 Le site est participatif ; pour ajouter des ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 
 
