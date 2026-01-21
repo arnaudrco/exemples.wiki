@@ -118,6 +118,10 @@ Le micropython standard ne marche pas ; le logiciel est mis à jour avec Thonny 
 
 <img width="638" height="441" alt="image" src="https://github.com/user-attachments/assets/2e66f822-8f01-4d7d-a0c5-c3c19d54db5a" />
 
+pour charger python, la touche GPIO 0 doit être mise à 0 à la mise en tension (mode boot)
+
+<img width="316" height="159" alt="image" src="https://github.com/user-attachments/assets/e5af0d6e-18dd-4ffb-b4cc-9ec1a1a37db0" />
+
 
 joystick virtuel sur le smartphone
 
