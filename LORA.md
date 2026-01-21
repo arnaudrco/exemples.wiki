@@ -9,3 +9,6 @@ Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshta
 
 <img width="1371" height="365" alt="image" src="https://github.com/user-attachments/assets/561436ec-aa75-4023-bc3f-e5ac646e2ea7" />
 
+# références
+
+https://www.la-resilience.fr/2025/09/meshtastic-usages-avances-3-4/
