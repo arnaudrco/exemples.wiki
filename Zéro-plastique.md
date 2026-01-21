@@ -6,7 +6,7 @@ cela demande du temps, des matériaux facilement réutilisable, des compétences
 
 # [Ateliers participatifs de réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
 
-# Audit pour le SIOM
+## Audit
 
 Le SIOM de la Vallée de Chevreuse prépare un état des lieux des initiatives visant à rationaliser l’usage du plastique sur le territoire. L’objectif final est de structurer un plan d’actions opérationnel à l’échelle du territoire. Le Repair Café Orsay contribue à cet écosystème
 
@@ -22,3 +22,28 @@ Le Repair Café Orsay est impliqué dans le zéro déchet.
 * Nous réparons de multiples façons plutôt que jeter. 
 * Nous avons aussi des actions de sensibilisation. 
 * Nous regardons aussi des autres solutions pour limiter la consommation des plastiques inclus dans les objets comme les textiles...
+
+Le site est participatif ; pour ajouter des ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+
+
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Ateliers SIOM](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [Micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
+* [Photovoltaique](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Apprentissage : reliure bois affûtage](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
+* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Tour et PC portables](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+* [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+* [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
