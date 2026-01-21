@@ -33,7 +33,8 @@ C'est un véritable Lego : tout se démonter et se répare
 # [Zéro plastique](https://github.com/arnaudrco/exemples/wiki/Z%C3%A9ro-plastique)
 
 
+# [bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 
-
+Que de beaux meubles en bois sont détruits ; pourtant le bois est facile à travailler, découper, assembler ; regardez comment réaliser une étagère à épices ou une table basse avec une caisse en bois.
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
