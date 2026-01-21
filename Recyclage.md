@@ -37,4 +37,27 @@ C'est un véritable Lego : tout se démonter et se répare
 
 Que de beaux meubles en bois sont détruits ; pourtant le bois est facile à travailler, découper, assembler ; regardez comment réaliser une étagère à épices ou une table basse avec une caisse en bois.
 
-Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204#Ateliers)
+Le site est participatif ; pour ajouter des ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+
+
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Ateliers SIOM](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [Micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
+* [Photovoltaique](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [Ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Apprentissage : reliure bois affûtage](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
+* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Tour et PC portables](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+* [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+* [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
