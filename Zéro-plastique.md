@@ -2,6 +2,8 @@
 
 # [Recyclage](https://github.com/arnaudrco/exemples/wiki/Recyclage)
 
+cela demande du temps, des matériaux facilement réutilisable, des compétences que le repair café peut apporter ; la page [recyclage](https://github.com/arnaudrco/exemples/wiki/Recyclage) liste des réalisations de bénévoles ; apportez vos idées ! 
+
 # [Ateliers participatifs de réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
 
 Le SIOM de la Vallée de Chevreuse prépare un état des lieux des initiatives visant à rationaliser l’usage du plastique sur le territoire. L’objectif final est de structurer un plan d’actions opérationnel à l’échelle du territoire. Le Repair Café Orsay contribue à cet écosystème
