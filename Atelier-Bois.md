@@ -4,7 +4,9 @@
 
 ## table basse 
 
-Georges a utilisé 4 caisses en bois de vin
+<img width="980" height="574" alt="image" src="https://github.com/user-attachments/assets/d424a35f-bf7a-4201-8562-bd87312dc564" />
+
+Georges a utilisé 4 caisses en bois de vin ; les caisses sont vissés ensemble ; et voila une nouvelle table de salon
 
 <img width="340" height="466" alt="image" src="https://github.com/user-attachments/assets/036818c1-9ccd-4006-a6b2-161064931a85" />
 
