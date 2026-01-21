@@ -114,6 +114,10 @@ Thonny se connecte sur le réseau de la maison
 
 <img width="880" height="781" alt="image" src="https://github.com/user-attachments/assets/fc7f2d6e-13ed-4cf4-8ed9-37801a099e12" />
 
+Le micropython standard ne marche pas ; le logiciel est mis à jour avec Thonny ; il a la bibliothèque "camera"
+
+<img width="638" height="441" alt="image" src="https://github.com/user-attachments/assets/2e66f822-8f01-4d7d-a0c5-c3c19d54db5a" />
+
 
 joystick virtuel sur le smartphone
 
