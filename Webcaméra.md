@@ -126,6 +126,17 @@ joystick virtuel sur le smartphone
 
 <img width="392" height="455" alt="image" src="https://github.com/user-attachments/assets/abbd1a97-3670-4059-b427-6f6ed438030a" />
 
+# comprendre le logiciel
+
+<img width="313" height="407" alt="image" src="https://github.com/user-attachments/assets/01745881-cffd-45b9-a2ee-5e64d0db9623" />
+
+
+le micropython standard n'a pas de fonction "camera" ; il existe heureusement un excellent dépot "lemariva"
+
+https://github.com/lemariva/micropython-camera-driver
+
+<img width="466" height="85" alt="image" src="https://github.com/user-attachments/assets/96990f05-19f4-4b4c-97ff-12de73cafba4" />
+
 
 # références 
 
