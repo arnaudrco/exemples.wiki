@@ -6,6 +6,9 @@ Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshta
 
 # essai de transmission
 
+<img width="619" height="232" alt="image" src="https://github.com/user-attachments/assets/0eec6ff5-81ab-4c19-8c56-0fbd40c3558a" />
+
+
 <img width="412" height="318" alt="image" src="https://github.com/user-attachments/assets/68ac9911-15cb-47ca-947d-2bd1e79cb40c" />
 
 
