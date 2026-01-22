@@ -1,6 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-<img width="549" height="591" alt="image" src="https://github.com/user-attachments/assets/2908e260-68da-4e53-99ac-0146b6ea8e5e" />
+Des anciennes enceintes de PC recyclées en une radio internet ; le caisson de basse est en bas ; installation réussie !
+
+<img width="597" height="593" alt="image" src="https://github.com/user-attachments/assets/2e7820b7-de59-42cf-bca0-bd992cd178ea" />
 
 
 Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une radio internet pour moins de 5€ ! C'est économique en plus !
