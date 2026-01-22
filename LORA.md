@@ -17,6 +17,18 @@ Schéma du CC1101
 
 ## réseau LORA
 
+* End Points: Des cartes électroniques avec des modules LoRa et un/des capteurs
+implémentés. Ces cartes sont localisées à distance. cette distance peut varier de 20km
+en zone rurale à 1km en zone urbaine
+* LoRa Gateway : Les passerelles ou antennes reçoivent les données du module radio
+LoRa puis les transfèrent sur un système de raccordement. Cette partie du réseau LoRa
+peut être Ethernet ou tout autre type de télécommunication avec ou sans fils
+* Server : Le serveur du réseau LoRa gère le flux de données arrivant des antennes
+(Gateway). Le serveur agit pour éliminer les paquets dupliqués et adapte le débit des
+données.
+* PC distant : Un ordinateur peut contrôler les actions des modules radios ou rassembler
+leurs données, le réseau LoRa étant quasi-transparent
+
 <img width="1371" height="365" alt="image" src="https://github.com/user-attachments/assets/561436ec-aa75-4023-bc3f-e5ac646e2ea7" />
 
 # références
