@@ -92,6 +92,11 @@ Pour IR
 
 <img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
 
+### matériels
+
+<img width="617" height="497" alt="image" src="https://github.com/user-attachments/assets/70737b45-c1f3-40c7-8e38-df90a6feb511" />
+
+
 # Autres liens
 
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
