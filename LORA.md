@@ -4,6 +4,16 @@ Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshta
 
 <img width="219" height="253" alt="image" src="https://github.com/user-attachments/assets/a8195f31-5a7e-4f27-976b-5cce7ec15125" />
 
+# essai de transmission
+
+branchement sur esp32
+
+<img width="566" height="274" alt="image" src="https://github.com/user-attachments/assets/5d541ac0-b9d3-41df-8cde-5c7bebd5228d" />
+
+Schéma du CC1101
+
+<img width="553" height="364" alt="image" src="https://github.com/user-attachments/assets/5a21c51b-222c-4dc6-87f5-ca3c5cfbea81" />
+
 
 ## réseau LORA
 
