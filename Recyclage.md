@@ -1,5 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Animations sur le recyclage et l'environnement
+
+voir la préparation d'une [animation](https://github.com/arnaudrco/visio/wiki/Animations-2026#animation-%C3%A9cole-primaire-du-guichet) pour l'école primaire le guichet à Orsay
+
+<img width="298" height="168" alt="image" src="https://github.com/user-attachments/assets/e0123d0b-6c67-4207-8266-eb6b4fb449db" />
+
+
 # Recycler plutôt que jeter
 
 Je suis effaré par le nombre d'objets jetés. Souvent en parfait état de marche. Les bénévoles de l'association ont des idées. Mếme des matériaux simples sont recyclables 
