@@ -16,6 +16,19 @@ Schéma du CC1101
 
 <img width="553" height="364" alt="image" src="https://github.com/user-attachments/assets/5a21c51b-222c-4dc6-87f5-ca3c5cfbea81" />
 
+## montage sur esp
+
+<img width="383" height="622" alt="image" src="https://github.com/user-attachments/assets/ed59fe32-e96f-4ba7-9a85-44c2cb3a6525" />
+
+pas très pratique ; la bibliothèque n'indique pas le brochage pour la transmission (SPI) ; la broche de sélection seule est celle que l'on veut
+
+* D5 SCL fil vert
+* D6 MISO fil blanc
+* D7 MOSI fil jaune
+
+## montage sur arduino
+
+<img width="760" height="609" alt="image" src="https://github.com/user-attachments/assets/2519123e-bbe7-4711-b6bc-4165b5fde874" />
 
 ## réseau LORA
 
