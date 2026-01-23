@@ -30,6 +30,8 @@ pas très pratique ; la bibliothèque n'indique pas le brochage pour la transmis
 
 <img width="760" height="609" alt="image" src="https://github.com/user-attachments/assets/2519123e-bbe7-4711-b6bc-4165b5fde874" />
 
+https://domoticx.net/docs/433mhz-cc1101-transciever/
+
 ## réseau LORA
 
 * End Points: Des cartes électroniques avec des modules LoRa et un/des capteurs
