@@ -82,7 +82,7 @@ Faire un guide de réparation est complexe. Je devais expliquer des systèmes co
 
 
 <span id="réalisations-dappareils"></span>
-== Réalisations d’appareils ==
+== Recyclage ==
 
 * [https://github.com/arnaudrco/exemples/wiki/Boomerang Boomerang]
 * [https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique Vélo-générateur-électrique]
