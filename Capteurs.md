@@ -123,7 +123,7 @@ L'interface arduino doit être réglée sur 9600
 
 <img width="539" height="367" alt="image" src="https://github.com/user-attachments/assets/8839299e-ec93-468d-9f87-0521e0c3c10b" />
 
-les trames donnent chacunes un sat
+les trames donnent chacunes un satellite
 
 <img width="575" height="365" alt="image" src="https://github.com/user-attachments/assets/762a836c-3117-480d-98ac-7e168cd23871" />
 
@@ -149,9 +149,12 @@ $GPGSV,3,1,09,02,77,310,37,03,14,215,23,07,,,08,08,64,163,30*45
 $GPGSV,3,2,09,10,35,050,32,19,,,24,27,33,142,32,29,,,17*72
 $GPGSV,3,3,09,32,33,092,32*4B
 $GPGLL,4842.40667,N,00212.21784,E,195017.00,A,A*62
-9 sat
 
-### capteur 8M
+9 satellites sont vus [how-to-listen-to-nmea-messages](https://medium.com/@vahitdurmuss/how-to-listen-to-nmea-messages-and-convert-them-meaningful-values-in-android-1-3b5e4ad2f470)
+
+<img width="568" height="445" alt="image" src="https://github.com/user-attachments/assets/eaa6a19e-934a-4cf6-9570-df49f2311c18" />
+
+### capteur 8M plus récent
 
 $GNGGA,194401.000,4842.40777,N,00212.20695,E,1,09,1.2,84.1,M,45.0,M,,*7D
 $GNGLL,4842.40777,N,00212.20695,E,194401.000,A,A*4E
@@ -166,7 +169,7 @@ $GNVTG,357.42,T,,M,0.00,N,0.00,K,A*24
 $GNZDA,194401.000,23,01,2026,00,00*47
 
 $GPTXT,01,01,01,ANTENNA OK*35
-11 sat
+11 satellites !
 
 
 ## WebCam
