@@ -109,6 +109,65 @@ Les alimentations 0(fil bleu) et 5V(rouge) sont cachées en dessous du module es
 
 voir aussi [Banc-de-test-Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper#antenne-gps)
 
+### comprendre les trames 
+
+le GPS envoie des informations ; avec un ancien adaptateur pour esp01 branché sur une interface arduino ; je reçois les trames NMEA
+
+<img width="697" height="534" alt="image" src="https://github.com/user-attachments/assets/11400c33-a036-4046-b3e6-ef3e85da6c79" />
+
+* fil vert sur TX
+* fil rouge VCC
+* fil bleu GND
+
+L'interface arduino doit être réglée sur 9600
+
+<img width="539" height="367" alt="image" src="https://github.com/user-attachments/assets/8839299e-ec93-468d-9f87-0521e0c3c10b" />
+
+les trames donnent chacunes un sat
+
+<img width="575" height="365" alt="image" src="https://github.com/user-attachments/assets/762a836c-3117-480d-98ac-7e168cd23871" />
+
+### capteur 6M
+
+<img width="509" height="397" alt="image" src="https://github.com/user-attachments/assets/520d5401-e8f4-4b6d-a099-be1abaa00f16" />
+
+
+$GPRMC,194853.00,V,,,,,,,230126,,,N*7B
+$GPVTG,,,,,,,,,N*30
+$GPGGA,194853.00,,,,,0,00,99.99,,,,,,*64
+$GPGSA,A,1,,,,,,,,,,,,,99.99,99.99,99.99*30
+$GPGSV,1,1,03,02,,,34,08,,,33,10,,,35*70
+$GPGLL,,,,,194853.00,V,N*48
+après alignement
+
+$GPRMC,195017.00,A,4842.40667,N,00212.21784,E,0.066,,230126,,,A*7F
+$GPVTG,,T,,M,0.066,N,0.122,K,A*22
+$GPGGA,195017.00,4842.40667,N,00212.21784,E,1,05,4.13,106.7,M,46.2,M,,*54
+$GPGSA,A,3,02,27,08,10,32,,,,,,,,8.67,4.13,7.63*00
+$GPGSV,3,1,09,02,77,310,37,03,14,215,23,07,,,08,08,64,163,30*45
+
+$GPGSV,3,2,09,10,35,050,32,19,,,24,27,33,142,32,29,,,17*72
+$GPGSV,3,3,09,32,33,092,32*4B
+$GPGLL,4842.40667,N,00212.21784,E,195017.00,A,A*62
+9 sat
+
+### capteur 8M
+
+$GNGGA,194401.000,4842.40777,N,00212.20695,E,1,09,1.2,84.1,M,45.0,M,,*7D
+$GNGLL,4842.40777,N,00212.20695,E,194401.000,A,A*4E
+$GNGSA,A,3,01,02,08,10,14,27,32,,,,,,2.2,1.2,1.8,1*30
+$GNGSA,A,3,22,35,,,,,,,,,,,2.2,1.2,1.8,4*38
+$GPGSV,2,1,07,01,42,271,27,02,74,304,30,08,67,165,34,10,37,051,31,0*6D
+
+$GPGSV,2,2,07,14,21,314,27,27,36,142,26,32,31,096,37,0*5C
+$BDGSV,1,1,03,22,54,110,30,34,,,30,35,23,109,19,0*76
+$GNRMC,194401.000,A,4842.40777,N,00212.20695,E,0.00,357.42,230126,,,A,V*00
+$GNVTG,357.42,T,,M,0.00,N,0.00,K,A*24
+$GNZDA,194401.000,23,01,2026,00,00*47
+
+$GPTXT,01,01,01,ANTENNA OK*35
+11 sat
+
 
 ## WebCam
 
