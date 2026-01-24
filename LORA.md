@@ -4,6 +4,8 @@ Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshta
 
 <img width="219" height="253" alt="image" src="https://github.com/user-attachments/assets/a8195f31-5a7e-4f27-976b-5cce7ec15125" />
 
+# [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+
 # essai de transmission
 
 <img width="619" height="232" alt="image" src="https://github.com/user-attachments/assets/0eec6ff5-81ab-4c19-8c56-0fbd40c3558a" />
