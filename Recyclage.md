@@ -4,6 +4,10 @@ Les réparations ne sont pas toujours possibles ; l'alimentation d'une lampe tor
 
 <img width="246" height="247" alt="image" src="https://github.com/user-attachments/assets/b0daefc3-0c4c-4ce9-813d-5768fd4a58db" />
 
+matériel pour la lampe : une batterie "18650" et un module adaptateur de tension pour les LEDs
+
+<img width="241" height="274" alt="image" src="https://github.com/user-attachments/assets/389841e7-ee3d-4309-85fb-b13d1cd12a9d" />
+
 
 # Animations sur le recyclage et l'environnement
 
