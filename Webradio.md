@@ -230,7 +230,7 @@ pensez à ajouter les cartes esp ; j'ai pris
 
 * [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) version 1 : attention aux versions des bibliothèques compilation rapide
 * IDE espressif :  il faut prendre garde au numéro de version ( 1.44 seule marche pour le projet de drone ) ; idéale pour produits esp 
-* PlatformIO : moins intuitive, le type de carte doit être ecrit explicitement dans un fichier PlatformIO.ini 
+* [PlatformIO](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio) : moins intuitive, le type de carte doit être ecrit explicitement dans un fichier PlatformIO.ini 
 
 <img width="1074" height="802" alt="image" src="https://github.com/user-attachments/assets/f5416f36-7411-46de-a6c1-92f9f846c158" />
 
@@ -335,6 +335,7 @@ https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo
 
 # Autres pages
 
+1. [PlatformIO](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio)
 1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
 1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
