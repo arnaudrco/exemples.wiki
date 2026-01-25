@@ -90,11 +90,18 @@ Pour enregistrer le logiciel
 
 Pour IR
 
+
+
 <img width="732" height="438" alt="image" src="https://github.com/user-attachments/assets/4f3d40f5-ebe8-4c6c-83fd-5487bb0c21ee" />
 
 ### capteurs Bruce
 
 <img width="617" height="497" alt="image" src="https://github.com/user-attachments/assets/70737b45-c1f3-40c7-8e38-df90a6feb511" />
+
+### Telecommande IR
+
+<img width="387" height="391" alt="image" src="https://github.com/user-attachments/assets/6c439b30-4240-4f0b-ad61-faa4b2f80f09" />
+
 ### capteurs Capibara
 
 <img width="686" height="386" alt="image" src="https://github.com/user-attachments/assets/9d3b1f4e-b584-4dd0-908e-a9ff10a075c8" />
