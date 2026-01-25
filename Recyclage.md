@@ -2,6 +2,8 @@
 
 Les réparations ne sont pas toujours possibles ; l'alimentation d'une lampe torche par des vieilles batteries au Nickel maintenant introuvable ? Je peux refaire une nouvelle alimentation encore plus performante que l'ancienne
 
+<img width="246" height="247" alt="image" src="https://github.com/user-attachments/assets/b0daefc3-0c4c-4ce9-813d-5768fd4a58db" />
+
 
 # Animations sur le recyclage et l'environnement
 
