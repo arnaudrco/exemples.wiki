@@ -34,6 +34,13 @@ pas très pratique ; la bibliothèque n'indique pas le brochage pour la transmis
 
 https://domoticx.net/docs/433mhz-cc1101-transciever/
 
+# montage sur écran 
+
+Voir aussi banc de test Flipper ( CYD 2432S028 )
+
+<img width="822" height="466" alt="image" src="https://github.com/user-attachments/assets/fe6b0977-b609-496e-8b51-2b7f91797123" />
+
+
 ## réseau LORA
 
 * End Points: Des cartes électroniques avec des modules LoRa et un/des capteurs
