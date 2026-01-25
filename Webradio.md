@@ -137,7 +137,14 @@ Le montage est difficile : il remplace les anciens montages avec un "gros" rasbe
 
 ### RAM "[psram](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)" 
 
+Pas facile ; on peut ajouter de la mémoire sur l'écran
 
+<img width="510" height="459" alt="image" src="https://github.com/user-attachments/assets/53f40dc7-3145-4f75-a665-c6ea5a5f29d8" />
+
+    clock (GPIO17)
+    chip select (GPIO16)
+
+https://github.com/hexeguitar/ESP32_TFT_PIO/blob/main/README.md
 
 Pas facile de savoir si la mémoire (  pseudo statique RAM ) est présente ; pour le module esp32 n16r8 sélectionnez OPI et la carte ESP32 S3 DEV ; le code indique la présence de la mémoire
 
