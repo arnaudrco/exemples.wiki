@@ -144,7 +144,10 @@ Pas facile ; on peut ajouter de la mémoire sur l'écran
     clock (GPIO17)
     chip select (GPIO16)
 
-https://github.com/hexeguitar/ESP32_TFT_PIO/blob/main/README.md
+Lire le montage RAM et prise JACK https://github.com/hexeguitar/ESP32_TFT_PIO/blob/main/README.md
+
+<img width="684" height="473" alt="image" src="https://github.com/user-attachments/assets/91f33d50-386d-43df-b711-66b5d8af86d8" />
+
 
 Pas facile de savoir si la mémoire (  pseudo statique RAM ) est présente ; pour le module esp32 n16r8 sélectionnez OPI et la carte ESP32 S3 DEV ; le code indique la présence de la mémoire
 
