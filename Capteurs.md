@@ -2,6 +2,13 @@
 
 Les automates ont un nombre limité d'entrées/sorties. Nous avons un multitudes de capteurs disponibles pour arduino : nous avons regroupé les montages des exemples suivant les types de capteurs. Une résistance thermique va utiliser 2 fils. Certains n'utilisent qu'un seul fil de commande et deux fils d'alimentation, d'autres dialoguent avec l'automate avec 2 fils de commande ( emission / réception RX TX ) ou un protocole numérique 
 
+# capteur infra rouge
+
+[banc de test](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper#telecommande-ir) flipper
+
+<img width="360" height="326" alt="image" src="https://github.com/user-attachments/assets/bc08be6e-9426-4f9b-83cd-5dd6b60dbee3" />
+
+
 # Altimètre
 
 Comment avoir une altitude ? Nous pouvons utiliser un GPS ; avec un capteur de pression c'est facile : quelle est la pression atmosphérique moyenne à l'altitude de 1800 m ? La décomposition 1800 = 1500 + 300 nous amène à l'intersection de la ligne 1500 m et de la colonne 300 m où on lit la pression de 814.92 hPa (hPa = 100 Pascal). Si nous montons de 100 mètres nous perdons 10 hPa, donc 10 Pascal par mètre !
