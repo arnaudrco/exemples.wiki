@@ -48,6 +48,9 @@ C'est un véritable Lego : tout se démonter et se répare
 
 # [Zéro plastique](https://github.com/arnaudrco/exemples/wiki/Z%C3%A9ro-plastique)
 
+rubrique indispensable : trop d'objets en plastique sont jetés ; lire aussi la rubrique [Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour refaire les pièces et créer une rubrique soudure pour plastique avec notre agrafeuse
+
+<img width="403" height="355" alt="image" src="https://github.com/user-attachments/assets/b2308e8a-fbc5-4052-90a7-96e3bef90d85" />
 
 # [bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 
