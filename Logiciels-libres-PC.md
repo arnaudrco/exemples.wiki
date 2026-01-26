@@ -2,6 +2,13 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Logiciel de navigation BRAVE
+
+passez à Brave moins intrusif que Google Chrome
+
+<img width="713" height="214" alt="image" src="https://github.com/user-attachments/assets/283f7222-543c-4437-b8f6-59afcdeb7909" />
+
+
 # Disques frauduleux
 
 Malheureusement, des visiteurs arrivent avec des disques ou des clés USB qui "ne marchent pas"
