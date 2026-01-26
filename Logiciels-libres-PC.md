@@ -4,7 +4,7 @@
 
 # Logiciel de navigation BRAVE
 
-passez à Brave moins intrusif que Google Chrome
+il existait une [radio numérique ](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique) sous Chrome réalisée par un développeur indépendant ; arretee depuis 2025 ;passez à Brave moins intrusif que Google Chrome
 
 <img width="713" height="214" alt="image" src="https://github.com/user-attachments/assets/283f7222-543c-4437-b8f6-59afcdeb7909" />
 
