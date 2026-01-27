@@ -15,6 +15,14 @@ Il existe de nombreux tutos sur internet pour réaliser une radio internet ; que
 
 https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
 
+## prototype avec un s3 "super mini"
+
+J'ai ajouté le fichier d'initialisation [platformio](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio)
+
+<img width="507" height="517" alt="image" src="https://github.com/user-attachments/assets/125ee7ed-44e4-49f4-9122-ed5acf1e9d78" />
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-auto)
+
 # Recevoir la radio par internet
 
 La réception de la bande FM est mauvaise ? Vous voulez une "webradio" qui n’existe pas sur DAB+ ? La réalisation est possible pour quelques euros
@@ -281,27 +289,14 @@ Le code doit être modifié ; la commande est "connecttohost" avec l'adresse URL
 
 Lite d'adresse URL
 
-Stations France Inter
+Stations France Inter, Mon Petit France Inter, franceinfo...
 
     https://stream.radiofrance.fr/franceinter/franceinter.m3u8
     https://stream.radiofrance.fr/franceinterlamusiqueinter/franceinterlamusiqueinter.m3u8?
-
-Stations Mon Petit France Inter
-
     https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter.m3u8
-
-Stations franceinfo
-
     https://stream.radiofrance.fr/franceinfo/franceinfo.m3u8?
-
-Stations France Culture
-
     https://stream.radiofrance.fr/franceculture/franceculture.m3u8?
-
-Stations ici
-
     https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?
-afficheurs
 
 ### choix du débit
 
