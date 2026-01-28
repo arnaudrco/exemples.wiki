@@ -2,6 +2,8 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# [Chargeur à impulsion](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
+
 Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles rechargeables ; mais c'est possible de régénérer des piles de 5 à 10 fois si la tension n'est pas trop faible et le module calcule meme l'état de la pile avec une estimation de sa résistance interne tout seul. 
 
 <img width="303" height="160" alt="image" src="https://github.com/user-attachments/assets/220f557c-31d3-44c3-bb70-1cf4ce869293" />
@@ -40,72 +42,6 @@ Gilles en train de découper des PCB
 Article [anumby](https://www.anumby.org/projet-regenpile/) 
 
 <img width="469" height="191" alt="image" src="https://github.com/user-attachments/assets/ab4ef3a4-3724-415b-be14-b446bb3da52a" />
-
-# chargeur de pile arduino avec impulsions
-
-<img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/b730db7c-62ef-47b0-9a7a-7fe0ba535287" />
-
-
-Réalisation d'un économiseur de pile jetable avec un module arduino, un écran ( ancien écran LCD Nokia 5110 ), des résistances et 2 transistors par bloc de recharge
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/8b7183fb-0098-4de1-bff0-425284a7d10f)
-
-
-Il existe des modèles commerciaux ; ils sont plus difficiles à trouver maintenant et le mien était en panne ; j'ai cherché à le réparer. 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/8de51f17-b3f1-4283-871d-038a5cb2e84b)
-
-# méthode
-
-le brevet (ref 3) est maintenant dans le domaine public ; j'ai construit un module simplifié à impulsion ; la version à courant continue RegenPile est encore plus simple , très économique et presque aussi efficace.
-
-La méthode de "régénération" est par impulsion de charge pendant 50 ms à 100 mA, puis une décharge de 2 ms à 50 mA.
-La tension de la pile en charge est moyennée sur les 32 mesures. La quantité d'énergie est calculée en tenant compte des impulsions et des ratios charge/décharge.
-
-* 5*32 = 160 cycles en 10 secondes.
-* une lecture de la tension sans charge
-* une lecture de la tension avec un débit de 50 mA.
-
-la résistance interne donne une indication de la "santé" de la pile ( < 3 ohms ) .
-
-## version ATT85
-
-la version ATT85 utilise une référence de tension donnée par un régulateur de tension réalisé avec une diode Zener externe : elle fournit une tension fixe de 2.5 V
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/d1b8ab5c-630c-4f31-944c-006060ad896f)
-
-## version arduino nano
-
-Le modèle a été testé sur une pile alcaline qui a fourni 1.7 V en fin de charge
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/b03ae5f7-c5ac-4d39-8cc5-a1134dc8ac5f)
-
-Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/chargeur.ino)
-
-La référence de tension est donnée par la sortie 3.3 V directement fournie par l'arduino nano ( fil noir entre pin REF et 3.3 ) voici le premier prototype 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/bcd9852d-04b9-4f67-bc88-6b193b60defe)
-
-## version double avec nano v3
-
-pour installer cette [famille-de-cartes](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino#une-famille-de-cartes)
-
-    https://raw.githubusercontent.com/dbuezas/lgt8fx/master/package_lgt8fx_index.json
-
-nano v3 que l'on trouve aussi comme mini EVB ou "green logic" 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/41e255fd-9ef6-4a63-bf92-b4c781edf57c)
-
-Sortie du signal DRAIN sur le transistor 2N7000 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/17fbc7a8-58f1-4f3c-a902-528f56e6eb8d)
-
-J'ai réalisé un double bloc de charge pour l'installer dans l'ancien chargeur de pile 
-
-![image](https://github.com/arnaudrco/exemples/assets/90700891/1e2f72aa-2abb-456f-bbbb-8cfd5ef95cf8)
-
-Code arduino [ici](https://github.com/arnaudrco/exemples/blob/main/chargeur/board_5110_chargeur_EVB/board_5110_chargeur_EVB.ino)
-
 
 # références
 
