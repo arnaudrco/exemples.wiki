@@ -43,18 +43,6 @@ Article [anumby](https://www.anumby.org/projet-regenpile/)
 
 <img width="469" height="191" alt="image" src="https://github.com/user-attachments/assets/ab4ef3a4-3724-415b-be14-b446bb3da52a" />
 
-# références
-
-1) https://stockage.paleo-energetique.org/les-piles-alcalines-sont-rechargeables-de-karl-kordesch/
-
-2) https://github.com/kotec-le-raleur/regenerateur_pile_alcaline
-
-3) brevet
-
-https://patents.google.com/patent/WO2013126520A1
-
-<img width="475" height="806" alt="image" src="https://github.com/user-attachments/assets/2846e138-6fb5-4848-8ce1-97503bda32d6" />
-
 
 Pages connexes :
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
