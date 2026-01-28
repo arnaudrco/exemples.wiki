@@ -2,6 +2,8 @@
 
 # [RegenPile](https://github.com/arnaudrco/exemples/wiki/Recycler-des-piles)
 
+modèle sans impulsion simple et économique
+
 # chargeur de pile arduino avec impulsions
 
 <img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/b730db7c-62ef-47b0-9a7a-7fe0ba535287" />
