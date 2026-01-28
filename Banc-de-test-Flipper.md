@@ -4,7 +4,7 @@ Comment se protéger d'attaques ? Connaitre les modes d'action ? Ecouter et repr
 
 # essai d'un appareil
 
-Demande de Marine : je voudrais détecter quand le signal est ON/OFF (et utiliser cette détection pour créer un interprète morse
+Demande de Marine : "j'ai un gadget qui émet un signal 2.4G ; je voudrais détecter quand le signal est ON/OFF (et utiliser cette détection pour créer un interprète morse" ; le récepteur que j'ai ( un AD8318) ne semble pas fonctionner
 
 <img width="915" height="653" alt="image" src="https://github.com/user-attachments/assets/739c9803-cb09-4154-8e10-7e6038a8ac3d" />
 
