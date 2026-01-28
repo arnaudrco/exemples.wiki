@@ -1,45 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organisation et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
-
-Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles rechargeables ; mais c'est possible de régénérer des piles de 5 à 10 fois si la tension n'est pas trop faible et le module calcule meme l'état de la pile avec une estimation de sa résistance interne tout seul. 
-
-<img width="303" height="160" alt="image" src="https://github.com/user-attachments/assets/220f557c-31d3-44c3-bb70-1cf4ce869293" />
-
-# RegenPile
-
-<img width="258" height="311" alt="image" src="https://github.com/user-attachments/assets/fd8257df-1765-4f9f-9896-f2461d8be309" />
-
-chargeur de pile à courant continu, projet REGENPILE Anumby
-
-Projet de fabrication à très bas coût d’une carte électronique universelle pour recharger les piles alcalines non rechargeables, tout format ! Eh oui ! elles se rechargent très bien une bonne poignée de fois. Le coût de revient de ce chargeur est de 4 € avec affichage et réglage de la tension voulue, et est compatible avec toutes les piles 1.5V rondes ou plates (genre LR44 ou CR2032), y compris les piles 9V et 12V.
-
-<img width="549" height="585" alt="image" src="https://github.com/user-attachments/assets/a2b18fc2-e438-4eb1-b47d-bef087875555" />
-
-## Composants
-
-<img width="291" height="221" alt="image" src="https://github.com/user-attachments/assets/3e0924ab-407e-4fe6-88ab-0d9c1a9e045e" />
-
-
-documentation [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile/0notice%20regenpile%20V2.3.pdf)
-
-les fichiers Gerber pour réaliser le circuit imprimé sont [ICI](https://github.com/arnaudrco/exemples/blob/main/Regen-pile)
-
-Nous avons réalisé plusieurs circuits sur une seule plaque (PCB) puis ils ont été découpés
-
-<img width="298" height="377" alt="image" src="https://github.com/user-attachments/assets/2f2db508-1119-4ecc-b021-bcdb6ce14822" />
-
-le fichier du circuit Gerber affiché sur Kicad 
-
-<img width="436" height="467" alt="image" src="https://github.com/user-attachments/assets/14f401e3-5492-4726-adb9-fce8520b2744" />
-
-Gilles en train de découper des PCB
-
-<img width="234" height="414" alt="image" src="https://github.com/user-attachments/assets/296c01a1-d539-4d29-aa5f-5b685632c29b" />
-
-Article [anumby](https://www.anumby.org/projet-regenpile/) 
-
-<img width="469" height="191" alt="image" src="https://github.com/user-attachments/assets/ab4ef3a4-3724-415b-be14-b446bb3da52a" />
+# [RegenPile](https://github.com/arnaudrco/exemples/wiki/Recycler-des-piles)
 
 # chargeur de pile arduino avec impulsions
 
