@@ -2,6 +2,13 @@
 
 Comment se protéger d'attaques ? Connaitre les modes d'action ? Ecouter et reproduire un signal comme flipper le dauphin pour refaire une télécommande ? 
 
+# essai d'un appareil
+
+Demande de Marine : je voudrais détecter quand le signal est ON/OFF (et utiliser cette détection pour créer un interprète morse
+
+<img width="915" height="653" alt="image" src="https://github.com/user-attachments/assets/739c9803-cb09-4154-8e10-7e6038a8ac3d" />
+
+
 Il existe des modèles commerciaux relativement chers ( 300 € pour flipper ). Il existe des cartes spécifiques ( 30€ pour Marauder avec quelques capteurs ) ; en utilisant simplement une carte très économique très répandue ( moins de 10€ ) . A nous Copibara, Nemo, Bruce, Shark, Marauder, et autres !
 
 <img width="822" height="644" alt="image" src="https://github.com/user-attachments/assets/a0cb07f3-56b9-4a29-9fcf-d14003089fc4" />
