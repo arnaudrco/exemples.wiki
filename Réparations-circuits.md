@@ -2,6 +2,8 @@
 
 Trouver la panne d'un circuit complexe peut faire peur : beaucoup commencent en arrivant découragés. Je n'ai pas de solutions simples à proposer : il faut être curieux de tout ; lire beaucoup ; tenter l'aventure aussi !
 
+article https://www.repaircafe-orsay.org/micro-circuits/
+
 Pour la réparation des cartes
 
     Repérer les circuits intégrés
