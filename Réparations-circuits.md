@@ -4,6 +4,11 @@ Trouver la panne d'un circuit complexe peut faire peur : beaucoup commencent en 
 
 article https://www.repaircafe-orsay.org/micro-circuits/
 
+Lecture d'un composant avec microscope
+
+<img width="284" height="349" alt="image" src="https://github.com/user-attachments/assets/0c93a327-f7ac-4e2c-a45e-92a5cc2a98b6" />
+
+
 Pour la réparation des cartes
 
     Repérer les circuits intégrés
