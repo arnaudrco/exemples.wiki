@@ -41,23 +41,6 @@ Vous ne voulez pas d'écran ? un modèle rudimentaire (esp32 sans mémoire ram s
 
 <img width="504" height="287" alt="image" src="https://github.com/user-attachments/assets/4fa6f810-e1ad-411f-bc69-80f7d7263d26" />
 
-## construction 
-
-<img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
-
-Télécharger avant audioI2S le [zip](https://github.com/schreibfaul1/ESP32-audioI2S) avant ; code [testé](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
-
-<img width="594" height="360" alt="image" src="https://github.com/user-attachments/assets/dfe13865-6c5a-4aff-8496-ab67b1e28831" />
-
-
-## logiciel
-
-<img width="670" height="517" alt="image" src="https://github.com/user-attachments/assets/73171380-597b-42af-b751-1974e4cf4b02" />
-
-MAX98357A (sortie haut parleur 3W) ou PCM5102a (sortie jack)
-
-<img width="354" height="216" alt="image" src="https://github.com/user-attachments/assets/396b09ae-e90e-4480-ba76-0d340b9fba5f" />
-
 # Comprendre le montage
 
 Le tuto le plus détaillé est en chinois ! Lire [macsbug](https://macsbug.wordpress.com/2022/08/20/web-radio-esp32-2432s028-i2s/) ; j'ai ajouté des explications pour le cablage
@@ -291,7 +274,7 @@ pour les curieux, je fais pareil pour la météo
 https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo
 
 # Autres pages
-
+1. [Webradio-esp8266](https://github.com/anumby-source/jouets/wiki/Webradio-esp8266)
 1. [PlatformIO](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio)
 1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
