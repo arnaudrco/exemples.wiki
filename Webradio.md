@@ -71,46 +71,6 @@ que faire si cela ne marche pas ? Comment fonctionne chacun des éléments ?
 
 J'ai préparé une rubrique [afficheurs](https://github.com/arnaudrco/exemples/wiki/Afficheurs) avec un module arduino ou esp et des programmes de test bien pratiques ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt sur des "bancs de test"
 
-## [montage](https://github.com/anumby-source/jouets/wiki/Montages)
-
-Le montage est difficile : il remplace les anciens montages avec un "gros" rasberry ; suppose d'avoir suffisamment de mémoire et un convertisseur ; très économique. Je propose de tester d'abord le convertisseur (I2S) en fin de page ; avec l'ajout d'une mémoire rapide ([PSRAM](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)), le son est "stocké" et la restitution plus fluide 
-
-### RAM "[psram](https://www.upesy.fr/blogs/tutorials/get-more-ram-on-esp32-with-psram)" 
-
-Pas facile ; on peut ajouter de la mémoire sur l'écran
-
-<img width="510" height="459" alt="image" src="https://github.com/user-attachments/assets/53f40dc7-3145-4f75-a665-c6ea5a5f29d8" />
-
-    clock (GPIO17)
-    chip select (GPIO16)
-
-Lire le montage RAM et prise JACK https://github.com/hexeguitar/ESP32_TFT_PIO/blob/main/README.md
-
-<img width="684" height="473" alt="image" src="https://github.com/user-attachments/assets/91f33d50-386d-43df-b711-66b5d8af86d8" />
-
-
-Pas facile de savoir si la mémoire (  pseudo statique RAM ) est présente ; pour le module esp32 n16r8 sélectionnez OPI et la carte ESP32 S3 DEV ; le code indique la présence de la mémoire
-
-<img width="596" height="704" alt="image" src="https://github.com/user-attachments/assets/957ddc22-787e-44e6-a2b5-d01a8194f17f" />
-
-[code perso de test ICI](https://github.com/arnaudrco/exemples/blob/main/SPI-RAM/SPI-RAM.ino) 
-
-<img width="766" height="183" alt="image" src="https://github.com/user-attachments/assets/a4f4a1ae-1769-42b6-b1aa-b6babb44fdc6" />
-
-ESP-ROM:esp32s3-20210327
-Build:Mar 27 2021
-rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)
-SPIWP:0xee
-mode:DIO, clock div:1
-load:0x3fce2820,len:0x116c
-load:0x403c8700,len:0xc2c
-load:0x403cb700,len:0x3108
-entry 0x403c88b8
-
-    La PSRAM est correctement initialisée
-
-<img width="407" height="97" alt="image" src="https://github.com/user-attachments/assets/44f27aa7-5873-4502-a24c-694c1e812647" />
-
 ### correction pour le convertisseur PCM
 
 Certains convertisseurs ne fonctionnent pas du premier coup ; il faut souder les ponts ( cercle rouge ) ; j'ai testé avec la radio par internet avec un ancien esp8266 ou un esp32 
