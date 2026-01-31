@@ -11,9 +11,9 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-HP-auto)
 
-Il existe de nombreux tutos sur internet pour réaliser une radio internet ; que faire si cela ne marche pas ou si je n'ai pas exactement les bons composants, ou que l'un des composants soit défectueux ? J'ai ajouté une rubrique "comprendre" en fin de page bien pratique 
+# [Webradio-avec-affichage](https://github.com/arnaudrco/exemples/wiki/Webradio-avec-affichage)
 
-https://github.com/user-attachments/assets/945c3bb9-92b5-4fbe-8e1d-ea5ba34b064a
+version plus complexe à monter ; un afficheur tactile pour changer de station !
 
 ## prototype avec un s3 "super mini"
 
