@@ -41,13 +41,6 @@ Vous ne voulez pas d'écran ? un modèle rudimentaire (esp32 sans mémoire ram s
 
 <img width="504" height="287" alt="image" src="https://github.com/user-attachments/assets/4fa6f810-e1ad-411f-bc69-80f7d7263d26" />
 
-
-
-## montage de l'interface jack ou HP
-
-<img width="460" height="270" alt="image" src="https://github.com/user-attachments/assets/f9488290-c2d2-4169-bfdc-c1dd36e5aee7" />
-
-
 ## accès au réseau
 
 mettre à jour le SSID dans le fichier WebRadio_ESP32_2432S028R_P.ino
