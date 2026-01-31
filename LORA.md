@@ -36,10 +36,19 @@ https://domoticx.net/docs/433mhz-cc1101-transciever/
 
 ## avec un petit écran 
 
-Un petit écran ST7789 est relié en mode SPI comme le capteur CC1101
+Beaucoup de fils à relier ; pour l'écran Un petit écran ST7789 est relié en mode SPI comme le capteur CC1101
+
+* PIN_PLUS 2  ATTENTION ajouter un fil vers la broche 3.3V pour le capteur (rouge)
+* TFT_SCLK   3 ATTENTION ajouter un fil vers la broche 13 pour le capteur (vert)
+* TFT_MOSI   4 ATTENTION ajouter un fil vers la broche 11 pour le capteur (jaune)
+* TFT_RST    5  
+* TFT_DC   6
+* TFT_CS 7
+* PIN_BL 8
 
 <img width="382" height="482" alt="image" src="https://github.com/user-attachments/assets/5c33f641-76b8-4232-af5b-b4654e6f7662" />
 
+[CODE](https://github.com/arnaudrco/exemples/tree/main/board-cc1101-init)
 
 # montage sur écran 
 
