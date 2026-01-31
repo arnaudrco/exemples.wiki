@@ -10,7 +10,7 @@ Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles re
 
 # RegenPile
 
-un boitier bien mystérieux
+un boitier bien mystérieux pour les piles AA ou AAA
 
 <img width="408" height="588" alt="image" src="https://github.com/user-attachments/assets/73e28e5f-0d06-426c-aa4e-059886efa182" />
 
