@@ -15,3 +15,35 @@ https://github.com/arnaudrco/exemples/blob/main/WebRadio_ESP32_2432S028R_P.zip
 
 
 <img width="493" height="317" alt="image" src="https://github.com/user-attachments/assets/657ab3cf-1375-4c01-a3fb-20fef5d4b56a" />
+
+
+## câblage  
+
+Les interfaces I2S sont nombreuses 
+
+<img width="372" height="406" alt="image" src="https://github.com/user-attachments/assets/e191d93b-4513-40eb-9f97-53a2fd038774" />
+
+les fils relient les broches 17, 22
+
+<img width="126" height="215" alt="image" src="https://github.com/user-attachments/assets/d48bbae0-a772-4177-993e-11ae23aff698" />
+
+
+<img width="498" height="294" alt="image" src="https://github.com/user-attachments/assets/6717ae3a-bf4e-4749-91aa-b38bb39a8678" />
+
+arrière de la carte
+
+<img width="451" height="769" alt="image" src="https://github.com/user-attachments/assets/82d08937-835d-4367-88d0-eb2fdbb8e58e" />
+
+## câblage par le connecteur d'extension
+
+la carte est livrée avec un cable
+
+<img width="52" height="181" alt="image" src="https://github.com/user-attachments/assets/482280c2-6a08-4b24-85cc-1610d35fd007" />
+
+alimentation de la carte jack par le connecteur d'extension
+
+<img width="649" height="451" alt="image" src="https://github.com/user-attachments/assets/1ce6dcc3-d252-4e1e-9fd7-af20e0305eb0" />
+
+de même pour GPOI 27
+
+<img width="649" height="451" alt="image" src="https://github.com/user-attachments/assets/55ffc53f-a51d-4ea4-b25b-68d930aa07df" />
