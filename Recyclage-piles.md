@@ -14,15 +14,17 @@ un boitier bien mystérieux
 
 <img width="408" height="588" alt="image" src="https://github.com/user-attachments/assets/73e28e5f-0d06-426c-aa4e-059886efa182" />
 
-voilà de quoi économiser des piles 
-
-<img width="258" height="311" alt="image" src="https://github.com/user-attachments/assets/fd8257df-1765-4f9f-9896-f2461d8be309" />
-
 Plein de modèles de piles sont ainsi recharger depuis les piles boutons aux piles 9V. Un boitier pour recharger est possible tous ces modèles .. avec deux écrous longs 
 
 <img width="721" height="463" alt="image" src="https://github.com/user-attachments/assets/c1d0dbeb-5209-440e-8add-cc455c480b54" />
 
-chargeur de pile à courant continu, projet REGENPILE Anumby
+## chargeur de pile à courant continu
+
+voilà de quoi économiser bien des piles 
+
+<img width="258" height="311" alt="image" src="https://github.com/user-attachments/assets/fd8257df-1765-4f9f-9896-f2461d8be309" />
+
+projet REGENPILE Anumby
 
 Projet de fabrication à très bas coût d’une carte électronique universelle pour recharger les piles alcalines non rechargeables, tout format ! Eh oui ! elles se rechargent très bien une bonne poignée de fois. Le coût de revient de ce chargeur est de 4 € avec affichage et réglage de la tension voulue, et est compatible avec toutes les piles 1.5V rondes ou plates (genre LR44 ou CR2032), y compris les piles 9V et 12V.
 
