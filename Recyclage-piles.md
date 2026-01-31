@@ -10,6 +10,12 @@ Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles re
 
 # RegenPile
 
+un boitier bien mystérieux
+
+<img width="408" height="588" alt="image" src="https://github.com/user-attachments/assets/73e28e5f-0d06-426c-aa4e-059886efa182" />
+
+voilà de quoi économiser des piles 
+
 <img width="258" height="311" alt="image" src="https://github.com/user-attachments/assets/fd8257df-1765-4f9f-9896-f2461d8be309" />
 
 chargeur de pile à courant continu, projet REGENPILE Anumby
