@@ -92,7 +92,6 @@ Faire un guide de réparation est complexe. Je devais expliquer des systèmes co
 * [https://github.com/arnaudrco/exemples/wiki/Cuisson Cuisson]
 * [https://github.com/arnaudrco/exemples/wiki/BBQ Cuisson BBQ]
 * [https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on Caméléon]
-* [https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables Chargeur-de-piles-jetables]
 * [https://github.com/arnaudrco/exemples/wiki/Drone Drone]
 * [https://github.com/arnaudrco/exemples/wiki/Eolienne Eolienne]
 * [https://github.com/arnaudrco/exemples/wiki/Escape-Game Escape-Game]
