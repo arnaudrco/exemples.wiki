@@ -11,10 +11,6 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-HP-auto)
 
-# [Webradio-avec-affichage](https://github.com/arnaudrco/exemples/wiki/Webradio-avec-affichage)
-
-version plus complexe à monter ; un afficheur tactile pour changer de station !
-
 ## prototype avec un s3 "super mini"
 
 J'ai ajouté le fichier d'initialisation [platformio](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio). Pour avoir un modèle plus solide, je conseille de souder directement "esp" et "jack" ensemble ; fil bleu a ajouter pour avoir la masse ( GND sur esp et broche AGND sur jack ) et c'est tout. La compilation est extrêmement rapide avec PlatformIO. 
