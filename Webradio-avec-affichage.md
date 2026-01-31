@@ -51,3 +51,8 @@ alimentation de la carte jack par le connecteur d'extension
 de même pour GPOI 27
 
 <img width="649" height="451" alt="image" src="https://github.com/user-attachments/assets/55ffc53f-a51d-4ea4-b25b-68d930aa07df" />
+
+## montage de l'interface jack ou HP
+
+<img width="460" height="270" alt="image" src="https://github.com/user-attachments/assets/f9488290-c2d2-4169-bfdc-c1dd36e5aee7" />
+
