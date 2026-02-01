@@ -28,6 +28,10 @@ je pensais que l'on pourrait découper un petit bloc de polystyrène avec un cut
  je ne sais si c'st une bonne idée.
 À samedi"
 
+# Matériel nécessaire
+
+<img width="756" height="669" alt="image" src="https://github.com/user-attachments/assets/86dabea8-c2e7-469f-ac8b-d3f594e7a14b" />
+
 matériel pour la lampe : une batterie "18650" et un module adaptateur de tension pour les LEDs
 
 <img width="241" height="274" alt="image" src="https://github.com/user-attachments/assets/389841e7-ee3d-4309-85fb-b13d1cd12a9d" />
