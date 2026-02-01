@@ -75,3 +75,9 @@ SOurce https://github.com/martin-ger/esp32_nat_router
     ap = network.WLAN(network.AP_IF)
     ap.active(True)
     ap.config(essid=ssid, password=password)
+
+# fonctionnement
+
+programme minimum en C
+
+<img width="863" height="527" alt="image" src="https://github.com/user-attachments/assets/4901d3b3-87c0-42a0-8695-1da7e9da146b" />
