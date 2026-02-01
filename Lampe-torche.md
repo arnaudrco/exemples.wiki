@@ -6,7 +6,7 @@ La lampe torche est difficile à réparer ; les vieilles batteries ne se trouven
 
 # messages 
 
-Une lampe torche ne fonctionnait plus depuis longtemps ; Thierry ne veut pas jeter et elle servait pour aller à la cave ; c'est parti !
+Une lampe torche ne fonctionnait plus depuis longtemps ; Thierry ne veut pas jeter et elle servait pour aller à la cave ; c'est parti : Thierry essaye une alimentation réglable pour tester une LED !
  
 <img width="230" height="289" alt="image" src="https://github.com/user-attachments/assets/5790e284-fc6e-4aa9-a9c7-61105e5a7fda" />
 
