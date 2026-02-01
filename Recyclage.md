@@ -60,7 +60,7 @@ Que de beaux meubles en bois sont détruits ; pourtant le bois est facile à tra
 
 # [recyclable-pc](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#recyclable-pc)
 
-Le site est participatif ; pour ajouter des ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+Le site est participatif ; pour ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 
 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
