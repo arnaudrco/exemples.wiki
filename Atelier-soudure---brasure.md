@@ -4,8 +4,7 @@
 
 # plaque chauffante
 
-<img width="244" height="173" alt="image" src="https://github.com/user-attachments/assets/d1b280af-7690-4ed3-9f23-278159d60d60" />
-
+<img width="267" height="169" alt="image" src="https://github.com/user-attachments/assets/c43aaddf-7fb0-4c79-929e-b853db674a72" />
 
 https://www.repaircafe-orsay.org/blog/
 
