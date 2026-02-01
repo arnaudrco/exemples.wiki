@@ -8,6 +8,10 @@ matériel pour la lampe : une batterie "18650" et un module adaptateur de tensio
 
 <img width="241" height="274" alt="image" src="https://github.com/user-attachments/assets/389841e7-ee3d-4309-85fb-b13d1cd12a9d" />
 
+# avoir un éclairage LED puissant
+
+pour le cercle central : j'ai des LEDs avec une lentille de focalisation intégrée : pas mal ?
+
 <img width="736" height="645" alt="image" src="https://github.com/user-attachments/assets/8471a27c-74b8-47a1-beef-2d813090e5b3" />
 
 
