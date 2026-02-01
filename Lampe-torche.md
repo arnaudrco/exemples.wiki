@@ -6,8 +6,10 @@ La lampe torche est difficile à réparer ; les vieilles batteries ne se trouven
 
 # messages 
 
-Une lampe torche ne fonctionnait plus depuis longtemps ; Thierry ne veut pas jeter et elle servait pour aller à la cave ; c'est bien !
+Une lampe torche ne fonctionnait plus depuis longtemps ; Thierry ne veut pas jeter et elle servait pour aller à la cave ; c'est parti !
  
+<img width="230" height="289" alt="image" src="https://github.com/user-attachments/assets/5790e284-fc6e-4aa9-a9c7-61105e5a7fda" />
+
 "Bonjour
 Je passerai samedi prochain avec l'engin.
 Ce qui m'intéresse, si possible, C'est que la lampe fonctionne pour que je puisse à l'occasion éclairer ma cave non électrifiée.
