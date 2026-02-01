@@ -2,11 +2,8 @@
 
 Les réparations ne sont pas toujours possibles ; l'alimentation d'une lampe torche par des vieilles batteries au Nickel maintenant introuvable ? Je peux refaire une nouvelle alimentation encore plus performante que l'ancienne
 
-<img width="246" height="247" alt="image" src="https://github.com/user-attachments/assets/b0daefc3-0c4c-4ce9-813d-5768fd4a58db" />
+# [recycler une torche](https://github.com/arnaudrco/exemples/wiki/Lampe-torche)
 
-matériel pour la lampe : une batterie "18650" et un module adaptateur de tension pour les LEDs
-
-<img width="241" height="274" alt="image" src="https://github.com/user-attachments/assets/389841e7-ee3d-4309-85fb-b13d1cd12a9d" />
 # récupération de composants
 
 plateau pour dessouder
