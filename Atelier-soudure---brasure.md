@@ -2,6 +2,18 @@
 
 # [soudure micro circuit](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-circuits)
 
+# plaque chauffante
+
+<img width="244" height="173" alt="image" src="https://github.com/user-attachments/assets/d1b280af-7690-4ed3-9f23-278159d60d60" />
+
+
+https://www.repaircafe-orsay.org/blog/
+
+<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/f5af6980-4f52-4a03-8217-c18501ad5926" />
+
+lorsque plusieurs micro composants (cms) sont très proches ou pour des plaques de composants le fer ou la soufflette à air chaud sont inneficaces ; plaque chauffante pour dessouder les composants ; très facile d'emploi
+
+
 # Boite métallique 
 
 réparation pour Audiberti
