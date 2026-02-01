@@ -4,9 +4,7 @@ Un répéteur WiFi est très pratique si la portée du réseau est insuffisante.
 
 ![image](https://user-images.githubusercontent.com/90700891/191966655-70a8e538-7023-45b7-bb46-88dfedeb648d.png)
 
-Amusez vous à réaliser un répéteur WiFi à base esp testé ici en ligne de commande sur l’interface arduino 
-
-http://destroyedlolo.info/ESP/RepeteurWiFi/
+Amusez vous à réaliser un répéteur WiFi à base esp 
 
 sur une page web  https://github.com/martin-ger/esp32_nat_router
 
