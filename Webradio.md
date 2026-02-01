@@ -13,11 +13,21 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 ## prototype avec un s3 "super mini"
 
+version prise audio "jack"
+
 J'ai ajouté le fichier d'initialisation [platformio](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio). Pour avoir un modèle plus solide, je conseille de souder directement "esp" et "jack" ensemble ; fil bleu a ajouter pour avoir la masse ( GND sur esp et broche AGND sur jack ) et c'est tout. La compilation est extrêmement rapide avec PlatformIO. 
 
 <img width="507" height="517" alt="image" src="https://github.com/user-attachments/assets/125ee7ed-44e4-49f4-9122-ed5acf1e9d78" />
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-auto)
+
+## prototype avec un s3 "zero"
+
+version HP
+
+<img width="653" height="674" alt="image" src="https://github.com/user-attachments/assets/6c316902-099f-446e-859f-9a2b2c91b297" />
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-HP-auto)
 
 # Recevoir la radio par internet
 
