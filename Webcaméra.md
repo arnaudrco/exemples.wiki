@@ -4,6 +4,11 @@ avoir une caméra embarquée ? j'avais réalisé des montages esp-cam ; essai av
 
 # serveur WIFI avec caméra
 
+le montage 
+
+<img width="846" height="380" alt="image" src="https://github.com/user-attachments/assets/7eeaa492-e6cf-4705-b4a5-02f26d603e88" />
+
+
 [mode d'emploi constructeur freenove](https://docs.freenove.com/projects/fnk0060/en/latest/fnk0060/codes/Python/30_Camera_Web_Server.html)
 
 <img width="745" height="458" alt="image" src="https://github.com/user-attachments/assets/7a1391de-e009-4a15-9828-604eb1aad0ba" />
