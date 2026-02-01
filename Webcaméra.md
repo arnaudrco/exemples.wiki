@@ -27,9 +27,6 @@ il existe des montages très simples
 
 <img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/976435f6-f552-434b-9052-46800280ec32" />
 
-
-[code](https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes/15.1_Camera_WebServer) 
-
 ### installation camera et afficheur st7789
 
 <img width="557" height="845" alt="image" src="https://github.com/user-attachments/assets/8c963305-162e-40c1-80ac-d40b9941e18b" />
@@ -82,6 +79,8 @@ un module 7789 est installé
 
 <img width="408" height="121" alt="image" src="https://github.com/user-attachments/assets/4c287267-34e7-47b6-8119-c57e18071590" />
 
+
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes/15.1_Camera_WebServer) 
 
 # [caméra thermique](https://github.com/arnaudrco/exemples/wiki/Camera-thermique)
 
