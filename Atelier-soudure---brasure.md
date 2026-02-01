@@ -11,7 +11,7 @@ https://www.repaircafe-orsay.org/blog/
 
 <img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/f5af6980-4f52-4a03-8217-c18501ad5926" />
 
-lorsque plusieurs micro composants (cms) sont très proches ou pour des plaques de composants le fer ou la soufflette à air chaud sont inneficaces ; plaque chauffante pour dessouder les composants ; très facile d'emploi
+lorsque plusieurs micro composants (cms) sont très proches ou pour des plaques de composants le fer ou la soufflette à air chaud sont ineficaces ; plaque chauffante pour dessouder les composants ; très facile d'emploi
 
 
 # Boite métallique 
