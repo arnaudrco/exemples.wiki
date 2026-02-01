@@ -4,12 +4,11 @@ avoir une caméra embarquée ? j'avais réalisé des montages esp-cam ; essai av
 
 # serveur WIFI avec caméra
 
-Le serveur WIFI avec caméra installée sur un esp32s3 ; Image prise avec la caméra (OV2640)
+Le serveur WIFI avec caméra installée sur un esp32s3 ; Image prise avec la caméra (OV2640) 
 
 <img width="644" height="620" alt="image" src="https://github.com/user-attachments/assets/07fab3d1-30a2-4a97-8ce8-db4fa39cdba4" />
 
-
-le montage 
+montage sans soudure
 
 <img width="846" height="380" alt="image" src="https://github.com/user-attachments/assets/7eeaa492-e6cf-4705-b4a5-02f26d603e88" />
 
