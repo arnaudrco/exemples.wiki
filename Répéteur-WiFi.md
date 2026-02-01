@@ -6,9 +6,7 @@ Un répéteur WiFi est très pratique si la portée du réseau est insuffisante.
 
 ### Flashing Instructions
 
-Go to esp32_nat_router project directory and use the prebuild binary artifacts from the `firmware_*` directories.
-
-For ESP32:
+ESP32:
 
 ```bash
 esptool.py --chip esp32 \
@@ -19,7 +17,7 @@ esptool.py --chip esp32 \
 0x10000 firmware_esp32/esp32_nat_router.bin
 ```
 
-For ESP32-C2:
+ESP32-C2:
 
 ```bash
 esptool.py --chip esp32c2 \
@@ -30,7 +28,7 @@ esptool.py --chip esp32c2 \
 0x10000 firmware_esp32c2/esp32_nat_router.bin
 ```
 
-For ESP32-C3:
+ESP32-C3:
 
 ```bash
 esptool.py --chip esp32c3 \
@@ -41,7 +39,7 @@ esptool.py --chip esp32c3 \
 0x10000 firmware_esp32c3/esp32_nat_router.bin
 ```
 
-For ESP32-S3:
+ESP32-S3:
 
 ```bash
 esptool.py --chip esp32s3 \
@@ -51,8 +49,6 @@ esptool.py --chip esp32s3 \
 0x8000 firmware_esp32s3/partition-table.bin \
 0x10000 firmware_esp32s3/esp32_nat_router.bin
 ```
-
-    esptool.py --chip esp32c2 --before default_reset --after hard_reset write_flash -z --flash_size detect 0x0 firmware_esp32c2/bootloader.bin 0x8000 firmware_esp32c2/partition-table.bin 0x10000 firmware_esp32c2/esp32_nat_router.bin
 
 Pour réaliser un répéteur du réseau "NUMERICABLE-63"
 
