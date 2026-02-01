@@ -4,6 +4,30 @@ La lampe torche est difficile à réparer ; les vieilles batteries ne se trouven
 
 <img width="246" height="247" alt="image" src="https://github.com/user-attachments/assets/b0daefc3-0c4c-4ce9-813d-5768fd4a58db" />
 
+# messages 
+
+Une lampe torche ne fonctionnait plus depuis longtemps ; Thierry ne veut pas jeter et elle servait pour aller à la cave ; c'est bien !
+ 
+"Bonjour
+Je passerai samedi prochain avec l'engin.
+Ce qui m'intéresse, si possible, C'est que la lampe fonctionne pour que je puisse à l'occasion éclairer ma cave non électrifiée.
+Si on peut trouver une solution "moderne" et durable pour la réparer, je suis partant.
+Je n'exige pas une restauration à l'identique de l'objet.
+Les dimensions des batteries sont 65x44x35 (mm)
+Je suppose que le casier est un poil plus grand
+44 pour 2 batteries de 22 accolées
+65mm est la longueur
+Il faudra trouver un moyen de caler une (ou des) batterie cylindrique dans un casier rectangulaire.
+Bonne semaine et à samedi."
+
+Réponse : "la première étape va être de vérifier les LEDs en court-circuit pour avoir un éclairage ; j'ai une série de LEDs blanches, joli travail de soudure en perspective Thierry ; pour le casier, les éléments Lithium 18650 font 65x18 donc rentrent si on les soudent "
+
+"Au moins, on a une chance de s'amuser un peu.
+Pour le casier à batterie, 
+je pensais que l'on pourrait découper un petit bloc de polystyrène avec un cutter,
+ je ne sais si c'st une bonne idée.
+À samedi"
+
 matériel pour la lampe : une batterie "18650" et un module adaptateur de tension pour les LEDs
 
 <img width="241" height="274" alt="image" src="https://github.com/user-attachments/assets/389841e7-ee3d-4309-85fb-b13d1cd12a9d" />
