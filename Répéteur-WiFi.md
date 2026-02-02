@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Un répéteur WiFi est très pratique si la portée du réseau est insuffisante.
+Un répéteur WiFi est très pratique si la portée du réseau est insuffisante. Les modèles commerciaux sont souvent peu pratiques et peu évolutifs. L'accès de ma box était en panne : les appareils accèdent à un galet wifi de dépannage sans changer tous les accès ; très économique aussi : il suffit d'un petit contrôleur 
 
 ## installation
 
