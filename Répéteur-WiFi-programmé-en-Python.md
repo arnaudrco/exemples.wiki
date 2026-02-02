@@ -1,14 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Un répéteur WiFi est très pratique si la portée du réseau est insuffisante.
+Un répéteur WiFi est très pratique si la portée du réseau est insuffisante. C'est un ancien montage ; il marche toujours et permet de s'initier aux réseaux ; la [dernière version](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi) est très bien 
 
 ![image](https://user-images.githubusercontent.com/90700891/191966655-70a8e538-7023-45b7-bb46-88dfedeb648d.png)
-
-Amusez vous à réaliser un répéteur WiFi à base esp 
-
-sur une page web  https://github.com/martin-ger/esp32_nat_router
-
-en microPython https://www.raspberryme.com/micropython-point-dacces-esp32-esp8266-ap/
 
 # Avec l'interface arduino
 
