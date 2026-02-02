@@ -10,7 +10,7 @@ Nous avons créé un routeur avec un SSID test
 
 ![image](https://user-images.githubusercontent.com/90700891/191842493-8dc02faf-ac83-42c6-ad4e-72aa4c6bfed9.png)
 
-Nous prenons un esp neuf préprogrammé en usine en langage [LUA](https://fr.wikipedia.org/wiki/NodeMCU) et branché sur une prise USB et nous rentrons les commandes en dialoguant avec l'interface arduino/ L'interface est un interpréteur de commande qui retourne à chaque appui sur la touche entrée CMD>
+Nous prenons un esp neuf préprogrammé en usine en langage LUA et branché sur une prise USB et nous rentrons les commandes en dialoguant avec l'interface arduino/ L'interface est un interpréteur de commande qui retourne à chaque appui sur la touche entrée CMD>
 
 CMD>set ssid réseau_de_la_maison
 
@@ -26,6 +26,7 @@ CMD>save
 
 CMD>reset
 
+Pour LUA lire https://fr.wikipedia.org/wiki/NodeMCU
 
 # Avec une interface web
 
