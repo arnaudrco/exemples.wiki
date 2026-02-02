@@ -4,9 +4,23 @@ Un répéteur WiFi est très pratique si la portée du réseau est insuffisante.
 
 ![image](https://user-images.githubusercontent.com/90700891/191966655-70a8e538-7023-45b7-bb46-88dfedeb648d.png)
 
-# Avec l'interface arduino
+# en Python
 
-Nous avons créé un routeur avec un SSID test
+Nous allons utiliser le micro-programme MicroPython avec le tuto disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+
+Amusez vous à programmer en MicroPython sur un esp. Le mot de passe du point d'accès créé est :
+
+![image](https://user-images.githubusercontent.com/90700891/191968064-d57f9428-5011-4a0b-97d0-a40a978e146a.png)
+
+code disponible [ici](https://github.com/arnaudrco/exemples/blob/main/boot.py)
+
+<img width="527" height="571" alt="image" src="https://github.com/user-attachments/assets/c538b1b4-2eda-4964-b7bf-be76f66aef3b" />
+
+Référence https://fr.wikipedia.org/wiki/NodeMCU
+
+# Avec l'interface arduino 
+
+Les premiers esp avait une interface LUA. Nous avons créé un routeur avec un SSID test
 
 ![image](https://user-images.githubusercontent.com/90700891/191842493-8dc02faf-ac83-42c6-ad4e-72aa4c6bfed9.png)
 
@@ -26,8 +40,6 @@ CMD>save
 
 CMD>reset
 
-Pour LUA lire https://fr.wikipedia.org/wiki/NodeMCU
-
 # Avec une interface web
 
 Amusez vous à créer une interface web pour paramétrer votre routeur directement sur une page internet ! Les fichiers pour le module esp32 ou esp32-C3 sont disponibles sur https://github.com/martin-ger/esp32_nat_router/tree/master/build. J'ai testé https://github.com/arnaudrco/exemples/blob/main/esp32_nat_router-master.zip. Après décompression du zip, sous Linux et en me plaçant dans le répertoire build, j'utilise esptool.py :
@@ -44,15 +56,6 @@ Le module esp devient alors un site internet avec une page web pour paramétrer 
 
 voila, votre répéteur est créé !
 
-# en Python
-
-Nous allons utiliser le micro-programme MicroPython avec le tuto disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki)
-
-Amusez vous à programmer en MicroPython sur un esp. Le mot de passe du point d'accès créé est :
-
-![image](https://user-images.githubusercontent.com/90700891/191968064-d57f9428-5011-4a0b-97d0-a40a978e146a.png)
-
-code disponible [ici](https://github.com/arnaudrco/exemples/blob/main/boot.py)
 
 
 1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
@@ -74,7 +77,7 @@ Pages connexes :
 * [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
 * [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 * [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
-* [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/Capture d’écran du 2026-02-02 10-34-53wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 * [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 * [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
