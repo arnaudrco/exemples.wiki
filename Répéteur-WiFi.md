@@ -91,6 +91,11 @@ programme minimum en C
 
 [version Python](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
 
+# avec prise ethernet
+
+<img width="662" height="272" alt="image" src="https://github.com/user-attachments/assets/1ce09702-c7cc-46bd-af19-dcbf446e79ec" />
+
+https://mischianti.org/esp32-ethernet-enc28j60-with-plain-http-and-ssl-https/
 
 1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 1. [Lampe connectée](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
