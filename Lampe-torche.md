@@ -4,6 +4,16 @@ La lampe torche est difficile à réparer ; les vieilles batteries ne se trouven
 
 <img width="246" height="247" alt="image" src="https://github.com/user-attachments/assets/b0daefc3-0c4c-4ce9-813d-5768fd4a58db" />
 
+lampe torche ouverte
+
+<img width="709" height="640" alt="image" src="https://github.com/user-attachments/assets/ce7842db-a7f6-4fcd-a74c-4e19ac261580" />
+
+Thierry a commencé un schéma du LUMITORCHE avec 12+6 LEDs don 12 en périphérie et certaines en court circuit.
+
+<img width="514" height="454" alt="image" src="https://github.com/user-attachments/assets/bca2ab99-e70c-4f0f-81cc-a9d117167486" />
+
+Nous pouvons mettre 6 LEDs plus puissantes au centre ; les batteries cylindriques sont de la récup PC : elles sont dejà soudées ensemble et donne une batterie de 4 A heure!
+
 # messages 
 
 Une lampe torche ne fonctionnait plus depuis longtemps ; Thierry ne veut pas jeter et elle servait pour aller à la cave ; c'est parti : Thierry essaye une alimentation réglable pour tester une LED !
