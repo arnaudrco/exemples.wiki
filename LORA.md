@@ -86,3 +86,11 @@ leurs données, le réseau LoRa étant quasi-transparent
 * Pour l’interconnexion longue distance, une antenne à plus fort gain, de type directive (Yagi ou panneau), sera plus adaptée afin de concentrer l’énergie dans une direction précise.
 
 https://www.la-resilience.fr/2025/09/meshtastic-usages-avances-3-4/
+
+## outils Rtl-sdr
+
+
+
+<img width="756" height="349" alt="image" src="https://github.com/user-attachments/assets/1989e289-755f-400b-8075-e5c496af3c5f" />
+
+à lire sur https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr
