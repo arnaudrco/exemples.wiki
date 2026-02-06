@@ -98,6 +98,11 @@ programme minimum en C
 
 <img width="662" height="272" alt="image" src="https://github.com/user-attachments/assets/1ce09702-c7cc-46bd-af19-dcbf446e79ec" />
 
+avec un arduino
+
+<img width="286" height="176" alt="image" src="https://github.com/user-attachments/assets/0bc4a6d2-7c68-4215-aef9-0415c49b696d" />
+
+
 https://mischianti.org/esp32-ethernet-enc28j60-with-plain-http-and-ssl-https/
 
 1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
