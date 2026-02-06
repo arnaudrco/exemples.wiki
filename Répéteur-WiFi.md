@@ -4,6 +4,9 @@ Un répéteur WiFi est très pratique si la portée du réseau est insuffisante.
 
 <img width="515" height="723" alt="image" src="https://github.com/user-attachments/assets/4148683a-148f-4354-902c-b38106bf8479" />
 
+# répéteur monté dans un lego
+
+<img width="412" height="607" alt="image" src="https://github.com/user-attachments/assets/323ff1a1-7453-4849-848f-0fba9ff32ac5" />
 
 ## installation
 
