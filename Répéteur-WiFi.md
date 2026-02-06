@@ -100,8 +100,7 @@ programme minimum en C
 
 avec un arduino
 
-<img width="286" height="176" alt="image" src="https://github.com/user-attachments/assets/0bc4a6d2-7c68-4215-aef9-0415c49b696d" />
-
+<img width="281" height="500" alt="image" src="https://github.com/user-attachments/assets/22280be6-6383-4866-800a-b781930bada8" />
 
 https://mischianti.org/esp32-ethernet-enc28j60-with-plain-http-and-ssl-https/
 
