@@ -2,16 +2,16 @@
 
 # Panne par effet pop corn
 
-L'humidité abime les composants 
+L'humidité abime les composants ; niveaux MSL 
 
-* MSL 1 : Durée de vie illimitée au sol à ≤30°C/85% RH. Pas d'emballage sec nécessaire.
-*     MSL 2 : Un an de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis si cette durée est dépassée.
-*     MSL 2a : 4 semaines de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis si cette durée est dépassée.
-*     MSL 3 : 168 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
-*     MSL 4 : 72 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
-*     MSL 5 : 48 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
-*     MSL 5a : 24 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
-*     MSL 6 : Cuisson obligatoire avant utilisation. Emballage sec requis.
+* 1 : Durée de vie illimitée au sol à ≤30°C/85% RH. Pas d'emballage sec nécessaire.
+* 2 : Un an de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis si cette durée est dépassée.
+MSL 2a : 4 semaines de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis si cette durée est dépassée.
+MSL 3 : 168 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
+MSL 4 : 72 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
+MSL 5 : 48 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
+MSL 5a : 24 heures de durée de vie au sol à ≤30°C/60% RH. Emballage sec requis.
+MSL 6 : Cuisson obligatoire avant utilisation. Emballage sec requis.
 
 
 J'ai soudé un paquet de composants avec différentes classifications MSL, et en général, sauf si c'est quelque chose qui doit être cuit avant le montage, c'est pas un gros problème.
