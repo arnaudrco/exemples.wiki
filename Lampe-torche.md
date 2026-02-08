@@ -4,6 +4,11 @@ La lampe torche est difficile à réparer ; les vieilles batteries ne se trouven
 
 <img width="246" height="247" alt="image" src="https://github.com/user-attachments/assets/b0daefc3-0c4c-4ce9-813d-5768fd4a58db" />
 
+montage des LEDs
+
+<img width="379" height="347" alt="image" src="https://github.com/user-attachments/assets/d04801ac-fba7-4be7-af6a-62bed3f1bce1" />
+
+
 lampe torche ouverte
 
 <img width="709" height="640" alt="image" src="https://github.com/user-attachments/assets/ce7842db-a7f6-4fcd-a74c-4e19ac261580" />
