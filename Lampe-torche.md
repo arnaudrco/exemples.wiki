@@ -1,12 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-La lampe torche est difficile à réparer ; les vieilles batteries ne se trouvent plus et les diodes LED sont en court-circuit. Heureusement, nous avons des outils. Avec une plaque spéciale pour dessouder, Thierry a pu retirer les LEDs défectueuses pour les remplacer. Après le circuit de recharge sera à adapter pour une batterie de recyclage. Zéro plastique !
+La lampe torche est difficile à réparer ; les vieilles batteries ne se trouvent plus et les diodes LED sont en court-circuit. Heureusement, nous avons des outils. Avec une plaque spéciale pour dessouder, Thierry a pu retirer les LEDs défectueuses pour les remplacer. Après le circuit de recharge sera à adapter pour une batterie de recyclage. Zéro plastique jeté !
 
 <img width="246" height="247" alt="image" src="https://github.com/user-attachments/assets/b0daefc3-0c4c-4ce9-813d-5768fd4a58db" />
 
 # Les étapes de la réparation
 
-montage des LEDs
+La réparation n'est pas finie ; avec Thierry nous prenons des photos en cours de réparation ; ici le montage des LEDs
 
 <img width="379" height="347" alt="image" src="https://github.com/user-attachments/assets/d04801ac-fba7-4be7-af6a-62bed3f1bce1" />
 
