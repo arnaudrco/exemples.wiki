@@ -68,6 +68,10 @@ https://www.repaircafe-orsay.org/reparer-pour-donner/
 
 Le système de charge d'origine utilise une simple capacité et un redresseur par diode ; à vide la tension est de 220 V ; je propose un limiteur de tension ajustable (tl431)
 
+<img width="521" height="416" alt="image" src="https://github.com/user-attachments/assets/969c5413-d786-4801-b1a6-2d7bc9e6918b" />
+
+si nous voulons avoir d'autres tensions : pont de résistances à ajouter
+
 <img width="643" height="362" alt="image" src="https://github.com/user-attachments/assets/982e37d8-5a3c-49c7-a5f0-36fc787bd0f0" />
 
 * [alimentation](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#modifier-le-voltage-dune-alimentation) 
