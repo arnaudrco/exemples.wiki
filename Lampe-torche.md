@@ -73,7 +73,7 @@ Le système de charge d'origine de Thierry utilise une simple capacité et un re
 
 ## régulateur 2.5 V
 
-C'est un circuit magique ; il dissipe 0.3 W ; il peut se régler sur toutes les tensions ! si nous le branchons sur une résitance en court circuitant la porte d'entrée (gate) , c'est une régulateur 2.5 V
+C'est un circuit magique ; il dissipe 0.3 W ; il peut se régler sur toutes les tensions ! si nous le branchons sur une résitance en court circuitant la porte d'entrée (référence de tension) , c'est une régulateur 2.5 V
 
 <img width="521" height="416" alt="image" src="https://github.com/user-attachments/assets/969c5413-d786-4801-b1a6-2d7bc9e6918b" />
 
