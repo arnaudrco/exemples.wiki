@@ -68,11 +68,25 @@ https://www.repaircafe-orsay.org/reparer-pour-donner/
 
 Le système de charge d'origine utilise une simple capacité et un redresseur par diode ; à vide la tension est de 220 V ; je propose un limiteur de tension ajustable (tl431)
 
+## régulateur 
+
+<img width="492" height="180" alt="image" src="https://github.com/user-attachments/assets/8cb04a83-91fc-4e1e-b404-7ac7f156987f" />
+
+## régulateur 2.5 V
+
+
 <img width="521" height="416" alt="image" src="https://github.com/user-attachments/assets/969c5413-d786-4801-b1a6-2d7bc9e6918b" />
+
+## régulateur 5 V
 
 si nous voulons avoir d'autres tensions : pont de résistances à ajouter
 
 <img width="643" height="362" alt="image" src="https://github.com/user-attachments/assets/982e37d8-5a3c-49c7-a5f0-36fc787bd0f0" />
+
+Une Zener programmable en tension. Le système de charge d'origine de Thierry utilise une simple capacité et un redresseur par diode ; à vide la tension est de plus de 300 V ; je propose un limiteur de tension ajustable (tl431) avec R1 = 33 K et R2 = 56 K Ohms.
+
+<img width="509" height="487" alt="image" src="https://github.com/user-attachments/assets/3ecb8188-d672-4989-a142-d8a52b474162" />
+
 
 * [alimentation](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#modifier-le-voltage-dune-alimentation) 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
