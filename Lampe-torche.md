@@ -83,6 +83,10 @@ si nous voulons avoir d'autres tensions avec un pont de résistances
 
 <img width="643" height="362" alt="image" src="https://github.com/user-attachments/assets/982e37d8-5a3c-49c7-a5f0-36fc787bd0f0" />
 
+brochage
+
+<img width="449" height="194" alt="image" src="https://github.com/user-attachments/assets/66994c9c-1706-47b9-ac5a-8662eb692fd2" />
+
 Une Zener programmable en tension ; voici un limiteur de tension ajustable (tl431) avec R1 = 33 K et R2 = 56 K Ohms.
 
 <img width="509" height="487" alt="image" src="https://github.com/user-attachments/assets/3ecb8188-d672-4989-a142-d8a52b474162" />
