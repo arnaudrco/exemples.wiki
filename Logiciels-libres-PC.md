@@ -14,7 +14,11 @@ saisie vocale automatique www.textfromtospeech.com/fr/voice-to-text/
 
 <img width="377" height="285" alt="image" src="https://github.com/user-attachments/assets/94aa3582-3bc6-4dea-8d6c-e8de0fdb9a46" />
 
-## réf
+    flatpak install flathub net.mkiol.SpeechNote
+
+## dictée vocale via une application 
+
+source https://doc.ubuntu-fr.org/reconnaissance_vocale
 
 [Speech Note](https://flathub.org/apps/net.mkiol.SpeechNote), est une application qui permet de convertir ce que vous dictez en texte. Elle est présente dans les dépôts sous forme de [Flatpak](https://doc.ubuntu-fr.org/flatpak), vous pouvez l'installer via [logiciel](https://doc.ubuntu-fr.org/gnome-software).
     X voice : utilise une librairie ViaVoice d'IBM qui est payante.
