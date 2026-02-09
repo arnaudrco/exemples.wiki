@@ -100,3 +100,10 @@ https://www.la-resilience.fr/2025/09/meshtastic-usages-avances-3-4/
 <img width="756" height="349" alt="image" src="https://github.com/user-attachments/assets/1989e289-755f-400b-8075-e5c496af3c5f" />
 
 à lire sur https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr
+
+# tests
+
+https://valentin-saugnier.fr/article/bidouille/scanner-wifi-aprs-lora-ttgo-esp32/
+
+<img width="933" height="735" alt="image" src="https://github.com/user-attachments/assets/9a56ab11-172a-4e80-a439-1a4559a0ca58" />
+
