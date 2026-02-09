@@ -64,6 +64,13 @@ pour le cercle central : j'ai des LEDs avec une lentille de focalisation intégr
 
 https://www.repaircafe-orsay.org/reparer-pour-donner/
 
+# chargeur
+
+Le système de charge d'origine utilise une simple capacité et un redresseur par diode ; à vide la tension est de 220 V ; je propose un limiteur de tension ajustable (tl431)
+
+
+<img width="643" height="362" alt="image" src="https://github.com/user-attachments/assets/982e37d8-5a3c-49c7-a5f0-36fc787bd0f0" />
+
 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
