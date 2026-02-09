@@ -66,24 +66,24 @@ https://www.repaircafe-orsay.org/reparer-pour-donner/
 
 # chargeur
 
-Le système de charge d'origine utilise une simple capacité et un redresseur par diode ; à vide la tension est de 220 V ; je propose un limiteur de tension ajustable (tl431)
+Le système de charge d'origine de Thierry utilise une simple capacité et un redresseur par diode ; à vide la tension est de plus de 300 V ; il faut un limiteur de tension  (tl431)
 
-## régulateur 
 
 <img width="492" height="180" alt="image" src="https://github.com/user-attachments/assets/8cb04a83-91fc-4e1e-b404-7ac7f156987f" />
 
 ## régulateur 2.5 V
 
+C'est un circuit magique ; il dissipe 0.3 W ; il peut se régler sur toutes les tensions ! si nous le branchons sur une résitance en court circuitant la porte d'entrée (gate) , c'est une régulateur 2.5 V
 
 <img width="521" height="416" alt="image" src="https://github.com/user-attachments/assets/969c5413-d786-4801-b1a6-2d7bc9e6918b" />
 
-## régulateur 5 V
+## régulateur 4.2 V
 
-si nous voulons avoir d'autres tensions : pont de résistances à ajouter
+si nous voulons avoir d'autres tensions avec un pont de résistances 
 
 <img width="643" height="362" alt="image" src="https://github.com/user-attachments/assets/982e37d8-5a3c-49c7-a5f0-36fc787bd0f0" />
 
-Une Zener programmable en tension. Le système de charge d'origine de Thierry utilise une simple capacité et un redresseur par diode ; à vide la tension est de plus de 300 V ; je propose un limiteur de tension ajustable (tl431) avec R1 = 33 K et R2 = 56 K Ohms.
+Une Zener programmable en tension ; voici un limiteur de tension ajustable (tl431) avec R1 = 33 K et R2 = 56 K Ohms.
 
 <img width="509" height="487" alt="image" src="https://github.com/user-attachments/assets/3ecb8188-d672-4989-a142-d8a52b474162" />
 
