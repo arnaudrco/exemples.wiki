@@ -2,6 +2,28 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# saisie vocale 
+
+## en ligne
+
+saisie vocale automatique www.textfromtospeech.com/fr/voice-to-text/
+
+
+
+## Speech note
+
+<img width="377" height="285" alt="image" src="https://github.com/user-attachments/assets/94aa3582-3bc6-4dea-8d6c-e8de0fdb9a46" />
+
+## réf
+
+[Speech Note](https://flathub.org/apps/net.mkiol.SpeechNote), est une application qui permet de convertir ce que vous dictez en texte. Elle est présente dans les dépôts sous forme de [Flatpak](https://doc.ubuntu-fr.org/flatpak), vous pouvez l'installer via [logiciel](https://doc.ubuntu-fr.org/gnome-software).
+    X voice : utilise une librairie ViaVoice d'IBM qui est payante.
+    [Dragon Naturally Speaking](https://en.wikipedia.org/wiki/Dragon_NaturallySpeaking) : fonctionne [moyennement](http://appdb.winehq.org/appview.php?versionId=3227) sous Wine, il permet de dicter dans NotePad par exemple. Il peut aussi être utilisé grâce à l'interface [Platypus](http://thenerdshow.com/platypus.html).
+    [FreeSpeech](https://www.thenerdshow.com/freespeech.html) utilise les librairies [pocketsphinx](https://doc.ubuntu-fr.org/pocketsphinx).
+    [VOSK](https://alphacephei.com/vosk/) : [mode d'emploi pour transcrire un fichier audio](https://forge.chapril.org/tykayn/transcription) par Tykayn
+    [LinSTT](https://doc.linto.ai/#/services/linstt) : service Speech-To-Text de l'assistant vocal LinTO
+    [Handy](https://handy.computer/) est une application disponible en [appimage](https://doc.ubuntu-fr.org/appimage) multiplateforme qui utilise les bibliothèque Parakeet où Whisper .
+
 # Logiciel de navigation BRAVE
 
 <img width="297" height="134" alt="image" src="https://github.com/user-attachments/assets/6e9352ca-9e3d-4152-957d-02b651363218" />
