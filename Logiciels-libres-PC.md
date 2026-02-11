@@ -4,7 +4,11 @@
 
 # saisie vocale 
 
-En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents 
+En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents : openAI a entraîné un réseau de neurones artificiels, Whisper sous licence open-source. 
+
+https://github.com/openai/whisper
+
+
 
 ## en ligne
 
