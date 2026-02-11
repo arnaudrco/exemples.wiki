@@ -4,10 +4,11 @@
 
 # saisie vocale 
 
+En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents 
+
 ## en ligne
 
-saisie vocale automatique www.textfromtospeech.com/fr/voice-to-text/
-
+Pas convaincu par la saisie vocale automatique www.textfromtospeech.com/fr/voice-to-text/
 
 
 ## Speech note
