@@ -1,11 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-# antennes
-
-<img width="552" height="491" alt="image" src="https://github.com/user-attachments/assets/45231419-165d-49d9-8023-40e8808f909f" />
-
-https://wiki.mesh-idf.fr/fr/Antennes/Antennes
-
 # Création d'un point d'accès
 
 Gateway installé à Orsay
@@ -95,6 +89,10 @@ leurs données, le réseau LoRa étant quasi-transparent
 # références
 
 ## antennes
+
+<img width="552" height="491" alt="image" src="https://github.com/user-attachments/assets/45231419-165d-49d9-8023-40e8808f909f" />
+
+https://wiki.mesh-idf.fr/fr/Antennes/Antennes
 
 * Privilégier les antennes accordées : Les antennes large bande (dites “wideband”) sont rarement optimales. On privilégiera au contraire une antenne précisément accordée à la fréquence utilisée (868 MHz en Europe).
 * Tenir compte de l’environnement radio : En zone urbaine, les bruits électromagnétiques et la pollution radio liés au GSM (notamment autour de 900 MHz) peuvent réduire fortement les performances. Bien choisir son emplacement et éviter les zones saturées est primordial.
