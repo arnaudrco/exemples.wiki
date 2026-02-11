@@ -2,6 +2,8 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
+
 # saisie vocale 
 
 En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents : openAI a entraîné un réseau de neurones artificiels, Whisper sous licence open-source. 
