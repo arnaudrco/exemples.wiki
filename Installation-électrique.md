@@ -1,5 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Cablage Ethernet
+
+<img width="340" height="413" alt="image" src="https://github.com/user-attachments/assets/1f2bd2d0-bd8b-475e-b440-a16e40221538" />
+
+Plus de téléphone ! J'aimerai transformer les vieilles prises en un cablage Ethernet avec des plaques murales
+
+<img width="302" height="192" alt="image" src="https://github.com/user-attachments/assets/ca00aabf-f0dc-48e0-af48-cd5197d8018e" />
+
+
 # Mise à niveau d'installations électriques
 
 Il y a trois installations électriques très anciennes à refaire chez Olena. Installation électrique pour sous-sol 
