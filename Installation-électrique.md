@@ -18,6 +18,12 @@ la rallonge a 4 paires de brins torsadés
 
 <img width="593" height="450" alt="image" src="https://github.com/user-attachments/assets/7377b376-b301-4019-930f-aab4093d15e1" />
 
+il existe des connecteurs  RJ45 pour faire des fiches de terminaison Ethernet pour l'installation de prise Internet sans outil
+
+<img width="297" height="296" alt="image" src="https://github.com/user-attachments/assets/c04f6ccf-bbc0-4149-8bb1-50ea0d85084a" />
+
+
+
 # Mise à niveau d'installations électriques
 
 Il y a trois installations électriques très anciennes à refaire chez Olena. Installation électrique pour sous-sol 
