@@ -2,6 +2,8 @@
 
 # Cablage Ethernet
 
+J'aimerais avoir de belles prises ethernet !
+
 <img width="340" height="413" alt="image" src="https://github.com/user-attachments/assets/1f2bd2d0-bd8b-475e-b440-a16e40221538" />
 
 Plus de téléphone ! J'aimerai transformer les vieilles prises en un cablage Ethernet avec des plaques murales
