@@ -104,9 +104,6 @@ avec un arduino
 
 https://mischianti.org/esp32-ethernet-enc28j60-with-plain-http-and-ssl-https/
 
-1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
-1. [Lampe connectée](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
-1. [Escape Game](https://github.com/arnaudrco/exem
 
 1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 1. [Lampe connectée](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
