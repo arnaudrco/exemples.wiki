@@ -8,6 +8,15 @@ Plus de téléphone ! J'aimerai transformer les vieilles prises en un cablage Et
 
 <img width="302" height="192" alt="image" src="https://github.com/user-attachments/assets/ca00aabf-f0dc-48e0-af48-cd5197d8018e" />
 
+## reprise de l'ancienne installation 
+
+à l'intérieur de l'ancien boitier 
+
+<img width="619" height="317" alt="image" src="https://github.com/user-attachments/assets/6ecac5ff-04c9-454f-af32-e5b253a900c7" />
+
+la rallonge a 4 paires de brins torsadés
+
+<img width="593" height="450" alt="image" src="https://github.com/user-attachments/assets/7377b376-b301-4019-930f-aab4093d15e1" />
 
 # Mise à niveau d'installations électriques
 
