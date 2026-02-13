@@ -51,6 +51,11 @@ je pensais que l'on pourrait découper un petit bloc de polystyrène avec un cut
 
 <img width="756" height="669" alt="image" src="https://github.com/user-attachments/assets/86dabea8-c2e7-469f-ac8b-d3f594e7a14b" />
 
+l'anode (+) se voit par transparence , il y a une sorte de coupelle sur la cathode (-)
+
+<img width="116" height="175" alt="image" src="https://github.com/user-attachments/assets/c719ca11-5e42-499a-9253-ecab059c7f2c" />
+
+
 matériel pour la lampe : une batterie "18650" et un module adaptateur de tension pour les LEDs
 
 <img width="241" height="274" alt="image" src="https://github.com/user-attachments/assets/389841e7-ee3d-4309-85fb-b13d1cd12a9d" />
