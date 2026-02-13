@@ -91,6 +91,11 @@ Une Zener programmable en tension ; voici un limiteur de tension ajustable (tl43
 
 <img width="509" height="487" alt="image" src="https://github.com/user-attachments/assets/3ecb8188-d672-4989-a142-d8a52b474162" />
 
+## chargeur isolé
+
+<img width="235" height="237" alt="image" src="https://github.com/user-attachments/assets/b55a2820-649e-4a92-be2e-7e04c97b4fa5" />
+
+j'ai des petits chargeurs pour Lithium : ce sera plus simple et mieux isolé du 220 V 
 
 * [alimentation](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#modifier-le-voltage-dune-alimentation) 
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
