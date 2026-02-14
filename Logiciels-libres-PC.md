@@ -6,10 +6,13 @@ vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
 # saisie vocale 
 
-En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents : openAI a entraîné un réseau de neurones artificiels, Whisper sous licence open-source. 
+En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents : openAI a entraîné un réseau de neurones artificiels, Whisper sous licence open-source. L'installation sous Linux est lourde ; il utilise les ressources "NIVIDIA" des cartes graphique ( non testé ) ; avec un gros disque et une bonne carte graphique c'est amusant de monter "whisper" pour parler dans toutes les langues !
 
 https://github.com/openai/whisper
 
+## microphone
+
+Un bon microphone est indispensable pour la reconnaissance ; code [microphone](https://github.com/anumby-source/jouets/wiki/microphone-MEMS) pour s'amuser à construire une liaison HIFI !
 
 
 ## en ligne
