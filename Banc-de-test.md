@@ -6,6 +6,10 @@ Boitier pour mesurer de Fred de Bures avec testeur de composants, [alimentation]
 
 Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developpement-voiture/wiki) des [drones](https://github.com/arnaudrco/exemples/wiki/Drone), de la [domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) : lorsque l'on monte un projet, de nombreux composants sont utilisés : télécommande, contrôleur, accéléromètre
 
+# [Banc-de-test-microphone-I2S](https://github.com/anumby-source/jouets/wiki/Banc-de-test-microphone-MEMS)
+
+
+
 # [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 Les pannes sont souvent mystérieuses ; pour accéder à de multiples capteurs je propose des réalisations simples sans soudure pour les tester indépendamment. 
