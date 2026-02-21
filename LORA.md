@@ -2,6 +2,14 @@
 
 # LORA programmé en python
 
+## avec un pico
+
+<img width="399" height="560" alt="image" src="https://github.com/user-attachments/assets/68a2ef64-c237-45b5-8669-5568caec18f3" />
+
+https://domoticx.net/docs/lora-communication-advanced/
+
+## avec un esp
+
 <img width="743" height="510" alt="image" src="https://github.com/user-attachments/assets/f1180e82-3994-4e0d-9cb8-57dba62aed66" />
 
 https://github.com/xreef/EByte_LoRa_E220_micropython_library
