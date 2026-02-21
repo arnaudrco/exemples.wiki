@@ -10,6 +10,11 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/lora.py)
 
 <img width="636" height="243" alt="image" src="https://github.com/user-attachments/assets/95f66c7b-80b6-47d6-bfc1-cd058cb00158" />
 
+### branchement LLCC68
+
+<img width="721" height="322" alt="image" src="https://github.com/user-attachments/assets/879380b8-4c28-4bd2-a9ab-e54dff3e0bc7" />
+
+
 https://domoticx.net/docs/lora-communication-advanced/
 
 ## avec un esp
