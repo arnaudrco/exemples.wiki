@@ -2,7 +2,7 @@
 
 # Une invention française
 
-<img width="274" height="175" alt="image" src="https://github.com/user-attachments/assets/248ab07a-85c5-488f-a94c-578ef1054456" />
+<img width="300" height="82" alt="image" src="https://github.com/user-attachments/assets/02a5c465-bb0c-4d24-a4b0-7821d0bd515c" />
 
 LoRa (Long Range) : En 2009, deux ingénieurs français développent le transport des données sur une très longue distance en consommant un minimum d’énergie avec une technique de modulation à étalement de spectre ordinairement utilisée pour les sonars présents dans le secteur maritime. 
 
