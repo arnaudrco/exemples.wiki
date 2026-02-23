@@ -4,9 +4,8 @@
 
 <img width="274" height="175" alt="image" src="https://github.com/user-attachments/assets/248ab07a-85c5-488f-a94c-578ef1054456" />
 
-LoRa (Long Range) : En 2009, deux ingénieurs français développent le transport des données sur une très longue distance en consommant un minimum d’énergie. exploiter une technique de modulation à étalement de spectre ordinairement utilisée pour les sonars présents dans le secteur maritime. 
+LoRa (Long Range) : En 2009, deux ingénieurs français développent le transport des données sur une très longue distance en consommant un minimum d’énergie avec une technique de modulation à étalement de spectre ordinairement utilisée pour les sonars présents dans le secteur maritime. 
 
-https://www.bouyguestelecom-pro.fr/mag-business/lexique/lora/#:~:text=La%20technologie%20de%20r%C3%A9seau%20longue,%C3%A9nergie%20les%20plus%20faibles%20possibles
 
 # LORA programmé en python
 
