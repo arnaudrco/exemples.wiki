@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+# Une invention française
+
+<img width="274" height="175" alt="image" src="https://github.com/user-attachments/assets/248ab07a-85c5-488f-a94c-578ef1054456" />
+
+LoRa (Long Range) : En 2009, deux ingénieurs français développent le transport des données sur une très longue distance en consommant un minimum d’énergie. exploiter une technique de modulation à étalement de spectre ordinairement utilisée pour les sonars présents dans le secteur maritime. 
+
+https://www.bouyguestelecom-pro.fr/mag-business/lexique/lora/#:~:text=La%20technologie%20de%20r%C3%A9seau%20longue,%C3%A9nergie%20les%20plus%20faibles%20possibles
+
 # LORA programmé en python
 
 ## avec un pico
