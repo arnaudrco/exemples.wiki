@@ -8,7 +8,7 @@ vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
 "Savez-vous s’il existe, près d’Orsay, des ateliers ou des temps collectifs pour accompagner ceux qui veulent se lancer dans les logiciels libres, comme Linux ? Est-ce que vous en organisez-vous vous-même, ou pourriez en organiser ? Je recherche un peu d’aide pour moi, et éventuellement pour d’autres personnes intéressées, mais je ne trouve rien dans les environs d’Orsay."
 
-Nous avons des ateliers le mercredi après midi hors vacances scolaires
+Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après midi hors vacances scolaires
 
 # saisie vocale 
 
