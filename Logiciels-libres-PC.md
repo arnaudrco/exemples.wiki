@@ -20,6 +20,8 @@ https://github.com/openai/whisper
 
 Jean Pierre a récupéré un  des PC des simulateurs de vol :en ajoutant un gros disque et de la mémoire nous avons le projet d'installer le logiciel libre WHISPER avec une traduction automatique vocale vers texte dans toutes les langues des réfugiés venant à SNL aux permanences !
 
+https://github.com/franckferman/Whisper_Transcriber
+
 ## microphone
 
 Un bon microphone est indispensable pour la reconnaissance ; code [microphone](https://github.com/anumby-source/jouets/wiki/microphone-MEMS) pour s'amuser à construire une liaison HIFI !
