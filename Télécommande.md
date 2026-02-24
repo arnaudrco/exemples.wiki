@@ -8,6 +8,15 @@ Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet
 
 <img width="600" height="196" alt="image" src="https://github.com/user-attachments/assets/b575befd-fe5b-408d-9304-ff7459102488" />
 
+broches CC1101
+
+<img width="649" height="332" alt="image" src="https://github.com/user-attachments/assets/f684f7f8-4bf9-4d3c-a8a8-53bd1c73cccc" />
+
+broche esp
+
+<img width="433" height="292" alt="image" src="https://github.com/user-attachments/assets/e4349779-17bc-4d69-8bf9-6d216a6e00a9" />
+
+
 https://www.hackster.io/abouhatab/replacing-raspberry-pi-zero-w-gate-opener-with-xiao-rp2040-9ecd4a
 
 # par wifi [esp now](https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now) 
