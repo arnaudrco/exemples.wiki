@@ -4,11 +4,21 @@
 
 vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
+# Linux
+
+"Savez-vous s’il existe, près d’Orsay, des ateliers ou des temps collectifs pour accompagner ceux qui veulent se lancer dans les logiciels libres, comme Linux ? Est-ce que vous en organisez-vous vous-même, ou pourriez en organiser ? Je recherche un peu d’aide pour moi, et éventuellement pour d’autres personnes intéressées, mais je ne trouve rien dans les environs d’Orsay."
+
+Nous avons des ateliers le mercredi après midi 
+
 # saisie vocale 
+
+<img width="692" height="318" alt="image" src="https://github.com/user-attachments/assets/b072743d-b14d-46df-9dfa-6f306104f557" />
 
 En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents : openAI a entraîné un réseau de neurones artificiels, Whisper sous licence open-source. L'installation sous Linux est lourde ; il utilise les ressources "NIVIDIA" des cartes graphique ( non testé ) ; avec un gros disque et une bonne carte graphique c'est amusant de monter "whisper" pour parler dans toutes les langues !
 
 https://github.com/openai/whisper
+
+Jean Pierre a récupéré un  des PC des simulateurs de vol :en ajoutant un gros disque et de la mémoire nous avons le projet d'installer le logiciel libre WHISPER avec une traduction automatique vocale vers texte dans toutes les langues des réfugiés venant à SNL aux permanences !
 
 ## microphone
 
