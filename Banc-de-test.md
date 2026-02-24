@@ -8,6 +8,9 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 # [Banc-de-test-microphone-I2S](https://github.com/anumby-source/jouets/wiki/Banc-de-test-microphone-MEMS)
 
+<img width="823" height="583" alt="image" src="https://github.com/user-attachments/assets/f6f2be48-034a-47c0-b50f-c4f4750fbffd" />
+
+Le fonctionnement du bus I2S a été testé avec un microphone très sensible INMP441 ; pour les 2 signaux SD ( serial data ) et WS ( mots transmis ) le signal a une fréquence de 174 KHz et 17 KHz respectivement ; lire [banc-de-test-microphone-I2S](https://github.com/anumby-source/jouets/wiki/Banc-de-test-microphone-MEMS)
 
 
 # [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
