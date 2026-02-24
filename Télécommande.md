@@ -4,6 +4,12 @@ Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0cfe6aad-5167-4da5-9055-d276adfc37be)
 
+# télécommande de garage
+
+<img width="600" height="196" alt="image" src="https://github.com/user-attachments/assets/b575befd-fe5b-408d-9304-ff7459102488" />
+
+https://www.hackster.io/abouhatab/replacing-raspberry-pi-zero-w-gate-opener-with-xiao-rp2040-9ecd4a
+
 # par wifi [esp now](https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now) 
 
 
