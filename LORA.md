@@ -8,6 +8,10 @@ Gateway installé à Orsay
 
 ## firmware
 
+en entrant l'adresse 
+
+    https://flasher.meshtastic.org/
+
 <img width="1224" height="635" alt="image" src="https://github.com/user-attachments/assets/32d292f7-7a65-4624-bf16-91537169ccfe" />
 
 une fois flasché
