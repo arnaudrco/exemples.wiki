@@ -2,6 +2,11 @@
 
 # Communication avec LORA
 
+comment envoyer un message ? j'utilise les adresses ; 
+
+<img width="652" height="356" alt="image" src="https://github.com/user-attachments/assets/0f7a7642-d458-4eb3-84cf-11a2c81d71cc" />
+
+montage avec un esp32
 
 <img width="271" height="226" alt="image" src="https://github.com/user-attachments/assets/eba06a5e-e710-4829-8f9e-b3dfbc799734" />
 
