@@ -6,6 +6,11 @@ Gateway installé à Orsay
 
 <img width="638" height="441" alt="image" src="https://github.com/user-attachments/assets/da90ab60-4d8a-488d-965a-60fcbb6adeef" />
 
+## firmware
+
+<img width="1224" height="635" alt="image" src="https://github.com/user-attachments/assets/32d292f7-7a65-4624-bf16-91537169ccfe" />
+
+
 ## test de connexion
 
 <img width="474" height="428" alt="image" src="https://github.com/user-attachments/assets/f5b17c4c-90ce-49c4-b2e2-bf1b8fb48ce6" />
