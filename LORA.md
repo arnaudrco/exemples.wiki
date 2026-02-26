@@ -10,6 +10,34 @@ Gateway installé à Orsay
 
 <img width="1224" height="635" alt="image" src="https://github.com/user-attachments/assets/32d292f7-7a65-4624-bf16-91537169ccfe" />
 
+esp32    //\ E S H T /\ S T / C
+
+[0m[32mINFO  [0m| ??:??:?? 0 [32mBooted, wake cause 0 (boot count 1), reset_reason=reset
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mFilesystem files (24576/1048576 Bytes):
+[0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/channels.proto (57 Bytes)
+[0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/device.proto (64 Bytes)
+[0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/nodes.proto (245 Bytes)
+[0m[34mDEBUG [0m| ??:??:?? 0 [34m /static/.gitkeep (0 Bytes)
+[0m[   103][I][esp32-hal-i2c.c:75] i2cInit(): Initialising I2C Master: sda=21 scl=22 freq=100000
+[34mDEBUG [0m| ??:??:?? 0 [34mPower::lipoInit lipo sensor is not ready yet
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mUse analog input 35 for battery level
+[0m[32mINFO  [0m| ??:??:?? 0 [32mADC config based on reference voltage stored in eFuse
+[0m[32mINFO  [0m| ??:??:?? 0 [32mScan for i2c devices
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mScan for I2C devices on port 1
+[0m[32mINFO  [0m| ??:??:?? 0 [32mNo I2C devices found
+[0m[34mDEBUG [0m| ??:??:?? 0 [34macc_info = 0
+[0m[32mINFO  [0m| ??:??:?? 0 [32mS:B:3,2.7.15.567b8ea,tlora-v2-1-1_6,meshtastic/firmware
+[0m[32mINFO  [0m| ??:??:?? 0 [32mBuild timestamp: 1763424000
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mTotal heap: 171424
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mFree heap: 132956
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mTotal PSRAM: 0
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mFree PSRAM: 0
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mNVS: UsedEntries 88, FreeEntries 542, AllEntries 630, NameSpaces 4
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mSetup Preferences in Flash Storage
+[0m[34mDEBUG [0m| ??:??:?? 0 [34mNumber of Device Reboots: 12
+[0m[32mINFO  [0m| ??:??:?? 0 [32mBLE OTA firmware version 0.3.0.c535519
+[0m[32mINFO  [0m| ??:??:?? 0 [32mNo WiFi OTA firmware available
+[0m[32mINFO  [0m| ??:??:?? 0 [32mInit NodeDB
 
 ## test de connexion
 
