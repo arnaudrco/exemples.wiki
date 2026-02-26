@@ -1,37 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-# Communication avec LORA
 
-comment envoyer un message ? j'utilise les adresses ; 
-
-<img width="652" height="356" alt="image" src="https://github.com/user-attachments/assets/0f7a7642-d458-4eb3-84cf-11a2c81d71cc" />
-
-montage avec un esp32
-
-<img width="271" height="226" alt="image" src="https://github.com/user-attachments/assets/eba06a5e-e710-4829-8f9e-b3dfbc799734" />
-
-
-E220-900T22D
-
-    E220 TXD → ESP32 RX2 (GPIO16)
-
-    E220 RXD → ESP32 TX2 (GPIO17)
-
-    E220 AUX → GPIO25 (ou autre GPIO libre)
-
-    E220 M0 → GPIO26
-
-    E220 M1 → GPIO27
-
-    E220 VCC → 3,3 V (ou 5 V si ton module l’accepte)
-
-    E220 GND → GND
-
-on peut même utiliser un ancien ESP8266
-
-<img width="616" height="298" alt="image" src="https://github.com/user-attachments/assets/9f4d29bb-81fe-49c7-9e0f-318bc0d3b770" />
-
-https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/
 
 # Création d'un point d'accès
 
@@ -160,6 +129,38 @@ Voir aussi banc de test Flipper ( CYD 2432S028 )
 
 <img width="822" height="466" alt="image" src="https://github.com/user-attachments/assets/fe6b0977-b609-496e-8b51-2b7f91797123" />
 
+# Comprendre LORA
+
+comment envoyer un message ? j'utilise l'adresse pour choisir mon destinataire  
+
+<img width="652" height="356" alt="image" src="https://github.com/user-attachments/assets/0f7a7642-d458-4eb3-84cf-11a2c81d71cc" />
+
+montage avec un esp32
+
+<img width="271" height="226" alt="image" src="https://github.com/user-attachments/assets/eba06a5e-e710-4829-8f9e-b3dfbc799734" />
+
+
+E220-900T22D
+
+    E220 TXD → ESP32 RX2 (GPIO16)
+
+    E220 RXD → ESP32 TX2 (GPIO17)
+
+    E220 AUX → GPIO25 (ou autre GPIO libre)
+
+    E220 M0 → GPIO26
+
+    E220 M1 → GPIO27
+
+    E220 VCC → 3,3 V (ou 5 V si ton module l’accepte)
+
+    E220 GND → GND
+
+on peut même utiliser un ancien ESP8266
+
+<img width="616" height="298" alt="image" src="https://github.com/user-attachments/assets/9f4d29bb-81fe-49c7-9e0f-318bc0d3b770" />
+
+https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/
 
 ## réseau LORA
 
