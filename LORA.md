@@ -10,6 +10,9 @@ Gateway installé à Orsay
 
 <img width="1224" height="635" alt="image" src="https://github.com/user-attachments/assets/32d292f7-7a65-4624-bf16-91537169ccfe" />
 
+une fois flasché
+
+<img width="810" height="691" alt="image" src="https://github.com/user-attachments/assets/1424fb47-1c15-458f-ba72-546398de695e" />
 
 
 ## test de connexion
@@ -20,9 +23,10 @@ Avec le navigateur Brave je branche sur USB mon module
 
     https://client.meshtastic.org/nodes
 
-en blue
+en bluetooth
 
-<img width="720" height="1440" alt="image" src="https://github.com/user-attachments/assets/313eba22-821a-418a-b742-0d973a5433f0" />
+<img width="235" height="260" alt="image" src="https://github.com/user-attachments/assets/3dd6ae76-6b32-4b60-914f-030d1f583dcf" />
+
 
 
 # Une invention française
