@@ -22,6 +22,11 @@ E220-900T22D
 
     E220 GND → GND
 
+on peut même utiliser un ancien ESP8266
+
+<img width="616" height="298" alt="image" src="https://github.com/user-attachments/assets/9f4d29bb-81fe-49c7-9e0f-318bc0d3b770" />
+
+https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/
 
 # Création d'un point d'accès
 
