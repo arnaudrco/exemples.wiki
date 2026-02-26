@@ -95,11 +95,11 @@ Schéma du CC1101
 
 <img width="383" height="622" alt="image" src="https://github.com/user-attachments/assets/ed59fe32-e96f-4ba7-9a85-44c2cb3a6525" />
 
-pas très pratique ; la bibliothèque n'indique pas le brochage pour la transmission (SPI) ; la broche de sélection seule est celle que l'on veut
+pas très pratique ; la bibliothèque n'indique pas le brochage pour la transmission (SPI) ; la broche de sélection est libre
 
-* D5 SCL fil vert
+* D5 SCL fil vert (imposé)
 * D6 MISO fil blanc
-* D7 MOSI fil jaune
+* D7 MOSI fil jaune (imposé)
 
 ## montage sur arduino
 
@@ -146,7 +146,7 @@ E220-900T22D
 
     E220 RXD → ESP32 TX2 (GPIO17)
 
-    E220 AUX → GPIO25 (ou autre GPIO libre)
+    E220 AUX → GPIavecO25 (ou autre GPIO libre)
 
     E220 M0 → GPIO26
 
