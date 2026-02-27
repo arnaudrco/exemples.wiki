@@ -4,7 +4,8 @@
 
 # Création d'un point d'accès
 
-Gateway installé à Orsay
+Gateway installé à Orsay avec un module du commerce TENSTARS économique ; pas facile de la programmer avec meshtastic directement ; mais TENSTARS est une copie de HELTEC v2 qui est encore dans la liste de matériels officiels
+
 
 <img width="638" height="441" alt="image" src="https://github.com/user-attachments/assets/da90ab60-4d8a-488d-965a-60fcbb6adeef" />
 
@@ -16,12 +17,14 @@ en entrant l'adresse
 
 <img width="1224" height="635" alt="image" src="https://github.com/user-attachments/assets/32d292f7-7a65-4624-bf16-91537169ccfe" />
 
-une fois flasché
+une fois flashé
 
 <img width="810" height="691" alt="image" src="https://github.com/user-attachments/assets/1424fb47-1c15-458f-ba72-546398de695e" />
 
 
 ## test de connexion
+
+### USB
 
 <img width="474" height="428" alt="image" src="https://github.com/user-attachments/assets/f5b17c4c-90ce-49c4-b2e2-bf1b8fb48ce6" />
 
@@ -29,7 +32,9 @@ Avec le navigateur Brave je branche sur USB mon module
 
     https://client.meshtastic.org/nodes
 
-en bluetooth
+###  bluetooth
+
+En BLE, code pin : 123456
 
 <img width="235" height="260" alt="image" src="https://github.com/user-attachments/assets/3dd6ae76-6b32-4b60-914f-030d1f583dcf" />
 
