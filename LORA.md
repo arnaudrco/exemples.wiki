@@ -17,7 +17,7 @@ la prise en main de LORA m'a semblé plus simple. Mes conseils
 
 # mode TTY
 
-certaines versions de modules LORA sont directement en TX TY ( comme le E220-900T22D ). Pour LINUX, les interfaces arduino ou Thonny ont des consoles pour faire apparaitre le texte
+certaines versions de modules LORA sont directement en TX/RX ( comme le E220-900T22D ). Pour LINUX, les interfaces arduino ou Thonny ont des consoles pour faire apparaitre le texte
 
     sudo apt install screen
     screen /dev/ttyUSB0 115200
@@ -26,7 +26,7 @@ certaines versions de modules LORA sont directement en TX TY ( comme le E220-900
 # LORA programmé en python
 
 
-## avec un pico
+## avec un pico et un module LORA en mode TX/RX 
 
 <img width="399" height="560" alt="image" src="https://github.com/user-attachments/assets/68a2ef64-c237-45b5-8669-5568caec18f3" />
 
