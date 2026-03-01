@@ -21,7 +21,7 @@ https://hackaday.com/2018/10/19/which-wireless-is-right-wireless/
 
 # mode TTY
 
-certaines versions de modules LORA sont directement en TX/RX ( comme le E220-900T22D ). Pour LINUX, les interfaces arduino ou Thonny ont des consoles pour faire apparaitre le texte
+certaines versions de modules LORA sont directement en TX/RX ( comme le E220-900T22D ). Pour LINUX, les interfaces arduino ou Thonny ont des consoles pour faire apparaitre le texte ; screen est très bien
 
     sudo apt install screen
     screen /dev/ttyUSB0 115200
