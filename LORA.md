@@ -2,7 +2,7 @@
 
 Faire un réseau complet avec meshtastic ou Gaulix n'est pas facile  
 
-* Envoyer des messages au travers d'un réseau présente des difficultés
+* Envoyer des messages au travers d'un réseau présente des difficultés s'il n'a pas beaucoup de "noeuds" 
 * meshtactic ne prend pas en charge que les dernières versions commerciales : HELTEC V2 disparait au profit des versions V3 et V4 
 * les surcouches de chiffrages sont sélectives ( Gaulix a une carte d'abonnés peu fournie ... ) 
 
@@ -14,6 +14,10 @@ la prise en main de LORA m'a semblé plus simple. Mes conseils
 * connaitre la propagation et faire un bilan de la chaine globale emetteur/récepteur en revenant à de la physique simple
 * ajouter le chiffrage une fois le réseau local mieux connu
 * ne pas hésiter à tester plusieurs solutions 433 MHz, 868, Zigbee ... 
+
+<img width="800" height="455" alt="image" src="https://github.com/user-attachments/assets/0740ef2f-4396-43b1-b3bc-96ecba2c8a26" />
+
+https://hackaday.com/2018/10/19/which-wireless-is-right-wireless/
 
 # mode TTY
 
