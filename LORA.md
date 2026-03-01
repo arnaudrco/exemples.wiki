@@ -1,6 +1,31 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
 
+# LORA programmé en python
+
+
+## avec un pico
+
+<img width="399" height="560" alt="image" src="https://github.com/user-attachments/assets/68a2ef64-c237-45b5-8669-5568caec18f3" />
+
+code [ICI](https://github.com/arnaudrco/exemples/blob/main/lora.py)
+
+<img width="636" height="243" alt="image" src="https://github.com/user-attachments/assets/95f66c7b-80b6-47d6-bfc1-cd058cb00158" />
+
+### branchement LLCC68
+
+<img width="721" height="322" alt="image" src="https://github.com/user-attachments/assets/879380b8-4c28-4bd2-a9ab-e54dff3e0bc7" />
+
+
+https://domoticx.net/docs/lora-communication-advanced/
+
+## avec un esp
+
+<img width="743" height="510" alt="image" src="https://github.com/user-attachments/assets/f1180e82-3994-4e0d-9cb8-57dba62aed66" />
+
+https://github.com/xreef/EByte_LoRa_E220_micropython_library
+
+
 
 # Création d'un point d'accès
 
@@ -45,30 +70,6 @@ En BLE, code pin : 123456
 <img width="300" height="82" alt="image" src="https://github.com/user-attachments/assets/02a5c465-bb0c-4d24-a4b0-7821d0bd515c" />
 
 LoRa (Long Range) : En 2009, deux ingénieurs français développent à Grenoble le transport des données sur une très longue distance en consommant un minimum d’énergie avec une technique de modulation à étalement de spectre ordinairement utilisée pour les sonars maritimes. 
-
-
-# LORA programmé en python
-
-## avec un pico
-
-<img width="399" height="560" alt="image" src="https://github.com/user-attachments/assets/68a2ef64-c237-45b5-8669-5568caec18f3" />
-
-code [ICI](https://github.com/arnaudrco/exemples/blob/main/lora.py)
-
-<img width="636" height="243" alt="image" src="https://github.com/user-attachments/assets/95f66c7b-80b6-47d6-bfc1-cd058cb00158" />
-
-### branchement LLCC68
-
-<img width="721" height="322" alt="image" src="https://github.com/user-attachments/assets/879380b8-4c28-4bd2-a9ab-e54dff3e0bc7" />
-
-
-https://domoticx.net/docs/lora-communication-advanced/
-
-## avec un esp
-
-<img width="743" height="510" alt="image" src="https://github.com/user-attachments/assets/f1180e82-3994-4e0d-9cb8-57dba62aed66" />
-
-https://github.com/xreef/EByte_LoRa_E220_micropython_library
 
 
 
