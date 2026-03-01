@@ -1,5 +1,27 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+Faire un réseau complet avec meshtastic ou Gaulix n'est pas facile  
+
+* Envoyer des messages au travers d'un réseau présente des difficultés
+* meshtactic ne prend pas en charge que les dernières versions commerciales : HELTEC V2 disparait au profit des versions V3 et V4 
+* les surcouches de chiffrages sont sélectives ( Gaulix a une carte d'abonnés peu fournie ... ) 
+
+la prise en main de LORA m'a semblé plus simple. Mes conseils
+
+<img width="339" height="148" alt="image" src="https://github.com/user-attachments/assets/6e98c5f2-99ab-4ae3-8b09-f076f488ba49" />
+
+
+* connaitre la propagation et faire un bilan de la chaine globale emetteur/récepteur en revenant à de la physique simple
+* ajouter le chiffrage une fois le réseau local mieux connu
+* ne pas hésiter à tester plusieurs solutions 433 MHz, 868, Zigbee ... 
+
+# mode TTY
+
+certaines versions de modules LORA sont directement en TX TY ( comme le E220-900T22D ). Pour LINUX, les interfaces arduino ou Thonny ont des consoles pour faire apparaitre le texte
+
+    sudo apt install screen
+    screen /dev/ttyUSB0 115200
+
 
 # LORA programmé en python
 
