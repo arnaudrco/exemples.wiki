@@ -28,7 +28,7 @@ certaines versions de modules LORA sont directement en TX/RX ( comme le E220-900
 
 ## une réalisation facile
 
-Bip bip ! en utisant 2 modules LORA et 2 vieux esp8266, voici de quoi s'amuser !
+Bip bip avec un flash de 10 ms pour chaque reception d'un caractère ! en utisant 2 modules LORA et 2 vieux esp8266, voici de quoi s'amuser !
 
 <img width="723" height="467" alt="image" src="https://github.com/user-attachments/assets/7981e280-12c1-4ab1-8bf8-82691d04da21" />
 
