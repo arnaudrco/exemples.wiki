@@ -12,6 +12,14 @@ Plus de téléphone ! J'aimerai transformer les vieilles prises en un cablage Et
 
 <img width="302" height="192" alt="image" src="https://github.com/user-attachments/assets/ca00aabf-f0dc-48e0-af48-cd5197d8018e" />
 
+## nouvelle prise
+
+<img width="406" height="297" alt="image" src="https://github.com/user-attachments/assets/13daac13-dd0e-42f5-a54b-8250618e9182" />
+
+le boitier s'ouvre en 2
+
+<img width="428" height="268" alt="image" src="https://github.com/user-attachments/assets/51d0db89-286d-4b2a-8dce-7e09d717b437" />
+
 ## reprise de l'ancienne installation 
 
 à l'intérieur de l'ancien boitier 
