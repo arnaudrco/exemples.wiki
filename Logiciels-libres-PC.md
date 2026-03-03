@@ -33,9 +33,14 @@ pas simple ; il faut s'enregistrer pour avoir une clé OPEN AI ; très efficace
 
 https://console.deepgram.com/
 
-## chaine de traitement
+## hors ligne 
+
+le PC doit avoir de la mémoire
+
+<img width="889" height="261" alt="image" src="https://github.com/user-attachments/assets/2b6a3f1e-1490-4a04-8950-a8bfef48494b" />
 
 
+une chaine à installer
 
 <img width="663" height="308" alt="image" src="https://github.com/user-attachments/assets/b5bce754-1936-4c5a-b7d7-994894e42474" />
 
