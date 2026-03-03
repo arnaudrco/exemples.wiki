@@ -12,6 +12,10 @@ Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après mid
 
 # saisie vocale 
 
+Les anciennes applications sont maintenant dépassée. L'installation d'un outil gratuit est un peu compliqué. La saisie vocale automatique a fait des progrès avec AI depuis textfromtospeech
+
+www.textfromtospeech.com/fr/voice-to-text/
+
 <img width="692" height="318" alt="image" src="https://github.com/user-attachments/assets/b072743d-b14d-46df-9dfa-6f306104f557" />
 
 En cours de construction ; j'avais IBM Viavoice et Dragon en version commerciale ; il existe des équivalents : openAI a entraîné un réseau de neurones artificiels, Whisper sous licence open-source. L'installation sous Linux est lourde ; il utilise les ressources "NIVIDIA" des cartes graphique ( non testé ) ; avec un gros disque et une bonne carte graphique c'est amusant de monter "whisper" pour parler dans toutes les langues !
@@ -44,15 +48,15 @@ une chaine à installer
 
 <img width="663" height="308" alt="image" src="https://github.com/user-attachments/assets/b5bce754-1936-4c5a-b7d7-994894e42474" />
 
+le mode d'emplie de stephane-robert utilise la commande
+
+    curl -fsSL https://ollama.com/install.sh | sh
+
+https://blog.stephane-robert.info/docs/developper/programmation/python/ollama/
 
 ## microphone
 
 Un bon microphone est indispensable pour la reconnaissance ; code [microphone](https://github.com/anumby-source/jouets/wiki/microphone-MEMS) pour s'amuser à construire une liaison HIFI !
-
-
-## en ligne
-
-Pas convaincu par la saisie vocale automatique www.textfromtospeech.com/fr/voice-to-text/
 
 
 ## Speech note
