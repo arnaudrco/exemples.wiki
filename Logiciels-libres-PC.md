@@ -31,6 +31,15 @@ https://github.com/franckferman/Whisper_Transcriber
 
 ## en ligne
 
+adresse
+    
+    https://console.deepgram.com/
+
+choisir l'application speech to text
+
+<img width="1155" height="485" alt="image" src="https://github.com/user-attachments/assets/4790b5ca-c815-4653-b0e6-ab96778df36e" />
+
+
 "test pour" ; la transcription est rapide
 
 <img width="586" height="431" alt="image" src="https://github.com/user-attachments/assets/086bb75a-1192-468d-a0fa-3971ef356e9c" />
@@ -38,7 +47,6 @@ https://github.com/franckferman/Whisper_Transcriber
 
 pas simple ; il faut s'enregistrer pour avoir une clé OPEN AI ; très efficace
 
-https://console.deepgram.com/
 
 ## hors ligne 
 
