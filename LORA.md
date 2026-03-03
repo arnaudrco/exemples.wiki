@@ -32,12 +32,21 @@ Bip bip avec un flash de 10 ms pour chaque réception d'un caractère ! en utili
 
 <img width="220" height="227" alt="image" src="https://github.com/user-attachments/assets/cecd72bd-6ede-441c-922c-ea2c00cf0ee6" />
 
-le code reçoit et revoie les caractères  
+le code reçoit et renvoie les caractères  
 
 <img width="249" height="127" alt="image" src="https://github.com/user-attachments/assets/1243caad-d497-4f6e-8850-cde4a907f9bc" />
 
 
 le montage de mischianti a été simplifié : pas besoin de résistances "pullup" pour mon module 
+
+ * E220         ----- Wemos D1 mini
+ * M0         ----- GND
+ * M1         ----- GND
+ * TX         ----- PIN D2 
+ * RX         ----- PIN D3
+ * AUX        ----- Not connected
+ * VCC        ----- 3.3v/5v
+ * GND        ----- GND
 
 <img width="666" height="438" alt="image" src="https://github.com/user-attachments/assets/c7143c21-8fa2-4b94-baae-e443c3463d93" />
 
