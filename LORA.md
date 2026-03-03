@@ -45,7 +45,7 @@ le montage de mischianti a été simplifié : pas besoin de résistances "pullup
  * TX         ----- PIN D2 
  * RX         ----- PIN D3
  * AUX        ----- Not connected
- * VCC        ----- 3.3v/5v
+ * VCC        ----- 5v
  * GND        ----- GND
 
 <img width="255" height="283" alt="image" src="https://github.com/user-attachments/assets/cd5335a8-adde-4c18-b92a-ccfc70e17a17" />
