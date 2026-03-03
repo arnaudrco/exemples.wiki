@@ -12,6 +12,9 @@ Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après mid
 
 # saisie vocale 
 
+<img width="383" height="132" alt="image" src="https://github.com/user-attachments/assets/589fb31a-c16e-4161-882c-314c3b594b4f" />
+
+
 Les anciennes applications sont maintenant dépassée. L'installation d'un outil gratuit est un peu compliqué. La saisie vocale automatique a fait des progrès avec AI depuis textfromtospeech
 
 www.textfromtospeech.com/fr/voice-to-text/
