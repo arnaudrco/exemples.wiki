@@ -22,6 +22,19 @@ Jean Pierre a récupéré un  des PC des simulateurs de vol :en ajoutant un gros
 
 https://github.com/franckferman/Whisper_Transcriber
 
+## en ligne
+
+pas simple ; il faut s'enregistrer pour avoir une clé OPEN AI ; très efficace
+
+https://console.deepgram.com/
+
+## chaine de traitement
+
+
+
+<img width="663" height="308" alt="image" src="https://github.com/user-attachments/assets/b5bce754-1936-4c5a-b7d7-994894e42474" />
+
+
 ## microphone
 
 Un bon microphone est indispensable pour la reconnaissance ; code [microphone](https://github.com/anumby-source/jouets/wiki/microphone-MEMS) pour s'amuser à construire une liaison HIFI !
