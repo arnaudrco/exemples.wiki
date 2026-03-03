@@ -1,5 +1,67 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# recepteur 
+
+- VCC -> 3.3V
+- GND -> GND
+- MOSI -> GPIO13 (D7)
+- MISO -> GPIO12 (D6)
+- SCK -> GPIO14 (D5)
+- CSN -> GPIO15 (D8)
+- GDO0 -> GPIO5 (D1)
+
+
+
+# essai de transmission
+
+<img width="619" height="232" alt="image" src="https://github.com/user-attachments/assets/0eec6ff5-81ab-4c19-8c56-0fbd40c3558a" />
+
+
+<img width="412" height="318" alt="image" src="https://github.com/user-attachments/assets/68ac9911-15cb-47ca-947d-2bd1e79cb40c" />
+
+
+Schéma du CC1101
+
+<img width="553" height="364" alt="image" src="https://github.com/user-attachments/assets/5a21c51b-222c-4dc6-87f5-ca3c5cfbea81" />
+
+## montage sur esp
+
+<img width="383" height="622" alt="image" src="https://github.com/user-attachments/assets/ed59fe32-e96f-4ba7-9a85-44c2cb3a6525" />
+
+pas très pratique ; la bibliothèque n'indique pas le brochage pour la transmission (SPI) ; la broche de sélection est libre
+
+* D5 SCL fil vert (imposé)
+* D6 MISO fil blanc
+* D7 MOSI fil jaune (imposé)
+
+## montage sur arduino
+
+<img width="760" height="609" alt="image" src="https://github.com/user-attachments/assets/2519123e-bbe7-4711-b6bc-4165b5fde874" />
+
+https://domoticx.net/docs/433mhz-cc1101-transciever/
+
+## avec un petit écran 
+
+Beaucoup de fils à relier ; pour l'écran Un petit écran ST7789 est relié en mode SPI comme le capteur CC1101
+
+* PIN_PLUS 2  ATTENTION ajouter un fil vers la broche 3.3V pour le capteur (rouge)
+* TFT_SCLK   3 ATTENTION ajouter un fil vers la broche 13 pour le capteur (vert)
+* TFT_MOSI   4 ATTENTION ajouter un fil vers la broche 11 pour le capteur (jaune)
+* TFT_RST    5  
+* TFT_DC   6
+* TFT_CS 7
+* PIN_BL 8
+
+<img width="382" height="482" alt="image" src="https://github.com/user-attachments/assets/5c33f641-76b8-4232-af5b-b4654e6f7662" />
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/board-cc1101-init)
+
+# montage sur écran 
+
+Voir aussi banc de test Flipper ( CYD 2432S028 )
+
+<img width="822" height="466" alt="image" src="https://github.com/user-attachments/assets/fe6b0977-b609-496e-8b51-2b7f91797123" />
+
 Comment réaliser facilement des télécommandes ou des télémesures ? Un jouet n'a plus de télécommande ? Fabriquez une nouvelle télécommande avec peu de matériel [ici](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0cfe6aad-5167-4da5-9055-d276adfc37be)
