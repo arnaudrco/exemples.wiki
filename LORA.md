@@ -28,7 +28,7 @@ certaines versions de modules LORA sont directement en TX/RX ( comme le E220-900
 
 ## une réalisation simple
 
-Bip bip avec un flash de 10 ms pour chaque réception d'un caractère ! en utilisant 2 modules LORA et 2 vieux esp8266, voici de quoi s'amuser ! Si j'appuie sur le bouton reset sur un des modules, 
+Bip bip avec un flash de 10 ms pour chaque réception d'un caractère ! en utilisant 2 modules LORA et 2 vieux esp8266, voici de quoi s'amuser ! Si j'appuie sur le bouton reset sur un des modules, la LED s'allume sur l'autre module
 
 <img width="220" height="227" alt="image" src="https://github.com/user-attachments/assets/cecd72bd-6ede-441c-922c-ea2c00cf0ee6" />
 
@@ -48,7 +48,7 @@ le montage de mischianti a été simplifié : pas besoin de résistances "pullup
  * VCC        ----- 3.3v/5v
  * GND        ----- GND
 
-<img width="666" height="438" alt="image" src="https://github.com/user-attachments/assets/c7143c21-8fa2-4b94-baae-e443c3463d93" />
+<img width="255" height="283" alt="image" src="https://github.com/user-attachments/assets/cd5335a8-adde-4c18-b92a-ccfc70e17a17" />
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
