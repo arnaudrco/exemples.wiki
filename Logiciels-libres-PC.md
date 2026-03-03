@@ -24,6 +24,11 @@ https://github.com/franckferman/Whisper_Transcriber
 
 ## en ligne
 
+"test pour" ; la transcription est rapide
+
+<img width="586" height="431" alt="image" src="https://github.com/user-attachments/assets/086bb75a-1192-468d-a0fa-3971ef356e9c" />
+
+
 pas simple ; il faut s'enregistrer pour avoir une clé OPEN AI ; très efficace
 
 https://console.deepgram.com/
