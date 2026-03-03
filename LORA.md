@@ -26,13 +26,18 @@ certaines versions de modules LORA sont directement en TX/RX ( comme le E220-900
     sudo apt install screen
     screen /dev/ttyUSB0 115200
 
-## une réalisation facile
+## une réalisation simple
 
-Bip bip avec un flash de 10 ms pour chaque reception d'un caractère ! en utisant 2 modules LORA et 2 vieux esp8266, voici de quoi s'amuser !
+Bip bip avec un flash de 10 ms pour chaque réception d'un caractère ! en utilisant 2 modules LORA et 2 vieux esp8266, voici de quoi s'amuser ! Si j'appuie sur le bouton reset sur un des modules, 
 
-<img width="723" height="467" alt="image" src="https://github.com/user-attachments/assets/7981e280-12c1-4ab1-8bf8-82691d04da21" />
+<img width="220" height="227" alt="image" src="https://github.com/user-attachments/assets/cecd72bd-6ede-441c-922c-ea2c00cf0ee6" />
 
-le montage
+le code reçoit et revoie les caractères  
+
+<img width="249" height="127" alt="image" src="https://github.com/user-attachments/assets/1243caad-d497-4f6e-8850-cde4a907f9bc" />
+
+
+le montage de mischianti a été simplifié : pas besoin de résistances "pullup" pour mon module 
 
 <img width="666" height="438" alt="image" src="https://github.com/user-attachments/assets/c7143c21-8fa2-4b94-baae-e443c3463d93" />
 
