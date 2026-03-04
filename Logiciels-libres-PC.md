@@ -14,6 +14,43 @@ Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après mid
 
 <img width="383" height="132" alt="image" src="https://github.com/user-attachments/assets/589fb31a-c16e-4161-882c-314c3b594b4f" />
 
+Whisper.cpp-git : Début du journal d'Arte
+
+1er essai modele ggml-tiny.bin : temps de traitement 1mn 44s 
+
+[00:00:00.000 --> 00:00:10.000]   (musique)
+[00:00:10.000 --> 00:00:15.000]   Gauton Abenbe Bienvenue dans cette nouvelle édition dominée par l'extension du conflit au moyen de rien.
+[00:00:15.000 --> 00:00:19.000]   Au sommaire Donald Trump, près envoyé des troupos sols en iranfiné Césaire,
+[00:00:19.000 --> 00:00:29.000]   les frappes et frappes rèlées au américaine se poursuivent, terrennt ripostes en visant l'État et breux et les pays du Golf et à deuxième fron, c'est ouvert au Liban.
+[00:00:29.000 --> 00:00:39.000]   Une heure rompéanisation de la dissuasion nucléaire et plus de gifs, c'est ce qu'annonce émanuelle Macron, face au nouvel menace et au désengagement américain.
+[00:00:39.000 --> 00:00:50.000]   Et puis, dans cette actue angloissante, un peu d'air, on vous en mène en Islande, un pays où le livre est une culture, un Islande est sur 10 en public, un au cours de sa vie.
+[00:00:50.000 --> 00:01:00.000]   Au troisième jour, des frappes frappes rèlées au américaine sur Iran, la guerre, c'est temps et c'est tout le moyen de rien qui plonge dans le chaos, ce soir Donald Trump prévient la grosse.....
+
+2ème essai modele ggml-tiny.bin : temps de traitement 1mn 44s -> reproductible  
+
+3ème essai modele ggml-base.bin : temps de traitement  3mn 06s
+[00:00:00.000 --> 00:00:06.040]   Gouttenabon, bienvenue dans cette nouvelle édition dominée par l'extension du conflit au Moyen-Orient.
+[00:00:06.040 --> 00:00:13.360]   Au sommaire Donald Trump pré-envoyé des troupes au sol en Iran, c'est nécessaire. Les frappisseraient éleaux américaines se poursuivent.
+[00:00:13.360 --> 00:00:27.680]   Térant, riposte en visant l'État ébreu et les pays du golf, il y a un deuxième fronc est ouvert au Liban.
+[00:00:27.680 --> 00:00:38.200]   Une européenisation de la dissuasion nucléaire est plus d'ogives, c'est ce qu'annoncez manuel Macron, face aux nouvelles menaces et aux désengagement américains.
+[00:00:38.200 --> 00:00:49.320]   Et puis, dans cette actue, en goissante, un peu d'air, on vous emmène en Island, d'un pays où le livre est une culture, un Island est sur 10 en publira, un au cours de sa vie.
+[00:00:49.320 --> 00:01:00.680]   Au 3ème jour, des frappisseraient éleaux américaines sur l'Iran la guerre, s'étend et c'est tout le Moyen-Orient qui plonge dans le chaos, ce soir Donald Trump prévient la grossesse.
+
+4ème essai modele ggml-large-v3.bin : temps de traitement  1h39mn mais 1G de swap
+[00:00:00.000 --> 00:00:00.120]   ...
+[00:00:00.120 --> 00:00:14.800]   Guten Abend, bienvenue dans cette nouvelle édition dominée par l'extension du conflit au Moyen-Orient.
+[00:00:14.800 --> 00:00:18.980]   Au sommaire, Donald Trump prêt à envoyer des troupes au sol en Iran si nécessaire.
+[00:00:18.980 --> 00:00:22.420]   Les frappes israélo-américaines se poursuivent.
+[00:00:22.420 --> 00:00:26.040]   Téhéran riposte en visant l'État hébreu et les pays du Golfe.
+[00:00:26.040 --> 00:00:28.400]   Et un deuxième front s'est ouvert au Liban.
+[00:00:29.360 --> 00:00:33.980]   Une européanisation de la dissuasion nucléaire et plus d'ogives,
+[00:00:33.980 --> 00:00:38.760]   c'est ce qu'annonce Emmanuel Macron face aux nouvelles menaces et aux désengagements américains.
+[00:00:38.760 --> 00:00:44.360]   Et puis, dans cette actu angoissante, un peu d'air, on vous emmène en Islande,
+[00:00:44.360 --> 00:00:46.120]   un pays où le livre est une culture.
+[00:00:46.120 --> 00:00:49.740]   Un Islandais sur dix en publiera un au cours de sa vie.
+[00:00:49.740 --> 00:00:54.720]   Au troisième jour des frappes israélo-américaines sur l'Iran,
+[00:00:54.720 --> 00:00:58.300]   la guerre s'étend et c'est tout le Moyen-Orient qui plonge dans le chaos.
+[00:00:58.720 --> 00:01:00.720]   Donald Trump prévient la grosse....
 
 Les anciennes applications sont maintenant dépassée. L'installation d'un outil gratuit est un peu compliqué. La saisie vocale automatique a fait des progrès avec AI depuis textfromtospeech
 
