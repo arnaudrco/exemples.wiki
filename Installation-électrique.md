@@ -43,10 +43,9 @@ les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc ,
 1. violet 
 1. marron
 
-### conventions A et B (croisée)
+### convention A et B 
 
-<img width="581" height="296" alt="image" src="https://github.com/user-attachments/assets/fa90ea3c-489f-46c9-86c2-e8ffe8c5be2a" />
-
+<img width="699" height="287" alt="image" src="https://github.com/user-attachments/assets/f53a46f5-bba2-47da-916c-c5c42de5ec7f" />
 
 ## nouvelle prise
 
