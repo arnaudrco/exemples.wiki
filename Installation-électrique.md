@@ -2,9 +2,19 @@
 
 # Câblage Ethernet
 
+## comprendre RJ45
+
+Les couleurs des anciens câbles ne sont plus les mêmes ; orange bleu vert marron ; en ajoutant un panaché de blanc cela fait 4 paires 
+
+<img width="264" height="233" alt="image" src="https://github.com/user-attachments/assets/5eeb1aaa-faee-4648-b4ac-f925e6abd6a4" />
+
+les conventions
+
+
 <img width="933" height="639" alt="image" src="https://github.com/user-attachments/assets/aa0da9f0-aad8-4add-beed-75efda523c8d" />
 
-J'aimerais avoir de belles prises ethernet !
+
+J'aimerais avoir de belles prises Ethernet !
 
 <img width="340" height="413" alt="image" src="https://github.com/user-attachments/assets/1f2bd2d0-bd8b-475e-b440-a16e40221538" />
 
