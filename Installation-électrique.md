@@ -4,9 +4,14 @@
 
 ## comprendre RJ45
 
-Les couleurs des anciens câbles ne sont plus les mêmes ; orange bleu vert marron ; en ajoutant un panaché de blanc cela fait 4 paires 
+Les couleurs des anciens câbles ne sont plus les mêmes ; la convention : 
 
 <img width="264" height="233" alt="image" src="https://github.com/user-attachments/assets/5eeb1aaa-faee-4648-b4ac-f925e6abd6a4" />
+
+orange bleu vert marron ; en ajoutant un panaché de blanc cela fait 4 paires numérotées de 1 à 8
+
+<img width="442" height="68" alt="image" src="https://github.com/user-attachments/assets/31243398-ac93-4254-879d-ff3cf6f89c8a" />
+
 
 les conventions
 
