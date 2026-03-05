@@ -12,6 +12,9 @@ orange bleu vert marron ; en ajoutant un panaché de blanc cela fait 4 paires nu
 
 <img width="442" height="68" alt="image" src="https://github.com/user-attachments/assets/31243398-ac93-4254-879d-ff3cf6f89c8a" />
 
+pour ce cable
+
+<img width="375" height="319" alt="image" src="https://github.com/user-attachments/assets/d50385a9-f761-481c-a9f3-78342d76c920" />
 
 les conventions
 
