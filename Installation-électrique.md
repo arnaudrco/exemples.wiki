@@ -12,7 +12,7 @@ orange bleu vert marron ; en ajoutant un panaché de blanc cela fait 4 paires nu
 
 <img width="442" height="68" alt="image" src="https://github.com/user-attachments/assets/31243398-ac93-4254-879d-ff3cf6f89c8a" />
 
-pour ce cable
+pour ce cable, la première paire (2 et 1) est orange, la dernière (7 et 8) marron, les intermédiaires bleu et vert sont mélangées
 
 <img width="375" height="319" alt="image" src="https://github.com/user-attachments/assets/d50385a9-f761-481c-a9f3-78342d76c920" />
 
