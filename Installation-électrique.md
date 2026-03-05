@@ -16,7 +16,12 @@ pour ce cable, la première paire (2 et 1) est orange, la dernière (7 et 8) mar
 
 <img width="375" height="319" alt="image" src="https://github.com/user-attachments/assets/d50385a9-f761-481c-a9f3-78342d76c920" />
 
-les conventions
+les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc , orange/jaune, bleu/violet , marron/rose
+
+<img width="556" height="364" alt="image" src="https://github.com/user-attachments/assets/1ff214b9-ce0c-4013-bdd3-8dc3db5bee9d" />
+
+
+conventions A et B (croisée)
 
 
 <img width="933" height="639" alt="image" src="https://github.com/user-attachments/assets/aa0da9f0-aad8-4add-beed-75efda523c8d" />
