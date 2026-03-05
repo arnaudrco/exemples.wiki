@@ -47,6 +47,11 @@ les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc ,
 
 <img width="699" height="287" alt="image" src="https://github.com/user-attachments/assets/f53a46f5-bba2-47da-916c-c5c42de5ec7f" />
 
+### une moitié seulement utilisée
+
+<img width="218" height="490" alt="image" src="https://github.com/user-attachments/assets/fa9edeb0-e322-496d-9827-59b13712053f" />
+
+
 ## nouvelle prise
 
 <img width="406" height="297" alt="image" src="https://github.com/user-attachments/assets/13daac13-dd0e-42f5-a54b-8250618e9182" />
