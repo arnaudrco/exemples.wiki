@@ -2,6 +2,14 @@
 
 # Câblage Ethernet
 
+J'aimerais avoir de belles prises Ethernet !
+
+<img width="340" height="413" alt="image" src="https://github.com/user-attachments/assets/1f2bd2d0-bd8b-475e-b440-a16e40221538" />
+
+Plus de téléphone ! J'aimerais transformer les vieilles prises en un câblage Ethernet avec des plaques murales
+
+<img width="302" height="192" alt="image" src="https://github.com/user-attachments/assets/ca00aabf-f0dc-48e0-af48-cd5197d8018e" />
+
 ## comprendre RJ45
 
 Les couleurs des anciens câbles ne sont plus les mêmes ; la convention : 
@@ -31,22 +39,14 @@ les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc ,
 1. rose 
 1. orange 
 1. jaune
+1. bleu
 1. violet 
 1. marron
 
 ### conventions A et B (croisée)
 
+<img width="581" height="296" alt="image" src="https://github.com/user-attachments/assets/fa90ea3c-489f-46c9-86c2-e8ffe8c5be2a" />
 
-<img width="933" height="639" alt="image" src="https://github.com/user-attachments/assets/aa0da9f0-aad8-4add-beed-75efda523c8d" />
-
-
-J'aimerais avoir de belles prises Ethernet !
-
-<img width="340" height="413" alt="image" src="https://github.com/user-attachments/assets/1f2bd2d0-bd8b-475e-b440-a16e40221538" />
-
-Plus de téléphone ! J'aimerai transformer les vieilles prises en un cablage Ethernet avec des plaques murales
-
-<img width="302" height="192" alt="image" src="https://github.com/user-attachments/assets/ca00aabf-f0dc-48e0-af48-cd5197d8018e" />
 
 ## nouvelle prise
 
