@@ -16,6 +16,10 @@ pour ce cable, la première paire (2 et 1) est orange, la dernière (7 et 8) mar
 
 <img width="375" height="319" alt="image" src="https://github.com/user-attachments/assets/d50385a9-f761-481c-a9f3-78342d76c920" />
 
+le cable a 4 paires de brins torsadés
+
+<img width="593" height="450" alt="image" src="https://github.com/user-attachments/assets/7377b376-b301-4019-930f-aab4093d15e1" />
+
 les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc , orange/jaune, bleu/violet , marron/rose
 
 <img width="556" height="364" alt="image" src="https://github.com/user-attachments/assets/1ff214b9-ce0c-4013-bdd3-8dc3db5bee9d" />
@@ -49,9 +53,6 @@ le boitier s'ouvre en 2
 
 <img width="619" height="317" alt="image" src="https://github.com/user-attachments/assets/6ecac5ff-04c9-454f-af32-e5b253a900c7" />
 
-la rallonge a 4 paires de brins torsadés
-
-<img width="593" height="450" alt="image" src="https://github.com/user-attachments/assets/7377b376-b301-4019-930f-aab4093d15e1" />
 
 il existe des connecteurs  RJ45 pour faire des fiches de terminaison Ethernet pour l'installation de prise Internet sans outil
 
