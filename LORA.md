@@ -1,10 +1,18 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-# modules LORA
+# commencer avec LORA
+
+## modules LORA
 
 Cela parait complique de faire un réseau ; le matériel est simple ; les modules LORA sont très économiques comme le XL 1262
 
 <img width="253" height="252" alt="image" src="https://github.com/user-attachments/assets/37f9b7f1-ca02-4e3b-999f-eb8266ca013c" />
+
+## bande de fréquence 
+
+<img width="694" height="204" alt="image" src="https://github.com/user-attachments/assets/a2820650-6c86-4c70-a646-629a8384d860" />
+
+http://workig.free.fr/ch08s06.html
 
 Faire un réseau complet avec meshtastic ou Gaulix :  
 
