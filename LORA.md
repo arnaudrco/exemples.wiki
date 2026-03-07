@@ -1,12 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-# XL 1262
+# modules LORA
+
+Cela parait complique de faire un réseau ; le matériel est simple ; les modules LORA sont très économiques comme le XL 1262
 
 <img width="253" height="252" alt="image" src="https://github.com/user-attachments/assets/37f9b7f1-ca02-4e3b-999f-eb8266ca013c" />
 
-
-
-Faire un réseau complet avec meshtastic ou Gaulix n'est pas facile  
+Faire un réseau complet avec meshtastic ou Gaulix :  
 
 * Envoyer des messages au travers d'un réseau présente des difficultés s'il n'a pas beaucoup de "noeuds" 
 * meshtactic ne prend pas en charge que les dernières versions commerciales : HELTEC V2 disparait au profit des versions V3 et V4 
