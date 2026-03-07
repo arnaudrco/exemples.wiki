@@ -4,7 +4,7 @@
 
 ## modules LORA
 
-Cela parait complique de faire un réseau ; le matériel est simple ; les modules LORA sont très économiques comme le XL 1262
+Cela parait complique de faire un réseau ; le matériel est simple ; les modules LORA sont très économiques comme le XL 1262 avec un choix des fréquences 433 MHz ( comme pour les télécommandes de garage ) 868 ( une bande ouverte en Europe ISM )
 
 <img width="253" height="252" alt="image" src="https://github.com/user-attachments/assets/37f9b7f1-ca02-4e3b-999f-eb8266ca013c" />
 
