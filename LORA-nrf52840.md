@@ -26,3 +26,10 @@ https://nicekeyboards.com/docs/nice-nano/getting-started/
 <img width="729" height="694" alt="image" src="https://github.com/user-attachments/assets/6f8033d2-bec7-4c97-a69d-14ebc6d9bd30" />
 
 https://github.com/jpconstantineau/BlueMicro_BLE
+
+## test
+
+     https://client.meshtastic.org/nodes
+
+<img width="1035" height="598" alt="image" src="https://github.com/user-attachments/assets/f5589bbf-2374-42ef-a476-31fa28a02c0a" />
+
