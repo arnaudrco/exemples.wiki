@@ -10,7 +10,7 @@ LORA avec nrf52840
 
 Pour l'utiliser sur Arduino
 
-   https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+    https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 
 Prendre la carte "Adafruit Feather nRF52840 Express"
 
