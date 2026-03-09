@@ -4,9 +4,9 @@
 
 vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
-# Captv
+# Regarder la TV en différé
 
-Regarder les emissions uniquement hors direct ; la version linux est encore en version béta ; extraire de dossier captvty-3.xxx
+Regarder les emissions hors direct avec Captv ; la version linux est encore en version béta ; extraire de dossier captvty-3.xxx
 
 <img width="1033" height="516" alt="image" src="https://github.com/user-attachments/assets/ecf22f7a-0447-4fe7-ba1c-acce12f61daa" />
 
