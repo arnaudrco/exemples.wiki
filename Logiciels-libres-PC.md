@@ -4,6 +4,22 @@
 
 vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
+# Whisper sous Linux 
+
+<img width="335" height="180" alt="image" src="https://github.com/user-attachments/assets/b600f24b-e3c4-4deb-b2a6-c23a90a7c3cc" />
+
+
+Plus difficile mais Archlinux est une version très stable
+
+yay -S paquet yet another installer
+
+
+    https://aur.archlinux.org/packages/whisper.cpp-git
+
+pour Whispper 
+
+https://aur.archlinux.org/packages/whisper.cpp-model-large-v3-q5_0
+
 # Regarder la TV en différé
 
 Regarder les emissions hors direct avec Captv ; la version linux est encore en version béta ; extraire de dossier captvty-3.xxx
@@ -105,6 +121,8 @@ le mode d'emplie de stephane-robert utilise la commande
     curl -fsSL https://ollama.com/install.sh | sh
 
 https://blog.stephane-robert.info/docs/developper/programmation/python/ollama/
+
+
 
 ## microphone
 
