@@ -4,6 +4,17 @@
 
 vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
+# Captv
+
+Regarder les emissions uniquement hors direct ; la version linux est encore en version béta ; extraire de dossier captvty-3.xxx
+
+<img width="1033" height="516" alt="image" src="https://github.com/user-attachments/assets/ecf22f7a-0447-4fe7-ba1c-acce12f61daa" />
+
+     sudo apt install mono-complete 
+     mono Captvty.exe 
+
+https://v3.captvty.fr/linux
+
 # Linux
 
 "Savez-vous s’il existe, près d’Orsay, des ateliers ou des temps collectifs pour accompagner ceux qui veulent se lancer dans les logiciels libres, comme Linux ? Est-ce que vous en organisez-vous vous-même, ou pourriez en organiser ? Je recherche un peu d’aide pour moi, et éventuellement pour d’autres personnes intéressées, mais je ne trouve rien dans les environs d’Orsay."
