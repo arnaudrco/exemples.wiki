@@ -8,6 +8,8 @@ vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
 C'est la tuile ; très souvent Linux trouve tout seul les pilotes ; merci à Jean-Pierre pour son aide pour ma clé WIFI 
 
+<img width="336" height="321" alt="image" src="https://github.com/user-attachments/assets/70283934-123a-4a09-b718-892454611880" />
+
 commentaire : le dongle n’est pas encore en mode Wi-Fi, il se présente comme une petite clé USB contenant les drivers Windows 
 
     lsusb donne une liste contenant : ID a69c:5721 aicsemi Aic MSC
