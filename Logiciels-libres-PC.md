@@ -4,6 +4,51 @@
 
 vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
+# pilote de carte
+
+clé WIFI 
+
+`lsusb` : ID a69c:5721 aicsemi Aic MSC
+
+le dongle n’est pas encore en mode Wi-Fi, il se présente comme une petite clé USB contenant les drivers Windows
+
+**Avec le PC DELL sous debian 13 proche de linuxmint ...**
+
+### Bascule en mode Wifi
+
+`sudo usb_modeswitch -v a69c -p 5721 -K`
+
+`lsusb` : ID a69c:88dc AIRSemi AIC8800DC
+
+PB Driver pas dans le noyau linux , il faut l'installer à part
+
+### Installation du driver (récupéré suivant l'adresse donnée dans l'AUR ArchLinux de [aic8800-dkms-git](https://aur.archlinux.org/pkgbase/aic8800-dkms-git)
+
+    sudo apt update
+    sudo apt install git dkms build-essential linux-headers-$(uname -r)`
+    git clone https://github.com/a5a5aa555oo/aic8800`
+    cd aic8800`
+    make`
+    make install`
+
+Puis installer le driver dans linux  : `modprobe  aic8800_fdrv`
+
+le driver dans être installé : on le vérifie en faisant  un `lsmod |grep aic` ou `ip a` (on doit voir une nouvelle carte wifi )  `dmesg |grep -i aic`
+
+On peut alors se connecter en wifi comme d'hab
+
+Rendre ca permanent
+
+- sudo nano /etc/udev/rules.d/aic8800.rules
+- Mettre la ligne  : `ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="a69c", ATTR{idProduct}=="5721", RUN+="/usr/sbin/usb_modeswitch -K -v a69c -p 5721`
+- reboot
+
+La clé ne doit plus apparaître comme un periph de stockage au démarrage : un `lsusb`  donne : ID a69c:88dc AIRSemi AIC8800DC.
+
+Linux doit avoir chargé les driver AIC `lsmod |grep aic`
+
+
+
 # Whisper sous Linux 
 
 <img width="335" height="180" alt="image" src="https://github.com/user-attachments/assets/b600f24b-e3c4-4deb-b2a6-c23a90a7c3cc" />
