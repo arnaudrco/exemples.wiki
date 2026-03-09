@@ -10,6 +10,8 @@ Regarder les emissions uniquement hors direct ; la version linux est encore en v
 
 <img width="1033" height="516" alt="image" src="https://github.com/user-attachments/assets/ecf22f7a-0447-4fe7-ba1c-acce12f61daa" />
 
+la version windows a été complétée par une version linux ; pour la lancer installer "mono" et lancer dans le dossier
+
      sudo apt install mono-complete 
      mono Captvty.exe 
 
