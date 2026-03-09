@@ -6,11 +6,11 @@ vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
 # pilote de carte
 
-clé WIFI 
+C'est la tuile ; très souvent Linux trouve tout seul les pilotes ; merci à Jean-Pierre pour son aide pour ma clé WIFI 
 
-`lsusb` : ID a69c:5721 aicsemi Aic MSC
+commentaire : le dongle n’est pas encore en mode Wi-Fi, il se présente comme une petite clé USB contenant les drivers Windows 
 
-le dongle n’est pas encore en mode Wi-Fi, il se présente comme une petite clé USB contenant les drivers Windows
+    lsusb donne une liste contenant : ID a69c:5721 aicsemi Aic MSC
 
 **Avec le PC DELL sous debian 13 proche de linuxmint ...**
 
