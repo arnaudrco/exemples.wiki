@@ -56,6 +56,8 @@ Linux doit avoir chargé les driver AIC `lsmod |grep aic`
 
 Plus difficile mais Archlinux est une version très stable
 
+<img width="491" height="306" alt="image" src="https://github.com/user-attachments/assets/9360a167-4220-473e-bc99-5fcf5ec5ee95" />
+
 yay -S paquet yet another installer
 
 
@@ -74,7 +76,7 @@ Regarder les emissions hors direct avec Captv ; la version linux est encore en v
 la version windows a été complétée par une version linux ; pour la lancer installer "mono" et lancer dans le dossier
 
      sudo apt install mono-complete 
-     mono Captvty.exe 
+     mono Captvty.exe Pacman gére les dépots avec une très grande bibliothèque d'utilisateurs AUR (Arch User Repositories) et une bonne documentation Wiki
 
 https://v3.captvty.fr/linux
 
