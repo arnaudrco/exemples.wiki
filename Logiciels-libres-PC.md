@@ -47,26 +47,6 @@ La clé ne doit plus apparaître comme un periph de stockage au démarrage : un 
 
 Linux doit avoir chargé les driver AIC `lsmod |grep aic`
 
-
-
-# Whisper sous Linux 
-
-<img width="335" height="180" alt="image" src="https://github.com/user-attachments/assets/b600f24b-e3c4-4deb-b2a6-c23a90a7c3cc" />
-
-
-Plus difficile mais Archlinux est une version très stable
-
-<img width="491" height="306" alt="image" src="https://github.com/user-attachments/assets/9360a167-4220-473e-bc99-5fcf5ec5ee95" />
-
-yay -S paquet yet another installer
-
-
-    https://aur.archlinux.org/packages/whisper.cpp-git
-
-pour Whispper 
-
-https://aur.archlinux.org/packages/whisper.cpp-model-large-v3-q5_0
-
 # Regarder la TV en différé
 
 Regarder les emissions hors direct avec Captv ; la version linux est encore en version béta ; extraire de dossier captvty-3.xxx
@@ -170,6 +150,26 @@ le mode d'emplie de stephane-robert utilise la commande
 https://blog.stephane-robert.info/docs/developper/programmation/python/ollama/
 
 
+## Whisper sous Arch Linux
+
+<img width="335" height="180" alt="image" src="https://github.com/user-attachments/assets/b600f24b-e3c4-4deb-b2a6-c23a90a7c3cc" />
+
+Plus difficile que les autres Linux mais Archlinux est une version très stable ; c'est une autre façon d'installer la reconnaissance vocale
+
+<img width="491" height="306" alt="image" src="https://github.com/user-attachments/assets/9360a167-4220-473e-bc99-5fcf5ec5ee95" />
+
+### une riche bibliothèque
+
+Pacman gère les dépôts avec une très grande bibliothèque d'utilisateurs AUR (Arch User Repositories) et une bonne documentation Wiki
+
+yay -S paquet yet another installer
+
+
+    https://aur.archlinux.org/packages/whisper.cpp-git
+
+pour Whispper 
+
+https://aur.archlinux.org/packages/whisper.cpp-model-large-v3-q5_0
 
 ## microphone
 
