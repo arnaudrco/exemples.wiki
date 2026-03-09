@@ -2,9 +2,19 @@
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
-LORA avec nrf52840
+le site gaulix propose de construire son propre module
 
-## modules
+<img width="378" height="396" alt="image" src="https://github.com/user-attachments/assets/cf5e01ef-b38f-47bf-9e6c-5cea19e3415d" />
+
+https://gaulix.fr/gaulix-pour-les-noobs/
+
+version pico
+
+<img width="557" height="344" alt="image" src="https://github.com/user-attachments/assets/fcaccdaa-3c2b-4b41-9093-46e31653e385" />
+
+# LORA avec nrf52840
+
+## module nrf52840
 
 <img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/83340059-a3a9-45a6-bb19-a2289ddd35cd" />
 
