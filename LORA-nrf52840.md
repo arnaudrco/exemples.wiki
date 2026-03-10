@@ -2,6 +2,20 @@
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
+## trouver son chemin
+
+Comment trouver son chemin dans le réseau ? il existe des logiciels comme meshtastic
+
+### meshtastic
+
+<img width="393" height="401" alt="image" src="https://github.com/user-attachments/assets/f257e968-ecb0-48e5-8372-d164204c2d45" />
+
+### meshcore
+
+<img width="1163" height="420" alt="image" src="https://github.com/user-attachments/assets/29413b1b-5298-4390-ae84-19c5262602b3" />
+
+https://gaulix.fr/docs-parametrage/meshtastic-vs-meshcore/
+
 le site gaulix propose de construire son propre module
 
 <img width="378" height="396" alt="image" src="https://github.com/user-attachments/assets/cf5e01ef-b38f-47bf-9e6c-5cea19e3415d" />
