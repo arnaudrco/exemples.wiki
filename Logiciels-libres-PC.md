@@ -26,7 +26,7 @@ PB Driver pas dans le noyau linux , il faut l'installer à part
 
 ### Installation du pilote 
 
-Le pilote est récupéré suivant l'adresse donnée dans l'AUR ArchLinux de [aic8800-dkms-git](https://aur.archlinux.org/pkgbase/aic8800-dkms-git
+Le pilote est récupéré suivant l'adresse donnée dans l'AUR ArchLinux de [aic8800-dkms-git](https://aur.archlinux.org/pkgbase/aic8800-dkms-git)
 
     sudo apt update
     sudo apt install git dkms build-essential linux-headers-$(uname -r)
