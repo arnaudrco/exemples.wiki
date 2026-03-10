@@ -10,9 +10,12 @@ C'est la tuile : la carte WIFI est vue comme une clé USB sous linux  ; très so
 
 <img width="336" height="321" alt="image" src="https://github.com/user-attachments/assets/70283934-123a-4a09-b718-892454611880" />
 
-commentaire de JP : le dongle n’est pas encore en mode Wi-Fi, il se présente comme une petite clé USB contenant les drivers Windows 
+commentaire de JP : le dongle n’est pas encore en mode Wi-Fi, il se présente comme une petite clé USB contenant les drivers Windows . "lsusb" donne une liste contenant : ID a69c:5721 aicsemi Aic MSC qui est notre nouvelle clé
 
-    lsusb donne une liste contenant : ID a69c:5721 aicsemi Aic MSC
+    lsusb
+
+<img width="604" height="172" alt="image" src="https://github.com/user-attachments/assets/78c01fa0-aa78-4fd2-bda6-6f616a5cd48c" />
+
 
 **Avec le PC DELL sous debian 13 proche de linuxmint ...**
 
