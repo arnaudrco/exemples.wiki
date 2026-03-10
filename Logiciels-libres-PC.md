@@ -16,35 +16,33 @@ commentaire de JP : le dongle n’est pas encore en mode Wi-Fi, il se présente 
 
 <img width="604" height="172" alt="image" src="https://github.com/user-attachments/assets/78c01fa0-aa78-4fd2-bda6-6f616a5cd48c" />
 
+Il faut basculer du mode disque au mode Wifi ; rentrer la commande "usb_modeswitch"
 
-**Avec le PC DELL sous debian 13 proche de linuxmint ...**
+    sudo usb_modeswitch -v a69c -p 5721 -K
 
-### Bascule en mode Wifi
-
-`sudo usb_modeswitch -v a69c -p 5721 -K`
-
-`lsusb` : ID a69c:88dc AIRSemi AIC8800DC
+<img width="605" height="167" alt="image" src="https://github.com/user-attachments/assets/16361efa-68a0-4e30-96c0-a6a32d573203" />
 
 PB Driver pas dans le noyau linux , il faut l'installer à part
 
 ### Installation du driver (récupéré suivant l'adresse donnée dans l'AUR ArchLinux de [aic8800-dkms-git](https://aur.archlinux.org/pkgbase/aic8800-dkms-git)
 
     sudo apt update
-    sudo apt install git dkms build-essential linux-headers-$(uname -r)`
-    git clone https://github.com/a5a5aa555oo/aic8800`
+    sudo apt install git dkms build-essential linux-headers-$(uname -r)
+    git clone https://github.com/a5a5aa555oo/aic8800
     cd aic8800`
-    make`
-    make install`
+    make
+    make install
 
-Puis installer le driver dans linux  : `modprobe  aic8800_fdrv`
+Puis installer le driver dans linux  : modprobe  aic8800_fdrv
 
-le driver dans être installé : on le vérifie en faisant  un `lsmod |grep aic` ou `ip a` (on doit voir une nouvelle carte wifi )  `dmesg |grep -i aic`
+le driver doit être installé : on le vérifie en faisant  un `lsmod |grep aic` ou `ip a` (on doit voir une nouvelle carte wifi )  `dmesg |grep -i aic`
 
-On peut alors se connecter en wifi comme d'hab
+On peut alors se connecter en wifi comme d'habitude
 
-Rendre ca permanent
+Rendre cela permanent
 
-- sudo nano /etc/udev/rules.d/aic8800.rules
+    sudo nano /etc/udev/rules.d/aic8800.rules
+
 - Mettre la ligne  : `ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="a69c", ATTR{idProduct}=="5721", RUN+="/usr/sbin/usb_modeswitch -K -v a69c -p 5721`
 - reboot
 
