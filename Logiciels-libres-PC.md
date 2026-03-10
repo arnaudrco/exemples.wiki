@@ -11,7 +11,7 @@ vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
 Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après midi hors vacances scolaires
 
-# saisie vocale 
+# [saisie vocale](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-Linux) 
 
 <img width="383" height="132" alt="image" src="https://github.com/user-attachments/assets/589fb31a-c16e-4161-882c-314c3b594b4f" />
 
@@ -43,6 +43,8 @@ Whisper.cpp-git : Début du journal d'Arte
 [00:00:18.980 --> 00:00:22.420]   Les frappes israélo-américaines se poursuivent.
 [00:00:22.420 --> 00:00:26.040]   Téhéran riposte en visant l'État hébreu et les pays du Golfe.
 .
+
+installation [ICI](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-Linux)
 
 Les anciennes applications sont maintenant dépassée. L'installation d'un outil gratuit est un peu compliqué. La saisie vocale automatique a fait des progrès avec AI depuis textfromtospeech
 
