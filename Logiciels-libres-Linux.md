@@ -43,7 +43,7 @@ Le pilote est récupéré suivant l'adresse donnée dans l'AUR ArchLinux de [aic
     sudo apt update
     sudo apt install git dkms build-essential linux-headers-$(uname -r)
     git clone https://github.com/a5a5aa555oo/aic8800
-    cd aic8800`
+    cd aic8800
     make
     make install
 
