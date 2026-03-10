@@ -24,7 +24,9 @@ Il faut basculer du mode disque au mode Wifi ; rentrer la commande "usb_modeswit
 
 PB Driver pas dans le noyau linux , il faut l'installer à part
 
-### Installation du driver (récupéré suivant l'adresse donnée dans l'AUR ArchLinux de [aic8800-dkms-git](https://aur.archlinux.org/pkgbase/aic8800-dkms-git)
+### Installation du pilote 
+
+Le pilote est récupéré suivant l'adresse donnée dans l'AUR ArchLinux de [aic8800-dkms-git](https://aur.archlinux.org/pkgbase/aic8800-dkms-git
 
     sudo apt update
     sudo apt install git dkms build-essential linux-headers-$(uname -r)
@@ -46,9 +48,10 @@ Rendre cela permanent
 - Mettre la ligne  : `ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="a69c", ATTR{idProduct}=="5721", RUN+="/usr/sbin/usb_modeswitch -K -v a69c -p 5721`
 - reboot
 
-La clé ne doit plus apparaître comme un periph de stockage au démarrage : un `lsusb`  donne : ID a69c:88dc AIRSemi AIC8800DC.
+La clé ne doit plus apparaître comme un periph de stockage au démarrage : un `lsusb`  donne : ID a69c:88dc AIRSemi AIC8800DC. Linux doit avoir chargé les driver AIC `lsmod |grep aic`. Ouf !
 
-Linux doit avoir chargé les driver AIC `lsmod |grep aic`
+<img width="501" height="68" alt="image" src="https://github.com/user-attachments/assets/2a8b4409-9165-4cf2-bcbd-9dbd08dc9aa1" />
+
 
 # Regarder la TV en différé
 
