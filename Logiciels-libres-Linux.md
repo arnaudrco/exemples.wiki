@@ -26,6 +26,9 @@ commentaire de JP : le dongle n’est pas encore en mode Wi-Fi, il se présente 
 
     lsusb
 
+<img width="604" height="174" alt="image" src="https://github.com/user-attachments/assets/db9e2c93-6418-4ada-8e8d-a20d3dae5488" />
+
+
 <img width="604" height="172" alt="image" src="https://github.com/user-attachments/assets/78c01fa0-aa78-4fd2-bda6-6f616a5cd48c" />
 
 Il faut basculer du mode disque au mode Wifi ; rentrer la commande "usb_modeswitch"
