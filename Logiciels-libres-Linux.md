@@ -3,6 +3,18 @@
 Linux est un système à part ; il faut du temps pour comprendre les lignes de commandes ; les réussites valent le coup
 
 
+# Regarder la TV en différé
+
+Regarder les emissions hors direct avec Captv ; la version linux est encore en version béta ; extraire de dossier captvty-3.xxx
+
+<img width="1033" height="516" alt="image" src="https://github.com/user-attachments/assets/ecf22f7a-0447-4fe7-ba1c-acce12f61daa" />
+
+la version windows a été complétée par une version linux ; pour la lancer installer "mono" et lancer dans le dossier
+
+     sudo apt install mono-complete 
+     mono Captvty.exe Pacman gére les dépots avec une très grande bibliothèque d'utilisateurs AUR (Arch User Repositories) et une bonne documentation Wiki
+
+https://v3.captvty.fr/linux
 
 # pilote manquant
 
@@ -52,3 +64,28 @@ La clé ne doit plus apparaître comme un periph de stockage au démarrage : un 
 
 <img width="501" height="68" alt="image" src="https://github.com/user-attachments/assets/2a8b4409-9165-4cf2-bcbd-9dbd08dc9aa1" />
 
+
+# [Saisie vocale](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC#saisie-vocale) 
+
+## [Saisie vocale](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC#saisie-vocale) sous Arch Linux
+
+Whisper sous Arch Linux ; résultat impressionnant
+
+<img width="335" height="180" alt="image" src="https://github.com/user-attachments/assets/b600f24b-e3c4-4deb-b2a6-c23a90a7c3cc" />
+
+Plus difficile que les autres Linux mais Archlinux est une version très stable ; c'est une autre façon d'installer la reconnaissance vocale
+
+<img width="491" height="306" alt="image" src="https://github.com/user-attachments/assets/9360a167-4220-473e-bc99-5fcf5ec5ee95" />
+
+### une riche bibliothèque
+
+Pacman gère les dépôts avec une très grande bibliothèque d'utilisateurs AUR (Arch User Repositories) et une bonne documentation Wiki
+
+yay -S paquet yet another installer
+
+
+    https://aur.archlinux.org/packages/whisper.cpp-git
+
+pour Whispper 
+
+https://aur.archlinux.org/packages/whisper.cpp-model-large-v3-q5_0
