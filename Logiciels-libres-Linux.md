@@ -6,10 +6,24 @@ Linux est un système à part ; il faut du temps pour comprendre les lignes de c
 
 Il faut installer Arch avec une commande en ligne "archinstall" ; pour ceux qui préfére une installation graphique, EndeavourOS ; ce LINUX donne accès à une riche bibliothèque accessible par la commande "pacman"
 
-Arch Linux, simplicité de conception - selon le principe KISS. 
-
 <img width="190" height="206" alt="image" src="https://github.com/user-attachments/assets/90bfacd0-335d-44c9-91a7-accb4f746203" />
 
+Il faut connaître les lignes de commande ; Arch Linux, simplicité de conception - selon le principe KISS.
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/fb740d01-0f59-46df-9c35-ecd0737b8098" />
+
+## opérations en ligne
+
+* cd (pour explorer un répertoire)
+* ls (lister les fichiers)
+* lsusb (lister ce qui est brancher sur USB)
+
+sur les fichiers
+
+* cp (Copie les fichiers et les répertoires)
+* mv (Déplace et renomme les fichiers et les répertoires)
+* rm (Retire les fichiers et les répertoires)
+* mkdir (Crée des répertoires)
 
 # Regarder la TV en différé
 
