@@ -2,6 +2,14 @@
 
 Linux est un système à part ; il faut du temps pour comprendre les lignes de commandes ; les réussites valent le coup
 
+# Arch
+
+Il faut installer Arch avec une commande en ligne "archinstall" ; pour ceux qui préfére une installation graphique, EndeavourOS ; ce LINUX donne accès à une riche bibliothèque accessible par la commande "pacman"
+
+Arch Linux, simplicité de conception - selon le principe KISS. 
+
+<img width="190" height="206" alt="image" src="https://github.com/user-attachments/assets/90bfacd0-335d-44c9-91a7-accb4f746203" />
+
 
 # Regarder la TV en différé
 
