@@ -4,6 +4,13 @@ Ne faites plus d'études. Vraiment ? Thierry ( Verrières ) , est content de ne 
 
 Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même ici pour un escape game dans un mariage ! Lire [Bien‐être-sobriété-frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)   
 
+# le paradoxe de Moravec
+
+Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des taches souvent les plus difficiles à automatiser. À l'inverse, certaines tâches intellectuelles complexes sont relativement faciles pour une machine"
+
+<img width="719" height="391" alt="image" src="https://github.com/user-attachments/assets/918512a1-eba9-4c35-8a45-c9115fe91038" />
+
+
 # Data Center
 
 Lire le rapport du SHIFT [Intelligence artificielle, données, calculs : quelles infrastructures dans un monde décarboné ?](https://theshiftproject.us2.list-manage.com/track/click?u=cbe9be2fac311a9f76c543bbd&id=324ed48b68&e=21eb08ae33)
