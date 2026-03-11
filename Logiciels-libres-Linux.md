@@ -14,9 +14,19 @@ Il faut connaître les lignes de commande ; Arch Linux, simplicité de conceptio
 
 ## opérations en ligne
 
+c'est rebutant an début ; quelques commandes très efficaces
+
+pour se promener dans les répertoires
+
 * cd (pour explorer un répertoire)
 * ls (lister les fichiers)
 * lsusb (lister ce qui est brancher sur USB)
+
+avoir des droits d'accès, editer, effacer
+
+* sudo (avoir des droits d'accès)
+* nano (editeur)
+* del( effacer un fichier )
 
 sur les fichiers
 
