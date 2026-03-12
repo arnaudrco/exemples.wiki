@@ -154,7 +154,7 @@ Merci à Frédéric et Julio d'Anumby pour leur aide et les copies d'écran
 
 
 Pages connexes :
-1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 1. [Exemples](#Exemples)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
