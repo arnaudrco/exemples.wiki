@@ -4,15 +4,26 @@
 
 Bien connaître sa consommation est une première étape pour mieux consommer. 
 
+# Connaître sa production
+
 Connaître sa production avec un panneau solaire ? visualisation des variations par pas de 5 minutes ; suivez le guide avec Franco
 
 <img width="874" height="580" alt="image" src="https://github.com/user-attachments/assets/f438a85d-53dc-43fc-b3bf-28aa9a11c181" />
 
-avec une prise connectée
+## prise connectée
+
+avec une prise connectée BK7231N 
 
 <img width="479" height="456" alt="image" src="https://github.com/user-attachments/assets/3fe7934d-ff40-4afe-aa7e-457866f0e551" />
 
-lecture des informations
+l'interface TUYA d'origine n'est pas pratique ; Franco a reprogrammé la prise 
+
+https://github.com/openshwprojects/OpenBK7231T_App
+
+ OpenBK7231T_App puis dans la partie Introduction choisir BK7231N.
+Prise reprogrammée avec BK231GUIflashtool + serveur avec une carte esp32 
+
+## lecture des informations
 
 <img width="321" height="603" alt="image" src="https://github.com/user-attachments/assets/8120efb9-e769-46cc-ab96-83bc2f9775d7" />
 
