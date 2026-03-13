@@ -113,11 +113,10 @@ Plus difficile que les autres Linux mais Archlinux est une version très stable 
 
 Pacman gère les dépôts avec une très grande bibliothèque d'utilisateurs AUR (Arch User Repositories) et une bonne documentation Wiki
 
-yay -S paquet yet another installer
+    yay -S whisper.cpp
 
+Des sites de dépots sont à ajouter ; "yet another whisper" marche bien ; pour le modèle ( 1 Go environ ) télécharger 
 
-    https://aur.archlinux.org/packages/whisper.cpp-git
+    yay -Sy whisper.cpp-model-large-v3-q5_0
 
-pour Whispper 
-
-https://aur.archlinux.org/packages/whisper.cpp-model-large-v3-q5_0
+Il faut appuyer plusieurs fois sur retour ou OK  https://aur.archlinux.org/packages/whisper.cpp-model-large-v3-q5_0
