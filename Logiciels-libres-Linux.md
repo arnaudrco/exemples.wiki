@@ -120,3 +120,15 @@ Des sites de dépots sont à ajouter ; "yet another whisper" marche bien ; pour 
     yay -Sy whisper.cpp-model-large-v3-q5_0
 
 Il faut appuyer plusieurs fois sur retour ou OK  https://aur.archlinux.org/packages/whisper.cpp-model-large-v3-q5_0
+
+1. Installation
+    - Si tu n'as pas installé whisper.cpp, installe-le via l'AUR (comme précédemment) ou compile-le depuis les sources.
+
+2. Télécharge un modèle
+    - Exemple avec le modèle large :
+3. Lance la transcription
+    - Utilise un fichier audio (ex : audio.mp3) :
+- Options :
+    - -m : modèle utilisé
+    - -f : fichier audio
+
