@@ -13,6 +13,14 @@ Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après mid
 
 # [saisie vocale](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-Linux) 
 
+## murmure
+
+<img width="914" height="520" alt="image" src="https://github.com/user-attachments/assets/6eabe423-085c-49fd-8dc9-504b39ef753c" />
+
+https://github.com/Kieirra/murmure
+
+## whisper.app
+
 <img width="383" height="132" alt="image" src="https://github.com/user-attachments/assets/589fb31a-c16e-4161-882c-314c3b594b4f" />
 
 ## test sur journal TV
