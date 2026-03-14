@@ -17,6 +17,11 @@ Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après mid
 
 <img width="914" height="520" alt="image" src="https://github.com/user-attachments/assets/6eabe423-085c-49fd-8dc9-504b39ef753c" />
 
+Pour Linux choisir app image et dans les propriétés du fichier choisir : rendre exécutable 
+
+<img width="769" height="364" alt="image" src="https://github.com/user-attachments/assets/71eecc3c-644b-4cad-acd7-271ff9f53970" />
+
+
 https://github.com/Kieirra/murmure
 
 ## whisper
