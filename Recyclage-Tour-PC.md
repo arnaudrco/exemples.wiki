@@ -1,22 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
-## PC 1
-
-anciens équipés de DDR2
-
-## PC 2
-
-PC équipés de DDR3
 
 # PC pour association SNL
 
 <img width="516" height="409" alt="image" src="https://github.com/user-attachments/assets/15ff20f4-85c3-4f9d-bdaf-d056bebdf43a" />
 
+## PC anciens  (DDR2)
 
+PC anciens équipés de mémoire DDR2. L'association HAIDF d'Orly a des PC (7 ou 8) tour à donner. Il s'agit de PC tournant sur des anciennes versions de  Windows (XP, Win8...) , prévues pour des simulateurs de vol, que l'on peut mettre à niveau ; nous les avons équipé de disque de 2 ou 3 To, sous Linux, avec 4 Go de RAM
 
-# [Carte mère PC](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme) 
+## PC plus récents (DDR3)
 
-avec accélération nvme
+PC équipés de DDR3 ; nous installons des logiciels plus gourmands en puissance de calcul de [saisie vocale](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC#saisie-vocale)
+
+# [Carte mère à changer](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme) 
+
+le PC est trop ancien ou la carte mère est abimée ; avec une carte mère avec accélération disque nvme, c'est un nouveau PC économique et puissant 
 
 * kit 1 : carte mère pour intel 2000 >> 3999
 * kit 2 : avec processeur de serveur type XEON et mémoire DDR3 
