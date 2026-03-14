@@ -12,6 +12,10 @@ Il faut connaître les lignes de commande ; Arch Linux, simplicité de conceptio
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/fb740d01-0f59-46df-9c35-ecd0737b8098" />
 
+## librairies
+
+Pas besoin d'ajouter des dépots sous arch. Sur le site  https://archlinux.org/ il y a les paquets officiels , tu les installes par 'pacman -Suy nom du paquet" et ceux, nombreux, dans la communauté des utilisateurs (AUR) https://aur.archlinux.org/ tu les installes par "yay -Suy nom du paquet" exemple "yay -Suy whisper.cpp-git" . Si le logiciel n'est pas dans l'AUR c'est que c'est vraiment un logiciel expérimental , en principe pas besoin d'installer à la main..
+
 ## opérations en ligne
 
 c'est rebutant an début ; quelques commandes très efficaces
