@@ -19,13 +19,11 @@ Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après mid
 
 https://github.com/Kieirra/murmure
 
-## whisper.app
+## whisper
 
 <img width="383" height="132" alt="image" src="https://github.com/user-attachments/assets/589fb31a-c16e-4161-882c-314c3b594b4f" />
 
-## test sur journal TV
-
-Merci à Jean Pierre pour son essai ; il faut beaucoup de mémoire pour le modèle large ; les résultats sont excellents
+Merci à Jean Pierre pour son essai sur un journal TV ; il faut beaucoup de mémoire pour le modèle large ; les résultats sont excellents
 
 Whisper.cpp-git : Début du journal d'Arte
 
