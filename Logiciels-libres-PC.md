@@ -29,7 +29,11 @@ Pour Linux choisir "app image" pour Ubuntu ou Mint ; dans les propriétés du fi
 
 https://github.com/Kieirra/murmure
 
-## whisper
+## traduction multi langage
+
+traduction multi langage avec whisper ; whisper comme murmure utilise ollama
+
+https://ollama.com/
 
 <img width="383" height="132" alt="image" src="https://github.com/user-attachments/assets/589fb31a-c16e-4161-882c-314c3b594b4f" />
 
