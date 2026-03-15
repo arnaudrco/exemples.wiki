@@ -13,11 +13,13 @@ Venez nous voir salle des Muses ! Nous avons des ateliers le mercredi après mid
 
 # [saisie vocale](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-Linux) 
 
-## murmure
+## dictaphone
+
+saisie de texte avec "murmure" ; un très bon dictaphone sans installation sous Linux ; compatible Windows
 
 <img width="914" height="520" alt="image" src="https://github.com/user-attachments/assets/6eabe423-085c-49fd-8dc9-504b39ef753c" />
 
-Pour Linux choisir app image et dans les propriétés du fichier choisir : rendre exécutable 
+Pour Linux choisir "app image" pour Ubuntu ou Mint ; dans les propriétés du fichier choisir "rendre exécutable" ; aucune installation supplémentaire
 
 <img width="769" height="364" alt="image" src="https://github.com/user-attachments/assets/71eecc3c-644b-4cad-acd7-271ff9f53970" />
 
