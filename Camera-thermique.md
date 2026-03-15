@@ -4,7 +4,16 @@
 
 # Isolation des portes et des fenêtres
 
+En lumière naturelle, il est difficile de trouver les zones à isolées
 
+<img width="238" height="295" alt="image" src="https://github.com/user-attachments/assets/3c8db7bd-90d4-4cc7-97f8-2a7bf3c0248e" />
+
+
+Sur cette fenetre, une fuite d'air froid refroidi complètement
+
+<img width="241" height="298" alt="image" src="https://github.com/user-attachments/assets/bd13253a-8ef7-4c09-b1dd-eb9bd84e0ad9" />
+
+Une fois les pertes localisées, un peu de joint silicone ou de ruban adhesif isolant donnent d'excellents résultats
 
 
 # Comprendre 
@@ -50,7 +59,7 @@ Il faut cependant bien faire attention à la lecture des données et aux couleur
 
 Dans ce dernier cas de figure, la variation de couleur est utile pour constater un défaut. Il faut donc, en plus d'observer les couleurs, pointer le laser de mesure de température sur la zone contiguë à la zone la plus froide, pour observer si celle-ci a une faible ou forte variation.
 
-![Uploading image.png…]()
+<img width="241" height="298" alt="image" src="https://github.com/user-attachments/assets/bd13253a-8ef7-4c09-b1dd-eb9bd84e0ad9" />
 
 
 
