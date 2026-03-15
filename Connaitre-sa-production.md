@@ -12,6 +12,12 @@ Connaître sa production avec un panneau solaire ? visualisation des variations 
 
 ## prise connectée
 
+sonoff powr316
+
+<img width="371" height="487" alt="image" src="https://github.com/user-attachments/assets/bb208dd2-a1f0-437c-9ad2-17417e43a943" />
+
+(en cours)
+
 avec une prise connectée BK7231N 
 
 <img width="479" height="456" alt="image" src="https://github.com/user-attachments/assets/3fe7934d-ff40-4afe-aa7e-457866f0e551" />
