@@ -4,7 +4,7 @@
 
 # Isolation des portes et des fenêtres
 
-file:///home/nano/Images/IMGS/20251228-170822.jpg
+
 
 
 # Comprendre 
