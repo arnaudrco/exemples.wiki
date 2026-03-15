@@ -4,6 +4,9 @@
 
 vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
+<img width="624" height="281" alt="image" src="https://github.com/user-attachments/assets/c1d2a64f-1dfb-42d3-985e-3795486440c0" />
+
+https://www.lemonde.fr/pixels/article/2026/03/14/j-ai-decide-de-faire-mes-adieux-a-gmail-ces-initiatives-pour-se-passer-des-big-tech-americaines_6671142_4408996.html
 
 # [Linux](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-Linux)
 
