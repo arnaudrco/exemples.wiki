@@ -24,8 +24,7 @@ saisie de texte avec "murmure" ; un très bon dictaphone sans installation sous 
 
 Pour Linux choisir "app image" pour Ubuntu ou Mint ; dans les propriétés du fichier choisir "rendre exécutable" ; aucune installation supplémentaire
 
-<img width="769" height="364" alt="image" src="https://github.com/user-attachments/assets/71eecc3c-644b-4cad-acd7-271ff9f53970" />
-
+<img width="769" height="364" alt="image" src="https://github.com/user-attachments/assets/42cefa48-4b81-4947-92ba-dea4faf18900" />
 
 https://github.com/Kieirra/murmure
 
