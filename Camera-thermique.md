@@ -4,7 +4,7 @@
 
 # Isolation des portes et des fenêtres
 
-En lumière naturelle, il est difficile de trouver les zones à isolées
+En lumière naturelle, il est difficile de trouver les zones à isoler
 
 <img width="238" height="295" alt="image" src="https://github.com/user-attachments/assets/3c8db7bd-90d4-4cc7-97f8-2a7bf3c0248e" />
 
