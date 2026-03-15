@@ -2,6 +2,11 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# Isolation des portes et des fenêtres
+
+file:///home/nano/Images/IMGS/20251228-170822.jpg
+
+
 # Comprendre 
 
 nous étions à [Centrale-Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec) avec des enfants et Maxime avait apporté sa caméra : ils ont adoré et un groupe a même voulu mesurer la température de l'azote liquide du stand scientifique à côté de nous
