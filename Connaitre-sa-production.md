@@ -16,6 +16,10 @@ sonoff powr316
 
 <img width="371" height="487" alt="image" src="https://github.com/user-attachments/assets/bb208dd2-a1f0-437c-9ad2-17417e43a943" />
 
+les prises GND TX RX et VCC sont accessibles
+
+<img width="894" height="559" alt="image" src="https://github.com/user-attachments/assets/11a92f1d-0da0-4015-90e3-416d93894d79" />
+
 (en cours)
 
 avec une prise connectée BK7231N 
