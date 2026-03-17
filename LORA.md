@@ -4,7 +4,7 @@
 
 <img width="443" height="128" alt="image" src="https://github.com/user-attachments/assets/b2f658b5-30cc-45f2-9d51-b9ef043a55c1" />
 
-l'appareil est 
+l'appareil est à base esp32 S3 ; je vais pouvoir communiquer !
 
 <img width="483" height="397" alt="image" src="https://github.com/user-attachments/assets/0eeab12e-2934-42ea-b756-cff31926f9c6" />
 
