@@ -47,7 +47,7 @@ les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc ,
 
 <img width="699" height="287" alt="image" src="https://github.com/user-attachments/assets/f53a46f5-bba2-47da-916c-c5c42de5ec7f" />
 
-### une moitié seulement utilisée
+### une moitié seulement utilisée en faible vitesse
 
 <img width="218" height="490" alt="image" src="https://github.com/user-attachments/assets/fa9edeb0-e322-496d-9827-59b13712053f" />
 
