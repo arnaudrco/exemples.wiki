@@ -8,6 +8,20 @@ Bien connaître sa consommation est une première étape pour mieux consommer.
 
 # Connaître sa production
 
+## avec TASMOTA
+
+Tasmota fonctionne très bien avec une prise sonoff powr316
+
+<img width="371" height="487" alt="image" src="https://github.com/user-attachments/assets/bb208dd2-a1f0-437c-9ad2-17417e43a943" />
+
+les prises GND TX RX et VCC sont accessibles
+
+<img width="894" height="559" alt="image" src="https://github.com/user-attachments/assets/11a92f1d-0da0-4015-90e3-416d93894d79" />
+
+<img width="234" height="500" alt="image" src="https://github.com/user-attachments/assets/c085ecc6-1fa6-4887-bfdb-62182bb41ff7" />
+
+https://templates.blakadder.com/sonoff_Pow.html
+
 Connaître sa production avec un panneau solaire ? visualisation des variations par pas de 5 minutes ; suivez le guide avec Franco
 
 <img width="874" height="580" alt="image" src="https://github.com/user-attachments/assets/f438a85d-53dc-43fc-b3bf-28aa9a11c181" />
@@ -16,17 +30,7 @@ Connaître sa production avec un panneau solaire ? visualisation des variations 
 
 <img width="606" height="247" alt="image" src="https://github.com/user-attachments/assets/a97c819a-99b7-47e8-b252-f15b5109770b" />
 
-sonoff powr316
 
-<img width="371" height="487" alt="image" src="https://github.com/user-attachments/assets/bb208dd2-a1f0-437c-9ad2-17417e43a943" />
-
-les prises GND TX RX et VCC sont accessibles
-
-<img width="894" height="559" alt="image" src="https://github.com/user-attachments/assets/11a92f1d-0da0-4015-90e3-416d93894d79" />
-
-(en cours)
-
-<img width="234" height="500" alt="image" src="https://github.com/user-attachments/assets/c085ecc6-1fa6-4887-bfdb-62182bb41ff7" />
 
 avec une prise connectée BK7231N 
 
