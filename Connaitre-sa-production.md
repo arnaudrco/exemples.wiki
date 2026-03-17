@@ -12,6 +12,8 @@ Connaître sa production avec un panneau solaire ? visualisation des variations 
 
 ## prise connectée
 
+<img width="606" height="247" alt="image" src="https://github.com/user-attachments/assets/a97c819a-99b7-47e8-b252-f15b5109770b" />
+
 sonoff powr316
 
 <img width="371" height="487" alt="image" src="https://github.com/user-attachments/assets/bb208dd2-a1f0-437c-9ad2-17417e43a943" />
