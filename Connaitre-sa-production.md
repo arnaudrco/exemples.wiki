@@ -8,11 +8,16 @@ Bien connaître sa consommation est une première étape pour mieux consommer.
 
 # Connaître sa production
 
+
 ## avec TASMOTA
 
 Tasmota fonctionne très bien avec une prise sonoff powr316
 
 <img width="371" height="487" alt="image" src="https://github.com/user-attachments/assets/bb208dd2-a1f0-437c-9ad2-17417e43a943" />
+
+la programmation
+
+    {"NAME":"Sonoff POWR316","GPIO":[32,0,0,0,0,576,0,0,0,224,0,0,3104,0,320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"FLAG":0,"BASE":1}
 
 les prises GND TX RX et VCC sont accessibles
 
@@ -128,6 +133,10 @@ Tu peux ajuster le nombre de points du graphe en modifiant historique_5min[-72:]
 💡 Avec ce guide, tu as tout pour lancer ton dashboard solaire fonctionnel et fiable, y compris le pic solaire en heure exacte locale, sans te soucier de l’hiver/été.
 
 [Amusez-vous à ajouter une une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3régulateur%A9e-LED-multicolore)
+
+
+[linky](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
+[pzem](https://github.com/arnaudrco/exemples/wiki/Lire-sa-consommation-avec-un-module-PZEM)
 
 1. [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 1. [Exemples](#Exemples)
