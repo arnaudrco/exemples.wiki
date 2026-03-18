@@ -2,6 +2,18 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# Réparation d'un four
+
+Nous voulions savoir si la résistance du four chauffait bien ; 400 degres ; c'est OK
+
+<img width="245" height="299" alt="image" src="https://github.com/user-attachments/assets/012050e6-a713-4487-b124-31bf9d320739" />
+
+
+vue de l'intérieur
+
+![20260318-230748](https://github.com/user-attachments/assets/31609176-2d1b-4587-ac41-4c326c34691b)
+
+
 # Isolation des portes et des fenêtres
 
 En lumière naturelle, il est difficile de trouver les zones à isoler
