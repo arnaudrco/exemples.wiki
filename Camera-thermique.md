@@ -13,6 +13,11 @@ vue de l'intérieur
 
 ![20260318-230748](https://github.com/user-attachments/assets/31609176-2d1b-4587-ac41-4c326c34691b)
 
+après préchauffage à 200 °
+
+![20260318-231448](https://github.com/user-attachments/assets/06e548a8-f37f-49e1-84fc-243032efdbd7)
+
+Le four chauffe de façon uniforme
 
 # Isolation des portes et des fenêtres
 
