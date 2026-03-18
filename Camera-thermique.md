@@ -8,8 +8,7 @@ Nous voulions savoir si la résistance du four chauffait bien ; 400 degres ; c'e
 
 <img width="245" height="299" alt="image" src="https://github.com/user-attachments/assets/012050e6-a713-4487-b124-31bf9d320739" />
 
-
-vue de l'intérieur
+vue de l'intérieur quelques minutes après allumage
 
 ![20260318-230748](https://github.com/user-attachments/assets/31609176-2d1b-4587-ac41-4c326c34691b)
 
