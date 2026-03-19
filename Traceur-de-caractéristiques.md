@@ -2,6 +2,17 @@
 
 Nous apprenons à tester des composants directement sur une carte d'électronique avec le nouveau [traceur](https://github.com/arnaudrco/exemples/wiki/Traceur-de-caract%C3%A9ristiques) de Laurent
 
+# Réalisation de l'appareil
+
+sur un oscilloscope ( rouge et bleu ) deux fils de sonde ( jaune et rouge ) et un vieux transformateur pour l'alimenter ; fait maison !
+
+<img width="507" height="516" alt="image" src="https://github.com/user-attachments/assets/aa17f455-bcd4-4224-b3b2-3909514aa0cf" />
+
+Plan de l'appareil
+
+<img width="306" height="186" alt="image" src="https://github.com/user-attachments/assets/1ce66380-c1fd-4936-b417-e62c1654414c" />
+
+
 # test de composants
 
 
