@@ -8,7 +8,7 @@ vivre sans Google et Gmail ? C'est possible ! Michel le recommande même
 
 https://www.lemonde.fr/pixels/article/2026/03/14/j-ai-decide-de-faire-mes-adieux-a-gmail-ces-initiatives-pour-se-passer-des-big-tech-americaines_6671142_4408996.html
 
-# [Linux](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-Linux)
+# [Linux](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-Pro-Linux)
 
 "Savez-vous s’il existe, près d’Orsay, des ateliers ou des temps collectifs pour accompagner ceux qui veulent se lancer dans les logiciels libres, comme Linux ? Est-ce que vous en organisez-vous vous-même, ou pourriez en organiser ? Je recherche un peu d’aide pour moi, et éventuellement pour d’autres personnes intéressées, mais je ne trouve rien dans les environs d’Orsay."
 
