@@ -4,7 +4,7 @@ Nous apprenons à tester des composants directement sur une carte d'électroniqu
 
 # Réalisation de l'appareil
 
-sur un oscilloscope ( rouge et bleu ) deux fils de sonde ( jaune et rouge ) et un vieux transformateur pour l'alimenter ; fait maison !
+sur un oscilloscope ( rouge et bleu ) deux fils de sonde ( jaune et rouge ) et un vieux transformateur pour l'alimenter ; il est fait maison et tient dans une minuscule boite de 12 cm !
 
 <img width="507" height="516" alt="image" src="https://github.com/user-attachments/assets/aa17f455-bcd4-4224-b3b2-3909514aa0cf" />
 
@@ -12,6 +12,13 @@ Plan de l'appareil
 
 <img width="306" height="186" alt="image" src="https://github.com/user-attachments/assets/1ce66380-c1fd-4936-b417-e62c1654414c" />
 
+image lue pour une diode
+
+<img width="436" height="477" alt="image" src="https://github.com/user-attachments/assets/c1a45478-4523-46d1-b7db-3fec5bd9b270" />
+
+ou branchée dans l'autre sens
+
+<img width="198" height="272" alt="image" src="https://github.com/user-attachments/assets/b2913317-889a-4125-8ced-f435182ada5c" />
 
 # test de composants
 
