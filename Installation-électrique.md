@@ -4,11 +4,11 @@
 
 ## nouvelle prise
 
-modèle B ouvert 
+modèle B fermé 
 
 <img width="543" height="476" alt="image" src="https://github.com/user-attachments/assets/7eb4f014-5fa5-4f19-b133-0d660c640b76" />
 
-coté salon
+coté salon câblage des paires 12 et 36
 
 <img width="228" height="154" alt="image" src="https://github.com/user-attachments/assets/276d7fe4-0559-4abe-90ea-f0fee27ca8c0" />
 
