@@ -2,6 +2,13 @@
 
 # Câblage Ethernet
 
+## nouvelle prise
+
+modèle B ouvert 
+
+<img width="543" height="476" alt="image" src="https://github.com/user-attachments/assets/7eb4f014-5fa5-4f19-b133-0d660c640b76" />
+
+
 J'aimerais avoir de belles prises Ethernet !
 
 <img width="340" height="413" alt="image" src="https://github.com/user-attachments/assets/1f2bd2d0-bd8b-475e-b440-a16e40221538" />
@@ -50,11 +57,6 @@ les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc ,
 ### une moitié seulement utilisée en faible vitesse
 
 <img width="218" height="490" alt="image" src="https://github.com/user-attachments/assets/fa9edeb0-e322-496d-9827-59b13712053f" />
-
-
-## nouvelle prise
-
-<img width="543" height="476" alt="image" src="https://github.com/user-attachments/assets/7eb4f014-5fa5-4f19-b133-0d660c640b76" />
 
 le boitier s'ouvre en 2
 
