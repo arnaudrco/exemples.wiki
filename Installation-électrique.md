@@ -54,7 +54,7 @@ les anciens cables utilisent un autre code de couleur avec 4 paires gris/blanc ,
 
 ## nouvelle prise
 
-<img width="446" height="350" alt="image" src="https://github.com/user-attachments/assets/9e36c864-2858-4527-ad57-b9df4e68ec71" />
+<img width="543" height="476" alt="image" src="https://github.com/user-attachments/assets/7eb4f014-5fa5-4f19-b133-0d660c640b76" />
 
 le boitier s'ouvre en 2
 
