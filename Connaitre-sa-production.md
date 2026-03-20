@@ -2,7 +2,7 @@
 
 [CODE](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/main.py)
 
---- Connexion WiFi ---
+Attention, il faut introduire dans "Connexion WiFi" les identifiants
 
         wlan.connect("NUMERICABLE-63","xxxx")  # <-- ton SSID / mot de passe
  
