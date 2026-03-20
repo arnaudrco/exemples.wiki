@@ -8,6 +8,15 @@ modèle B ouvert
 
 <img width="543" height="476" alt="image" src="https://github.com/user-attachments/assets/7eb4f014-5fa5-4f19-b133-0d660c640b76" />
 
+coté salon
+
+<img width="228" height="154" alt="image" src="https://github.com/user-attachments/assets/276d7fe4-0559-4abe-90ea-f0fee27ca8c0" />
+
+coté chambre
+
+<img width="259" height="161" alt="image" src="https://github.com/user-attachments/assets/d9677a1d-23ed-463e-8bdd-8ca18a892a22" />
+
+
 
 J'aimerais avoir de belles prises Ethernet !
 
