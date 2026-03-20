@@ -21,7 +21,8 @@ la programmation
 
 les prises GND TX RX et VCC sont accessibles
 
-<img width="894" height="559" alt="image" src="https://github.com/user-attachments/assets/11a92f1d-0da0-4015-90e3-416d93894d79" />
+<img width="275" height="487" alt="image" src="https://github.com/user-attachments/assets/990e58b9-8a18-4467-a503-3341d80144cd" />
+
 
 https://templates.blakadder.com/sonoff_Pow.html
 
