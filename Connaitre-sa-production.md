@@ -2,6 +2,11 @@
 
 [CODE](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/main.py)
 
+--- Connexion WiFi ---
+
+        wlan.connect("NUMERICABLE-63","xxxx")  # <-- ton SSID / mot de passe
+ 
+
 # [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 
 Bien connaître sa consommation est une première étape pour mieux consommer. 
