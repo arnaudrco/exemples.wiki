@@ -27,7 +27,7 @@ les prises GND TX RX et VCC sont accessibles
 
 <img width="275" height="487" alt="image" src="https://github.com/user-attachments/assets/990e58b9-8a18-4467-a503-3341d80144cd" />
 
-le brochage
+le brochage utilise le circuit de mesure cse7766
 
 <img width="165" height="387" alt="image" src="https://github.com/user-attachments/assets/b453b474-28fa-4917-9d0d-90fbfa70f631" />
 
