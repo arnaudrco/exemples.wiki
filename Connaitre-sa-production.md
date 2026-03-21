@@ -9,6 +9,10 @@ Bien connaître sa consommation est une première étape pour mieux consommer.
 
 ## avec TASMOTA
 
+la difficulté est d'accéder aux broches ; le logiciel est disponible ici
+
+    https://tasmota.github.io/install/
+
 <img width="234" height="500" alt="image" src="https://github.com/user-attachments/assets/c085ecc6-1fa6-4887-bfdb-62182bb41ff7" />
 
 Tasmota fonctionne très bien avec une prise sonoff powr316
