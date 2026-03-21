@@ -9,6 +9,8 @@ Bien connaître sa consommation est une première étape pour mieux consommer.
 
 ## avec TASMOTA
 
+<img width="658" height="434" alt="image" src="https://github.com/user-attachments/assets/70bcce7e-55f2-4fc9-b032-9eef36fca4f8" />
+
 la difficulté est d'accéder aux broches ; le logiciel est disponible ici
 
     https://tasmota.github.io/install/
