@@ -37,13 +37,13 @@ le brochage utilise le circuit de mesure cse7766
 
 https://templates.blakadder.com/sonoff_Pow.html
 
-
-
-
 # Affichage OLED
 
 <img width="416" height="419" alt="image" src="https://github.com/user-attachments/assets/4b8a1536-c65c-4043-b23f-732287b0593c" />
 
+Je ne peux pas lire la production d'énergie sur la prise connectée ; la prise fournit plein d'information que je peux lire sur un autre contrôleur esp8266 sur un écran OLED 
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/powr316)
 
 ## dialogue avec notre prise
 
