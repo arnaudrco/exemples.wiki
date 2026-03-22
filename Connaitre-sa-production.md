@@ -37,6 +37,25 @@ le brochage utilise le circuit de mesure cse7766
 
 https://templates.blakadder.com/sonoff_Pow.html
 
+
+
+
+# Affichage OLED
+
+<img width="416" height="419" alt="image" src="https://github.com/user-attachments/assets/4b8a1536-c65c-4043-b23f-732287b0593c" />
+
+
+## dialogue avec notre prise
+
+la prise est connectée à l'adresse 192.168.1.174
+
+    192.168.1.174/cm?cmnd=STATUS%208
+
+résultat
+
+<img width="516" height="367" alt="image" src="https://github.com/user-attachments/assets/7a28bc37-7b78-43d2-ae7e-0fda1b0a6751" />
+
+
 # Affichage personnalisé
 
 <img width="723" height="480" alt="image" src="https://github.com/user-attachments/assets/a83a638f-4d87-4e7b-b679-60b156a332fb" />
