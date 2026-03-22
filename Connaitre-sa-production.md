@@ -37,6 +37,11 @@ le brochage utilise le circuit de mesure cse7766
 
 https://templates.blakadder.com/sonoff_Pow.html
 
+# Affichage personnalisé
+
+<img width="723" height="480" alt="image" src="https://github.com/user-attachments/assets/a83a638f-4d87-4e7b-b679-60b156a332fb" />
+
+
 Connaître sa production avec un panneau solaire ? visualisation des variations par pas de 5 minutes ; suivez le guide avec Franco
 
 <img width="874" height="580" alt="image" src="https://github.com/user-attachments/assets/f438a85d-53dc-43fc-b3bf-28aa9a11c181" />
