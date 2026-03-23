@@ -7,6 +7,8 @@ Bien connaître sa consommation est une première étape pour mieux consommer.
 
 # Connaître sa production
 
+Le code a été écrit par IA  ; c'est une bonne illustration de l'utilisation des données sous forme JSON : il récupére les informations par le réseau internet et les envoie sur un afficheur : très pratique plitot que de la retrouver sur une prise cachée derriere un meuble
+
 ## avec TASMOTA
 
 <img width="234" height="500" alt="image" src="https://github.com/user-attachments/assets/c085ecc6-1fa6-4887-bfdb-62182bb41ff7" />
