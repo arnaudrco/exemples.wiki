@@ -47,13 +47,15 @@ Pour lire la production d'énergie sur la prise connectée ; la prise fournit pl
 
 ## dialogue avec notre prise
 
-la prise est connectée à l'adresse 192.168.1.174
+la prise est connectée à l'adresse 192.168.1.174 ; en tapant sur un navigateur en donnant l'adresse de ma prise connectée
 
     192.168.1.174/cm?cmnd=STATUS%208
 
-résultat
+j'obtiens le résultat
 
 <img width="516" height="367" alt="image" src="https://github.com/user-attachments/assets/7a28bc37-7b78-43d2-ae7e-0fda1b0a6751" />
+
+Le code interprète les données "JSON" pour les afficher sur l'écran OLED
 
 
 # Affichage personnalisé
