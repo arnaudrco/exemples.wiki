@@ -8,9 +8,9 @@ Comment obtenir une bonne machine en recyclant du matériel ? Il faut beaucoup d
 
 ## carte graphique 
 
-la carte graphique influence les résultats ; le processeur est moins important
+"big-gpus-dont-need-big-pcs" : la carte graphique influence les résultats ; le processeur est moins important : même un raspberry pi suffit 
 
-<img width="772" height="484" alt="image" src="https://github.com/user-attachments/assets/935b94ef-4b90-4477-a5e2-f8b4f0721e6d" />
+<img width="407" height="408" alt="image" src="https://github.com/user-attachments/assets/a35119e1-161d-41b3-82c9-40f187785f07" />
 
 si nous utilisons un Pi 5 par rapport à un serveur Intel
 
@@ -20,8 +20,7 @@ une "vieille" carte RX460 donne déjà de bons résultats
 
 <img width="595" height="327" alt="image" src="https://github.com/user-attachments/assets/73337049-087e-4138-b5fc-27d228a775d9" />
 
-
-https://www.jeffgeerling.com/blog/2025/big-gpus-dont-need-big-pcs/
+"big-gpus-dont-need-big-pcs" https://www.jeffgeerling.com/blog/2025/big-gpus-dont-need-big-pcs/
 
 Arch Linux utilise des cartes "Turing" GTX  au moins 16xx ou RTX20xx  
 
