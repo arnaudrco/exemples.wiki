@@ -2,17 +2,24 @@
 
 # PC de compétition pour IA
 
+Comment obtenir une bonne machine en recyclant du matériel ? Il faut beaucoup de mémoire ( même ancienne comme la DDR3) et une bonne carte graphique ( même ancienne comme une RX460 )
+
 [Intelligence-artificielle](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
 
 ## carte graphique 
 
-la carte influence les résultats
+la carte graphique influence les résultats ; le processeur est moins important
 
 <img width="772" height="484" alt="image" src="https://github.com/user-attachments/assets/935b94ef-4b90-4477-a5e2-f8b4f0721e6d" />
 
-si nous utilisons un Pi 5 par rapport à un serveur
+si nous utilisons un Pi 5 par rapport à un serveur Intel
 
 <img width="608" height="287" alt="image" src="https://github.com/user-attachments/assets/56b0b079-9148-4c54-93f5-a94daf3dc31a" />
+
+une "vieille" carte RX460 donne déjà de bons résultats
+
+<img width="595" height="327" alt="image" src="https://github.com/user-attachments/assets/73337049-087e-4138-b5fc-27d228a775d9" />
+
 
 https://www.jeffgeerling.com/blog/2025/big-gpus-dont-need-big-pcs/
 
