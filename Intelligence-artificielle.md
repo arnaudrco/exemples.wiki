@@ -2,7 +2,11 @@
 
 Ne faites plus d'études. Vraiment ? Thierry ( Verrières ) , est content de ne plus donner des cours d'électronique. Le développement de code a été complètement transformé. Apprenez à comprendre l'IA ! l'IA est une thématique qui va demander de la sobriété. 
 
-Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même ici pour un escape game dans un mariage ! Lire [Bien‐être-sobriété-frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)   
+Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même ici pour un escape game dans un mariage ! Lire [Bien‐être-sobriété-frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)  
+
+# [PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC) 
+
+Recyclage de PC anciens
 
 # le paradoxe de Moravec
 
