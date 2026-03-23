@@ -57,6 +57,23 @@ j'obtiens le résultat
 
 Le code interprète les données "JSON" pour les afficher sur l'écran OLED
 
+{
+  "StatusSNS": {
+    "Time": "2026-03-22T17:05:13",
+    "ENERGY": {
+      "TotalStartTime": "2026-03-21T23:08:15",
+      "Total": 0.355,
+      "Yesterday": 0,
+      "Today": 0.355,
+      "Power": 27,
+      "ApparentPower": 36,
+      "ReactivePower": 24,
+      "Factor": 0.75,
+      "Voltage": 239,
+      "Current": 0.152
+    }
+  }
+}
 
 # Affichage personnalisé
 
@@ -67,7 +84,7 @@ Connaître sa production avec un panneau solaire ? visualisation des variations 
 
 <img width="874" height="580" alt="image" src="https://github.com/user-attachments/assets/f438a85d-53dc-43fc-b3bf-28aa9a11c181" />
 
-## prise connectée avec le logiciel de Franco
+## Affichage de l'historique
 
 <img width="606" height="247" alt="image" src="https://github.com/user-attachments/assets/a97c819a-99b7-47e8-b252-f15b5109770b" />
 
