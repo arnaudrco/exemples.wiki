@@ -37,7 +37,7 @@ le brochage utilise le circuit de mesure cse7766
 
 https://templates.blakadder.com/sonoff_Pow.html
 
-# Affichage OLED
+# Affichage à distance
 
 Pour lire la production d'énergie sur la prise connectée ; la prise fournit plein d'information que je peux lire sur un autre contrôleur esp8266 sur un écran OLED : ici 3W en fin de journée
 
