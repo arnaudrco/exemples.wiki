@@ -4,6 +4,8 @@ Ne faites plus d'études. Vraiment ? Thierry ( Verrières ) , est content de ne 
 
 Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même ici pour un escape game dans un mariage ! Lire [Bien‐être-sobriété-frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)  
 
+# [IA pour jeux](https://github.com/anumby-source/developpement-voiture/wiki#pr%C3%A9paration-des-robots-2026)
+
 # [PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC) 
 
 Recyclage de PC anciens
