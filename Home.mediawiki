@@ -84,6 +84,8 @@ Faire un guide de réparation est complexe. Je devais expliquer des systèmes co
 <span id="réalisations-dappareils"></span>
 == Recyclage ==
 
+* [https://github.com/arnaudrco/exemples/wiki/Recyclage-Batterie Recyclage Batterie]
+
 * [https://github.com/arnaudrco/exemples/wiki/Recyclage-PC Recyclage PC]
 * [https://github.com/arnaudrco/exemples/wiki/Recyclage-piles Recyclage piles]
 * [https://github.com/arnaudrco/exemples/wiki/Webradio Recyclage haut parleur]
