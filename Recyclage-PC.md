@@ -1,5 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+# Recyclage Mac 
+
+## Désactivez SecureBoot
+
+Secure Boot, qui n’accepte par défaut que macOS ou Windows 10 via BootCamp, peut empêcher l'installation d'autres systèmes d'exploitation. Voici comment le désactiver :
+
+    Allumez votre Mac et maintenez les touches Commande (⌘) + R jusqu'à voir le logo Apple.
+    Dans le menu, sélectionnez Utilitaires > Utilitaire de Sécurité au Démarrage.
+    Choisissez "Aucune sécurité" et authentifiez-vous en utilisant votre mot de passe macOS.
+
+https://support.fleet.co/hc/fr/articles/5661642629277-Comment-installer-Linux-sur-un-Mac-Guide-complet-pour-remplacer-macOS-par-Ubuntu
+
 # PC de compétition pour IA
 
 Comment obtenir une bonne machine en recyclant du matériel ? Il faut beaucoup de mémoire ( même ancienne comme la DDR3) et une bonne carte graphique ( même ancienne comme une RX460 )
