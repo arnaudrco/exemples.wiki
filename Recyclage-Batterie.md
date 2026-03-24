@@ -19,8 +19,6 @@ Comment utiliser un onduleur 220V de batterie 24V avec une batterie 6S
 *  [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
 *  [BMS pour batterie de vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 *  [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie)
-
-
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
@@ -36,7 +34,6 @@ Comment utiliser un onduleur 220V de batterie 24V avec une batterie 6S
 * [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 * [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
-
 1. [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
@@ -50,7 +47,6 @@ Comment utiliser un onduleur 220V de batterie 24V avec une batterie 6S
 * [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 * [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
-
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
