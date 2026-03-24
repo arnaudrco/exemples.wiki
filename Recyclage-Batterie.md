@@ -4,6 +4,8 @@
 
 # Utilisation d'une veille batterie de vélo 36V
 
+Avez vous une batterie 36V inutilisée ? Avec un onduleur voici une alimentation portable 220 V
+
 <img width="658" height="174" alt="image" src="https://github.com/user-attachments/assets/6a20c1b3-cd7f-4973-902a-8c73a6ab0359" />
 
 # Utilisation d'une batterie sur un onduleur 220V
