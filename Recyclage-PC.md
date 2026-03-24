@@ -2,6 +2,8 @@
 
 # Recyclage Mac 
 
+Comment installer Linux sur un Mac ? "Je n’ai jamais compris l’intérêt d’installer un autre système que macOS sur un MacBook?" me disait un bénévole ; c'est très utile si le système ne démarre plus
+
 ## Désactivez SecureBoot
 
 Secure Boot, qui n’accepte par défaut que macOS ou Windows 10 via BootCamp, peut empêcher l'installation d'autres systèmes d'exploitation. Voici comment le désactiver :
