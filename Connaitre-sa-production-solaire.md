@@ -109,14 +109,15 @@ une premiere interface
 
 <img width="800" height="534" alt="image" src="https://github.com/user-attachments/assets/ce24f2ad-69ff-4122-8a56-451a3952322e" />
 
-# guide
+# [guide](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/Franco/readme.md)
+
+Pas simple ; Franco a rédigé une documentation ; plusieurs niveaux et des illustrations 
 
 Guide Express : Dashboard solaire sur ESP32
 1️⃣ Préparer l’ESP32
-
 Connecte ton ESP32 à ton PC.
 
-https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/Franco/Guide%20Completet%20installation%20BK7231N%20.docx
+
 
 [CODE](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/main.py)
 
