@@ -24,9 +24,16 @@ le site gaulix propose de construire son propre module
 
 https://gaulix.fr/gaulix-pour-les-noobs/
 
-version pico
+### version raspberry pico
 
 <img width="557" height="344" alt="image" src="https://github.com/user-attachments/assets/fcaccdaa-3c2b-4b41-9093-46e31653e385" />
+
+sortie sur écran 
+
+    https://flasher.meshtastic.org/
+
+<img width="1257" height="484" alt="image" src="https://github.com/user-attachments/assets/6e7e8e03-6454-4367-9443-b2e1ba52cb44" />
+
 
 # LORA avec nrf52840
 
