@@ -2,6 +2,8 @@
 
     esptool.py --chip esp32 --port /dev/ttyUSB0 write_flash -z 0x0 firmware.factory.bin
 
+https://github.com/eeEUSERee/meshtastic_heltecv2
+
 # essai Mesh à Chateauroux
 
 <img width="443" height="128" alt="image" src="https://github.com/user-attachments/assets/b2f658b5-30cc-45f2-9d51-b9ef043a55c1" />
