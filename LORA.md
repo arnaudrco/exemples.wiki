@@ -143,6 +143,9 @@ Gateway installé à Orsay avec un module du commerce TENSTARS économique ; pas
 
 ## firmware
 
+<img width="442" height="513" alt="image" src="https://github.com/user-attachments/assets/9f787e7a-6d27-478e-9bec-e2a3a0d19ecb" />
+
+
 méthode avec esptool 
 
     esptool.py --chip esp32 --port /dev/ttyUSB0 write_flash -z 0x0 firmware.factory.bin
