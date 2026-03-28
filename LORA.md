@@ -23,11 +23,11 @@ Reticulum Network Stack, système de communication open source longue portée, u
 
 https://github.com/markqvist/Reticulum
 
-## Noeud Rnode
+## Noeud (Rnode)
 
-<img width="424" height="512" alt="image" src="https://github.com/user-attachments/assets/b6b89bd0-8cf8-4611-bda4-5e3c4efee99e" />
+<img width="764" height="538" alt="image" src="https://github.com/user-attachments/assets/edacffa4-24cf-43f4-81bb-880f0e4a968e" />
 
-https://unsigned.io/rnode/
+https://unsigned.io/rnode-with-anything/
 
 # essai Mesh à Chateauroux
 
