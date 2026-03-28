@@ -2,6 +2,9 @@
 
 # reticulum
 
+<img width="254" height="217" alt="image" src="https://github.com/user-attachments/assets/70a19647-386f-42ad-992c-91eaf5b910d5" />
+
+
 Le réseau mesh chiffré qui n'a besoin de rien
 
 
