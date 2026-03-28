@@ -147,6 +147,8 @@ méthode avec esptool
 
     esptool.py --chip esp32 --port /dev/ttyUSB0 write_flash -z 0x0 firmware.factory.bin
 
+[CODE](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/firmware.factory.bin)
+
 https://github.com/eeEUSERee/meshtastic_heltecv2
 
 méthode plus simple en entrant l'adresse 
