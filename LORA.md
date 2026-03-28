@@ -15,6 +15,20 @@ le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de rec
 
 https://korben.info/reticulum-reseau-mesh-off-grid.html
 
+## Réseau RNS
+
+Reticulum Network Stack, système de communication open source longue portée, un peu comme Meshastic avec de la communication longue portée, mais marche sur différents réseaux, genre wifi, ethernet, radio LoRa, etc.
+
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/bc6ddfc7-7f10-4cee-93d7-ae2d43fa1aca" />
+
+https://github.com/markqvist/Reticulum
+
+## Noeud Rnode
+
+<img width="424" height="512" alt="image" src="https://github.com/user-attachments/assets/b6b89bd0-8cf8-4611-bda4-5e3c4efee99e" />
+
+https://unsigned.io/rnode/
+
 # essai Mesh à Chateauroux
 
 <img width="443" height="128" alt="image" src="https://github.com/user-attachments/assets/b2f658b5-30cc-45f2-9d51-b9ef043a55c1" />
