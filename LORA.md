@@ -1,5 +1,15 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+# reticulum
+
+Le réseau mesh chiffré qui n'a besoin de rien
+
+
+    Reticulum est une stack réseau chiffré qui fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) et permet de mixer plusieurs médiums dans le même mesh pour transiter fichiers, appels vocaux et shell distants
+    Chiffrement costaud (X25519, Ed25519, AES-256) + paquets sans adresse source = impossible de remonter à l'expéditeur, contrairement aux réseaux mesh classiques
+    Installation triviale (pip install rns) sur Raspberry Pi ou vieux laptop, consomme 150 bps en LoRa longue portée, entièrement hors-ligne et sans dépendance aux géants du web
+
+https://korben.info/reticulum-reseau-mesh-off-grid.html
 
 # essai Mesh à Chateauroux
 
