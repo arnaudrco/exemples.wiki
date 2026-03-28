@@ -2,15 +2,14 @@
 
 # reticulum
 
-<img width="254" height="217" alt="image" src="https://github.com/user-attachments/assets/70a19647-386f-42ad-992c-91eaf5b910d5" />
+<img width="1084" height="801" alt="image" src="https://github.com/user-attachments/assets/af6be0eb-c346-49b5-b516-847c9e23c9d3" />
+
+"Le réseau mesh chiffré qui n'a besoin de rien"
 
 
-Le réseau mesh chiffré qui n'a besoin de rien
-
-
-    Reticulum est une stack réseau chiffré qui fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) et permet de mixer plusieurs médiums dans le même mesh pour transiter fichiers, appels vocaux et shell distants
-    Chiffrement costaud (X25519, Ed25519, AES-256) + paquets sans adresse source = impossible de remonter à l'expéditeur, contrairement aux réseaux mesh classiques
-    Installation triviale (pip install rns) sur Raspberry Pi ou vieux laptop, consomme 150 bps en LoRa longue portée, entièrement hors-ligne et sans dépendance aux géants du web
+    fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) et permet de mixer plusieurs médiums dans le même mesh pour transiter fichiers, appels vocaux et shell distants
+    Chiffrement puissant contrairement aux réseaux mesh classiques
+    Installation triviale, consomme 150 bps en LoRa longue portée, entièrement hors-ligne et sans dépendance aux géants du web
 
 https://korben.info/reticulum-reseau-mesh-off-grid.html
 
