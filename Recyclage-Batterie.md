@@ -26,7 +26,7 @@ Comment utiliser un onduleur 220V de batterie 24V avec une batterie Lithium à 6
 
 Les onduleurs de batterie au plomb 24V ont une limitation en tension autour de 20V pour couper en cas de décharge trop profonde ; le limiteur du "boost" est  modifiable
 
-<img width="487" height="279" alt="image" src="https://github.com/user-attachments/assets/6e2d83f3-8ac5-4434-8a02-c10313a43aed" />
+<img width="301" height="245" alt="image" src="https://github.com/user-attachments/assets/f9eebf5d-d8e6-41f2-8569-36c650c8927d" />
 
 
 *  [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
