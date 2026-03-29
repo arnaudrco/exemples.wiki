@@ -31,9 +31,6 @@ le montage de mischianti a été simplifié : pas besoin de résistances "pullup
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
-https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/#esp32-sketch_1
-
-
 # reticulum
 
 <img width="1084" height="801" alt="image" src="https://github.com/user-attachments/assets/af6be0eb-c346-49b5-b516-847c9e23c9d3" />
