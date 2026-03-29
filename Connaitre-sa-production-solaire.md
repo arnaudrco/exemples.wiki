@@ -10,6 +10,10 @@ L'acces par l'interface TUYA des prises connectée est difficile, Franco a réal
 
 <img width="488" height="498" alt="image" src="https://github.com/user-attachments/assets/d42be438-ffd2-4282-88bf-f00b01b94ed3" />
 
+l'opération est délicate ; sur les ancienne prises l'accès était prévu par le constructeur
+
+<img width="784" height="619" alt="image" src="https://github.com/user-attachments/assets/c6225d40-9d33-47e7-84c9-100450219118" />
+
 
 # [Connaître sa consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 
