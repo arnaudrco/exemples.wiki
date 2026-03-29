@@ -56,7 +56,7 @@ PC équipés de DDR3 ; nous installons des logiciels plus gourmands en puissance
 
 le PC est trop ancien ou la carte mère est abimée ; avec une carte mère avec accélération disque nvme, c'est un nouveau PC économique et puissant 
 
-* kit 1 : carte mère pour intel 2000 >> 3999
+* kit 1 : carte mère NVME pour intel 2000 >> 3999
 * kit 2 : avec processeur de serveur type XEON et mémoire DDR3 
 * kit 3 : avec processeur XEON et mémoire DDR4
 
@@ -64,4 +64,5 @@ le PC est trop ancien ou la carte mère est abimée ; avec une carte mère avec 
 
 voir aussi :
 
+[NVME](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme)
 [réparation PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
