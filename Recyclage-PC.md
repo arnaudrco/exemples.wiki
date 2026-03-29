@@ -59,6 +59,9 @@ le PC est trop ancien ou la carte mère est abimée ; avec une carte mère avec 
 * kit 1 : carte mère pour intel 2000 >> 3999
 * kit 2 : avec processeur de serveur type XEON et mémoire DDR3 
 * kit 3 : avec processeur XEON et mémoire DDR4
+
+<img width="511" height="506" alt="image" src="https://github.com/user-attachments/assets/ef1d496a-0160-4ec4-a531-7107d1996ef3" />
+
 voir aussi :
 
 [réparation PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
