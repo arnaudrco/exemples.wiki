@@ -12,8 +12,6 @@ comment avoir une installation minimale LORA indépendante des évolutions de ma
 
 Bip bip avec un flash de 10 ms pour chaque réception d'un caractère ! en utilisant 2 modules LORA et 2 esp8266, voici de quoi s'amuser ! Si j'appuie sur le bouton reset sur un des modules, la LED s'allume sur l'autre module
 
-<img width="220" height="227" alt="image" src="https://github.com/user-attachments/assets/cecd72bd-6ede-441c-922c-ea2c00cf0ee6" />
-
 le code reçoit et renvoie les caractères  
 
 <img width="249" height="127" alt="image" src="https://github.com/user-attachments/assets/1243caad-d497-4f6e-8850-cde4a907f9bc" />
