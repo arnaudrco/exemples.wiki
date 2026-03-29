@@ -2,6 +2,40 @@
 
 le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de reconnaissance faciale russe, a été piraté ! Le réseau sans internet avec Reticulum, Meshcore ou Meshstatic. Nous avons réalisé notre propre réseau 
 
+# Comprendre LORA avec une réalisation simple
+
+## sans programmation
+
+comment avoir une installation minimale LORA indépendante des évolutions de matériel et de logiciel ? Les constructeurs ne sont pas raisonnables :  la prise en charge d'un récepteur/emetteur HELTEC V2 n'est plus prise en charge depuis la sortie de la version V3 et V4 ; des améliorations des surcouches de réseau "mesh" rendent obsoletes les matériels précédents ; voici un dispositif contenant le protocole LORA avec une simmple communication vers le controleur à deux fils ( rx/tx )
+
+## avec une LED
+
+Bip bip avec un flash de 10 ms pour chaque réception d'un caractère ! en utilisant 2 modules LORA et 2 esp8266, voici de quoi s'amuser ! Si j'appuie sur le bouton reset sur un des modules, la LED s'allume sur l'autre module
+
+<img width="220" height="227" alt="image" src="https://github.com/user-attachments/assets/cecd72bd-6ede-441c-922c-ea2c00cf0ee6" />
+
+le code reçoit et renvoie les caractères  
+
+<img width="249" height="127" alt="image" src="https://github.com/user-attachments/assets/1243caad-d497-4f6e-8850-cde4a907f9bc" />
+
+le montage de mischianti a été simplifié : pas besoin de résistances "pullup" pour mon module 
+
+ * E220         ----- Wemos D1 mini
+ * M0         ----- GND
+ * M1         ----- GND
+ * TX         ----- PIN D2 
+ * RX         ----- PIN D3
+ * AUX        ----- Not connected
+ * VCC        ----- 5v
+ * GND        ----- GND
+
+<img width="255" height="283" alt="image" src="https://github.com/user-attachments/assets/cd5335a8-adde-4c18-b92a-ccfc70e17a17" />
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
+
+https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/#esp32-sketch_1
+
+
 # reticulum
 
 <img width="1084" height="801" alt="image" src="https://github.com/user-attachments/assets/af6be0eb-c346-49b5-b516-847c9e23c9d3" />
@@ -77,34 +111,6 @@ certaines versions de modules LORA sont directement en TX/RX ( comme le E220-900
 
     sudo apt install screen
     screen /dev/ttyUSB0 115200
-
-## une réalisation simple
-
-Bip bip avec un flash de 10 ms pour chaque réception d'un caractère ! en utilisant 2 modules LORA et 2 esp8266, voici de quoi s'amuser ! Si j'appuie sur le bouton reset sur un des modules, la LED s'allume sur l'autre module
-
-<img width="220" height="227" alt="image" src="https://github.com/user-attachments/assets/cecd72bd-6ede-441c-922c-ea2c00cf0ee6" />
-
-le code reçoit et renvoie les caractères  
-
-<img width="249" height="127" alt="image" src="https://github.com/user-attachments/assets/1243caad-d497-4f6e-8850-cde4a907f9bc" />
-
-
-le montage de mischianti a été simplifié : pas besoin de résistances "pullup" pour mon module 
-
- * E220         ----- Wemos D1 mini
- * M0         ----- GND
- * M1         ----- GND
- * TX         ----- PIN D2 
- * RX         ----- PIN D3
- * AUX        ----- Not connected
- * VCC        ----- 5v
- * GND        ----- GND
-
-<img width="255" height="283" alt="image" src="https://github.com/user-attachments/assets/cd5335a8-adde-4c18-b92a-ccfc70e17a17" />
-
-[CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
-
-https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/#esp32-sketch_1
 
 
 
