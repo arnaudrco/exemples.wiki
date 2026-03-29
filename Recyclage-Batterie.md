@@ -19,9 +19,15 @@ Avez vous une batterie 36V inutilisée ? Avec un onduleur voici une alimentation
 
 # Utilisation d'une batterie sur un onduleur 220V
 
-Comment utiliser un onduleur 220V de batterie 24V avec une batterie 6S
+Comment utiliser un onduleur 220V de batterie 24V avec une batterie Lithium à 6 éléments "6S" : en ajoutant un circuit "DC DC boost"pour transformer 20 V en 24V
 
 <img width="1005" height="174" alt="image" src="https://github.com/user-attachments/assets/a9a08cc7-ff31-4462-b0b5-bb7e99dfa45a" />
+
+
+Les onduleurs de batterie au plomb 24V ont une limitation en tension autour de 20V pour couper en cas de décharge trop profonde ; le limiteur du "boost" est  modifiable
+
+<img width="487" height="279" alt="image" src="https://github.com/user-attachments/assets/6e2d83f3-8ac5-4434-8a02-c10313a43aed" />
+
 
 *  [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
 *  [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
