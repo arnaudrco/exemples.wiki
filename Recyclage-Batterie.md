@@ -2,6 +2,15 @@
 
 # [Atelier Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 
+vous avez une batterie inutilisée ? avec un onduleur de voiture 24V, créez une alimentation autonome 220 V portable en cas de coupure de courant ou pour faire votre jardin
+
+<img width="298" height="190" alt="image" src="https://github.com/user-attachments/assets/00505c44-524f-4a56-aefc-ffaaab912ad1" />
+
+avec une alimentation maison, l'onduleur allume une ampoule 220V quelle que soit la tension d'entrée de 9 à 25V 
+
+<img width="761" height="457" alt="image" src="https://github.com/user-attachments/assets/9efba6ad-1b25-4d9c-82cd-0e937d7d0cb5" />
+
+
 # Utilisation d'une veille batterie de vélo 36V
 
 Avez vous une batterie 36V inutilisée ? Avec un onduleur voici une alimentation portable 220 V
