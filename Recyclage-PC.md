@@ -1,5 +1,19 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+# Recyclage disque dur
+
+## sauvegarde
+
+<img width="386" height="392" alt="image" src="https://github.com/user-attachments/assets/f54a4f97-4c08-4e08-85f6-af69b6cb53e8" />
+
+que faire de disques durs anciens de serveur ? avec un simple boîtier cela fait une sauvegarde 
+
+## stockage avec redondance
+
+<img width="815" height="355" alt="image" src="https://github.com/user-attachments/assets/42c4f13f-db75-4d12-bce0-b8da4e29c1c5" />
+
+https://kb.synology.com/fr-fr/DSM/help/DSM/StorageManager/storage_pool_what_is_raid?version=7
+
 # carte mère HS
 
 L'ancienne carte mère était HS, tout le reste est de la récupération ; la nouvelle carte nage dans la grande tout PC, avec des connecteurs récents (HDMI, USB, audio..) et rapide : beau travail !
