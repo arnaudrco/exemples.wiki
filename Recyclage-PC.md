@@ -2,7 +2,9 @@
 
 # carte mère HS
 
-L'ancienne carte mère était HS, tout le reste est de la récupération ; la nouvelle carte <img width="511" height="506" alt="image" src="https://github.com/user-attachments/assets/ef1d496a-0160-4ec4-a531-7107d1996ef3" /> nage dans la grande tout PC, avec des connecteurs récents (HDMI, USB, audio..) et rapide : beau travail !
+L'ancienne carte mère était HS, tout le reste est de la récupération ; la nouvelle carte nage dans la grande tout PC, avec des connecteurs récents (HDMI, USB, audio..) et rapide : beau travail !
+
+<img width="511" height="506" alt="image" src="https://github.com/user-attachments/assets/ef1d496a-0160-4ec4-a531-7107d1996ef3" /> 
 
 https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme
 
