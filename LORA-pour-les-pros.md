@@ -1,7 +1,23 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+puce nrf
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
+
+# LORA sur PC
+
+    import serial
+    ser = serial.Serial('/dev/ttyS0', 9600, timeout=1)
+
+    def send_lora(data):
+        ser.write(data.encode() + b'\n')
+
+   def read_lora():
+       return ser.readline().decode().strip()
+
+## Exemple
+send_lora('HELLO')
+print(read_lora())
 
 ## trouver son chemin
 
@@ -43,7 +59,7 @@ l'appareil se synchronise sur le réseau automatiquement ; avec Brave je vois la
 
 
 
-
+nrf52840
 # LORA avec nrf52840
 
 ## module nrf52840
