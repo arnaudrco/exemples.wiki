@@ -146,8 +146,6 @@ Attention, il faut introduire dans "Connexion WiFi" les identifiants
 
 # Reprogrammation d'une prise WiFi (T34 / BL0937)
 
-# Guide Complet : Flasher la LSPA8 (BK7231N) et la piloter avec un ESP32
-
 Ce guide récapitule toutes les étapes pour transformer votre prise Tuya LSPA8/LSPA9 (puce Beken CB2S / lecteur BL0942) en une prise 100% locale sous **OpenBeken**, puis la piloter avec votre ESP32 en MicroPython.
 
 ## 1. Le matériel à acheter (Adaptateur USB vers Série TTL)
