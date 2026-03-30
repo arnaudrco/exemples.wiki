@@ -12,6 +12,8 @@ que faire de disques durs anciens de serveur ? avec un simple boîtier cela fait
 
 <img width="815" height="355" alt="image" src="https://github.com/user-attachments/assets/42c4f13f-db75-4d12-bce0-b8da4e29c1c5" />
 
+En RAID 5 : (N - 1) x (taille du plus petit disque) : pour 3 disques de 3 To pour avoir 6  To fiabilisés
+
 https://kb.synology.com/fr-fr/DSM/help/DSM/StorageManager/storage_pool_what_is_raid?version=7
 
 # carte mère HS
