@@ -1,5 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication  [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki)micro-python [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog ateliers numériques 
 
+il faut savoir bien souder sur des micros composants
+
+
+
 # Prise TUYA
 
 L'acces par l'interface TUYA des prises connectée est difficile, Franco a réalisé une installation avec OPENBEKEN ; la prise apparait sur le réseau WIFI sur une simple adresse 192.168.1.198
@@ -139,7 +143,110 @@ Attention, il faut introduire dans "Connexion WiFi" les identifiants
 
         wlan.connect("NUMERICABLE-63","xxxx")  # <-- ton SSID / mot de passe
  
+# mode d'emploi
 
+
+Pour BL0942
+
+Pour BL0937
+
+
+	                                                                                                                          
+Pour reprogrammer une prise avec une puce T34 (BK7231N) et un capteur d'énergie BL0937 sous OpenBeken, la procédure de flashage du microcontrôleur reste la même, mais la configuration matérielle change complètement par rapport au BL0942.
+Voici ce qu'il faut savoir concernant ce nouveau projet :
+1. La différence matérielle (Attention au Flashage !)
+Contrairement au BL0942 qui utilise une liaison série (UART RX/TX), le BL0937 communique via des impulsions (PWM) et nécessite 3 broches GPIO du T34.
+⚠️ Conséquence directe : L'astuce matérielle qui consistait à se brancher sur les broches du BL0942 pour flasher le T34 ne fonctionnera pas ici. Vous devez impérativement vous souder aux broches TX1 et RX1 directes de la puce T34 (ou utiliser la méthode logicielle Cloudcutter si le firmware d'origine le permet).
+2. Configuration sous OpenBeken
+Une fois OpenBeken installé, il ne s'agit plus de configurer un UART, mais d'assigner les broches manuellement.
+    1. Allez dans Config -> Configure Module.
+    2. Identifiez quelles broches de votre circuit sont reliées au BL0937 (en cherchant votre modèle sur internet ou en suivant les pistes du PCB) et assignez les rôles suivants :
+        ◦ BL0937_CF (Impulsions de puissance active)
+        ◦ BL0937_CF1 (Impulsions de tension ou courant)
+        ◦ BL0937_SEL (Sélecteur tension/courant)
+    3. Allez dans Config -> Startup Command (Autoexec.bat) et ajoutez la ligne suivante pour lancer le pilote à chaque démarrage :
+text
+startDriver BL0937
+3. Calibration obligatoire
+Le BL0937 dépendant des résistances physiques de la carte, il est indispensable de le calibrer avec une charge résistive (comme une vieille ampoule à incandescence de 60W, par exemple). Dans le terminal d'OpenBeken, entrez les commandes (à adapter à vos valeurs) :
+    • VoltageSet 230 (Si votre secteur est à 230V)
+    • PowerSet 60 (Si votre charge fait 60W)
+    • CurrentSet 0.26 (Résultat de 60/230)
+
+# Projet : Reprogrammation d'une prise WiFi (T34 / BL0942)
+
+Ce projet documente la procédure pour libérer une prise WiFi intelligente utilisant une puce **T34** et un circuit de mesure d'énergie **BL0942** du cloud d'origine, en la flashant avec un firmware open-source (comme **OpenBeken**).
+
+## 1. Connaître le Matériel
+
+* **Puce T34** : Les modules nommés "T34" (par exemple chez Tuya) contiennent généralement un microcontrôleur **Beken BK7231N**. Contrairement aux ESP8266/ESP32, on ne peut pas y installer Tasmota directement. La meilleure alternative est **OpenBeken (OpenBK7231T/N)**, qui est très similaire à Tasmota.
+* **Puce BL0942** : C'est le circuit intégré qui mesure la tension, le courant et la puissance. Dans OpenBeken, il existe un pilote natif pour cette puce.
+
+## 2. Méthodes de Flash (Reprogrammation)
+
+Pour installer OpenBeken sur un BK7231N, deux méthodes existent :
+
+### Méthode A : Flash sans soudure (OTA via Tuya-Cloudcutter)
+
+Si la prise a un firmware Tuya assez ancien, il est possible d'exploiter une faille pour injecter OpenBeken depuis un Raspberry Pi ou une machine Linux en Wi-Fi.
+
+1. Préparer une machine Linux avec adaptateur WiFi (Raspberry Pi recommandé).
+2. Cloner le repo [tuya-cloudcutter](https://github.com/tuya-cloudcutter/tuya-cloudcutter)
+3. Exécuter le script et suivre les instructions pour "exploiter" la prise et flasher un firmware OpenBeken (fichier `.bin` pour BK7231N).
+
+### Méthode B : Flash par liaison série (Soudure / Filaire)
+
+Si Cloudcutter ne fonctionne pas (firmware patché par le fabricant), vous devrez ouvrir la prise (ATTENTION: DEBRANCHEZ DU SECTEUR) et utiliser un convertisseur USB-TTL (3.3V).
+
+1. Souder 4 fils sur le module T34 : **3V3, GND, TX, RX**.
+2. Connecter au convertisseur USB-TTL (Croiser : TX->RX, RX->TX).
+3. Utiliser l'outil [BK7231Flasher](https://github.com/openshwprojects/BK7231GUIFlashTool) ou le script python `hid_download_py`.
+4. Injecter le firmware OpenBeken.
+
+## 3. Configuration après le Flash (OpenBeken)
+
+Une fois OpenBeken installé, la prise va générer un réseau WiFi.
+
+1. Connectez-vous à ce réseau WiFi.
+2. Allez sur `192.168.4.1`.
+3. Configurez votre réseau WiFi domestique.
+4. Une fois reconnectée à votre routeur, allez dans l'onglet **Config -> Configure Module**.
+
+### Configuration du capteur BL0942
+
+Dans OpenBeken, allez dans **Config -> Autoexec.bat** (ou lancez l'outil Web application) et activez le pilote du BL0942 avec cette commande :
+
+```
+startDriver BL0942
+```
+Il faudra trouver sur quelles broches (Pins) RX/TX internes le BL0942 est connecté au module T34, et les configurer dans l'interface (souvent `BL0942_RX` et `BL0942_TX`).
+## 4. Calibration de l'énergie
+
+Il faudra calibrer la tension, le courant et la puissance avec une charge connue (ex: une ampoule classique de 60W). Les commandes à taper dans le terminal Web d'OpenBeken sont :
+
+* `VoltageSet 230` (Si votre secteur est à 230V)
+* `PowerSet 60.0` (Si votre ampoule fait 60 Watts)
+* `CurrentSet 0.26` (Résultat de 60W / 230V)
+
+### Remise à zéro de l'énergie (RAZ)
+
+Pour remettre à zéro le compteur de consommation totale enregistré par la prise, utilisez la commande suivante dans le terminal d'OpenBeken :
+
+* `EnergyCntReset`
+
+---
+
+### Astuce de Câblage Matérielle (Validée lors de ce projet)
+
+Si les broches de flashage du T34 sont inaccessibles (souvent situées sous le module soudé), il est possible de se brancher directement sur les pattes du circuit d'énergie **BL0942**.
+
+Voici le câblage testé et approuvé depuis le convertisseur USB-série vers la puce BL0942 :
+
+* **+3,3V USB** ➔ **Pin 1** (BL0942)
+* **GND USB**   ➔ **Pin 5** (BL0942)
+* **RX USB**    ➔ **Pin 9** (BL0942 RX)
+* **TX USB**    ➔ **Pin 10** (BL0942 TX)
+*(Note de câblage : TX vers TX et RX vers RX. Cela fonctionne car les pistes du circuit imprimé entre le BL0942 et le T34 sont déjà croisées d'usine).*
 
 [Amusez-vous à ajouter une une-lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3régulateur%A9e-LED-multicolore)
 
