@@ -12,7 +12,7 @@ puce nrf
     def send_lora(data):
         ser.write(data.encode() + b'\n')
 
-   def read_lora():
+    def read_lora():
        return ser.readline().decode().strip()
 
 ## Exemple
