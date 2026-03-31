@@ -32,52 +32,6 @@ l'opération est délicate sur les prise récentes
 
 Bien connaître sa consommation est une première étape pour mieux consommer. 
 
-# Connaître sa production
-
-Le code a été écrit par IA  ; c'est une bonne illustration de l'utilisation des données sous forme JSON : il récupére les informations par le réseau internet et les envoie sur un afficheur : très pratique plitot que de la retrouver sur une prise cachée derriere un meuble
-
-## anciennes prises 
-
- sur les ancienne prises l'accès était prévu par le constructeur (SONOFF ou MOES)
-
-avec TASMOTA
-
-<img width="234" height="500" alt="image" src="https://github.com/user-attachments/assets/c085ecc6-1fa6-4887-bfdb-62182bb41ff7" />
-
-pour flasher
-
-<img width="658" height="434" alt="image" src="https://github.com/user-attachments/assets/70bcce7e-55f2-4fc9-b032-9eef36fca4f8" />
-
-la difficulté est d'accéder aux broches ; le logiciel est disponible ici
-
-    https://tasmota.github.io/install/
-
-Tasmota fonctionne très bien avec une prise sonoff powr316
-
-<img width="371" height="487" alt="image" src="https://github.com/user-attachments/assets/bb208dd2-a1f0-437c-9ad2-17417e43a943" />
-
-la programmation
-
-    {"NAME":"Sonoff POWR316","GPIO":[32,0,0,0,0,576,0,0,0,224,0,0,3104,0,320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"FLAG":0,"BASE":1}
-
-les prises GND TX RX et VCC sont accessibles
-
-<img width="275" height="487" alt="image" src="https://github.com/user-attachments/assets/990e58b9-8a18-4467-a503-3341d80144cd" />
-
-le brochage utilise le circuit de mesure cse7766
-
-<img width="165" height="387" alt="image" src="https://github.com/user-attachments/assets/b453b474-28fa-4917-9d0d-90fbfa70f631" />
-
-https://templates.blakadder.com/sonoff_Pow.html
-
-# Affichage à distance
-
-Pour lire la production d'énergie sur la prise connectée ; la prise fournit plein d'information que je peux lire sur un autre contrôleur esp8266 sur un écran OLED : ici 3W en fin de journée
-
-<img width="505" height="498" alt="image" src="https://github.com/user-attachments/assets/4bdf1b58-aa35-46b9-8120-945388ed2827" />
-
-[CODE](https://github.com/arnaudrco/exemples/tree/main/powr316)
-
 ## dialogue avec notre prise
 
 la prise est connectée à l'adresse 192.168.1.174 ; en tapant sur un navigateur en donnant l'adresse de ma prise connectée
