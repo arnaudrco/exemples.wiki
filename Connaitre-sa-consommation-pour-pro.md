@@ -18,6 +18,7 @@ avec un simple esp32 j'affiche ma production électrique ( 6 W ) et j'ai même u
 
 <img width="380" height="451" alt="image" src="https://github.com/user-attachments/assets/0ad7a080-8705-4930-a7cb-9bb90b9db6e4" />
 
+[CODE avec OLED](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/Franco/readme.md)
 
 ## accès au logiciel interne
 
@@ -104,7 +105,7 @@ Connecte ton ESP32 à ton PC.
 
 
 
-[CODE](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/main.py)
+[CODE simple sans OLED](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/main.py)
 
 Attention, il faut introduire dans "Connexion WiFi" les identifiants
 
