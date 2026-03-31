@@ -1,16 +1,23 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication  [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki)micro-python [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog ateliers numériques 
 
-il faut savoir bien souder sur des micros composants ; suivez le guide écrit par Franco ; il suffit d'avoir une prise WIFI commandée par TUYA  
+
+
+il faut savoir bien souder sur des micros composants ; suivez le guide écrit par Franco ; il suffit d'avoir une prise WIFI pour avoir sa consommation ou sa production d'énergie solaire   
 
 <img width="508" height="451" alt="image" src="https://github.com/user-attachments/assets/7f0982cd-c95d-4208-8f40-e8a14cf8982f" />
 
 
 
-# Prise TUYA
+# Prise du commerce
 
-L'acces par l'interface TUYA des prises connectée est difficile, Franco a réalisé une installation avec OPENBEKEN ; la prise apparait sur le réseau WIFI sur une simple adresse 192.168.1.198
+Les prises du commerce exigent une application sur smartphone pas vraiment pratique. L'acces par l'interface TUYA des prises connectée est difficile, Franco a réalisé une installation avec OPENBEKEN ; la prise apparait sur le réseau WIFI sur une simple adresse 192.168.1.198
 
 <img width="833" height="434" alt="image" src="https://github.com/user-attachments/assets/740d3e3a-a786-49e2-9277-2c2b2b6ba6dc" />
+
+avec un simple esp32 j'affiche ma production électrique ( 6 W ) et j'ai même un historique de ma production pour l'ensemble de la journée !
+
+<img width="380" height="451" alt="image" src="https://github.com/user-attachments/assets/0ad7a080-8705-4930-a7cb-9bb90b9db6e4" />
+
 
 ## accès au logiciel interne
 
