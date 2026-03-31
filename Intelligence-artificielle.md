@@ -64,6 +64,15 @@ Platform: NVIDIA CUDA
 
 <img width="580" height="531" alt="image" src="https://github.com/user-attachments/assets/ca810600-d1b8-467f-8964-7548e724f578" />
 
+ Transfer bandwidth (GBPS)
+      enqueueWriteBuffer              : 7.67
+      enqueueReadBuffer               : 7.73
+      enqueueWriteBuffer non-blocking : 7.87
+      enqueueReadBuffer non-blocking  : 7.76
+      enqueueMapBuffer(for read)      : 14017.52
+        memcpy from mapped ptr        : 7.81
+      enqueueUnmap(after write)       : 8596.81
+        memcpy to mapped ptr          : 7.75
 
 # [IA pour jeux](https://github.com/anumby-source/developpement-voiture/wiki#pr%C3%A9paration-des-robots-2026)
 
