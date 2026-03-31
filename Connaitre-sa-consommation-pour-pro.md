@@ -34,7 +34,7 @@ Bien connaître sa consommation est une première étape pour mieux consommer.
 
 ## dialogue avec notre prise
 
-la prise est connectée à l'adresse 192.168.1.174 ; en tapant sur un navigateur en donnant l'adresse de ma prise connectée
+la prise est connectée à une adresse : ici 192.168.1.174 ; en tapant sur un navigateur en donnant l'adresse de ma prise connectée
 
     192.168.1.174/cm?cmnd=STATUS%208
 
