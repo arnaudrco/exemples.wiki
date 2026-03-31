@@ -64,7 +64,7 @@ Platform: NVIDIA CUDA
 
 <img width="580" height="531" alt="image" src="https://github.com/user-attachments/assets/ca810600-d1b8-467f-8964-7548e724f578" />
 
- Transfer bandwidth (GBPS)
+   Transfer bandwidth (GBPS)
       enqueueWriteBuffer              : 7.67
       enqueueReadBuffer               : 7.73
       enqueueWriteBuffer non-blocking : 7.87
