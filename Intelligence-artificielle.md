@@ -4,6 +4,19 @@ Ne faites plus d'études. Vraiment ? Thierry ( Verrières ) , est content de ne 
 
 Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même ici pour un escape game dans un mariage ! Lire [Bien‐être-sobriété-frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)  
 
+# Test de performance
+
+comment avoir une idée de la performance d'un PC ? l'outil clpeak se lance en ligne de commande 
+
+    ./clpeak
+
+https://github.com/krrishnarraj/clpeak
+
+## avec un simple processeur i5
+
+<img width="580" height="531" alt="image" src="https://github.com/user-attachments/assets/ca810600-d1b8-467f-8964-7548e724f578" />
+
+
 # [IA pour jeux](https://github.com/anumby-source/developpement-voiture/wiki#pr%C3%A9paration-des-robots-2026)
 
 # [PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC) 
