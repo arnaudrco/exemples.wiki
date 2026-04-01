@@ -10,7 +10,7 @@ comment avoir une idée de la performance d'un PC ? La performance d'un PC pour 
 
 ## openCL
 
-Cela ne manque pas 
+Les logiciels de test ne manquent pas 
 
     git clone https://github.com/ProjectPhysX/OpenCL-Benchmark.git
     cd OpenCL-Benchmark
