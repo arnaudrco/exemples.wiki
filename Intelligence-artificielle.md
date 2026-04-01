@@ -6,7 +6,16 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 # Test de performance
 
-comment avoir une idée de la performance d'un PC ? j'ai installé clpeak qui ne s'execute pas directement ; le test est rapide
+comment avoir une idée de la performance d'un PC ? 
+
+## openCL
+
+    git clone https://github.com/ProjectPhysX/OpenCL-Benchmark.git
+    cd OpenCL-Benchmark
+    chmod +x make.sh
+    ./make.sh
+
+j'ai installé clpeak qui ne s'execute pas directement ; le test est rapide
 
 <img width="560" height="349" alt="image" src="https://github.com/user-attachments/assets/c59c6e29-ecff-4832-8d2f-5fcdf4c33022" />
 
