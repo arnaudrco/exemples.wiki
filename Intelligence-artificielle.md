@@ -8,7 +8,7 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 comment avoir une idée de la performance d'un PC ? j'ai installé clpeak qui ne s'execute pas directement ; le test est rapide
 
-<img width="560" height="349" alt="image" src="https://github.com/user-attachments/assets/f06e737c-8804-4a2e-877b-b6c8a1ab9627" />
+<img width="560" height="349" alt="image" src="https://github.com/user-attachments/assets/c59c6e29-ecff-4832-8d2f-5fcdf4c33022" />
 
 l'outil clpeak se lance en ligne de commande en se plaçant sur le dossier (build)
 
