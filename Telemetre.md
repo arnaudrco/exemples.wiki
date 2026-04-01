@@ -4,7 +4,6 @@
 
 Comment mesurer une distance pour un appareil ? les [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) à ultrasons sont très pratiques ; j'ai essayé des composants miniatures optiques pour calculer la distance 
 
-https://github.com/arnaudrco/exemples/assets/90700891/d94c2cdd-2085-4fb2-b3aa-83aae2a6ea27
 
 version arduino de Jean Pierre 
 
