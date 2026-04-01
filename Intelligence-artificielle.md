@@ -6,6 +6,8 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 # Test de performance
 
+[Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
+
 comment avoir une idée de la performance d'un PC ? La performance d'un PC pour utuiliser des logiciels IA dépend de la carte graphique ; les calculs sont réalisés par la carte principalement ; depuis 2009, toutes les cartes utilisent OpenCL
 
 ## openCL
