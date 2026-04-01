@@ -6,7 +6,11 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 # Test de performance
 
-comment avoir une idée de la performance d'un PC ? l'outil clpeak se lance en ligne de commande 
+comment avoir une idée de la performance d'un PC ? 
+
+<img width="560" height="349" alt="image" src="https://github.com/user-attachments/assets/f06e737c-8804-4a2e-877b-b6c8a1ab9627" />
+
+l'outil clpeak se lance en ligne de commande 
 
     ./clpeak
 
