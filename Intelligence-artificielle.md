@@ -6,16 +6,18 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 # Test de performance
 
-comment avoir une idée de la performance d'un PC ? 
+comment avoir une idée de la performance d'un PC ? La performance d'un PC pour utuiliser des logiciels IA dépend de la carte graphique ; les calculs sont réalisés par la carte principalement ; depuis 2009, toutes les cartes utilisent OpenCL
 
 ## openCL
+
+Cela ne manque pas 
 
     git clone https://github.com/ProjectPhysX/OpenCL-Benchmark.git
     cd OpenCL-Benchmark
     chmod +x make.sh
     ./make.sh
 
-j'ai installé clpeak qui ne s'execute pas directement ; le test est rapide
+Le test  est lent ; j'ai installé clpeak qui ne s'execute pas directement ; le test est moins précis mais plus rapide
 
 <img width="560" height="349" alt="image" src="https://github.com/user-attachments/assets/c59c6e29-ecff-4832-8d2f-5fcdf4c33022" />
 
