@@ -6,6 +6,8 @@ les performances en calculs des processeurs varient de plus de 1 à 10 ; pour av
 
 <img width="1091" height="438" alt="image" src="https://github.com/user-attachments/assets/bc73df2a-d864-477d-bab9-1bf4716e64cb" />
 
+https://browser.geekbench.com
+
 # Recyclage disque dur
 
 ## sauvegarde
