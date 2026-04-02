@@ -49,7 +49,7 @@ Pour lire la production d'énergie sur la prise connectée ; la prise fournit pl
 
 <img width="505" height="498" alt="image" src="https://github.com/user-attachments/assets/4bdf1b58-aa35-46b9-8120-945388ed2827" />
 
-[CODE](https://github.com/arnaudrco/exemples/tree/main/powr316)
+[CODE](https://github.com/arnaudrco/exemples/tree/main/powr316) il recherche automatique de l'adresse IP de la prise OpenBK : pas besoin de la programmer !
 
 
 Bien connaître sa consommation est une première étape pour enisager les solutions pour mieux consommer. J'ai rédiger plusieurs pages qui regardent des solutions simples et économiques comme [une-installation-photo-voltaique](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque) pour de l'auto-consommation pendant une journée avec un peu de soleil ( flèches rouges ). 
