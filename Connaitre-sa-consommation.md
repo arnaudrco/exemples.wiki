@@ -2,7 +2,9 @@
 
 <img width="710" height="449" alt="image" src="https://github.com/user-attachments/assets/ece14daa-25b3-4965-a31d-a5b6c5aa88b9" />
 
-Les epplications sur smartphone ne sont pas toujours disponibles ; pourquoi ne pas faire son propre suivi ? Il exist même une [version Pro](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation-pour-pro)
+Les applications sur smartphone ne sont pas toujours disponibles ; pourquoi ne pas faire son propre suivi ? Il exist même une [version Pro](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation-pour-pro)
+
+[CODE](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/Franco/powr.ino)
 
 
 # Connaître sa production ou sa consommation
