@@ -5,6 +5,8 @@ Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemple
 
 <img width="337" height="448" alt="image" src="https://github.com/user-attachments/assets/3052e82b-427d-4874-9192-3fb1683a01d0" />
 
+ICI fichiers [3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D#avertisseur-pour-v%C3%A9lo)
+
 # Changer de direction
 
 Commentaire de Patrick
