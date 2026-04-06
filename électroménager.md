@@ -2,6 +2,15 @@
 
 # Petits appareils
 
+Nous avons plein de réparations avec souvent des pannes électriques ; il faut démonter, trouver les bonnes pièces détachées, ressouder .. Et c'est reparti 
+
+## lisseur
+
+Réparation d'un lisseur, conducteur coupé ressoudé. Il remarche
+
+<img width="334" height="341" alt="image" src="https://github.com/user-attachments/assets/8c3bb5e7-f0c4-4030-a1f4-0bee6bcd9949" />
+
+
 ## casque audio
 
 <img width="333" height="340" alt="image" src="https://github.com/user-attachments/assets/3ee1d5b2-c741-4422-a79f-0aaf8c54db78" />
