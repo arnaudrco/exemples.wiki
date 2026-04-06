@@ -8,6 +8,13 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 Avez-vous réalisé des réparations à l’aide de pièces 3D ? Lors de la table ronde, nous étions nombreux à avoir des imprimantes personnelles : je note tous les projets pour partager et les rendre accessibles dans l’association.
 
+# [avertisseur pour vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo-s%C3%A9curit%C3%A9#changer-de-direction)
+
+<img width="305" height="320" alt="image" src="https://github.com/user-attachments/assets/171b39f2-bb71-46c2-898b-f5f83b9a6945" />
+
+
+https://github.com/arnaudrco/exemples/tree/main/velo-stl
+
 # molette
 
 Réparation d’une molette pour une chaudière avec une mini Prusa. 
