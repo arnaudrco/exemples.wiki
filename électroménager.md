@@ -2,7 +2,14 @@
 
 # Petits appareils
 
+## casque audio
+
 <img width="333" height="340" alt="image" src="https://github.com/user-attachments/assets/3ee1d5b2-c741-4422-a79f-0aaf8c54db78" />
+
+## machine à coudre
+
+<img width="333" height="341" alt="image" src="https://github.com/user-attachments/assets/86ab355b-c00f-4b82-a3f2-1cad8511e5d2" />
+
 
 
 # [reparer-une-cafetiere-filtre](https://www.repaircafe-orsay.org/reparer-une-cafetiere-filtre/)
