@@ -4,6 +4,8 @@
 
 Nous avons plein de réparations avec souvent des pannes électriques ; il faut démonter, trouver les bonnes pièces détachées, ressouder .. Et c'est reparti 
 
+https://www.repaircafe-orsay.org/foire-a-tout/
+
 ## lisseur
 
 Réparation d'un lisseur, conducteur coupé ressoudé. Il remarche
