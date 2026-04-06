@@ -2,6 +2,13 @@
 
 Les réparations ne sont pas toujours possibles ; l'alimentation d'une lampe torche par des vieilles batteries au Nickel maintenant introuvable ? Je peux refaire une nouvelle alimentation encore plus performante que l'ancienne
 
+# références
+
+BD Et soudain le futur
+
+<img width="1422" height="748" alt="image" src="https://github.com/user-attachments/assets/036e171e-114b-4e04-9ea8-91290be07e58" />
+
+
 # [recycler une torche](https://github.com/arnaudrco/exemples/wiki/Lampe-torche)
 
 # récupération de composants
