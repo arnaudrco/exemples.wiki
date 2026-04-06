@@ -4,7 +4,7 @@ Les réparations ne sont pas toujours possibles ; l'alimentation d'une lampe tor
 
 # références
 
-BD Et soudain le futur
+BD Et soudain le futur de Emmanuelle Rio, François Graner, Roland Lehoucq et Aurélien Ficot chercheurs en physique
 
 <img width="1422" height="748" alt="image" src="https://github.com/user-attachments/assets/036e171e-114b-4e04-9ea8-91290be07e58" />
 
