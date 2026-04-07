@@ -6,9 +6,10 @@ les performances en calculs des processeurs varient de plus de 1 à 10 ; pour av
 
 <img width="379" height="437" alt="image" src="https://github.com/user-attachments/assets/e016fd97-1b18-4e89-a61f-7ef4b19ae84a" />
 
-<img width="1091" height="438" alt="image" src="https://github.com/user-attachments/assets/bc73df2a-d864-477d-bab9-1bf4716e64cb" />
+Pour un processeur i5 : https://browser.geekbench.com
 
-https://browser.geekbench.com
+<img width="413" height="43" alt="image" src="https://github.com/user-attachments/assets/9cee6496-465b-4483-849d-274dfee43aa3" />
+
 
 # Recyclage disque dur
 
