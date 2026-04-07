@@ -2,11 +2,11 @@
 
 # [Test de performance](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle#test-de-performance)
 
-les performances en calculs des processeurs varient de plus de 1 à 10 ; pour avoir un indice de plus de 50 000 : le PC a une meilleure carte 
+les performances en calculs des processeurs varient de plus de 1 à 10 ; pour avoir un indice de plus de 50 000 : Pour un même processeur i5 : le PC qui a la meilleure carte graphique a la meilleure performance
 
 <img width="379" height="437" alt="image" src="https://github.com/user-attachments/assets/e016fd97-1b18-4e89-a61f-7ef4b19ae84a" />
 
-Pour un processeur i5 : https://browser.geekbench.com
+    https://browser.geekbench.com
 
 <img width="413" height="43" alt="image" src="https://github.com/user-attachments/assets/9cee6496-465b-4483-849d-274dfee43aa3" />
 
