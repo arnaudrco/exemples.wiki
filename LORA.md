@@ -4,6 +4,12 @@ le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de rec
 
 # kit tout fait
 
+il existe des kits (xiao avec sx 1262)
+
+<img width="313" height="292" alt="image" src="https://github.com/user-attachments/assets/f04f29e7-5490-43a9-bbc3-040efb7b8931" />
+
+l'antenne livrée en standard est médiocre ;  il est vraiment miniature : moins de 2 cm de coté 
+
 <img width="704" height="432" alt="image" src="https://github.com/user-attachments/assets/61ea804c-e3f8-4754-8ea3-9b69d93b98b2" />
 
 
