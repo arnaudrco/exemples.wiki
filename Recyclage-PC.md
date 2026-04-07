@@ -4,6 +4,8 @@
 
 les performances en calculs des processeurs varient de plus de 1 à 10 ; pour avoir un indice de plus de 50 000 : le PC a une meilleure carte 
 
+<img width="379" height="437" alt="image" src="https://github.com/user-attachments/assets/e016fd97-1b18-4e89-a61f-7ef4b19ae84a" />
+
 <img width="1091" height="438" alt="image" src="https://github.com/user-attachments/assets/bc73df2a-d864-477d-bab9-1bf4716e64cb" />
 
 https://browser.geekbench.com
