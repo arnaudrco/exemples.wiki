@@ -8,6 +8,18 @@ BD Et soudain le futur de Emmanuelle Rio, François Graner, Roland Lehoucq et Au
 
 <img width="1422" height="748" alt="image" src="https://github.com/user-attachments/assets/036e171e-114b-4e04-9ea8-91290be07e58" />
 
+## mieux-comprendre-la-decroissance
+
+François Graner : " La décroissance propose de diminuer massivement la taille et la puissance des activités humaines, et ainsi la consommation de matière et d’énergie. Le but est de redescendre sous les limites planétaires tout en réduisant les inégalités sociales, politiques et géographiques. C'est interdisciplinaire : physique, chimie, biologie, économie, psychologie, sociologie... contrairement à la notion de "croissance" qui, elle, est étroitement économique. On s'est appuyés sur les lois physiques qui limitent la consommation de la matière et de l'énergie, tout en décrivant leur dégradation. C'est ce qu'on appelle la "thermodynamique", un mot bien compliqué qui heureusement n'apparaît pas dans la BD."
+
+Mathieu Burniat: [...] Dans « Et soudain le futur », nous nous sommes surtout concentrés sur les solutions. Nous questionnons notamment la notion de pouvoir, qui est selon nous un facteur d'inégalités et empiriquement de consommation abusive.
+
+F.G. : Au lieu de subir une limitation dans le futur (raréfaction des ressources, problèmes environnementaux), mieux vaut une auto-limitation choisie maintenant. C'est difficile à mettre en place, mais c'est un obstacle humain, c'est possible de le surmonter. Alors que la croissance rencontrer des obstacles liés aux lois physiques, et ça ce serait irréaliste de vouloir s'en affranchir.
+Et puis, la décroissance est une occasion de construire une société avec moins d’inégalités et de dominations. Les riches diminuent leur gaspillage et gagnent en plaisir de vivre ; en parallèle, l’élévation du niveau de vie des plus pauvres améliore leur accès aux besoins de base.
+
+M.B. : Tout à fait d'accord. Je rajouterais que la décroissance peut nous aider à retrouver un sens à notre existence. Je prend pour exemple le monde du travail, qui génère aujourd'hui des métiers totalement inutiles, abrutissants ou pénibles. Si nous arrivons à nous concentrer sur nos besoins essentiels (bouger, se nourrir, créer du lien,...), je suis convaincu que nos sociétés bénéficieront d'un meilleur Bonheur Intérieur Brut.
+
+Source https://www.iledefrance-villejuif.cnrs.fr/fr/cnrsinfo/et-soudain-le-futur-une-bd-pour-mieux-comprendre-la-decroissance
 
 # [recycler une torche](https://github.com/arnaudrco/exemples/wiki/Lampe-torche)
 
