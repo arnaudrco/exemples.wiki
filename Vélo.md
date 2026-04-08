@@ -2,6 +2,8 @@ Réparation de vélo [exemples-de-montages](https://github.com/arnaudrco/exemple
 
 # Distance
 
+Faites le vous même avec une imprimante 3D [ICI](https://github.com/arnaudrco/exemples/wiki/Impression-3D#avertisseur-pour-v%C3%A9lo)
+
 <img width="259" height="255" alt="image" src="https://github.com/user-attachments/assets/cd22e195-8b61-4192-a892-68294f78f83f" />
 
 
