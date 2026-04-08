@@ -2,6 +2,8 @@
 
 le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de reconnaissance faciale russe, a été piraté ! Le réseau sans internet avec Reticulum, Meshcore ou Meshstatic. Nous avons réalisé notre propre réseau 
 
+# [Pro](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)
+
 # kit tout fait
 
 il existe des kits (xiao avec sx 1262)
