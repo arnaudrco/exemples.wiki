@@ -2,9 +2,14 @@
 
 # version à monter c3
 
-le montage demande de la soudure ; le boitier est compact
+le montage demande de la soudure ; le boitier est compact 
 
 <img width="572" height="520" alt="image" src="https://github.com/user-attachments/assets/eabfd9fb-d47b-4e10-8548-87bbee5bab74" />
+
+après soudure ; long mais économique 
+
+<img width="413" height="391" alt="image" src="https://github.com/user-attachments/assets/02440b7c-928f-4e81-be0d-b4d40c9a21ea" />
+
 
 programmation avec ESPConnect
 
