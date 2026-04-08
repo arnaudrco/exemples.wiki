@@ -1,5 +1,45 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# version à monter c3
+
+le montage demande de la soudure ; le boitier est compact
+
+<img width="572" height="520" alt="image" src="https://github.com/user-attachments/assets/eabfd9fb-d47b-4e10-8548-87bbee5bab74" />
+
+programmation avec ESPConnect
+
+    https://thelastoutpostworkshop.github.io/ESPConnect/
+
+ ESP32-C3 <------------> DX-LR30 (SX1262)
+
+-------------------------------------------
+
+GPIO10 ---------------> SCK (Horloge SPI)
+
+GPIO6 <---------------- MISO (SPI)
+
+GPIO7 ----------------> MOSI (SPI)
+
+GPIO5 ----------------> NSS / CS (Sélection de l'esclave SPI)
+
+GPIO20 <--------------- DIO1 (IRQ)
+
+GPIO4 <---------------- BUSY
+
+GPIO21 ---------------> RESET
+
+GPIO2 ----------------> RXEN
+
+GPIO3 ----------------> TXEN
+
+3V3 -------------------> VCC (n’utilisez que 3.3v)
+
+GND ------------------> GND
+
+-----------------| DIO2 (ne pas connecter)
+
+https://www.reddit.com/r/meshtastic/comments/1rijgsb/ready_to_use_firmware_to_esp32_c3_super_mini/
+
 # durée de transmission
 
 <img width="852" height="446" alt="image" src="https://github.com/user-attachments/assets/2667277d-8bf8-43e8-b978-b1c20a9188d2" />
