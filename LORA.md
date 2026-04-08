@@ -8,10 +8,16 @@ il existe des kits (xiao avec sx 1262)
 
 <img width="313" height="292" alt="image" src="https://github.com/user-attachments/assets/f04f29e7-5490-43a9-bbc3-040efb7b8931" />
 
+un bouton "loader"
+
+<img width="661" height="336" alt="image" src="https://github.com/user-attachments/assets/8192c606-2f62-4d2a-a650-7caa57c3bb25" />
+
+
 l'antenne livrée en standard est médiocre ;  il est vraiment miniature : moins de 2 cm de coté 
 
 <img width="704" height="432" alt="image" src="https://github.com/user-attachments/assets/61ea804c-e3f8-4754-8ea3-9b69d93b98b2" />
 
+https://www.seeedstudio.com/Wio-SX1262-with-XIAO-ESP32S3-p-5982.html
 
 # Comprendre LORA avec une réalisation simple
 
