@@ -2,6 +2,10 @@
 
 # version à monter c3
 
+Cela parait simple sur le papier ; les 2 modules sont à relier
+
+<img width="573" height="400" alt="image" src="https://github.com/user-attachments/assets/79205989-62b4-4adf-b3fb-5a7c822a5548" />
+
 le montage demande de la soudure ; le boitier est compact 
 
 <img width="572" height="520" alt="image" src="https://github.com/user-attachments/assets/eabfd9fb-d47b-4e10-8548-87bbee5bab74" />
