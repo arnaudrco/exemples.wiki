@@ -2,11 +2,6 @@
 
 le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de reconnaissance faciale russe, a été piraté ! Le réseau sans internet avec Reticulum, Meshcore ou Meshstatic. Nous avons réalisé notre propre réseau 
 
-# version simple avec écran
-
-<img width="385" height="509" alt="image" src="https://github.com/user-attachments/assets/7c8755ad-63e5-445e-a0d3-07d9a0d07bb8" />
-
-[CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
 # [Pro](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)
 
@@ -53,6 +48,12 @@ le montage de mischianti a été simplifié : pas besoin de résistances "pullup
  * GND        ----- GND
 
 <img width="255" height="283" alt="image" src="https://github.com/user-attachments/assets/cd5335a8-adde-4c18-b92a-ccfc70e17a17" />
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
+
+## version avec écran
+
+<img width="385" height="509" alt="image" src="https://github.com/user-attachments/assets/7c8755ad-63e5-445e-a0d3-07d9a0d07bb8" />
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
