@@ -8,7 +8,7 @@ Reticulum s'installe sur PC
 
     pipx install rns
 
-   - rncp
+    - rncp
     - rnid
     - rnir
     - rnodeconf
