@@ -15,6 +15,10 @@ un bouton "loader"
 
 <img width="661" height="336" alt="image" src="https://github.com/user-attachments/assets/8192c606-2f62-4d2a-a650-7caa57c3bb25" />
 
+le module radio est monté sur le dessus
+
+<img width="275" height="337" alt="image" src="https://github.com/user-attachments/assets/a5ad5ad5-6ba0-45cd-a8ab-f704433c10a3" />
+
 
 l'antenne livrée en standard est médiocre ;  il est vraiment miniature : moins de 2 cm de coté 
 
