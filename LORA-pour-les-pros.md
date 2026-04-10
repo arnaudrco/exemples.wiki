@@ -8,6 +8,18 @@ Reticulum s'installe sur PC
 
     pipx install rns
 
+   - rncp
+    - rnid
+    - rnir
+    - rnodeconf
+    - rnpath
+    - rnpkg
+    - rnprobe
+    - rnsd
+    - rnstatus
+    - rnx
+
+
 Pour créer un nœud physique
 
 <img width="286" height="290" alt="image" src="https://github.com/user-attachments/assets/c2498751-2bbb-4ba2-8465-639f5844aaef" />
