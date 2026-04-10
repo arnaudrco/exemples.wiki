@@ -3,11 +3,11 @@
 
 # Lutter contre l'obsolescence
 
-Un téléviseur a des images avec des couleurs saturées ; c'est une marque ; j'ai contacté le SAV
+Un téléviseur a des images avec des couleurs saturées ; c'est une marque ; j'ai contacté le SAV : "Après vérification, effectivement, vous avez un téléviseur de sortie 2007, dont il n'y a pas de mise à jour disponible.Vous dites que vous avez déjà réinitialisé le téléviseur, le dernier recours est de contacter un technicien, mais je ne suis pas sûr que vous aurez des pièces pour ce téléviseur, car la disponibilité est 7 ans." Ne pas compter sur l'aide du constructeur après 7 ans ! Il faut garder les mises à jour, déverrouiller les protections, trouver les pièces détachées ; 
 
-"Après vérification, effectivement, vous avez un téléviseur de sortie 2007, dont il n'y a pas de mise à jour disponible.Vous dites que vous avez déjà réinitialisé le téléviseur, le dernier recours est de contacter un technicien, mais je ne suis pas sûr que vous aurez des pièces pour ce téléviseur, car la disponibilité est 7 ans."
+<img width="786" height="576" alt="image" src="https://github.com/user-attachments/assets/4e630463-0500-4cee-941c-26c62b7399c2" />
 
-Ne pas compter sur l'aide du constructeur après 7 ans ! Il faut garder les mises à jour, déverrouiller les protections, trouver les pièces détachées ; heureusement des sites d'occasion proposent des pièces !
+heureusement des sites d'occasion proposent des pièces !
 
 # Petits appareils
 
