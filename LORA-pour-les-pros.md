@@ -154,18 +154,10 @@ Pour l'utiliser sur Arduino
 
 Prendre la carte "Adafruit Feather nRF52840 Express"
 
-
-
 <img width="433" height="414" alt="image" src="https://github.com/user-attachments/assets/1a856276-ecdd-4192-a181-a597347ea662" />
-
 
 https://nicekeyboards.com/docs/nice-nano/getting-started/
 
-## firmware
-
-<img width="729" height="694" alt="image" src="https://github.com/user-attachments/assets/6f8033d2-bec7-4c97-a69d-14ebc6d9bd30" />
-
-https://github.com/jpconstantineau/BlueMicro_BLE
 
 ## test
 
