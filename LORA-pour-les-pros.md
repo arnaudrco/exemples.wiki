@@ -12,6 +12,11 @@ Pour créer un nœud physique
 
 <img width="286" height="290" alt="image" src="https://github.com/user-attachments/assets/c2498751-2bbb-4ba2-8465-639f5844aaef" />
 
+sur un esp32 
+
+<img width="386" height="301" alt="image" src="https://github.com/user-attachments/assets/43a8ef6c-9dfb-4b9f-88c4-e1b4ef879040" />
+
+
 # version à monter c3
 
 Cela parait simple sur le papier ; les 2 modules sont à relier
