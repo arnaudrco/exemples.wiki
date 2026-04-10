@@ -12,6 +12,10 @@ Il créé les commandes
 
 <img width="484" height="239" alt="image" src="https://github.com/user-attachments/assets/45c4a40e-01e9-4685-8850-4bf0a5080ff5" />
 
+commande rnodeconf /dev/ttyUSB0 
+
+<img width="629" height="409" alt="image" src="https://github.com/user-attachments/assets/eef8b174-6156-4aba-b3ac-ef6ea4042283" />
+
 
 Pour créer un nœud physique
 
