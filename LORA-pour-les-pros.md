@@ -25,6 +25,17 @@ commande rnodeconf /dev/ttyUSB0
 l'adresse est dans le menu préférence
 
 <img width="319" height="550" alt="image" src="https://github.com/user-attachments/assets/42a5ebd5-ffbc-4137-8011-56b4cf20ca8b" />
+
+## comprendre le format des messages
+
+LXMF est le protocole de messagerie utilisé tous les clients Reticulum. 
+
+LXMF est un format de message léger, chiffré et routé automatiquement par Reticulum. Sideband est un client LXMF prêt à l’emploi.
+
+Pour envoyer un message LXMF : ouvre Sideband, sélectionne un correspondant dans les annonces ou crée un nouveau chat, puis écris et envoie.
+
+Les messages LXMF transitent via le RNode ou toute autre interface Reticulum configurée (LoRa, WiFi, etc.).
+
 ## RNode à monter soi même
 
 # Meshstatic 
