@@ -4,7 +4,7 @@
 
 # Reticulum
 
-Reticulum installé sur un HELTEC V2
+Reticulum installé sur un HELTEC V2 tout prêt
 
 <img width="376" height="422" alt="image" src="https://github.com/user-attachments/assets/c47453cf-6973-44e5-9760-9550443f5b9e" />
 
@@ -27,6 +27,8 @@ l'adresse est dans le menu préférence
 <img width="319" height="550" alt="image" src="https://github.com/user-attachments/assets/42a5ebd5-ffbc-4137-8011-56b4cf20ca8b" />
 ## RNode à monter soi même
 
+# Meshstatic 
+
 Pour créer un nœud physique
 
 <img width="286" height="290" alt="image" src="https://github.com/user-attachments/assets/c2498751-2bbb-4ba2-8465-639f5844aaef" />
@@ -34,8 +36,6 @@ Pour créer un nœud physique
 sur un esp32 
 
 <img width="386" height="301" alt="image" src="https://github.com/user-attachments/assets/43a8ef6c-9dfb-4b9f-88c4-e1b4ef879040" />
-
-# Meshstatic 
 
 à monter soi même ; cela parait simple sur le papier ; les 2 modules 
 
