@@ -22,6 +22,7 @@ commande rnodeconf /dev/ttyUSB0
 
 <img width="629" height="409" alt="image" src="https://github.com/user-attachments/assets/eef8b174-6156-4aba-b3ac-ef6ea4042283" />
 
+## RNode à monter soi même
 
 Pour créer un nœud physique
 
@@ -30,7 +31,6 @@ Pour créer un nœud physique
 sur un esp32 
 
 <img width="386" height="301" alt="image" src="https://github.com/user-attachments/assets/43a8ef6c-9dfb-4b9f-88c4-e1b4ef879040" />
-
 
 # version à monter c3
 
