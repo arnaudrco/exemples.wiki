@@ -28,13 +28,13 @@ l'adresse est dans le menu préférence
 
 ## comprendre le format des messages
 
-LXMF est le protocole de messagerie utilisé tous les clients Reticulum. 
+Reticulum utilise LXMF, un format de message léger, chiffré et routé automatiquement par Reticulum. 
 
-LXMF est un format de message léger, chiffré et routé automatiquement par Reticulum. Sideband est un client LXMF prêt à l’emploi.
+Sideband est un client LXMF prêt à l’emploi.
 
-Pour envoyer un message LXMF : ouvre Sideband, sélectionne un correspondant dans les annonces ou crée un nouveau chat, puis écris et envoie.
+Les messages LXMF transitent via RNode
 
-Les messages LXMF transitent via le RNode ou toute autre interface Reticulum configurée (LoRa, WiFi, etc.).
+https://github.com/markqvist/LXMF/blob/master/README.md
 
 ## RNode à monter soi même
 
