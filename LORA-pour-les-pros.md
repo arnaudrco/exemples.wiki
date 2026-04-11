@@ -2,7 +2,11 @@
 
 # RNode
 
-Reticulum s'installe sur PC
+Reticulum installé sur un HELTEC V2
+
+<img width="376" height="422" alt="image" src="https://github.com/user-attachments/assets/c47453cf-6973-44e5-9760-9550443f5b9e" />
+
+Reticulum s'installe aussi sur PC
 
     sudo apt install pipx
 
