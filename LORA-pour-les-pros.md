@@ -22,6 +22,9 @@ commande rnodeconf /dev/ttyUSB0
 
 <img width="629" height="409" alt="image" src="https://github.com/user-attachments/assets/eef8b174-6156-4aba-b3ac-ef6ea4042283" />
 
+l'adresse est dans le menu préférence
+
+<img width="319" height="550" alt="image" src="https://github.com/user-attachments/assets/42a5ebd5-ffbc-4137-8011-56b4cf20ca8b" />
 ## RNode à monter soi même
 
 Pour créer un nœud physique
