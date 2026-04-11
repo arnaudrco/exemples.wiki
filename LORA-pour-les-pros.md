@@ -2,7 +2,7 @@
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
-# RNode
+# Reticulum
 
 Reticulum installé sur un HELTEC V2
 
@@ -32,9 +32,9 @@ sur un esp32
 
 <img width="386" height="301" alt="image" src="https://github.com/user-attachments/assets/43a8ef6c-9dfb-4b9f-88c4-e1b4ef879040" />
 
-# version à monter c3
+# Meshstatic 
 
-Cela parait simple sur le papier ; les 2 modules sont à relier
+à monter soi même ; cela parait simple sur le papier ; les 2 modules 
 
 <img width="573" height="400" alt="image" src="https://github.com/user-attachments/assets/79205989-62b4-4adf-b3fb-5a7c822a5548" />
 
