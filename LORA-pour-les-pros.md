@@ -12,6 +12,39 @@ avec un petit affichage ; montage sur LORA-02 (LX1262) très économique en 433 
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
+## portée
+
+| Fréquence | 433 MHz | 868 MHz |
+| --- | --- | --- |
+| Longueur d'onde | ~69 cm | ~35 cm |
+| Atténuation en espace libre | -6 dB (meilleure) | 0 dB (référence) |
+| Portée typique (SF9, 14 dBm) | 1-2 km urbain, 5-10 km ligne de vue | 0.5-1 km urbain, 2-5 km ligne de vue |
+| Pénétration obstacles | Meilleure (λ plus grande) | Moyenne |
+| Antenne | Plus grande (λ/4 ~17 cm) | Plus petite (λ/4 ~8.6 cm) |
+| Réglementation EU | 10 mW (10 dBm) max, sans licence | 25 mW (14 dBm) max, sans licence |
+| Bruit RF | Plus de bruit industriel | Généralement plus propre |
+
+Pourquoi 433 MHz a souvent plus de portée ?
+1. Moins d'atténuation : Les ondes 433 MHz traversent mieux les obstacles (murs, végétation)
+2. Meilleure diffraction : Les λ plus grandes "contournent" les obstacles
+3. Antenne : Une antenne 433 MHz est 2x plus grande, donc souvent plus efficace si bien conçue
+
+Quand choisir 868 MHz ?
+1. Taille : Besoin d'une antenne très compacte (<5 cm)
+2. Débit | SF : Même SF, le 868 MHz est un peu plus rapide (BW équivalent)
+3. Réseau dense : Plus de canaux disponibles en 868 MHz (EU)
+4. Consommation : Un peu moins de courant en TX (dB perdus en ligne)
+
+Exemple concret
+- 433 MHz : Idéal pour des capteurs extérieurs, champs, compteurs, alarme anti-intrusion
+- 868 MHz : Plutôt pour des objets connectés urbains, smart home, trackers, avec antenne PCB
+
+Facteurs qui influencent plus que la fréquence
+1. SF (Spreading Factor) : SF12 = 10x plus de portée que SF7
+2. Antenne : Une antenne mal adaptée = -10 dB direct
+3. Hauteur : 10 m de haut = +10 dB vs 1 m
+4. Obstacles : Béton armé = -20 dB, forêt dense = -30 dB
+
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
 # Reticulum
