@@ -6,7 +6,9 @@ monter une radio pour une télécommande, LORA, MESHSTATIC ou RETICULUM demanden
 
 # LORA "433"
 
-sans affichage ; montage sur LORA-02 (LX1262) très économique en 433 MHz
+avec un petit affichage ; montage sur LORA-02 (LX1262) très économique en 433 MHz
+
+<img width="382" height="401" alt="image" src="https://github.com/user-attachments/assets/57ee3a91-1042-48a0-9ac6-6d9c5f48e12d" />
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
