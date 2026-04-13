@@ -38,7 +38,7 @@ l'adresse est dans le menu préférence
 
 <img width="319" height="550" alt="image" src="https://github.com/user-attachments/assets/42a5ebd5-ffbc-4137-8011-56b4cf20ca8b" />
 
-## comprendre le format des messages
+## comprendre le format de message 
 
 Reticulum utilise LXMF, un format de message léger, chiffré et routé automatiquement par Reticulum. 
 
@@ -46,7 +46,7 @@ Sideband est un client LXMF prêt à l’emploi.
 
 Les messages LXMF transitent via RNode
 
-https://github.com/markqvist/LXMF/blob/master/README.md
+léger et extensible (LXFM) https://github.com/markqvist/LXMF/blob/master/README.md
 
 ## RNode à monter soi même
 
