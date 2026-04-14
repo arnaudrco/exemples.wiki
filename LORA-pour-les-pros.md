@@ -45,6 +45,10 @@ Facteurs qui influencent plus que la fréquence
 3. Hauteur : 10 m de haut = +10 dB vs 1 m
 4. Obstacles : Béton armé = -20 dB, forêt dense = -30 dB
 
+## version mixte 433/868
+
+Câblage complet ESP32-S3 Dual LoRaModulePin ModuleESP32-S3 GPIONoteE220-433M30SVCC3V33.3V obligatoireGNDGNDTX18RX ESP32RX17TX ESP32AUX6IRQ, INPUT_PULLUPM04Mode : LOW = normalM15Mode : LOW = normalLLCC68 868VCC3V3GNDGNDSCK12SPI SCLKMISO13SPI MISOMOSI11SPI MOSINSS10SPI CSRST14ResetBUSY9Obligatoire LLCC68DIO18IRQCommunAntenne 433IPEX 43317cm ou λ/4Antenne 868IPEX 8688.6cm ou λ/4
+
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
 # Reticulum
