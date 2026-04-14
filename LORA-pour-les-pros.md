@@ -10,6 +10,10 @@ avec un petit affichage ; montage sur LORA-02 (LX1262) très économique en 433 
 
 <img width="382" height="401" alt="image" src="https://github.com/user-attachments/assets/57ee3a91-1042-48a0-9ac6-6d9c5f48e12d" />
 
+version soudée ; pour 433 Mhz les modules sont moins faciles pour accéder au mode spi ; très compact ensuite
+
+https://github.com/user-attachments/assets/68290c73-0ada-4fe9-8b02-d03fa0723fb4
+
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
 ## portée
@@ -47,7 +51,7 @@ Facteurs qui influencent plus que la fréquence
 
 ## version mixte 433/868
 
-Câblage complet ESP32-S3 Dual LoRaModulePin ModuleESP32-S3 GPIONoteE220-433M30SVCC3V33.3V obligatoireGNDGNDTX18RX ESP32RX17TX ESP32AUX6IRQ, INPUT_PULLUPM04Mode : LOW = normalM15Mode : LOW = normalLLCC68 868VCC3V3GNDGNDSCK12SPI SCLKMISO13SPI MISOMOSI11SPI MOSINSS10SPI CSRST14ResetBUSY9Obligatoire LLCC68DIO18IRQCommunAntenne 433IPEX 43317cm ou λ/4Antenne 868IPEX 8688.6cm ou λ/4
+<img width="531" height="272" alt="image" src="https://github.com/user-attachments/assets/320dbc4a-e00e-4f03-88bb-6035ee2ad49d" />
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
