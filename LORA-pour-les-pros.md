@@ -67,6 +67,8 @@ Facteurs qui influencent plus que la fréquence
     #define LLCC68_BUSY_PIN   9
     #define LLCC68_DIO1_PIN   8
 
+plus de fils ; les avantages sont considérables
+
 <img width="531" height="272" alt="image" src="https://github.com/user-attachments/assets/320dbc4a-e00e-4f03-88bb-6035ee2ad49d" />
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
