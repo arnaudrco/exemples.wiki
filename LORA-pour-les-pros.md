@@ -51,6 +51,22 @@ Facteurs qui influencent plus que la fréquence
 
 ## version mixte 433/868
 
+// Interface 1 : E220-433
+#define E220_TX_PIN   17
+#define E220_RX_PIN   18  
+#define E220_M0_PIN   4
+#define E220_M1_PIN   5
+#define E220_AUX_PIN  6
+
+// Interface 2 : LLCC68-868
+#define LLCC68_SCK_PIN    12
+#define LLCC68_MISO_PIN   13
+#define LLCC68_MOSI_PIN   11
+#define LLCC68_NSS_PIN    10
+#define LLCC68_RST_PIN    14
+#define LLCC68_BUSY_PIN   9
+#define LLCC68_DIO1_PIN   8
+
 <img width="531" height="272" alt="image" src="https://github.com/user-attachments/assets/320dbc4a-e00e-4f03-88bb-6035ee2ad49d" />
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
