@@ -2,7 +2,12 @@
 
 Les batteries électriques sont de plus en plus présentes dans notre quotidien. Nous avions déjà commencé lors de la journée zéro déchet à faire de la récupération pour les éléments non endommagés et à réparer l’électronique de commande. Nous avons 2 soudeuses à point pour assembler des éléments au lithium. Il est déjà possible de recharger des piles alcalines classiques avec des chargeurs à impulsion ( [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) comme pour les batteries au plomb). Pour les éléments au lithium rechargeables qui sont endommagés, cela marche aussi !
 
-# Equilibrage des charges par BMS
+# Equilibrage des charges sans électronique 
+
+<img width="820" height="458" alt="image" src="https://github.com/user-attachments/assets/d2b90c76-6bd9-4aee-90e1-daf083f873f0" />
+
+
+# Equilibrage des charges avec électronique (BMS)
 
 une batterie au lithium mal équilibrée est souvent la cause d'une recharge insuffisante ; chaque élément doit avoir une tension minimale et maximale ; un connecteur (cercle rouge) fournit cette information à une électronique de contrôle BMS
 
