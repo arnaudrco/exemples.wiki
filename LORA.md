@@ -4,6 +4,11 @@ le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de rec
 
 <img width="564" height="680" alt="image" src="https://github.com/user-attachments/assets/27eb234a-cfa8-44e8-b6f2-c03dced6c77d" />
 
+mode de transmission "broadcast" à longue distance 
+
+<img width="460" height="239" alt="image" src="https://github.com/user-attachments/assets/2be79c1f-0224-4682-9a5b-d83cff976335" />
+
+
 # [Pro](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)
 
 # kit tout fait
