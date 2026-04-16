@@ -4,6 +4,8 @@ Les batteries électriques sont de plus en plus présentes dans notre quotidien.
 
 # Equilibrage des charges sans électronique 
 
+il n'est pas toujours possible de changer l'électronique ; pour 2 batteries, je vérifie manuellement les tensions ; avec quelques résistance, les tensions de 2 même batterie vont s'équilibrer
+
 <img width="820" height="458" alt="image" src="https://github.com/user-attachments/assets/d2b90c76-6bd9-4aee-90e1-daf083f873f0" />
 
 
