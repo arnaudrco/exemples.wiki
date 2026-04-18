@@ -4,17 +4,16 @@
 
 <img width="294" height="171" alt="image" src="https://github.com/user-attachments/assets/ec5bc24b-05e6-44af-bf02-88f33be9a9bf" />
 
-référence
+reportage arte   https://youtube.com/watch?v=UTWrq_nS56A 
 
 <img width="807" height="405" alt="image" src="https://github.com/user-attachments/assets/e25ddfd1-6a58-4ad6-a2c5-17133b152627" />
-
-reportage arte   https://youtube.com/watch?v=UTWrq_nS56A 
 
 le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de reconnaissance faciale russe, a été piraté ! Un réseau sans internet fonctionne avec Reticulum, Meshcore ou Meshstatic. Nous avons réalisé notre propre réseau : ici avec 2 modules LORA posés cote à cote : chacun envoie son compteur 80, 81 ... 90, 91 ... !
 
 <img width="564" height="680" alt="image" src="https://github.com/user-attachments/assets/27eb234a-cfa8-44e8-b6f2-c03dced6c77d" />
 
-mode de transmission "broadcast" à longue distance 
+mode de transmission "broadcast" à longue distance : les radio-amateurs ont le Protocole KISS ; en utilisant l'adresse 0 et -1 ( FF FF FF FF ) je peux communiquer sur l'ensemble du réseau 
+
 
 <img width="460" height="239" alt="image" src="https://github.com/user-attachments/assets/2be79c1f-0224-4682-9a5b-d83cff976335" />
 
