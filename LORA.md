@@ -1,12 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
 
-le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de reconnaissance faciale russe, a été piraté ! Un réseau sans internet fonctionne avec Reticulum, Meshcore ou Meshstatic. Nous avons réalisé notre propre réseau : ici avec 2 modules LORA posés cote à cote : chacun envoie son compteur 80, 81 ... 90, 91 ... !
+le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de reconnaissance faciale russe, a été piraté ! Un réseau sans internet fonctionne avec Reticulum, Meshcore ou Meshstatic. Avec LORA, je redécouvre les avantages du partage des systèmes décentralisés "peer to peer" en réalisant notre propre réseau : ici avec 2 modules LORA posés cote à cote : pour les essais de communication chacun envoie son compteur 80, 81 pour l'un 90, 91 pour l'autre
 
 <img width="564" height="680" alt="image" src="https://github.com/user-attachments/assets/27eb234a-cfa8-44e8-b6f2-c03dced6c77d" />
 
-mode de transmission "broadcast" à longue distance : les radio-amateurs ont le Protocole KISS ; en utilisant l'adresse 0 et -1 ( FF FF FF FF ) je peux communiquer sur l'ensemble du réseau 
-
+mode de transmission "broadcast" à longue distance : les radio-amateurs ont le Protocole KISS ; en utilisant l'adresse 0 ( je reçois tous les messages ) et -1 ( FF FF FF FF ) : je communique sur l'ensemble du réseau 
 
 <img width="460" height="239" alt="image" src="https://github.com/user-attachments/assets/2be79c1f-0224-4682-9a5b-d83cff976335" />
 
