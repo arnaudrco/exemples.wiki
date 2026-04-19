@@ -11,6 +11,10 @@ Activez la camera dans ports/esp32/boards/ESP32_GENERIC_S3/xxxx.cmake en ajoutan
 
 <img width="657" height="247" alt="image" src="https://github.com/user-attachments/assets/6e9273f6-54cc-44b3-ad04-c164bf51fa00" />
 
+compiler 
+
+    cd micropython/ports/esp32
+    make BOARD=ESP32_GENERIC_S3
 
 # serveur WIFI avec caméra "esp"
 
