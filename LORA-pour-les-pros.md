@@ -265,8 +265,9 @@ https://nicekeyboards.com/docs/nice-nano/getting-started/
 
 <img width="1035" height="598" alt="image" src="https://github.com/user-attachments/assets/f5589bbf-2374-42ef-a476-31fa28a02c0a" />
 
-# Programmation E220
+# qualité de la connexion (RSSI)
 
+La programmation des modules LORA E220 donnent plein d'informations 
 
 1. Entrer en mode config
 1. Mets M0=HIGH, M1=HIGH
