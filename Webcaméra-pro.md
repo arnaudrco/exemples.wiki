@@ -2,7 +2,18 @@
 
 # [Webcaméra](https://github.com/arnaudrco/exemples/wiki/Webcam%C3%A9ra)
 
-# Version Pro
+j'utilise une version commerciale toute faite qui a directement une fonction caméra
+
+# Compiler une version avec caméra
+
+je n'ai pas trouvé de version python avec une fonction camera() compilable ; je prépare un compilateur pour esp 
+
+    git clone --recursive https://github.com/espressif/esp-idf.git
+    cd esp-idf
+    ./install.sh
+    . ./export.sh
+
+j'installe ensuite micropython
 
     git clone https://github.com/micropython/micropython.git
     cd micropython
