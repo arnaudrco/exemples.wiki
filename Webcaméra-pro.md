@@ -10,6 +10,13 @@ j'utilise une version commerciale toute faite qui a directement une fonction cam
 
 je n'ai pas trouvé de version python avec une fonction camera() compilable ; je prépare un compilateur pour esp 
 
+    git clone --recursive https://github.com/espressif/esp-idf.git
+    cd esp-idf
+    ./install.sh
+    . ./export.sh
+
+l'environnement change souvent ; 4.4.6 est une version ancienne stable 
+
     cd ~/esp-idf
     git checkout v4.4.6
     ./install.sh
