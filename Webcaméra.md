@@ -2,6 +2,9 @@
 
 avoir une caméra embarquée ? j'avais réalisé des montages esp-cam ; essai avec un esp32s3 
 
+    git clone https://github.com/micropython/micropython.git
+    cd micropython
+
 # serveur WIFI avec caméra "esp"
 
 Pour flasher un firmware MicroPython `esp32spiram` sur ESP32-S3 direct depuis le navigateur, j'utilise WebSerial. 
