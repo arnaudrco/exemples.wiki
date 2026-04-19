@@ -6,6 +6,8 @@ j'utilise une version commerciale toute faite qui a directement une fonction cam
 
 # Compiler une version avec caméra
 
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/main.py)
+
 je n'ai pas trouvé de version python avec une fonction camera() compilable ; je prépare un compilateur pour esp 
 
     git clone --recursive https://github.com/espressif/esp-idf.git
