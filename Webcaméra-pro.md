@@ -7,6 +7,11 @@
     git clone https://github.com/micropython/micropython.git
     cd micropython
 
+Activez la camera dans ports/esp32/boards/ESP32_GENERIC_S3/xxxx.cmake en ajoutant set(MICROPY_PY_ESP32_CAMERA 1)
+
+<img width="657" height="247" alt="image" src="https://github.com/user-attachments/assets/6e9273f6-54cc-44b3-ad04-c164bf51fa00" />
+
+
 # serveur WIFI avec caméra "esp"
 
 Pour flasher un firmware MicroPython `esp32spiram` sur ESP32-S3 direct depuis le navigateur, j'utilise WebSerial. 
