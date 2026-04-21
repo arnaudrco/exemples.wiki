@@ -6,7 +6,7 @@ j'utilise une version commerciale toute faite qui a directement une fonction cam
 
 # Compiler une version avec caméra
 
-Comment avoir son propre "firmware" ? ce n'est pas toujours simple pour avoir son propre micropython ; je peux créer moi même mes propres extensions 
+Comment avoir son propre "firmware" ? ce n'est pas toujours simple pour avoir son propre micropython ; je peux créer moi même mes propres extensions avec l'environnement de développement esp "ESP-IDF"
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/main.py)
 
@@ -24,8 +24,7 @@ l'environnement change souvent ; 4.4.6 est une version ancienne stable
     ./install.sh
     . ./export.sh
 
-La compilation ne marche pas toujours ; les modules Git d’ESP-IDF peuvent être corrompus ou incomplets.
-- git submodule update --init --recursive force le téléchargement des sous-modules manquants.
+La compilation ne marche pas toujours ; les modules git de ESP-IDF peuvent être incomplets ; je force le téléchargement des sous-modules manquants.
 
     cd ~/esp-idf
     git submodule deinit -f .
