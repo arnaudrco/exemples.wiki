@@ -350,3 +350,17 @@ Mets M0=LOW, M1=LOW pour mode normal transparent. AUX redevient HIGH quand prêt
 En M0=0 M1=0, tout octet reçu sur UART est envoyé en LoRa. Tout paquet LoRa reçu sort sur UART. Pas de AT. 
 
 Pour envoyer à une adresse fixe : M0=0 M1=1, et tu préfixes chaque paquet UART de addr_h addr_l channel.
+
+# modules LORA
+
+<img width="282" height="286" alt="image" src="https://github.com/user-attachments/assets/478938ea-7ac2-4340-b12f-bc8042c8dea9" />
+
+LR03
+
+<img width="283" height="292" alt="image" src="https://github.com/user-attachments/assets/940bf879-2b3d-40d8-83ed-0f986e6dbdbf" />
+
+LLCC
+
+<img width="586" height="334" alt="image" src="https://github.com/user-attachments/assets/7afb779e-17fd-4c7a-88a6-461e3e5dcb86" />
+
+<img width="762" height="168" alt="image" src="https://github.com/user-attachments/assets/8a0e2243-3216-4194-bf0c-a02c7d638719" />
