@@ -6,7 +6,7 @@ j'utilise une version commerciale toute faite qui a directement une fonction cam
 
 # installation avec micropython
 
-<img width="671" height="565" alt="image" src="https://github.com/user-attachments/assets/919a5069-df4c-4aeb-8427-f6d9281f8720" />
+<img width="367" height="503" alt="image" src="https://github.com/user-attachments/assets/409f1105-3daa-45d4-b028-88c72e351305" />
 
 pas facile de faire son propre "micropython" ; j'utilise celui d'un constructeur (freenove)
 
