@@ -4,7 +4,21 @@
 
 j'utilise une version commerciale toute faite qui a directement une fonction caméra
 
-# Compiler une version avec caméra
+# installation avec micropython
+
+<img width="671" height="565" alt="image" src="https://github.com/user-attachments/assets/919a5069-df4c-4aeb-8427-f6d9281f8720" />
+
+pas facile de faire son propre "micropython" ; j'utilise celui d'un constructeur (freenove)
+
+    Download MicroPython firmware file firmware.bin
+    Download script files help.py, html.py, site.py, webcam.py, and wifi.py
+    Flash the firmware.bin to your ESP32-Camera board
+    Save the five script files onto the flash file system of your ESP32-Camera board.
+    Install thonny Python IDE from https://thonny.org/
+
+https://github.com/shariltumin/esp32-cam-micropython-2022/tree/main
+
+# Compiler un micropython avec caméra
 
 Comment avoir son propre "firmware" ? ce n'est pas toujours simple pour avoir son propre micropython ; je peux créer moi même mes propres extensions avec l'environnement de développement esp "ESP-IDF"
 
