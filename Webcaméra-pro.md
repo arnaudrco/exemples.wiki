@@ -6,13 +6,19 @@ j'utilise une version commerciale toute faite qui a directement une fonction cam
 
 # installation avec micropython
 
+## solution 1
+
 en prenant le firmware "freenove"
+
+<img width="409" height="169" alt="image" src="https://github.com/user-attachments/assets/c8bcf775-d73b-4645-a86a-d8ab520d6e01" />
 
 https://github.com/cnadler86/micropython-camera-API/releases
 
+## solution 2
+
 <img width="367" height="503" alt="image" src="https://github.com/user-attachments/assets/409f1105-3daa-45d4-b028-88c72e351305" />
 
-pas facile de faire son propre "micropython" ; j'utilise celui d'un constructeur (freenove)
+pas facile de faire son propre "micropython" 
 
     Download MicroPython firmware file firmware.bin
     Download script files help.py, html.py, site.py, webcam.py, and wifi.py
