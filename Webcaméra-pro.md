@@ -1,10 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+comprendre comment construire son firmware et utiliser un firmware pré compilé
+
 # [Webcaméra](https://github.com/arnaudrco/exemples/wiki/Webcam%C3%A9ra)
 
 j'utilise une version commerciale toute faite qui a directement une fonction caméra
 
-# installation avec micropython
+# firmware pré compilé avec micropython
 
 ## solution 1
 
@@ -26,9 +28,9 @@ pas facile de faire son propre "micropython"
     Save the five script files onto the flash file system of your ESP32-Camera board.
     Install thonny Python IDE from https://thonny.org/
 
-https://github.com/shariltumin/esp32-cam-micropython-2022/tree/main
+celui ci est prêt https://github.com/shariltumin/esp32-cam-micropython-2022/tree/main
 
-# Compiler un micropython avec caméra
+# Compiler son propre firmware micropython 
 
 Comment avoir son propre "firmware" ? ce n'est pas toujours simple pour avoir son propre micropython ; je peux créer moi même mes propres extensions avec l'environnement de développement esp "ESP-IDF"
 
