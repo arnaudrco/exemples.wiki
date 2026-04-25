@@ -6,6 +6,10 @@ j'utilise une version commerciale toute faite qui a directement une fonction cam
 
 # installation avec micropython
 
+en prenant le firmware "freenove"
+
+https://github.com/cnadler86/micropython-camera-API/releases
+
 <img width="367" height="503" alt="image" src="https://github.com/user-attachments/assets/409f1105-3daa-45d4-b028-88c72e351305" />
 
 pas facile de faire son propre "micropython" ; j'utilise celui d'un constructeur (freenove)
