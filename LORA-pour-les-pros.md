@@ -367,5 +367,11 @@ LLCC
 
 # ref
 
+plein de liens utiles
+
 https://github.com/lorien/awesome-reticulum
+
+pour transmettre un message sur LORA voir https://codeberg.org/randogoth/lora-transmit.git
+
+    loratransmit --freq 917500000 /dev/ttyACM0 "Hello World"
 
