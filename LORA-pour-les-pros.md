@@ -378,3 +378,13 @@ pour transmettre un message sur LORA voir https://codeberg.org/randogoth/lora-tr
 Il faut régler les paramètres de transmission
 
 <img width="651" height="240" alt="image" src="https://github.com/user-attachments/assets/6d4a30a4-5caf-4162-a445-29e5f3b7c27f" />
+
+loramon pour écouter la bande LORA
+
+    pipx install loramon
+
+<img width="522" height="87" alt="image" src="https://github.com/user-attachments/assets/883833ab-7cb3-48bd-a89c-c75153bea47c" />
+
+une fois installé
+
+<img width="758" height="172" alt="image" src="https://github.com/user-attachments/assets/2aa724c8-9742-405a-bb89-8a35e211efc4" />
