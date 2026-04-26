@@ -375,3 +375,6 @@ pour transmettre un message sur LORA voir https://codeberg.org/randogoth/lora-tr
 
     loratransmit --freq 917500000 /dev/ttyACM0 "Hello World"
 
+Il faut régler les paramètres de transmission
+
+<img width="651" height="240" alt="image" src="https://github.com/user-attachments/assets/6d4a30a4-5caf-4162-a445-29e5f3b7c27f" />
