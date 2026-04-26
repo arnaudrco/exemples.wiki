@@ -364,3 +364,8 @@ LLCC
 <img width="586" height="334" alt="image" src="https://github.com/user-attachments/assets/7afb779e-17fd-4c7a-88a6-461e3e5dcb86" />
 
 <img width="762" height="168" alt="image" src="https://github.com/user-attachments/assets/8a0e2243-3216-4194-bf0c-a02c7d638719" />
+
+# ref
+
+https://github.com/lorien/awesome-reticulum
+
