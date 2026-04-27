@@ -388,6 +388,9 @@ une fois installé
 liens sur https://github.com/lorien/awesome-reticulum
 
 
+https://github.com/user-attachments/assets/dcea71f7-7a1a-4265-a444-a3d5600fc14b
+
+
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
 * [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
 * [Code robot SJ2022 avec télécommande IR](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md)
