@@ -13,6 +13,9 @@ Pour communiquer en mode communication "AT" , taper "+++"
 
 <img width="338" height="342" alt="image" src="https://github.com/user-attachments/assets/a885531f-0115-4d3e-8237-a79cfdddef3a" />
 
+Vous recevez ce qu'envoie la balise 
+
+<img width="262" height="92" alt="image" src="https://github.com/user-attachments/assets/38f024ef-ebe0-4bc4-a5ed-329e446086d4" />
 
 # [Pro](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)
 
