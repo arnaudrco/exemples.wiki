@@ -2,8 +2,6 @@
 
 monter une radio pour une télécommande, [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), MESHSTATIC ou RETICULUM demandent des niveaux croissants de calcul ; j'ai testé sur des montages
 
-<img width="688" height="490" alt="image" src="https://github.com/user-attachments/assets/4aac4af4-6d67-4091-be61-b85553e6b9f7" />
-
 # LORA "433"
 
 avec un petit affichage ; montage sur LORA-02 (LX1262) très économique en 433 MHz
@@ -73,41 +71,6 @@ plus de fils ; les avantages sont considérables
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
-# Reticulum
-
-Reticulum installé sur un HELTEC V2 tout prêt
-
-<img width="376" height="422" alt="image" src="https://github.com/user-attachments/assets/c47453cf-6973-44e5-9760-9550443f5b9e" />
-
-Reticulum s'installe aussi sur PC
-
-    sudo apt install pipx
-
-    pipx install rns
-
-Il créé les commandes 
-
-<img width="484" height="239" alt="image" src="https://github.com/user-attachments/assets/45c4a40e-01e9-4685-8850-4bf0a5080ff5" />
-
-commande rnodeconf /dev/ttyUSB0 
-
-<img width="629" height="409" alt="image" src="https://github.com/user-attachments/assets/eef8b174-6156-4aba-b3ac-ef6ea4042283" />
-
-l'adresse est dans le menu préférence
-
-<img width="319" height="550" alt="image" src="https://github.com/user-attachments/assets/42a5ebd5-ffbc-4137-8011-56b4cf20ca8b" />
-
-## comprendre le format de message 
-
-Reticulum utilise LXMF, un format de message léger, chiffré et routé automatiquement par Reticulum. 
-
-Sideband est un client LXMF prêt à l’emploi.
-
-Les messages LXMF transitent via RNode
-
-léger et extensible (LXFM) https://github.com/markqvist/LXMF/blob/master/README.md
-
-## RNode à monter soi même
 
 # Meshstatic 
 
@@ -365,35 +328,6 @@ LLCC
 
 <img width="762" height="168" alt="image" src="https://github.com/user-attachments/assets/8a0e2243-3216-4194-bf0c-a02c7d638719" />
 
-# Comprendre LORA avec reticulum 
-
-pour transmettre un message sur LORA voir https://codeberg.org/randogoth/lora-transmit.git
-
-    loratransmit --freq 917500000 /dev/ttyACM0 "Hello World"
-
-Il faut régler les paramètres de transmission
-
-<img width="651" height="240" alt="image" src="https://github.com/user-attachments/assets/6d4a30a4-5caf-4162-a445-29e5f3b7c27f" />
-
-loramon pour écouter la bande LORA
-
-    pipx install loramon
-
-<img width="522" height="87" alt="image" src="https://github.com/user-attachments/assets/883833ab-7cb3-48bd-a89c-c75153bea47c" />
-
-une fois installé
-
-<img width="758" height="172" alt="image" src="https://github.com/user-attachments/assets/2aa724c8-9742-405a-bb89-8a35e211efc4" />
-
-liens sur https://github.com/lorien/awesome-reticulum
-
-https://github.com/user-attachments/assets/dcea71f7-7a1a-4265-a444-a3d5600fc14b
-
-Réticulum est le premier estomac des ruminants et un réseau très fin de fibres et de vaisseaux ; c'est auss un réseau qui fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) 
-
-<img width="331" height="359" alt="image" src="https://github.com/user-attachments/assets/40096243-70fd-467b-ae98-8dacd7fa3cfb" />
-
-Source https://commons.wikimedia.org/wiki/File:Rough_endoplasmic_reticulum.JPG
 
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
 * [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
