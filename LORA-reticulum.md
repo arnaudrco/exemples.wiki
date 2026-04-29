@@ -11,6 +11,34 @@ Réticulum est aussi un réseau qui fonctionne sur n'importe quel support (LoRa,
 <img width="688" height="490" alt="image" src="https://github.com/user-attachments/assets/4aac4af4-6d67-4091-be61-b85553e6b9f7" />
 
 
+# reticulum
+
+<img width="1084" height="801" alt="image" src="https://github.com/user-attachments/assets/af6be0eb-c346-49b5-b516-847c9e23c9d3" />
+
+"Le réseau mesh chiffré qui n'a besoin de rien"
+
+
+    fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) et permet de mixer plusieurs médiums dans le même mesh pour transiter fichiers, appels vocaux et shell distants
+    Chiffrement puissant contrairement aux réseaux mesh classiques
+    Installation triviale, consomme 150 bps en LoRa longue portée, entièrement hors-ligne et sans dépendance aux géants du web
+
+https://korben.info/reticulum-reseau-mesh-off-grid.html
+
+## Réseau RNS
+
+Reticulum Network Stack, système de communication open source longue portée, un peu comme Meshastic avec de la communication longue portée, mais marche sur différents réseaux, genre wifi, ethernet, radio LoRa, etc.
+
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/bc6ddfc7-7f10-4cee-93d7-ae2d43fa1aca" />
+
+https://github.com/markqvist/Reticulum
+
+## Noeud (Rnode)
+
+<img width="764" height="538" alt="image" src="https://github.com/user-attachments/assets/edacffa4-24cf-43f4-81bb-880f0e4a968e" />
+
+https://unsigned.io/rnode-with-anything/
+
+
 # Comprendre [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) avec reticulum 
 
 pour transmettre un message sur LORA voir https://codeberg.org/randogoth/lora-transmit.git
