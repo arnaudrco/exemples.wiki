@@ -5,7 +5,7 @@ le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de rec
 
 <img width="564" height="680" alt="image" src="https://github.com/user-attachments/assets/27eb234a-cfa8-44e8-b6f2-c03dced6c77d" />
 
-mode de transmission "broadcast" à longue distance : les radio-amateurs ont le Protocole KISS ; en utilisant l'adresse 0 ( je reçois tous les messages ) et -1 ( FF FF FF FF ) : je communique sur l'ensemble du réseau 
+LORA a plusieurs modes de transmission : pour un "broadcast" à longue distance : les radio-amateurs ont le Protocole KISS ; en utilisant l'adresse 0 ( je reçois tous les messages ) et -1 ( FF FF FF FF ) : je communique sur l'ensemble du réseau 
 
 <img width="460" height="239" alt="image" src="https://github.com/user-attachments/assets/2be79c1f-0224-4682-9a5b-d83cff976335" />
 
