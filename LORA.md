@@ -9,7 +9,11 @@ mode de transmission "broadcast" à longue distance : les radio-amateurs ont le 
 
 <img width="460" height="239" alt="image" src="https://github.com/user-attachments/assets/2be79c1f-0224-4682-9a5b-d83cff976335" />
 
-Ouvrez une interface série à 9600 bauds comme celle d'arduino : pour entrer en mode communication "AT" , taper "+++"
+Ouvrez une interface série à 9600 bauds comme celle d'arduino ; régler 9600 et "CR NL"
+
+<img width="728" height="245" alt="image" src="https://github.com/user-attachments/assets/ae85bebf-dbf8-4d02-b974-d777a18d0e45" />
+
+pour entrer en mode communication "AT" , taper "+++"
 
 <img width="338" height="342" alt="image" src="https://github.com/user-attachments/assets/a885531f-0115-4d3e-8237-a79cfdddef3a" />
 
