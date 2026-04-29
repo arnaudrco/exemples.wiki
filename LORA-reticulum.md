@@ -11,7 +11,7 @@ Réticulum est aussi un réseau qui fonctionne sur n'importe quel support (LoRa,
 <img width="688" height="490" alt="image" src="https://github.com/user-attachments/assets/4aac4af4-6d67-4091-be61-b85553e6b9f7" />
 
 
-# Comprendre LORA avec reticulum 
+# Comprendre [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) avec reticulum 
 
 pour transmettre un message sur LORA voir https://codeberg.org/randogoth/lora-transmit.git
 
