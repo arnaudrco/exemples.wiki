@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/68290c73-0ada-4fe9-8b02-d03fa0723fb4
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
-avec un affichage en dB de la transmission
+avec un affichage en dB de la transmission (-46 dB ici ) : 
 
 <img width="1093" height="602" alt="image" src="https://github.com/user-attachments/assets/24184d48-af61-4a7d-a519-2c7024a38f55" />
 
