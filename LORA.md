@@ -5,7 +5,7 @@ le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de rec
 
 LORA est maintenant bien connu, documenté, avec des principes clairs ; ce n'est plus un sujet de recherche en tant que tel ; monter une architecture autour de cette technologie est par contre l'objet d'une intense compétition pour avoir des communications décentralisées.
 
-Cela a mal commencé ! Fred a été très décu par son mudule tout fait, mondialement répandu reposant sur meshstatic .. mais sans personne autour pour communiquer ; nous avons suivi avec d'autres modules équivalents sans succès ; par contre monter une simple radio LORA est amusant ; avec LORA, je redécouvre les avantages du partage "peer to peer" en réalisant mon propre réseau : ici avec 2 modules LORA posés cote à cote ; je peux lire l'atténuation du parcours "RSSI" ; ici pour les essais de communication chacun envoie son compteur 80, 81 pour l'un 90, 91 pour l'autre
+Cela a mal commencé ! Fred a été très décu par son mudule tout fait, reposant sur meshstatic mondialement répandu .. mais sans personne autour pour communiquer ; nous avons suivi avec d'autres modules équivalents sans succès ; par contre monter une simple radio LORA est amusant ; avec LORA, je redécouvre les avantages du partage "peer to peer" en réalisant mon propre réseau : ici avec 2 modules LORA posés cote à cote ; je peux lire l'atténuation du parcours "RSSI" ; ici pour les essais de communication chacun envoie son compteur 80, 81 pour l'un 90, 91 pour l'autre
 
 <img width="564" height="680" alt="image" src="https://github.com/user-attachments/assets/27eb234a-cfa8-44e8-b6f2-c03dced6c77d" />
 
