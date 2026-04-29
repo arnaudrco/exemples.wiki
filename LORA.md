@@ -29,6 +29,8 @@ Pour modifier , ajouter "=8" ou "8"
 
     AT+SF 8
 
+Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les paramètres pour augmenter la distance de transmission au détriment de la rapidité.
+
 # [Pro](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)
 
 # kit tout fait
