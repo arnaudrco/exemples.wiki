@@ -233,13 +233,7 @@ https://nicekeyboards.com/docs/nice-nano/getting-started/
 
 <img width="1035" height="598" alt="image" src="https://github.com/user-attachments/assets/f5589bbf-2374-42ef-a476-31fa28a02c0a" />
 
-# Commandes LORA
-
-avec une interface série, j'utilise une commande "AT"
-
-<img width="557" height="507" alt="image" src="https://github.com/user-attachments/assets/2dc8d234-c935-4dc4-9fe8-c0b99f35ac01" />
-
-qualité de la connexion (RSSI)
+# qualité de transmission (RSSI)
 
 La programmation des modules LORA E220 donnent plein d'informations 
 
