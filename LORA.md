@@ -21,6 +21,14 @@ Vous recevez ce qu'envoie la balise
 
 <img width="262" height="92" alt="image" src="https://github.com/user-attachments/assets/38f024ef-ebe0-4bc4-a5ed-329e446086d4" />
 
+avec une interface série, quelques commande "AT"
+
+<img width="557" height="507" alt="image" src="https://github.com/user-attachments/assets/2dc8d234-c935-4dc4-9fe8-c0b99f35ac01" />
+
+Pour modifier , ajouter "=8" ou "8" 
+
+    AT+SF 8
+
 # [Pro](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)
 
 # kit tout fait
