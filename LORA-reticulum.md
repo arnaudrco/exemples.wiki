@@ -4,10 +4,6 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 # réglage en cours
 
-Attention, par défaut, RNODE n'autorise pas le routage ("False") ; editer le fichier config pour l'autoriser
-
-      enable_transport = True
-
 dans l'interface sideband, supprimer l'accès à bluetooth pour pouvoir lire sur USB (icone BLE)
 
 <img width="632" height="445" alt="image" src="https://github.com/user-attachments/assets/5cf779a6-96df-4b71-9ab1-2eb5ce21a76e" />
