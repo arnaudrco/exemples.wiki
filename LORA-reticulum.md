@@ -50,15 +50,15 @@ Ta Public Key ou Destination Hash s’affiche directement. C’est ce que tu par
 
 2. Depuis Reticulum CLI
 
-    rnstatus
-
 Affiche ton hash de destination (52 caractères hexadécimaux) qui contient ta clé publique intégrée.
+
+     rnstatus
 
 3. Générer une nouvelle identité
 
-     rnsd --newidentity
-
 Crée une nouvelle paire de clés et met à jour ~/.reticulum/config.
+
+      rnsd --newidentity
 
 Partager sa clé publique
 Pour chatter : utilise l’announce automatique de Sideband. Quand tu lances Sideband avec RNode connecté, il diffuse automatiquement ton hash/clé publique sur le réseau LoRa.
