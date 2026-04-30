@@ -38,6 +38,42 @@ https://github.com/markqvist/Reticulum
 
 https://unsigned.io/rnode-with-anything/
 
+# Identité 
+
+Dans Reticulum, les clés publiques sont générées automatiquement et servent à l’authentification des nœuds et des destinations LXMF (comme dans Sideband). Elles sont basées sur Curve25519 (X25519 pour le chiffrement ECDH).
+
+Comment obtenir ta clé publique
+1. Depuis Sideband
+Ouvre Sideband → Settings → Identity.
+
+Ta Public Key ou Destination Hash s’affiche directement. C’est ce que tu partages avec tes contacts.
+
+2. Depuis Reticulum CLI
+bash
+rnstatus
+Affiche ton hash de destination (52 caractères hexadécimaux) qui contient ta clé publique intégrée.
+
+3. Générer une nouvelle identité
+bash
+rnsd --newidentity
+Crée une nouvelle paire de clés et met à jour ~/.reticulum/config.
+
+Partager sa clé publique
+Pour chatter : utilise l’announce automatique de Sideband. Quand tu lances Sideband avec RNode connecté, il diffuse automatiquement ton hash/clé publique sur le réseau LoRa.
+
+Manuellement : copie ton hash de 52 caractères depuis rnstatus et partage-le hors réseau (papier, QR code, etc.).
+
+Exemple pratique
+text
+Ton hash : 3f2a9c8b4e1d7f6a2b5c8d9e0f1a3b4c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f
+C’est cette chaîne que tes contacts ajoutent dans Sideband pour t’envoyer un message direct.
+
+Dans Sideband
+Menu → Announces : tu vois les clés publiques des pairs proches.
+
+Sélectionne une annonce → Converse : Sideband utilise automatiquement la clé publique pour chiffrer E2E.
+
+Pas besoin de clé manuelle si vous êtes sur le même réseau LoRa : les announces automatiques font tout le travail !
 
 # Comprendre [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) avec reticulum 
 
