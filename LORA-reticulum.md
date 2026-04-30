@@ -50,7 +50,7 @@ Ta Public Key ou Destination Hash s’affiche directement. C’est ce que tu par
 
 2. Depuis Reticulum CLI
 
-     rnstatus
+    rnstatus
 
 Affiche ton hash de destination (52 caractères hexadécimaux) qui contient ta clé publique intégrée.
 
