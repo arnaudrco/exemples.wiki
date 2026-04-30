@@ -49,13 +49,15 @@ Ouvre Sideband → Settings → Identity.
 Ta Public Key ou Destination Hash s’affiche directement. C’est ce que tu partages avec tes contacts.
 
 2. Depuis Reticulum CLI
-bash
-rnstatus
+
+    rnstatus
+
 Affiche ton hash de destination (52 caractères hexadécimaux) qui contient ta clé publique intégrée.
 
 3. Générer une nouvelle identité
-bash
-rnsd --newidentity
+
+    rnsd --newidentity
+
 Crée une nouvelle paire de clés et met à jour ~/.reticulum/config.
 
 Partager sa clé publique
