@@ -24,6 +24,8 @@ Pas facile d'utiliser les anciens modules sx1262 qui ont une broche "DUTY" et un
 
 <img width="909" height="655" alt="image" src="https://github.com/user-attachments/assets/2ecc8fe7-0e8e-41c1-b1d3-06a71bc5ffcd" />
 
+2 montages affichent un RSSI excellent (-5) : les antennes sont côte à côte !
+
 [CODE](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/1262-spi.ino)
 
 ## portée
