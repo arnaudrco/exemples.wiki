@@ -20,7 +20,7 @@ avec un affichage en dB de la transmission (-46 dB ici ) :
 
 # LORA 868 MHz
 
-Pas facile d'utiliser les anciens modules sx1262 qui ont une broche "DUTY" et une gestion d'interruption ; la consommation est un peu réduite ; j'ai pris un montage qui affiche le RSSI 
+Pas facile d'utiliser les anciens modules sx1262 qui ont une broche "DUTY" et une gestion d'interruption ; la consommation est un peu réduite ; j'ai créé un montage qui affiche le RSSI 
 
 <img width="909" height="655" alt="image" src="https://github.com/user-attachments/assets/2ecc8fe7-0e8e-41c1-b1d3-06a71bc5ffcd" />
 
