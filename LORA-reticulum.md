@@ -10,6 +10,18 @@ Reticulum propose de monter son propre RNODE; j'ai choisi un esp32 avec une cart
 
 <img width="616" height="200" alt="image" src="https://github.com/user-attachments/assets/f52e89c6-d460-49c2-a095-28d02a780aba" />
 
+2. Connexion SX1278 → ESP32 HUZZAH32
+
+| SX1278 | ESP32 HUZZAH32 |
+| --- | --- |
+| MOSI | GPIO23 (MOSI) |
+| MISO | GPIO19 (MISO) |
+| SCK | GPIO18 (SCK) |
+| NSS/CS | GPIO5 |
+| RESET | GPIO14 |
+| DIO0 | GPIO26 |
+| VCC | 3V3 |
+| GND | GND |
 
 # réglage en cours
 
