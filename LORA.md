@@ -10,6 +10,11 @@ avec LORA, je peux m'amuser à faire de la radio et étudier la propagation, fai
 
 https://medium.com/@androidcrypto/build-a-lora-frequency-analyzer-with-esp32-development-boards-475a1fb57eb2
 
+Avec de la chance 200 km de portée  https://gaulix.fr/propagation-une-sympathique-invitee/
+
+<img width="322" height="385" alt="image" src="https://github.com/user-attachments/assets/070e9abd-5780-44cc-be70-4ff8e180fed9" />
+
+
 le grand réseau de vidéosurveillance iranien, équipé avec un logiciel de reconnaissance faciale russe, a été piraté ! Un réseau sans internet fonctionne avec Reticulum, Meshcore ou Meshstatic. 
 
 LORA est maintenant bien connu, documenté, avec des principes clairs ; ce n'est plus un sujet de recherche en tant que tel ; monter une architecture autour de cette technologie est par contre l'objet d'une intense compétition pour avoir des communications décentralisées.
