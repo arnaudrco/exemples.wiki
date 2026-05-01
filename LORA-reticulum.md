@@ -8,6 +8,12 @@ dans l'interface sideband, supprimer l'accès à bluetooth pour pouvoir lire sur
 
 <img width="632" height="445" alt="image" src="https://github.com/user-attachments/assets/5cf779a6-96df-4b71-9ab1-2eb5ce21a76e" />
 
+les paramètres F (868) , SF (9) et 125 KHz, doivent être identiques
+
+<img width="337" height="498" alt="image" src="https://github.com/user-attachments/assets/09f1b796-095d-420d-8a5b-c5051caff88f" />
+
+video https://www.youtube.com/watch?v=aBt56UpaQ0E&t=6
+
 Réticulum est le premier estomac des ruminants et un réseau très fin de fibres et de vaisseaux 
 
 <img width="331" height="359" alt="image" src="https://github.com/user-attachments/assets/40096243-70fd-467b-ae98-8dacd7fa3cfb" />
