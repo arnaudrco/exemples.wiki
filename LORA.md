@@ -4,7 +4,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 # Analyseur de fréquence
 
-
+avec LORA, je peux m'amuser à faire de la radio et étudier la propagation, faire des communications à distance en utilisant le protocole LORA , contribuer à la recherche sur la construction d'un nouveau réseau décentralisé
 
 <img width="508" height="275" alt="image" src="https://github.com/user-attachments/assets/a7b63ead-525b-4cf2-b2d4-a169933ee5df" />
 
