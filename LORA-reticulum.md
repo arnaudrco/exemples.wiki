@@ -12,6 +12,11 @@ les paramètres F (868) ,BW (125 KHz),  SF (9) doivent être identiques
 
 <img width="337" height="498" alt="image" src="https://github.com/user-attachments/assets/09f1b796-095d-420d-8a5b-c5051caff88f" />
 
+le mode "Announce" envoie un code d'identification  
+
+<img width="221" height="138" alt="image" src="https://github.com/user-attachments/assets/cbd87a58-f2bd-4bd5-bdc7-f5b7b1236e58" />
+
+
 video pour UK https://www.youtube.com/watch?v=aBt56UpaQ0E&t=6
 
 <img width="638" height="355" alt="image" src="https://github.com/user-attachments/assets/cc164b92-bc87-4846-aa28-07a6f7038340" />
