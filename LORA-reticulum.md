@@ -12,7 +12,9 @@ les paramètres F (868) ,BW (125 KHz),  SF (9) doivent être identiques
 
 <img width="337" height="498" alt="image" src="https://github.com/user-attachments/assets/09f1b796-095d-420d-8a5b-c5051caff88f" />
 
-video https://www.youtube.com/watch?v=aBt56UpaQ0E&t=6
+video pour UK https://www.youtube.com/watch?v=aBt56UpaQ0E&t=6
+
+<img width="638" height="355" alt="image" src="https://github.com/user-attachments/assets/cc164b92-bc87-4846-aa28-07a6f7038340" />
 
 Réticulum est le premier estomac des ruminants et un réseau très fin de fibres et de vaisseaux 
 
