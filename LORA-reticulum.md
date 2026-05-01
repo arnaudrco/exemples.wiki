@@ -2,6 +2,15 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé sur des montages
 
+# monter son propre RNODE
+
+Reticulum propose de monter son propre RNODE; j'ai choisi un esp32 avec une carte 1278
+
+    rnodeconf --autoinstall --baud-flash 115200
+
+<img width="616" height="200" alt="image" src="https://github.com/user-attachments/assets/f52e89c6-d460-49c2-a095-28d02a780aba" />
+
+
 # réglage en cours
 
 dans l'interface sideband, supprimer l'accès à bluetooth pour pouvoir lire sur USB (icone BLE)
