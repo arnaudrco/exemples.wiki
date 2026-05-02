@@ -23,6 +23,10 @@ Reticulum propose de monter son propre RNODE; j'ai choisi un esp32 avec une cart
 | VCC | 3V3 |
 | GND | GND |
 
+pour afficher la configuration
+
+    rnodeconf -i /dev/ttyUSB0
+
 # réglage en cours
 
 dans l'interface sideband, supprimer l'accès à bluetooth pour pouvoir lire sur USB (icone BLE)
