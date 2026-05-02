@@ -38,18 +38,18 @@ Pour configurer l'application "sideband" de Reticulum (réticulum.conf)
 aucune programmation ici : la configuration est tranmise à  reticulum directement
 
     [reticulum]
-    # Interface LoRa
-     [[RNode]]
-    type = RNodeInterface
-    interface_enabled = True
-    device = /dev/ttyUSB0
-    name = MonRNode
-    frequency = 433775000
-    bandwidth = 125000
-    txpower = 14
-    sf = 7
-    cr = 5
-    implicit = False
+        # Interface LoRa
+        [[RNode]]
+        type = RNodeInterface
+        interface_enabled = True
+        device = /dev/ttyUSB0
+        name = MonRNode
+        frequency = 433775000
+        bandwidth = 125000
+        txpower = 14
+        sf = 7
+        cr = 5
+        implicit = False
 
 Pour ceux qui veulent programmer les sx12xx https://github.com/StuartsProjects/SX12XX-LoRa 
 
