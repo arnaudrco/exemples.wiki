@@ -4,7 +4,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 # monter son propre RNODE
 
-je galère pour installer un réseau réticulum sur l'ensemble de la vallée de l’Yvette ; Reticulum propose de monter son propre RNODE; j'ai choisi un esp32 avec une carte 1278 ; l'ensemble a un cout de l'ordre de 5€ !
+je galère pour installer un réseau réticulum sur l'ensemble de la vallée de l’Yvette ; Reticulum propose de monter son propre RNODE; j'ai choisi un esp32 avec une carte 1278 ; l'ensemble a un cout de l'ordre de 5€ !  
+
+<img width="375" height="483" alt="image" src="https://github.com/user-attachments/assets/92da8a97-5c17-4d6e-9b50-02457e8e5448" />
 
     rnodeconf --autoinstall --baud-flash 115200
 
@@ -26,10 +28,6 @@ je galère pour installer un réseau réticulum sur l'ensemble de la vallée de 
 pour afficher la configuration
 
     rnodeconf -i /dev/ttyUSB0
-
-Un esp32 et une carte 1278 suffisent 
-
-<img width="375" height="483" alt="image" src="https://github.com/user-attachments/assets/92da8a97-5c17-4d6e-9b50-02457e8e5448" />
 
 Pour configurer l'application "sideband" de Reticulum (réticulum.conf)
 
