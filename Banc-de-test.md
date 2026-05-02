@@ -70,6 +70,19 @@ Plan de montage
 
 https://pcbartists.com/design/embedded/esp32-psram-schematic-notes/
 
+# lecteur de [morse](https://github.com/anumby-source/raspberry-pico/wiki/Morse)
+
+Salut Arnaud,
+
+Un petit message pour te dire, après tout ce temps, j'ai réussi!
+https://www.youtube.com/watch?v=aD0d1QbezqM
+L'esp32 a vraiment été la clé, ça m'a tellement simplifier la vie!
+Merci pour toute l'aide et les liens!
+
+Bonne journée!
+
+
+
 * [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires) dans le wiki  [Festisol](https://github.com/arnaudrco/festisol/wiki)
