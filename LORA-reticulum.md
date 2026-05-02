@@ -2,6 +2,31 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé sur des montages
 
+Réticulum est le premier estomac des ruminants et un réseau très fin de fibres et de vaisseaux 
+
+<img width="331" height="359" alt="image" src="https://github.com/user-attachments/assets/40096243-70fd-467b-ae98-8dacd7fa3cfb" />
+
+Source https://commons.wikimedia.org/wiki/File:Rough_endoplasmic_reticulum.JPG
+
+Réticulum est aussi un réseau qui fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) 
+
+<img width="688" height="490" alt="image" src="https://github.com/user-attachments/assets/4aac4af4-6d67-4091-be61-b85553e6b9f7" />
+
+
+# reticulum
+
+<img width="1084" height="801" alt="image" src="https://github.com/user-attachments/assets/af6be0eb-c346-49b5-b516-847c9e23c9d3" />
+
+"Le réseau mesh chiffré qui n'a besoin de rien"
+
+
+    fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) et permet de mixer plusieurs médiums dans le même mesh pour transiter fichiers, appels vocaux et shell distants
+    Chiffrement puissant contrairement aux réseaux mesh classiques
+    Installation triviale, consomme 150 bps en LoRa longue portée, entièrement hors-ligne et sans dépendance aux géants du web
+
+https://korben.info/reticulum-reseau-mesh-off-grid.html
+
+
 # monter son propre RNODE
 
 je galère pour installer un réseau réticulum sur l'ensemble de la vallée de l’Yvette ; Reticulum propose de monter son propre RNODE; j'ai choisi un esp32 avec une carte 1278 ; l'ensemble a un cout de l'ordre de 5€ !  
@@ -71,29 +96,6 @@ video pour UK https://www.youtube.com/watch?v=aBt56UpaQ0E&t=6
 
 <img width="638" height="355" alt="image" src="https://github.com/user-attachments/assets/cc164b92-bc87-4846-aa28-07a6f7038340" />
 
-Réticulum est le premier estomac des ruminants et un réseau très fin de fibres et de vaisseaux 
-
-<img width="331" height="359" alt="image" src="https://github.com/user-attachments/assets/40096243-70fd-467b-ae98-8dacd7fa3cfb" />
-
-Source https://commons.wikimedia.org/wiki/File:Rough_endoplasmic_reticulum.JPG
-
-Réticulum est aussi un réseau qui fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) 
-
-<img width="688" height="490" alt="image" src="https://github.com/user-attachments/assets/4aac4af4-6d67-4091-be61-b85553e6b9f7" />
-
-
-# reticulum
-
-<img width="1084" height="801" alt="image" src="https://github.com/user-attachments/assets/af6be0eb-c346-49b5-b516-847c9e23c9d3" />
-
-"Le réseau mesh chiffré qui n'a besoin de rien"
-
-
-    fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) et permet de mixer plusieurs médiums dans le même mesh pour transiter fichiers, appels vocaux et shell distants
-    Chiffrement puissant contrairement aux réseaux mesh classiques
-    Installation triviale, consomme 150 bps en LoRa longue portée, entièrement hors-ligne et sans dépendance aux géants du web
-
-https://korben.info/reticulum-reseau-mesh-off-grid.html
 
 ## Réseau RNS
 
