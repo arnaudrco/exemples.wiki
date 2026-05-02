@@ -31,9 +31,11 @@ Un esp32 et une carte 1278 suffisent
 
 <img width="375" height="483" alt="image" src="https://github.com/user-attachments/assets/92da8a97-5c17-4d6e-9b50-02457e8e5448" />
 
-2. Config Reticulum (réticulum.conf)
-Créer/modifier ~/.config/rnt/reticulum/config
-aucune programmation ici : la configuration a été faite par reticulum directement
+Pour configurer l'application "sideband" de Reticulum (réticulum.conf)
+
+    nano ~/.config/rnt/reticulum/config
+
+aucune programmation ici : la configuration est tranmise à  reticulum directement
 
     [reticulum]
     # Interface LoRa
