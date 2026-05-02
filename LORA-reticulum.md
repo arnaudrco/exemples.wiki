@@ -65,7 +65,7 @@ aucune programmation ici : la configuration est tranmise à  reticulum directeme
         [[RNode]]
         type = RNodeInterface
         interface_enabled = True
-        device = /dev/ttyUSB0
+        port = /dev/ttyUSB0
         name = MonRNode
         frequency = 433775000
         bandwidth = 125000
