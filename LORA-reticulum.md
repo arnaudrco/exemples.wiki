@@ -55,9 +55,9 @@ Pour ceux qui veulent programmer les sx12xx https://github.com/StuartsProjects/S
 
 
 
-# réglage en cours
+# réglage d'un module du commerce
 
-dans l'interface sideband, supprimer l'accès à bluetooth pour pouvoir lire sur USB (icone BLE)
+Reticulum propose un firmware pour HELTEC ; dans l'interface sideband, supprimer l'accès à bluetooth pour pouvoir lire sur USB (icone BLE)
 
 <img width="632" height="445" alt="image" src="https://github.com/user-attachments/assets/5cf779a6-96df-4b71-9ab1-2eb5ce21a76e" />
 
