@@ -176,7 +176,7 @@ https://github.com/user-attachments/assets/dcea71f7-7a1a-4265-a444-a3d5600fc14b
 
 
 
-# Reticulum
+# Reticulum sur PC
 
 Reticulum installé sur un HELTEC V2 tout prêt
 
