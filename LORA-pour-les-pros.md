@@ -90,6 +90,16 @@ plus de fils ; les avantages sont considérables
 
 # Meshstatic 
 
+## reférence
+
+<img width="607" height="379" alt="image" src="https://github.com/user-attachments/assets/ecd6041b-cb0a-4a39-bbff-2ed23cea99da" />
+
+https://youtube.com/watch?v=MGg-b8UCYGI
+
+pour Meshstatic, il faut rester "mainstream", prendre 868 MHz, ne pas toucher au réglage LONGFAST ; pour les noeuds la solutiuon T114 avec le processeur NRF est l'avenir ; ses impressions 3D sont proposées avec BAMBULAB  
+
+
+
 Pour créer un nœud physique
 
 <img width="286" height="290" alt="image" src="https://github.com/user-attachments/assets/c2498751-2bbb-4ba2-8465-639f5844aaef" />
