@@ -20,6 +20,16 @@ avec un affichage en dB de la transmission (-46 dB ici ) :
 
 <img width="1093" height="602" alt="image" src="https://github.com/user-attachments/assets/24184d48-af61-4a7d-a519-2c7024a38f55" />
 
+## objet connecté avec LORA
+
+Très pratique pour réaliser un système d’irrigation IoT basé sur ESP8266 et Lora : le capteur envoie ses données via LORA
+
+https://www.moussasoft.com/comment-module-sx1278-avec-arduino-et-esp8266/
+
+
+<img width="453" height="263" alt="image" src="https://github.com/user-attachments/assets/70e5b3dd-1beb-4d0b-bdb9-ac016601f66a" />
+
+
 # LORA 868 MHz
 
 Pas facile d'utiliser les anciens modules sx1262 qui ont une broche "DUTY" et une gestion d'interruption ; la consommation est un peu réduite ; j'ai créé un montage qui affiche le RSSI 
