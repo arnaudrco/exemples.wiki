@@ -238,10 +238,12 @@ l'appareil se synchronise sur le réseau automatiquement ; avec Brave je vois la
 
 <img width="1267" height="397" alt="image" src="https://github.com/user-attachments/assets/aff93d85-d7d7-4fe0-a349-e140d584ab37" />
 
+# LORA avec nrf52840 
 
+pour accéder au port USB nrf52840
 
-nrf52840
-# LORA avec nrf52840
+<img width="474" height="357" alt="image" src="https://github.com/user-attachments/assets/e0389a3a-c406-4a2b-8927-4bfd9ac970b2" />
+
 
 ## module nrf52840
 
