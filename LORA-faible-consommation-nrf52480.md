@@ -75,6 +75,7 @@ Prendre la carte "Adafruit Feather nRF52840 Express"
 
 https://nicekeyboards.com/docs/nice-nano/getting-started/
 
+[CODE](https://github.com/arnaudrco/exemples/tree/main/NRF52) 
 
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
 * [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
