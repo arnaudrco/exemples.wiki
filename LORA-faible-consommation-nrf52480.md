@@ -29,7 +29,7 @@ Tu n'écoutes pas H24. Tu réveilles la radio 1% du temps pour faire du Channel 
 B. MCU en deep sleep, radio réveille
 1. ESP32-C3 : 5 µA deep sleep
 2. LLCC68 en RX Duty Cycle, DIO1 branché sur GPIO wakeup
-3. Quand paquet LoRa détecté, DIO1 → ESP32 se réveille, lit le paquet, retraite
+3. Quand paquet LoRa détecté, DIO1 → ESP32 se réveille, lit le paquet puis repos
 4. Conso moyenne : 70 µA radio + 5 µA ESP32 + réveils = ∼100 µA 
 
 C. WOR avec E220
