@@ -2,6 +2,51 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé sur des montages
 
+<img width="293" height="308" alt="image" src="https://github.com/user-attachments/assets/cb588484-a2cf-4752-8b62-210b983f57af" />
+
+Comment consommer peu ? Pour réaliser un circuit à faible consommation tous les composants sont importants. Un module LORA consomme 4 à 10 mA. Un module esp32 dépasse 100 mA. Les afficheurs aussi sont gourmands s'ils restent allumés ...
+
+# baisser la consommation 
+
+Pour un récepteur LoRa vraiment basse conso, le but c'est de rester sous 5 mA en RX continu, voire <100 µA en duty-cycled. Voici comment faire avec E220 ou LLCC68.
+
+1. Chiffres de base en RX
+Module	RX continu	Sleep	Note
+*E220-900M30S*	12 mA	2 µA	UART réveille l'ESP32
+*LLCC68*	4.6 mA	0.6 µA	SPI, pas d'UART
+*SX1262*	4.2 mA	0.16 µA	Idem LLCC68
+*SX1276*	10.8 mA	0.2 µA	Vieille gen
+Le LLCC68/SX1262 est 3x mieux que l'E220 en RX. Pour du faible conso, oublie l'E220 si possible.
+
+2. 3 stratégies pour baisser la conso
+
+A. RX Duty Cycled = CAD mode
+Tu n'écoutes pas H24. Tu réveilles la radio 1% du temps pour faire du Channel Activity Detection.
+- LLCC68 : SetRxDutyCycle hardware. 128 ms sleep, 2 ms RX → 4.6 mA * 2/130 = 70 µA moyen
+- Latence max = période de sleep. Pour 128 ms, tu rates rien si l'émetteur fait un préambule >130 ms.
+- RNode : rxtimeout 128 + preamble 12 côté TX
+
+B. MCU en deep sleep, radio réveille
+1. ESP32-C3 : 5 µA deep sleep
+2. LLCC68 en RX Duty Cycle, DIO1 branché sur GPIO wakeup
+3. Quand paquet LoRa détecté, DIO1 → ESP32 se réveille, lit le paquet, retraite
+4. Conso moyenne : 70 µA radio + 5 µA ESP32 + réveils = ∼100 µA 
+
+C. WOR avec E220
+L'E220 a un mode WOR = Wake On Radio intégré.
+M0=1, M1=0 → Mode WOR TX
+M0=0, M1=1 → Mode WOR RX
+En WOR RX : 2 mA moyen. L'E220 se réveille périodiquement, check, redort. AUX tombe à LOW quand paquet arrive. Tu mets l'ESP32 en deep sleep et AUX sur GPIO wakeup.
+
+# Alarme faible consommation
+
+Commentaire de Francis : En fait, ce n'est pas pour le LORA que je cherche un récepteur à faible consommation pour compléter mon alarme. Si je veux être inférieur à 0,1mA, je suis obligé d'utiliser les récepteurs de périphériques de l'alarme. C'est de la modulation OOK sans réel préambule. Ils utilisent une technique à superreaction associé à un résonateur spécifique pour avoir de la sélectivité. 
+Je ne trouve pas l'équivalent dans le commerce. Les circuits LLCC68, SI446X, TICC1101, RFM69 ont tous des consommations élevées lorsqu'ils sont en mode réception 100% du temps. Le module CC1101 consomme 15mA en réception permanente. C'est beaucoup.
+
+## modulation OOK 
+
+<img width="485" height="188" alt="image" src="https://github.com/user-attachments/assets/d386b32d-8059-4b17-ad36-983287e6267b" />
+
 
 
 # LORA avec nrf52840 
