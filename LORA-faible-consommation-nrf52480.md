@@ -6,6 +6,8 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 Comment consommer peu ? Pour réaliser un circuit à faible consommation tous les composants sont importants. Un module LORA consomme 4 à 10 mA. Un module esp32 dépasse 100 mA. Les afficheurs aussi sont gourmands s'ils restent allumés…
 
+https://adrelien.com/meshtastic-diy-how-to-build-your-own-meshtastic-node-nrf52840-lora-radio/
+
 # baisser la consommation LORA
 
 Pour un récepteur LoRa vraiment basse conso, le but c'est de rester sous 5 mA en RX continu, voire <100 µA en duty-cycled. Voici comment faire avec E220 ou LLCC68.
