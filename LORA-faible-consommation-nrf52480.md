@@ -8,6 +8,20 @@ Comment consommer peu ? Pour réaliser un circuit à faible consommation tous le
 
 https://adrelien.com/meshtastic-diy-how-to-build-your-own-meshtastic-node-nrf52840-lora-radio/
 
+LoRa Module Pin: MISO -> nRF52 Pin: P0.02
+
+LoRa Module Pin: MOSI -> nRF52 Pin: P1.15
+
+LoRa Module Pin: SCK -> nRF52 Pin: P1.11
+
+LoRa Module Pin: NSS -> nRF52 Pin: P1.13
+
+LoRa Module Pin: DIO0 -> nRF52 Pin: P0.29
+
+LoRa Module Pin: DIO1 -> nRF52 Pin: P0.10
+
+LoRa Module Pin: RESET -> nRF52 Pin: P0.09
+
 # baisser la consommation LORA
 
 Pour un récepteur LoRa vraiment basse conso, le but c'est de rester sous 5 mA en RX continu, voire <100 µA en duty-cycled. Voici comment faire avec E220 ou LLCC68.
