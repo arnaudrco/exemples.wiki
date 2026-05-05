@@ -24,6 +24,10 @@ avec un affichage en dB de la transmission (-46 dB ici ) :
 
 ## objet connecté avec LORA
 
+les modules SX127x comme le SX1278 en 433 MHz n'ont pas de broche "busy" ni de gestion d'interruption 
+
+<img width="222" height="177" alt="image" src="https://github.com/user-attachments/assets/26cc1905-3431-46e3-b475-8771ab2598ba" />
+
 Très pratique pour réaliser un système d’irrigation IoT basé sur ESP8266 et Lora : le capteur envoie ses données via LORA
 
 https://www.moussasoft.com/comment-module-sx1278-avec-arduino-et-esp8266/
