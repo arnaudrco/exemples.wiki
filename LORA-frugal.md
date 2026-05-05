@@ -8,7 +8,7 @@ Comment consommer peu ? Pour réaliser un circuit à faible consommation tous le
 
 # MESH avec écran OLED 
 
-les modules gérent un bluetooth économe en énergie (BLE) : ils dialoguent en réseau MESH
+les modules gérent un bluetooth économe en énergie (BLE) : ils dialoguent en réseau ; avec une radio LORA ils dialoguent en meshtastic 
 
 <img width="581" height="402" alt="image" src="https://github.com/user-attachments/assets/accff314-ca4a-4547-be26-e05ad0529112" />
 
