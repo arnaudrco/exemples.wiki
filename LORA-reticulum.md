@@ -2,6 +2,18 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé sur des montages
 
+Essais réalisés par Jean Pierre à Orsay
+
+<img width="894" height="643" alt="image" src="https://github.com/user-attachments/assets/bfe3a0d5-0c00-42fb-a8e3-fc11c5e6e004" />
+
+| test | RSSI | SNR |
+| --- | --- | --- |
+| piece à cote | RSSI : -60 dBm  |  SNR : 9.75 dB |
+| voiture en bas de l'entrée | RSSI : -72 dBm  |  SNR : 10.25 dB |
+
+
+
+
 Réticulum est le premier estomac des ruminants et un réseau très fin de fibres et de vaisseaux 
 
 <img width="331" height="359" alt="image" src="https://github.com/user-attachments/assets/40096243-70fd-467b-ae98-8dacd7fa3cfb" />
