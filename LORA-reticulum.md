@@ -20,8 +20,14 @@ Essais réalisés par Jean Pierre à Orsay
 
 <img width="894" height="643" alt="image" src="https://github.com/user-attachments/assets/bfe3a0d5-0c00-42fb-a8e3-fc11c5e6e004" />
 
+Les 2 modules sont placés à coté puis à distance
 
+<img width="881" height="575" alt="image" src="https://github.com/user-attachments/assets/ca40609f-76e3-47c0-aac5-50b8dbc6202a" />
 
+| test | RSSI | SNR |
+| --- | --- | --- |
+| piece à cote | RSSI : -60 dBm  |  SNR : 9.75 dB |
+| voiture en bas de l'entrée | RSSI : -72 dBm  |  SNR : 10.25 dB |
 
 # reticulum
 
