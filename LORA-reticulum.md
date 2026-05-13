@@ -2,17 +2,6 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé sur des montages
 
-Essais réalisés par Jean Pierre à Orsay
-
-<img width="894" height="643" alt="image" src="https://github.com/user-attachments/assets/bfe3a0d5-0c00-42fb-a8e3-fc11c5e6e004" />
-
-| test | RSSI | SNR |
-| --- | --- | --- |
-| piece à cote | RSSI : -60 dBm  |  SNR : 9.75 dB |
-| voiture en bas de l'entrée | RSSI : -72 dBm  |  SNR : 10.25 dB |
-
-
-
 
 Réticulum est le premier estomac des ruminants et un réseau très fin de fibres et de vaisseaux 
 
@@ -23,6 +12,15 @@ Source https://commons.wikimedia.org/wiki/File:Rough_endoplasmic_reticulum.JPG
 Réticulum est aussi un réseau qui fonctionne sur n'importe quel support (LoRa, WiFi, Ethernet, radio amateur) 
 
 <img width="688" height="490" alt="image" src="https://github.com/user-attachments/assets/4aac4af4-6d67-4091-be61-b85553e6b9f7" />
+
+# Essai avec montage Heltec
+
+
+Essais réalisés par Jean Pierre à Orsay
+
+<img width="894" height="643" alt="image" src="https://github.com/user-attachments/assets/bfe3a0d5-0c00-42fb-a8e3-fc11c5e6e004" />
+
+
 
 
 # reticulum
