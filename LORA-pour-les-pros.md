@@ -4,12 +4,15 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 j'ai testé des montages avec des modules en laison série : 2 fils suffisent (RX et TX) mais ils ne sont pas pris en compte par des réseaux comme MESHSTATIC ; j'utilise maintenant le mode "SPI" avec au moins 3 fils comme pour les afficheurs ; amusons nous à les programmer ! 
 
+
 | test | RSSI | SNR |
 | --- | --- | --- |
 | piece à cote | RSSI : -60 dBm  |  SNR : 9.75 dB |
 | voiture en bas de l'entrée | RSSI : -72 dBm  |  SNR : 10.25 dB |
 
 
+
+<img width="881" height="575" alt="image" src="https://github.com/user-attachments/assets/ca40609f-76e3-47c0-aac5-50b8dbc6202a" />
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) "433"
 
