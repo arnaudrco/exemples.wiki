@@ -36,6 +36,10 @@ Avec la commande terminal T
 
     rnodeconf /dev/ttyUSB0 -T
 
+je rentre les données 
+
+<img width="421" height="243" alt="image" src="https://github.com/user-attachments/assets/099bf05e-8343-4023-8c4e-1f14487833a7" />
+
 fichier de [CONFIGURATION](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/config)
 
 <img width="404" height="374" alt="image" src="https://github.com/user-attachments/assets/28e2a89e-9d63-4b13-b740-7b9c3f48115a" />
