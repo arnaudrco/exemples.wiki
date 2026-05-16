@@ -2,6 +2,17 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique
 
+# interface Python
+
+Comment envoyer et recevoir des messages ? J'utilie un script utilisable sous Thonny
+
+<img width="567" height="281" alt="image" src="https://github.com/user-attachments/assets/5448b3cf-ca0a-4d0c-a496-c97b5c901071" />
+
+Pour ajouter la prise en compte des commandes AT
+
+<img width="565" height="412" alt="image" src="https://github.com/user-attachments/assets/a233f46f-4f33-4498-9476-87d4b655063b" />
+
+[SCRIPT](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/script.py)
 
 # Analyseur de fréquence
 
