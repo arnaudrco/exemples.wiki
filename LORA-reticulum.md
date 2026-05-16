@@ -38,6 +38,8 @@ Avec la commande terminal T
 
 fichier de [CONFIGURATION](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/config)
 
+<img width="404" height="374" alt="image" src="https://github.com/user-attachments/assets/28e2a89e-9d63-4b13-b740-7b9c3f48115a" />
+
 Essais réalisés par Jean Pierre à Orsay
 
 <img width="894" height="643" alt="image" src="https://github.com/user-attachments/assets/bfe3a0d5-0c00-42fb-a8e3-fc11c5e6e004" />
