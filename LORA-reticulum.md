@@ -15,6 +15,10 @@ Réticulum est aussi un réseau qui fonctionne sur n'importe quel support (LoRa,
 
 # Essai avec montage XIAO
 
+installation avec rnodeconf
+
+<img width="629" height="211" alt="image" src="https://github.com/user-attachments/assets/aa534647-e09b-4f14-9d00-813e6471c313" />
+
 XIAO est present sur /dev/ttyACM0
 
     rnodeconf -i /dev/ttyA*
