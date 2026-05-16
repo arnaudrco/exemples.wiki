@@ -2,18 +2,6 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique
 
-# interface Python
-
-Comment envoyer et recevoir des messages ? Tous les modules LORA utilisant une interface serie "UART" ne sont pas identiques. J'ai commencé un script utilisable sous Thonny avec l'interface graphique tkinter
-
-<img width="567" height="281" alt="image" src="https://github.com/user-attachments/assets/5448b3cf-ca0a-4d0c-a496-c97b5c901071" />
-
-Pour ajouter la prise en compte des commandes AT
-
-<img width="565" height="412" alt="image" src="https://github.com/user-attachments/assets/a233f46f-4f33-4498-9476-87d4b655063b" />
-
-[SCRIPT](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/script.py)
-
 # Analyseur de fréquence
 
 avec LORA, je peux m'amuser à faire de la radio et étudier la propagation, faire des communications à distance en utilisant le protocole LORA , contribuer à la recherche sur la construction d'un nouveau réseau décentralisé
@@ -69,6 +57,20 @@ Pour un module en 868 MHz
     AT+RESET    # Redémarre
 
 Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les paramètres pour augmenter la distance de transmission au détriment de la rapidité.
+
+
+
+##  interface Python
+
+Comment envoyer et recevoir des messages ? Tous les modules LORA utilisant une interface serie "UART" ne sont pas identiques. J'ai commencé un script utilisable sous Thonny avec l'interface graphique tkinter
+
+<img width="567" height="281" alt="image" src="https://github.com/user-attachments/assets/5448b3cf-ca0a-4d0c-a496-c97b5c901071" />
+
+Pour ajouter la prise en compte des commandes AT
+
+<img width="565" height="412" alt="image" src="https://github.com/user-attachments/assets/a233f46f-4f33-4498-9476-87d4b655063b" />
+
+[SCRIPT](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/script.py)
 
 # kit tout fait
 
