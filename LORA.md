@@ -4,7 +4,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 # interface Python
 
-Comment envoyer et recevoir des messages ? J'utilie un script utilisable sous Thonny
+Comment envoyer et recevoir des messages ? Tous les modules LORA utilisant une interface serie "UART" ne sont pas identiques. J'ai commencé un script utilisable sous Thonny avec l'interface graphique tkinter
 
 <img width="567" height="281" alt="image" src="https://github.com/user-attachments/assets/5448b3cf-ca0a-4d0c-a496-c97b5c901071" />
 
