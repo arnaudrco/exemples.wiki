@@ -58,7 +58,17 @@ Pour un module en 868 MHz
 
 Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les paramètres pour augmenter la distance de transmission au détriment de la rapidité.
 
+## les différents modules du commerce
 
+les modules du commerce ont une interface non standards ; le module LoRa UART DX-LR32 repond à la commande AT par "OK
+
+    OK
+    +MODE=0
+    +CHANNEL=41
+    +POWE=22
+    +MAC=ff,ff
+    +BAUD=3
+    +SLEEP=2
 
 ##  interface Python
 
