@@ -28,6 +28,15 @@ XIAO est present sur /dev/ttyACM0
 
 # Essai avec montage Heltec
 
+Pas facile ; je lance une tache de fond qui supervise de module
+
+    rnsd -vv
+
+Avec la commande terminal T
+
+    rnodeconf /dev/ttyUSB0 -T
+
+fichier de [CONFIGURATION](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/config)
 
 Essais réalisés par Jean Pierre à Orsay
 
