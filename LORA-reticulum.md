@@ -102,9 +102,7 @@ pour afficher la configuration
 
     rnodeconf -i /dev/ttyUSB0
 
-Pour configurer l'application "sideband" de Reticulum (réticulum.conf) dans le dossier .reticulum
-
-    nano ~/.reticulum/config
+Pour configurer l'application "sideband" de Reticulum : ouvrir le fichier "config" dans le dossier .reticulum
 
 aucune programmation ici : la configuration est tranmise à  reticulum directement
 
