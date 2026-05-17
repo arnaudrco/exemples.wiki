@@ -138,6 +138,14 @@ le montage de mischianti a été simplifié : pas besoin de résistances "pullup
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
+## version avec écran et interface PC
+
+<img width="898" height="677" alt="image" src="https://github.com/user-attachments/assets/85841be1-73f6-4769-a336-90784f87b483" />
+
+Attention, les broches M0 et M1 des modules E220 doivent être à 0V ; petit [script](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/E220.py) python pour lire sur USB
+
+<img width="898" height="677" alt="image" src="https://github.com/user-attachments/assets/43d34ffc-e80e-44f2-a3c9-b7ef77f0e12f" />
+
 
 # essai Mesh à Chateauroux
 
