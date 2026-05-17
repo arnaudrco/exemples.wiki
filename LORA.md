@@ -60,6 +60,11 @@ Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les param�
 
 ## les différents modules du commerce
 
+Comment réaliser des kits de communication radio LORA ? En bas de gauche à droite LR02 en 400 et 900 MHz, LR22 , LR30 ( montage pro pour RETICULUM ) LR32 acceptant 400 jusqu'à 900. Rangée du haut les interfaces de communication sur USB ( série UART et récupération d'un UART pour esp01 ) et la balise esp8266 qui émet toutes les 3 secondes et reçoit les messages sur écran OLED
+
+<img width="1058" height="642" alt="image" src="https://github.com/user-attachments/assets/81f3f28e-846b-4cee-aef6-aa017cb1167a" />
+
+
 les modules du commerce ont une interface non standards ; le module LoRa UART DX-LR32 repond à la commande AT par "OK
 
     OK
