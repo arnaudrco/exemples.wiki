@@ -9,7 +9,7 @@ Comment consommer peu ? Pour réaliser un circuit à faible consommation tous le
 
 # Nœuds fixes autonomes
 
-Pour une réalisation autonome, la consommation doit être limitée ; s'auto-alimenter par un simple panneau solaire est possible ; Jean Pierre à Orsay a réalisé un poste à partir d'un simple raspberry pi
+Pour une réalisation autonome, la consommation doit être limitée ; s'auto-alimenter par un simple panneau solaire est possible ; Jean Pierre à Orsay a réalisé un poste RETICULUM à partir d'un simple raspberry pi
 
 <img width="268" height="463" alt="image" src="https://github.com/user-attachments/assets/aa11777b-91dd-488a-80a8-5face87bfff1" />
 
