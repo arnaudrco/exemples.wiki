@@ -13,7 +13,7 @@ Pour une réalisation autonome, la consommation doit être limitée ; s'auto-ali
 
 <img width="268" height="463" alt="image" src="https://github.com/user-attachments/assets/aa11777b-91dd-488a-80a8-5face87bfff1" />
 
-sur le site gotronic.fr
+sur le site gotronic.fr un poste MESHSTATIC
 
 <img width="562" height="521" alt="image" src="https://github.com/user-attachments/assets/eb581f2a-42f2-4120-89e7-7f34def04011" />
 
