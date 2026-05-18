@@ -6,6 +6,13 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 Comment consommer peu ? Pour réaliser un circuit à faible consommation tous les composants sont importants. Un module LORA consomme 4 à 10 mA. Un module esp32 dépasse 100 mA. Les afficheurs aussi sont gourmands s'ils restent allumés… J'ai aussi regardé les processeurs nrf52480 à 64MHz
 
+
+# Nœuds fixes autonomes
+
+Sur le site gotronic.fr
+
+<img width="611" height="370" alt="image" src="https://github.com/user-attachments/assets/547f644e-1542-48d9-867b-a40140b3d6b2" />
+
 # MESH avec écran OLED 
 
 les modules gérent un bluetooth économe en énergie (BLE) : ils dialoguent en réseau ; avec une radio LORA ils dialoguent en meshtastic 
