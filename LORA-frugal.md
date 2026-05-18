@@ -11,7 +11,7 @@ Comment consommer peu ? Pour réaliser un circuit à faible consommation tous le
 
 Sur le site gotronic.fr
 
-<img width="611" height="370" alt="image" src="https://github.com/user-attachments/assets/547f644e-1542-48d9-867b-a40140b3d6b2" />
+<img width="562" height="521" alt="image" src="https://github.com/user-attachments/assets/eb581f2a-42f2-4120-89e7-7f34def04011" />
 
 # MESH avec écran OLED 
 
