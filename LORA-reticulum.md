@@ -60,6 +60,13 @@ Les 2 modules sont placés à coté puis à distance
 | piece à cote | RSSI : -60 dBm  |  SNR : 9.75 dB |
 | voiture en bas de l'entrée | RSSI : -72 dBm  |  SNR : 10.25 dB |
 
+# Montage entre 3 modules
+
+Nous avons 2 modules RNODE et un [serveur monté avec un rasperry PI ](https://github.com/arnaudrco/exemples/wiki/LORA-frugal#n%C5%93uds-fixes-autonomes)
+
+<img width="434" height="605" alt="image" src="https://github.com/user-attachments/assets/2f1a7fe3-d36b-4ef2-9164-09a9e4fa9e83" />
+
+
 # reticulum
 
 <img width="1084" height="801" alt="image" src="https://github.com/user-attachments/assets/af6be0eb-c346-49b5-b516-847c9e23c9d3" />
