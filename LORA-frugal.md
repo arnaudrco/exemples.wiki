@@ -9,7 +9,7 @@ Comment consommer peu ? Pour réaliser un circuit à faible consommation tous le
 
 # Nœuds fixes autonomes
 
-Sur le site gotronic.fr
+Pour une réalisation autonome, la consommation doit être limitée ; s'auto-alimenter par un simple panneau solaire est possible ; sur le site gotronic.fr
 
 <img width="562" height="521" alt="image" src="https://github.com/user-attachments/assets/eb581f2a-42f2-4120-89e7-7f34def04011" />
 
