@@ -11,6 +11,10 @@ Comprendre l'utilisation d'un drone ?
 
 <img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/973da091-83a9-467e-8703-cb7f40e98c2a" />
 
+# Carte d'extension
+
+<img width="420" height="315" alt="image" src="https://github.com/user-attachments/assets/31e97ebd-9d10-44de-826a-511505ebd668" />
+
 
 # Maquette esp drone
 
