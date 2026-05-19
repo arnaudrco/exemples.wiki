@@ -6,7 +6,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 | --- | --- |
 | LORA | couche "radio" indispensable ; essais à faire en 868 et 433 MHz avec 4 modes de communication  |
 | MESH | produits mondialement reconnus,  pas de recherche associée : il faut rester sur les réglages |
-| RETICULUM | complexe, repose sur 1 personne principale, multibande, prometteur |
+| RETICULUM | complexe, repose sur 1 inventeur principalement, multibande, prometteur |
 | FRUGAL | Pi maitrisé grace à Jean Pierre ; nrf52480 prometteur |
 
 # Analyseur de fréquence
