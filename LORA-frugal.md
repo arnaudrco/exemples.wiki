@@ -18,7 +18,7 @@ Reticulum a failli me faire abandonner. Heureusement Jean Pierre a réussi à tr
 
 <img width="616" height="220" alt="image" src="https://github.com/user-attachments/assets/f6e648ce-27b1-4da8-b268-a2a5c4eef269" />
 
-LORA est beaucoup plus sensible ;  120 dBm suffit ; la puissance d'emission est très réduite 
+LORA est beaucoup plus sensible ;  -120 dBm suffit ; la puissance d'emission est très réduite 
 
 # Nœuds fixes autonomes
 
