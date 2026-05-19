@@ -9,6 +9,10 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 | RETICULUM | complexe, repose sur 1 inventeur principalement, multibande, prometteur |
 | FRUGAL | Pi maitrisé grace à Jean Pierre ; nrf52480 prometteur |
 
+
+<img width="652" height="356" alt="image" src="https://github.com/user-attachments/assets/0f7a7642-d458-4eb3-84cf-11a2c81d71cc" />
+
+
 # Analyseur de fréquence
 
 avec LORA, je peux m'amuser à faire de la radio et étudier la propagation, faire des communications à distance en utilisant le protocole LORA , contribuer à la recherche sur la construction d'un nouveau réseau décentralisé
@@ -306,8 +310,6 @@ Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshta
 # Comprendre LORA
 
 comment envoyer un message ? j'utilise l'adresse pour choisir mon destinataire  
-
-<img width="652" height="356" alt="image" src="https://github.com/user-attachments/assets/0f7a7642-d458-4eb3-84cf-11a2c81d71cc" />
 
 montage avec un esp32
 
