@@ -4,15 +4,6 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 <img width="433" height="414" alt="image" src="https://github.com/user-attachments/assets/1a856276-ecdd-4192-a181-a597347ea662" />
 
-
-| NIVEAU | commentaire |
-| --- | --- |
-| LORA | couche "radio" indispensable ; essais à faire en 868 et 433 MHz avec 4 modes de communication  |
-| MESH | produits mondialement reconnus,  pas de recherche associée : il faut rester sur les réglages |
-| RETICULUM | complexe, repose sur 1 personne principale, multibande, prometteur |
-| FRUGAL | Pi maitrisé grace à Jean Pierre ; nrf52480 prometteur |
-
-
 Comment consommer peu ? Pour réaliser un circuit à faible consommation tous les composants sont importants. Un module LORA consomme 4 à 10 mA. Un module esp32 dépasse 100 mA. Les afficheurs aussi sont gourmands s'ils restent allumés… J'ai aussi regardé les processeurs nrf52480 à 64MHz
 
 Reticulum a failli me faire abandonner. Heureusement Jean Pierre a réussi à trouver le bogue au niveau du démarrage de RNS . Les essais de radio vont être indispensables pour une architecture solide avec le bilan indicateur d'intensité du signal reçu (RSSI) fourni automatiquement de LORA. En Bluetooth :
