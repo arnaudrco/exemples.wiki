@@ -309,6 +309,9 @@ Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshta
 
 # Comprendre LORA
 
+<img width="748" height="334" alt="image" src="https://github.com/user-attachments/assets/f3abdbf5-e731-48d7-ad29-4f3ef1ddc2ff" />
+
+
 comment envoyer un message ? j'utilise l'adresse pour choisir mon destinataire  
 
 montage avec un esp32
