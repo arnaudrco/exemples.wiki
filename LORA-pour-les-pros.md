@@ -6,6 +6,7 @@ j'ai testé des montages avec des modules en laison série : 2 fils suffisent (R
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/7321c59b-fb94-4d58-beb5-e94490ac5ce5" />
 
+https://www.framboise314.fr/meshtastic-demarrer-en-meshtastic/
 
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) "433"
 
