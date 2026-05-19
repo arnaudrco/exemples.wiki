@@ -75,6 +75,9 @@ Comment réaliser des kits de communication radio LORA ? En bas de gauche à dro
 
 <img width="1058" height="642" alt="image" src="https://github.com/user-attachments/assets/81f3f28e-846b-4cee-aef6-aa017cb1167a" />
 
+communication RX TX (UART)
+
+<img width="748" height="334" alt="image" src="https://github.com/user-attachments/assets/e51ac822-2126-429b-aaaf-e40234630d95" />
 
 les modules du commerce ont une interface non standards ; le module LoRa UART DX-LR32 repond à la commande AT par "OK
 
