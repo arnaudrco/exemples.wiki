@@ -4,7 +4,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 <img width="293" height="308" alt="image" src="https://github.com/user-attachments/assets/cb588484-a2cf-4752-8b62-210b983f57af" />
 
-| test | commentaire |
+| NIVEAU | commentaire |
 | --- | --- |
 | LORA | couche "radio" indispensable ; essais à faire en 868 et 433 MHz | ensemble ; 4 modes de communication simples à mettre en oeuvre  |
 | MESH | produits mondialement reconnus, il faut rester sur les réglages standards, pas de recherche associée |
