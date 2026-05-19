@@ -14,6 +14,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 Comment consommer peu ? Pour réaliser un circuit à faible consommation tous les composants sont importants. Un module LORA consomme 4 à 10 mA. Un module esp32 dépasse 100 mA. Les afficheurs aussi sont gourmands s'ils restent allumés… J'ai aussi regardé les processeurs nrf52480 à 64MHz
 
+Reticulum a failli me faire abandonner. Heureusement Jean Pierre a réussi à trouver le bogue au niveau du démarrage de RNS . Les essais de radio vont être indispensables pour une architecture solide avec le bilan indicateur d'intensité du signal reçu (RSSI) fourni automatiquement de LORA
+
+<img width="616" height="220" alt="image" src="https://github.com/user-attachments/assets/f6e648ce-27b1-4da8-b268-a2a5c4eef269" />
 
 # Nœuds fixes autonomes
 
