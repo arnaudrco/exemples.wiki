@@ -2,7 +2,8 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique
 
-<img width="293" height="308" alt="image" src="https://github.com/user-attachments/assets/cb588484-a2cf-4752-8b62-210b983f57af" />
+<img width="433" height="414" alt="image" src="https://github.com/user-attachments/assets/1a856276-ecdd-4192-a181-a597347ea662" />
+
 
 | NIVEAU | commentaire |
 | --- | --- |
@@ -116,8 +117,6 @@ Pour l'utiliser sur Arduino
     https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 
 Prendre la carte "Adafruit Feather nRF52840 Express"
-
-<img width="433" height="414" alt="image" src="https://github.com/user-attachments/assets/1a856276-ecdd-4192-a181-a597347ea662" />
 
 https://nicekeyboards.com/docs/nice-nano/getting-started/
 
