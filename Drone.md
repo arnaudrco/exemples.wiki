@@ -13,6 +13,10 @@ Comprendre l'utilisation d'un drone ?
 
 # Carte d'extension
 
+<img width="792" height="748" alt="image" src="https://github.com/user-attachments/assets/01e043f6-dbb3-478c-bad3-e32fb0e59e8c" />
+
+brochage
+
 <img width="420" height="315" alt="image" src="https://github.com/user-attachments/assets/31e97ebd-9d10-44de-826a-511505ebd668" />
 
 
