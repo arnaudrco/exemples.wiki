@@ -4,6 +4,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 j'ai testé des montages avec des modules en laison série : 2 fils suffisent (RX et TX) mais ils ne sont pas pris en compte par des réseaux comme MESHSTATIC ; j'utilise maintenant le mode "SPI" avec au moins 3 fils comme pour les afficheurs ; amusons nous à les programmer ! 
 
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/7321c59b-fb94-4d58-beb5-e94490ac5ce5" />
+
+
 # [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) "433"
 
 avec un petit affichage ; montage sur LORA-02 (LX1262) très économique en 433 MHz
