@@ -7,7 +7,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 | NIVEAU | commentaire |
 | --- | --- |
 | LORA | couche "radio" indispensable ; essais à faire en 868 et 433 MHz | ensemble ; 4 modes de communication simples à mettre en oeuvre  |
-| MESH | produits mondialement reconnus, il faut rester sur les réglages standards, pas de recherche associée |
+| MESH | produits mondialement reconnus,  pas de recherche associée : il faut rester sur les réglages |
 | RETICULUM | complexe, repose sur 1 personne principale, multibande, prometteur |
 | PI et NRF52 | Pi maitrisé grace à Jean Pierre  |
 
