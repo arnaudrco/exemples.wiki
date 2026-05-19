@@ -5,8 +5,9 @@ Il existe une multitude de drones et ils sont malheureusement présents de plus 
 
 # Projet à partir de maquette esp32s3
 
-
 ## Carte d'extension
+
+Un connecteur d'extension existe sur le drone ; pour monter un écran de controle sur 39 et 40
 
 <img width="792" height="748" alt="image" src="https://github.com/user-attachments/assets/01e043f6-dbb3-478c-bad3-e32fb0e59e8c" />
 
@@ -14,7 +15,7 @@ brochage
 
 <img width="420" height="315" alt="image" src="https://github.com/user-attachments/assets/31e97ebd-9d10-44de-826a-511505ebd668" />
 
-
+    i2c = I2C(0, sda=Pin(40), scl=Pin(39))
 
 Projet indien "[litewing](https://circuitdigest.com/litewing)"
 
