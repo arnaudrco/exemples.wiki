@@ -31,6 +31,9 @@ XIAO est present sur /dev/ttyACM0
 
 # Essai avec montage Heltec
 
+<img width="658" height="671" alt="image" src="https://github.com/user-attachments/assets/9865fa9c-4ccc-4dc0-b274-9f6c30fcd374" />
+
+
 Pas facile ; je lance une tache de fond qui supervise de module
 
     rnsd -vv
