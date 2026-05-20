@@ -5,6 +5,49 @@ Il existe une multitude de drones et ils sont malheureusement présents de plus 
 
 # Projet à partir de maquette esp32s3
 
+
+## Drone esp
+
+voici le circuit imprimé tout prêt 
+
+<img width="419" height="421" alt="image" src="https://github.com/user-attachments/assets/c8aa2b85-835e-48f2-a11c-7d5834397326" />
+
+Les fils d'alimentation sont mal indiqués. Le fil "rouge" n'est pas soudé sur le "+" du circuit. Le mode d'emploi est simple 
+
+<img width="777" height="342" alt="image" src="https://github.com/user-attachments/assets/12538dc1-e35a-4038-b51c-f144086f58d2" />
+
+montage des fils pour voler
+
+<img width="310" height="392" alt="image" src="https://github.com/user-attachments/assets/afd8fc1e-26aa-48be-b38e-ccb521da92d9" />
+
+il existe des supports pour avoir un circuit imprimé plus simple à réaliser
+
+<img width="357" height="365" alt="image" src="https://github.com/user-attachments/assets/20a0b469-600a-4d40-b222-6c2370d6b55a" />
+
+ref https://circuitdigest.com/news/another-take-on-diy-esp32-drone-now-with-popsicle-sticks
+# logiciel  du drone
+
+Le projet [chinois](https://docs.espressif.com/projects/espressif-esp-drone/en/latest/index.html) n'est pas complètement documenté. Le logiciel esp drone est libre. Pour l'instant, Gilles et moi avons testé sous l'environnement IDE 4.4 le seul a focntionné avec la maquette mais Gilles progresse rapidement pour réécrire une version Python
+
+lorsque le drone est connecté sur une prise USB 
+
+<img width="540" height="364" alt="image" src="https://github.com/user-attachments/assets/3228f3d1-f3f8-4cac-bdaa-7e32ca450410" />
+
+la dernière ligne "Ready to fly"
+
+<img width="977" height="407" alt="image" src="https://github.com/user-attachments/assets/96fb3d7f-f745-4c72-b989-f28dd1b6286a" />
+
+Pour mettre à jour le logiciel, j'ai pris esptool ; je n'ai pas le bon numéro de chip avec le logiciel fourni
+
+esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 ESP32Drone_Firmware_FlashdownloadTool_0x00.bin
+
+<img width="656" height="469" alt="image" src="https://github.com/user-attachments/assets/ae083073-3705-4dc1-9aa4-bc0aa383535d" />
+
+
+## interfaces
+
+<img width="360" height="691" alt="image" src="https://github.com/user-attachments/assets/5c3eaf3e-7ff5-4e85-8e3b-d5db044f4b10" />
+
 ## Carte d'extension
 
 Un connecteur d'extension existe sur le drone ; pour monter un écran de controle sur 40 et 41
@@ -14,7 +57,7 @@ Un connecteur d'extension existe sur le drone ; pour monter un écran de control
 brochage
 
 <img width="420" height="315" alt="image" src="https://github.com/user-attachments/assets/31e97ebd-9d10-44de-826a-511505ebd668" />
-
+test_MPU6050
     i2c = I2C(0, sda=Pin(40), scl=Pin(41))
 
 Projet indien "[litewing](https://circuitdigest.com/litewing)"
@@ -75,44 +118,6 @@ J'avais déjà utilisé les caméras ; très complet en fonctionnalités
 l'environnement de programmation est pratique
 
 <img width="1706" height="887" alt="image" src="https://github.com/user-attachments/assets/f9bad5d9-59a1-44ed-a08b-1b1596a37922" />
-
-
-## Drone esp
-
-voici le circuit imprimé tout prêt 
-
-<img width="419" height="421" alt="image" src="https://github.com/user-attachments/assets/c8aa2b85-835e-48f2-a11c-7d5834397326" />
-
-Les fils d'alimentation sont mal indiqués. Le fil "rouge" n'est pas soudé sur le "+" du circuit. Le mode d'emploi est simple 
-
-<img width="777" height="342" alt="image" src="https://github.com/user-attachments/assets/12538dc1-e35a-4038-b51c-f144086f58d2" />
-
-montage des fils pour voler
-
-<img width="310" height="392" alt="image" src="https://github.com/user-attachments/assets/afd8fc1e-26aa-48be-b38e-ccb521da92d9" />
-
-il existe des supports pour avoir un circuit imprimé plus simple à réaliser
-
-<img width="357" height="365" alt="image" src="https://github.com/user-attachments/assets/20a0b469-600a-4d40-b222-6c2370d6b55a" />
-
-ref https://circuitdigest.com/news/another-take-on-diy-esp32-drone-now-with-popsicle-sticks
-# logiciel  du drone
-
-Le projet [chinois](https://docs.espressif.com/projects/espressif-esp-drone/en/latest/index.html) n'est pas complètement documenté. Le logiciel esp drone est libre. Pour l'instant, Gilles et moi avons testé sous l'environnement IDE 4.4 le seul a focntionné avec la maquette mais Gilles progresse rapidement pour réécrire une version Python
-
-lorsque le drone est connecté sur une prise USB 
-
-<img width="540" height="364" alt="image" src="https://github.com/user-attachments/assets/3228f3d1-f3f8-4cac-bdaa-7e32ca450410" />
-
-la dernière ligne "Ready to fly"
-
-<img width="977" height="407" alt="image" src="https://github.com/user-attachments/assets/96fb3d7f-f745-4c72-b989-f28dd1b6286a" />
-
-Pour mettre à jour le logiciel, j'ai pris esptool ; je n'ai pas le bon numéro de chip avec le logiciel fourni
-
-esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 ESP32Drone_Firmware_FlashdownloadTool_0x00.bin
-
-<img width="656" height="469" alt="image" src="https://github.com/user-attachments/assets/ae083073-3705-4dc1-9aa4-bc0aa383535d" />
 
 
 # méthode de réflexion
