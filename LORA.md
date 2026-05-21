@@ -12,6 +12,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHS
 
 <img width="652" height="356" alt="image" src="https://github.com/user-attachments/assets/0f7a7642-d458-4eb3-84cf-11a2c81d71cc" />
 
+[Présentation](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/2026%2005%2019%20Pr%C3%A9sentation%20Lora%20par%20Arnaud.pdf)
+
+https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
 # Analyseur de fréquence
 
