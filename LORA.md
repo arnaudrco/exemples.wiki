@@ -70,7 +70,7 @@ Pour un module en 868 MHz
     AT+SAVE     # Sauve en EEPROM
     AT+RESET    # Redémarre
 
-Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les paramètres pour augmenter la distance de transmission au détriment de la rapidité. Il existe un peu de documentation : en lançant sur un LR02
+Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les paramètres pour augmenter la distance de transmission au détriment de la rapidité : en lançant sur un LR02
 
     AT+HELP
 
@@ -80,6 +80,7 @@ Réponse pour un LR22
 
 <img width="252" height="279" alt="image" src="https://github.com/user-attachments/assets/167316a7-bb84-40d2-8412-7534353916b3" />
 
+Les modules n'ont pas les même paramètres. Bon courage : il existe un peu de documentation pour DX-SMART par exemple
 
 https://github.com/DX-SMART/LoRaModule/blob/main/DX-LR01%2602-900Mhz%20Development%20%26%20User%20Information.rar
 
