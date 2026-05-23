@@ -2,6 +2,7 @@
 
 <img width="462" height="476" alt="image" src="https://github.com/user-attachments/assets/604abd14-6b7c-43b7-8a5a-70a0b2859867" />
 
+Il commence à faire chaud ; avec des graines de kéfir je me lance dans la fermentation.
 Merci José
 
 Voici quelques photos de l'élaboration du kéfir, avec les explications qui vont bien.
