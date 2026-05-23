@@ -25,7 +25,7 @@ Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la 
 
 [Présentation](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/2026%2005%2019%20Pr%C3%A9sentation%20Lora%20par%20Arnaud.pdf)
 
-https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
+Article https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
 # Analyseur de fréquence
 
