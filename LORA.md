@@ -2,6 +2,17 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique
 
+# Savoir communiquer
+
+<img width="224" height="244" alt="image" src="https://github.com/user-attachments/assets/fcfb440b-a8f5-44a0-a2cb-2f76932e3b80" />
+
+Laura, j’aurai tant à apprendre de toi
+Tous ces mots tendres qu’on sait
+Moi je ne les sais pas
+
+Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la chance d'avoir un bon réseau fibré
+
+
 | NIVEAU | commentaire |
 | --- | --- |
 | LORA | couche "radio" indispensable ; essais à faire en 868 et 433 MHz avec 4 modes de communication  |
