@@ -4,6 +4,13 @@ Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0848a1a3-552b-4834-89c8-7a4bfd7f7493)
 
+# Lave vitre
+
+Il ne faut pas toujours se fier aux sites de vente d'accessoires ; ici pour une C3 la panne venait d'un simple fusible de 10 A.
+
+<img width="890" height="833" alt="image" src="https://github.com/user-attachments/assets/b004b882-6c82-4c1d-94cf-8ac530f0ab06" />
+
+
 # Ruissellement d'eau
 
 Beaucoup de pluie et une voiture remplie d'eau à l'intérieur ? il faut démonter
