@@ -67,6 +67,10 @@ l'appareil se synchronise sur le réseau automatiquement ; avec Brave je vois la
 
 ## test
 
+<img width="280" height="164" alt="image" src="https://github.com/user-attachments/assets/59a95093-7cf8-4999-bd2c-968b5c875769" />
+
+J'ai ici une version pico ; la puce SX1262 a une fonction "busy" et une gestion d'interruption "irq" : "RP2040-LoRa est une carte de développement LoRa utilisant la nouvelle génération de puce RF SX1262, offrant de meilleures performances que la série SX127X en termes de consommation d'énergie, de distance de communication et d'efficacité énergétique".
+
      https://client.meshtastic.org/nodes
 
 <img width="1265" height="648" alt="image" src="https://github.com/user-attachments/assets/9fd93fbb-9ff3-44b0-9b8d-319062b003c0" />
