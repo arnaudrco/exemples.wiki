@@ -26,25 +26,8 @@ Beaucoup de matériels séduisants sont prêt à l'emploi. Pour LORA sans doute 
 
 
 
-# LORA sur PC
 
-utilisation d'un PC ou un raspberry avec une puce LORA en liaison série
-
-    import serial
-    ser = serial.Serial('/dev/ttyS0', 9600, timeout=1)
-
-    def send_lora(data):
-        ser.write(data.encode() + b'\n')
-
-    def read_lora():
-       return ser.readline().decode().strip()
-
-## Exemple
-
-    send_lora('HELLO')
-    print(read_lora())
-
-## trouver son chemin
+# trouver son chemin
 
 Comment trouver son chemin dans le réseau ? il existe des logiciels comme meshtastic
 
