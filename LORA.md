@@ -105,7 +105,7 @@ l'antenne livrée en standard est médiocre ;  il est vraiment miniature : moins
 
 https://www.seeedstudio.com/Wio-SX1262-with-XIAO-ESP32S3-p-5982.html
 
-# Comprendre LORA avec une réalisation simple
+# Comprendre LORA avec une simple balise
 
 ## sans programmation
 
