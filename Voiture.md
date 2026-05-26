@@ -1,12 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais je peux faire plein d'opérations simples comme changer la batterie, le liquide de refroidissement ou régler les phares. Avec une association, c'est encore mieux !
+Réparer une voiture ? C'est compliqué et il faut des outils spécifiques. Mais je peux faire plein d'opérations simples comme changer la batterie, le liquide de refroidissement ou régler les phares. Avec une association, c'est encore mieux ! Ici j'accède à la sonde ODB d'un C4 Picasso sous le volant
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/0848a1a3-552b-4834-89c8-7a4bfd7f7493)
 
 # Lave vitre
 
-Il ne faut pas toujours se fier aux sites de vente d'accessoires ; ici pour une C3 la panne venait d'un simple fusible de 10 A.
+Il ne faut pas toujours se fier aux sites de vente d'accessoires ; ici pour une C3 la panne venait d'un simple fusible de 10 A placé sous le capot avant.
 
 <img width="890" height="833" alt="image" src="https://github.com/user-attachments/assets/b004b882-6c82-4c1d-94cf-8ac530f0ab06" />
 
