@@ -15,6 +15,36 @@ communication entre 4 modules Meshstatic dont un rasberry pico
 <img width="879" height="467" alt="image" src="https://github.com/user-attachments/assets/788ee4d2-310b-465f-a88a-f1e3ef1d43b3" />
 
 
+# Création d'un point d'accès
+
+Gateway installé à Orsay avec un module du commerce TENSTARS économique ; pas facile de la programmer avec meshtastic directement ; mais TENSTARS est une copie de HELTEC v2 qui est encore dans la liste de matériels officiels
+
+
+<img width="638" height="441" alt="image" src="https://github.com/user-attachments/assets/da90ab60-4d8a-488d-965a-60fcbb6adeef" />
+
+## firmware
+
+<img width="442" height="513" alt="image" src="https://github.com/user-attachments/assets/9f787e7a-6d27-478e-9bec-e2a3a0d19ecb" />
+
+
+méthode avec esptool 
+
+    esptool.py --chip esp32 --port /dev/ttyUSB0 write_flash -z 0x0 firmware.factory.bin
+
+[CODE](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/firmware.factory.bin)
+
+https://github.com/eeEUSERee/meshtastic_heltecv2
+
+méthode plus simple en entrant l'adresse 
+
+    https://flasher.meshtastic.org/
+
+<img width="1224" height="635" alt="image" src="https://github.com/user-attachments/assets/32d292f7-7a65-4624-bf16-91537169ccfe" />
+
+une fois flashé
+
+<img width="810" height="691" alt="image" src="https://github.com/user-attachments/assets/1424fb47-1c15-458f-ba72-546398de695e" />
+
 ## reférence
 
 <img width="607" height="379" alt="image" src="https://github.com/user-attachments/assets/ecd6041b-cb0a-4a39-bbff-2ed23cea99da" />
