@@ -165,14 +165,6 @@ Attention, les broches M0 et M1 des modules E220 doivent être à 0V ; avec un [
 
 <img width="175" height="189" alt="image" src="https://github.com/user-attachments/assets/11568f0e-b1d4-42e1-9e81-86f534c062b6" />
 
-# essai Mesh à Chateauroux
-
-<img width="443" height="128" alt="image" src="https://github.com/user-attachments/assets/b2f658b5-30cc-45f2-9d51-b9ef043a55c1" />
-
-l'appareil est à base esp32 S3 ; je vais pouvoir communiquer !
-
-<img width="483" height="397" alt="image" src="https://github.com/user-attachments/assets/0eeab12e-2934-42ea-b756-cff31926f9c6" />
-
 
 # commencer avec LORA
 
@@ -248,35 +240,6 @@ https://github.com/xreef/EByte_LoRa_E220_micropython_library
 
 
 
-# Création d'un point d'accès
-
-Gateway installé à Orsay avec un module du commerce TENSTARS économique ; pas facile de la programmer avec meshtastic directement ; mais TENSTARS est une copie de HELTEC v2 qui est encore dans la liste de matériels officiels
-
-
-<img width="638" height="441" alt="image" src="https://github.com/user-attachments/assets/da90ab60-4d8a-488d-965a-60fcbb6adeef" />
-
-## firmware
-
-<img width="442" height="513" alt="image" src="https://github.com/user-attachments/assets/9f787e7a-6d27-478e-9bec-e2a3a0d19ecb" />
-
-
-méthode avec esptool 
-
-    esptool.py --chip esp32 --port /dev/ttyUSB0 write_flash -z 0x0 firmware.factory.bin
-
-[CODE](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/firmware.factory.bin)
-
-https://github.com/eeEUSERee/meshtastic_heltecv2
-
-méthode plus simple en entrant l'adresse 
-
-    https://flasher.meshtastic.org/
-
-<img width="1224" height="635" alt="image" src="https://github.com/user-attachments/assets/32d292f7-7a65-4624-bf16-91537169ccfe" />
-
-une fois flashé
-
-<img width="810" height="691" alt="image" src="https://github.com/user-attachments/assets/1424fb47-1c15-458f-ba72-546398de695e" />
 
 # References
 
