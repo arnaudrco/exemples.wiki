@@ -72,7 +72,24 @@ les modules du commerce ont une interface non standards ; le module LoRa UART DX
     +BAUD=3
     +SLEEP=2
 
-##  interface Python
+##  interface pour PC
+
+L'interface arduino n'est pas toujours possible sur un raspberry par exemple ; utilisation d'un PC ou un raspberry avec une puce LORA en liaison série
+
+    import serial
+    ser = serial.Serial('/dev/ttyS0', 9600, timeout=1)
+
+    def send_lora(data):
+        ser.write(data.encode() + b'\n')
+
+    def read_lora():
+       return ser.readline().decode().strip()
+
+## Exemple
+
+    send_lora('HELLO')
+    print(read_lora())
+
 
 Comment envoyer et recevoir des messages ? Tous les modules LORA utilisant une interface serie "UART" ne sont pas identiques. J'ai commencé un script utilisable sous Thonny avec l'interface graphique tkinter
 
@@ -84,7 +101,7 @@ Pour ajouter la prise en compte des commandes AT
 
 [SCRIPT](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/script.py)
 
-# kit tout fait
+# kits tout fait
 
 il existe des kits (xiao avec sx 1262)
 
@@ -216,6 +233,14 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/lora.py)
 https://domoticx.net/docs/lora-communication-advanced/
 
 ## avec un esp
+# References
+
+pour la propagation de LORA excellent document
+
+<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
+
+
+https://lora.readthedocs.io/en/latest/
 
 <img width="743" height="510" alt="image" src="https://github.com/user-attachments/assets/f1180e82-3994-4e0d-9cb8-57dba62aed66" />
 
@@ -253,6 +278,14 @@ une fois flashé
 
 <img width="810" height="691" alt="image" src="https://github.com/user-attachments/assets/1424fb47-1c15-458f-ba72-546398de695e" />
 
+# References
+
+pour la propagation de LORA excellent document
+
+<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
+
+
+https://lora.readthedocs.io/en/latest/
 
 ## test de connexion
 
@@ -378,6 +411,13 @@ https://valentin-saugnier.fr/article/bidouille/scanner-wifi-aprs-lora-ttgo-esp32
 
 # références
 
+
+pour la propagation de LORA excellent document
+
+<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
+
+
+https://lora.readthedocs.io/en/latest/
 
 ##  LORA et LibreMesh
 
