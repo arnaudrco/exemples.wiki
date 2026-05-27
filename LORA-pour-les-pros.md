@@ -10,6 +10,11 @@ https://www.framboise314.fr/meshtastic-demarrer-en-meshtastic/
 
 # Meshstatic 
 
+communication entre 4 modules Meshstatic dont un rasberry pico 
+
+<img width="879" height="467" alt="image" src="https://github.com/user-attachments/assets/788ee4d2-310b-465f-a88a-f1e3ef1d43b3" />
+
+
 ## reférence
 
 <img width="607" height="379" alt="image" src="https://github.com/user-attachments/assets/ecd6041b-cb0a-4a39-bbff-2ed23cea99da" />
