@@ -15,6 +15,15 @@ communication entre 4 modules Meshstatic dont un rasberry pico
 <img width="879" height="467" alt="image" src="https://github.com/user-attachments/assets/788ee4d2-310b-465f-a88a-f1e3ef1d43b3" />
 
 
+# essai Mesh à Chateauroux
+
+<img width="443" height="128" alt="image" src="https://github.com/user-attachments/assets/b2f658b5-30cc-45f2-9d51-b9ef043a55c1" />
+
+l'appareil est à base esp32 S3 ; je vais pouvoir communiquer !
+
+<img width="483" height="397" alt="image" src="https://github.com/user-attachments/assets/0eeab12e-2934-42ea-b756-cff31926f9c6" />
+
+
 # Création d'un point d'accès
 
 Gateway installé à Orsay avec un module du commerce TENSTARS économique ; pas facile de la programmer avec meshtastic directement ; mais TENSTARS est une copie de HELTEC v2 qui est encore dans la liste de matériels officiels
