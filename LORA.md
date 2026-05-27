@@ -230,23 +230,6 @@ pour la propagation de LORA excellent document
 
 https://lora.readthedocs.io/en/latest/
 
-## test de connexion
-
-### USB
-
-<img width="474" height="428" alt="image" src="https://github.com/user-attachments/assets/f5b17c4c-90ce-49c4-b2e2-bf1b8fb48ce6" />
-
-Avec le navigateur Brave je branche sur USB mon module
-
-    https://client.meshtastic.org/nodes
-
-###  bluetooth
-
-En BLE, code pin : 123456
-
-<img width="235" height="260" alt="image" src="https://github.com/user-attachments/assets/3dd6ae76-6b32-4b60-914f-030d1f583dcf" />
-
-
 
 # Une invention française
 
