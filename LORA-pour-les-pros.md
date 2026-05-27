@@ -10,7 +10,7 @@ https://www.framboise314.fr/meshtastic-demarrer-en-meshtastic/
 
 # Meshstatic 
 
-communication entre 4 modules Meshstatic dont un rasberry pico 
+communication entre 4 modules Meshstatic : un heltec V3, deux clones du heltec v2 et un rasberry pico 
 
 <img width="879" height="467" alt="image" src="https://github.com/user-attachments/assets/788ee4d2-310b-465f-a88a-f1e3ef1d43b3" />
 
