@@ -18,6 +18,7 @@ Mon téléphone fonctionne parfaitement, mais toutes les applications se désist
 
 <img width="383" height="422" alt="image" src="https://github.com/user-attachments/assets/69ed6847-2dac-4f33-b75a-3af5ccfa7b98" />
 
+Jean Pierre a fait une démonstration éblouissante de reticulum ; avec 2 téléphones sans cartes SIM, nous pouvons communiquer en utilisant un module à une dizaine d'euros relié sans fil au téléphone ; il a monté un répondeur avec une version allégée de reticulum NOMADNET et une messagerie LXMD capable d'enregistrer les messages non lus pour les renvoyer à intervalle régulier : impressionnant !
 
 
 # Essai avec montage XIAO
