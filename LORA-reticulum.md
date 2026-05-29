@@ -12,6 +12,14 @@ Réticulum est aussi un réseau qui fonctionne sur n'importe quel support (LoRa,
 
 <img width="688" height="490" alt="image" src="https://github.com/user-attachments/assets/4aac4af4-6d67-4091-be61-b85553e6b9f7" />
 
+# Recycler un téléphone
+
+Mon téléphone fonctionne parfaitement, mais toutes les applications se désistallent les unes après les autres. Veuillez mettre à jour ! Mise à jour impossible. Reticulum? Messagerie d'un téléphone sans carte sim sans wifi sans application bancaire ..  Même le bluetooth fonctionne avec ! A gauche le bidon avec une power banque
+
+<img width="383" height="422" alt="image" src="https://github.com/user-attachments/assets/69ed6847-2dac-4f33-b75a-3af5ccfa7b98" />
+
+
+
 # Essai avec montage XIAO
 
 echange entre 2 montages XIAO et HELTEC
