@@ -15,7 +15,7 @@ LORA est beaucoup plus sensible ;  -120 dBm suffit ; la puissance d'emission est
 
 # écran
 
-Pas facile de rtouver le bon pilote
+Pas facile de trouver le bon pilote pour afficher sur ST7567A 128 x 64 en mode SPI a
 
 <img width="391" height="445" alt="image" src="https://github.com/user-attachments/assets/67cf106a-e30b-4365-a0bc-b5d234f64ae2" />
 
