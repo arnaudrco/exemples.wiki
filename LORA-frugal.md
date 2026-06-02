@@ -15,6 +15,23 @@ LORA est beaucoup plus sensible ;  -120 dBm suffit ; la puissance d'emission est
 
 # écran
 
+Pas facile de rtouver le bon pilote
+
+<img width="391" height="445" alt="image" src="https://github.com/user-attachments/assets/67cf106a-e30b-4365-a0bc-b5d234f64ae2" />
+
+Petite police
+
+    u8g2.setFont(u8g2_font_6x10_tf);
+
+Pour avoir des grandes polices
+
+- Police : u8g2_font_fub30_tf (30 pixels de haut)
+- u8g2_font_fub20_tf (20 pixels)
+- u8g2_font_fub25_tf (25 pixels)
+- u8g2_font_logu30_tf (30 pixels, chiffres)
+
+[CODE](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/12864.ino)
+
 <img width="237" height="201" alt="image" src="https://github.com/user-attachments/assets/036209c1-666f-4ef1-995e-4688a4c30f6a" />
 
 Dans les commentaires : Ça fonctionne. Il consomme 135µA en mode statique, mais cela tient compte du LDO intégré. Il utilise près de la moitié du courant par rapport à l'écran du Nokia 5110 et, comme lui, peut également conserver son affichage pendant le sommeil profond. Cependant, contrairement au Nokia 5110, vous devez maintenir CS et RST HIGH pendant le sommeil profond pour que l'écran reste allumé, en utilisant pinMode(0, OUTPUT); digitalWrite(0, HIGH); pinMode(1, SORTIE); digitalWrite(1, ÉLEVÉ); gpio_hold_en((gpio_num_t)0); GPIO_Hold_en ((GPIO_N)1); esp Sleep_enable_gpio_wakeup(); GPIO_Deep_Sleep_Hold_en (). Un écran de 260 µA qui n'est pas à encre électronique, c'est génial, et oh oui, c'est 128x64 et non 64x48. 
