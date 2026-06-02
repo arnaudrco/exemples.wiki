@@ -25,7 +25,7 @@ Petite police
 
 Pour avoir des grandes polices
 
-- Police : u8g2_font_fub30_tf (30 pixels de haut)
+- u8g2_font_fub30_tf (30 pixels de haut)
 - u8g2_font_fub20_tf (20 pixels)
 - u8g2_font_fub25_tf (25 pixels)
 - u8g2_font_logu30_tf (30 pixels, chiffres)
