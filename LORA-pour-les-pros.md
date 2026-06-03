@@ -10,7 +10,7 @@ https://www.framboise314.fr/meshtastic-demarrer-en-meshtastic/
 
 # Meshstatic 
 
-
+J'ai initialisé avec EU. Le réglage LONGFAST donne
     "radio": {
       "frequency": 869.525024414062,
       "lora_channel": 1
