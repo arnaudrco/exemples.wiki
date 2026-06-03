@@ -313,6 +313,15 @@ Comment choisir une bonne antenne ? La longueur d'onde l est donné par la vites
 
 <img width="552" height="491" alt="image" src="https://github.com/user-attachments/assets/45231419-165d-49d9-8023-40e8808f909f" />
 
+Antenne Moxon
+
+<img width="710" height="454" alt="image" src="https://github.com/user-attachments/assets/b1c57e83-e046-49c5-b19d-7cefd59111c3" />
+
+L'antenne a un diagramme de rayonnement en forme de coeur comme les microphones dits cardioides ne prenant que le son devant 
+
+<img width="467" height="533" alt="image" src="https://github.com/user-attachments/assets/45930131-1ee9-48b2-9480-faea396b5501" />
+
+
 https://wiki.mesh-idf.fr/fr/Antennes/Antennes
 
 * Privilégier les antennes accordées : Les antennes large bande (dites “wideband”) sont rarement optimales. On privilégiera au contraire une antenne précisément accordée à la fréquence utilisée (868 MHz en Europe).
