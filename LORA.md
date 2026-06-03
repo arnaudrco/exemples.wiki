@@ -307,6 +307,10 @@ leurs données, le réseau LoRa étant quasi-transparent
 
 ## antennes
 
+Comment choisir une bonne antenne ? La longueur d'onde l est donné par la vitesse de propagation c et temps t ( 1/f ) soit  250 mm pour 868 MHz
+
+    l = c x t
+
 <img width="552" height="491" alt="image" src="https://github.com/user-attachments/assets/45231419-165d-49d9-8023-40e8808f909f" />
 
 https://wiki.mesh-idf.fr/fr/Antennes/Antennes
