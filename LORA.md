@@ -220,14 +220,6 @@ https://github.com/xreef/EByte_LoRa_E220_micropython_library
 
 
 
-# References
-
-pour la propagation de LORA excellent document
-
-<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
-
-
-https://lora.readthedocs.io/en/latest/
 
 
 # Une invention française
