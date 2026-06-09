@@ -25,6 +25,13 @@ Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la 
 
 Article https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
+# Balise en Python
+
+Il faut avoir 2 modules ; une balise envoie "hello" 
+
+<img width="592" height="368" alt="image" src="https://github.com/user-attachments/assets/3eb930ca-0543-428e-a8f3-28cf0d6cd2ca" />
+
+
 # Analyseur de fréquence
 
 avec LORA, je peux m'amuser à faire de la radio et étudier la propagation, faire des communications à distance en utilisant le protocole LORA , contribuer à la recherche sur la construction d'un nouveau réseau décentralisé
