@@ -2,6 +2,46 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# [serveur de messagerie](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband#serveur-de-messagerie-avec-raspberry-z%C3%A9ro)
+
+Comment réaliser une "antenne" déportée ? Un serveur communique en bluetooth avec le répéteur LORA ; une batterie de récupération alimente l'émetteur avec un convertisseur 5V
+
+<img width="394" height="462" alt="image" src="https://github.com/user-attachments/assets/3959489b-b8a3-4dc0-8889-9abb472611d7" />
+
+Le serveur a été réduit à sa plus simple expression : le plus petit modèle Raspberry Pi ; la consommation est de 70 mA
+
+<img width="152" height="145" alt="image" src="https://github.com/user-attachments/assets/92d2f670-af4f-42af-9759-d1d760ee349b" />
+
+https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband
+
+# Répéteur
+
+<img width="824" height="202" alt="image" src="https://github.com/user-attachments/assets/429bd851-0c99-4f2a-8cbb-15c18326d733" />
+
+
+Repeater networking rules:
+1. Forwarding rules, the repeater can forward data in both directions between two NETIDs.
+2. In repeater mode, ADDH\ADDL is no longer used as the module address, and it is used as a NETID forwarding pairing flag.
+Figure:
+Primary repeater
+1
+“Node 1” NETID is 08.
+“Node 2” NETID is 33.
+Primary repeater 1‘s ’ADDH\ADDL are 08,33.
+So the signal sent by node 1 (08) can be forwarded to node 2 (33)
+At the same time, node 1 and node 2 have the same address, so the data transmitted by node 1 can be received by node 2.
+2
+Secondary repeater
+Secondary repeater’s ADDH\ADDL are 33,05.
+Therefore, Repeater 2 can forward the data of Repeater 1 to the network NETID: 05.
+Thus node 3 and node 4 can receive node 1 data. Node 4 outputs data normally, and node 3 has a different address than node 1, so no
+data is output.
+3
+Two-way repeater
+As shown in the figure: the data sent by node 1, the nodes 2, 4 can receive the data sent by node 2, 4, and node 1 can also receive it.
+
+modele commercial
+
 <img width="433" height="414" alt="image" src="https://github.com/user-attachments/assets/1a856276-ecdd-4192-a181-a597347ea662" />
 
 Comment consommer peu ? Pour réaliser un circuit à faible consommation tous les composants sont importants. Un module LORA consomme 4 à 10 mA. Un module esp32 dépasse 100 mA. Les afficheurs aussi sont gourmands s'ils restent allumés… J'ai aussi regardé les processeurs nrf52480 à 64MHz
