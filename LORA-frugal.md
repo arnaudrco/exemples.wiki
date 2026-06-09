@@ -16,6 +16,8 @@ https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband
 
 # Répéteur
 
+Comment faire un simple Répéteur ? Avec des circuits LLCC68 ; pas encore testé mais la documentation fournit une solution
+
 <img width="824" height="202" alt="image" src="https://github.com/user-attachments/assets/429bd851-0c99-4f2a-8cbb-15c18326d733" />
 
 
@@ -23,22 +25,22 @@ Repeater networking rules:
 1. Forwarding rules, the repeater can forward data in both directions between two NETIDs.
 2. In repeater mode, ADDH\ADDL is no longer used as the module address, and it is used as a NETID forwarding pairing flag.
 Figure:
-Primary repeater
-1
+## Primary repeater
 “Node 1” NETID is 08.
 “Node 2” NETID is 33.
 Primary repeater 1‘s ’ADDH\ADDL are 08,33.
 So the signal sent by node 1 (08) can be forwarded to node 2 (33)
 At the same time, node 1 and node 2 have the same address, so the data transmitted by node 1 can be received by node 2.
-2
-Secondary repeater
+## Secondary repeater
 Secondary repeater’s ADDH\ADDL are 33,05.
 Therefore, Repeater 2 can forward the data of Repeater 1 to the network NETID: 05.
 Thus node 3 and node 4 can receive node 1 data. Node 4 outputs data normally, and node 3 has a different address than node 1, so no
 data is output.
-3
-Two-way repeater
+## Two-way repeater
 As shown in the figure: the data sent by node 1, the nodes 2, 4 can receive the data sent by node 2, 4, and node 1 can also receive it.
+
+<img width="693" height="335" alt="image" src="https://github.com/user-attachments/assets/2641411f-9047-44c8-aeaa-6b78c825b552" />
+
 
 modele commercial
 
