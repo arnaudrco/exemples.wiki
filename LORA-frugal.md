@@ -4,9 +4,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # [serveur de messagerie](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband#serveur-de-messagerie-avec-raspberry-z%C3%A9ro)
 
-Comment réaliser une "antenne" déportée ? Un serveur communique en bluetooth avec le répéteur LORA ; une batterie de récupération alimente l'émetteur avec un convertisseur 5V
+Comment réaliser une "antenne" déportée ? Un serveur communique en bluetooth avec le répéteur LORA ; une batterie de récupération alimente l'émetteur avec un convertisseur 5V (cercle rouge)
 
-<img width="394" height="462" alt="image" src="https://github.com/user-attachments/assets/3959489b-b8a3-4dc0-8889-9abb472611d7" />
+<img width="394" height="470" alt="image" src="https://github.com/user-attachments/assets/38b17340-d871-44f4-9019-5175e02b198e" />
 
 Le serveur a été réduit à sa plus simple expression : le plus petit modèle Raspberry Pi ; la consommation est de 70 mA
 
