@@ -2,7 +2,7 @@
 
 # Aspirateur en bord de mer
 
-<img width="381" height="636" alt="image" src="https://github.com/user-attachments/assets/d7b625d6-bc8a-447b-be8e-df6a979b9d08" />
+<img width="362" height="595" alt="image" src="https://github.com/user-attachments/assets/a783d0f7-93ef-4c4f-8a78-a129e2dbe597" />
 
 En bord de mer les soudures se fatiguent vite. Panne du circuit électrique : le plus difficile a été de le démonter ; une simple goutte de soudure pour un mauvais contact de fil a suffit 
 
