@@ -25,6 +25,27 @@ Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la 
 
 Article https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
+# Présentation ANUMBY à la journée des associations 2026
+
+un réseau LORA utilitaire, pédagogique, technologique
+
+Kit Lora avec réponduer qui envoie "bonjour anumby" toutes les secondes
+
+Laurent, un bénévole d'Orsay a lancé un projet éducatif pour les élèves de MONDETOUR en 433 MHz autour de ruches : nous avons déjà un jeu de 3 ou 4 répondeurs 
+
+<img width="331" height="265" alt="image" src="https://github.com/user-attachments/assets/5d2ef612-390c-46b8-8dff-585df4e1ccd2" />
+
+Avec le téléphone de Fred et un poste fixe : une démo MESH avec un poste fixe ( LORA PICO ou T114 )
+
+Avec un ancien téléphone sans carte SIM : une démo RETICULUM avec un poste fixe ( HELTEC ou ce que l'on veut)
+
+Frugal est en cours avec écran LCD , NRF52 et 2 serveurs messagerie à base RASPBERRY.
+
+matériels pour rentrée 2026
+
+    jeu de 2 LR30
+    commande groupée de RASPBERRY ( avec réduction KUBII )
+
 # Balise en Python
 
 Il faut avoir 2 modules ; une balise envoie "hello" 
