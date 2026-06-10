@@ -25,7 +25,7 @@ Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la 
 
 Article https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
-# Présentation ANUMBY à la journée des associations 2026
+# Présentation journée des associations 2026
 
 un réseau LORA utilitaire, pédagogique, technologique
 
