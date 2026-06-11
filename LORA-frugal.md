@@ -6,6 +6,10 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 <img width="472" height="308" alt="image" src="https://github.com/user-attachments/assets/8b69cc38-6866-4a79-adc5-a326b08bb1e6" />
 
+la documentation commerciale est mauvaise 
+
+https://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
+
 MESH avec écran OLED 
 
 les modules gérent un bluetooth économe en énergie (BLE) : ils dialoguent en réseau ; avec une radio LORA ils dialoguent en meshtastic 
