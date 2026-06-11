@@ -2,6 +2,17 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# Réparation d'une TV et d'un PC
+
+Température du circuit d'alimentation : détection d'un échauffement anormal 
+
+<img width="417" height="590" alt="image" src="https://github.com/user-attachments/assets/d9020d68-51c2-4516-bd07-7fdc51431a7b" />
+
+PC avec carte graphique refroidi par métal liquide
+
+<img width="768" height="637" alt="image" src="https://github.com/user-attachments/assets/aa2a3068-0b69-47e8-b663-2e5ec4f257ba" />
+
+
 # Réparation d'un four
 
 Nous voulions savoir si la résistance du four chauffait bien ; 400 degres ; c'est OK
