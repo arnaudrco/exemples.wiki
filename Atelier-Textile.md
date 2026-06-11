@@ -5,6 +5,10 @@
 
 # [Raccommodage](https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental) ornemental. 
 
+<img width="1024" height="691" alt="image" src="https://github.com/user-attachments/assets/132f83b3-0ee2-4ec4-a73c-05f08ef849fc" />
+
+https://www.repaircafe-orsay.org/premier-prix-de-reparation/
+
 ## la couture activité scientifique ? 
 
  La couture est-elle une activité scientifique ? "La couture, c'est de la géométrie dans l'espace avec une forte notion de floue (contrairement à la charpente, par exemple). Mais le raccommodage visible, je ne saurais dire, je vais y réfléchir"
