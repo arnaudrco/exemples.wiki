@@ -6,6 +6,27 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 <img width="472" height="308" alt="image" src="https://github.com/user-attachments/assets/8b69cc38-6866-4a79-adc5-a326b08bb1e6" />
 
+MESH avec écran OLED 
+
+les modules gérent un bluetooth économe en énergie (BLE) : ils dialoguent en réseau ; avec une radio LORA ils dialoguent en meshtastic 
+
+<img width="581" height="402" alt="image" src="https://github.com/user-attachments/assets/accff314-ca4a-4547-be26-e05ad0529112" />
+
+https://adrelien.com/meshtastic-diy-how-to-build-your-own-meshtastic-node-nrf52840-lora-radio/
+
+LoRa Module Pin: MISO -> nRF52 Pin: P0.02
+
+LoRa Module Pin: MOSI -> nRF52 Pin: P1.15
+
+LoRa Module Pin: SCK -> nRF52 Pin: P1.11
+
+LoRa Module Pin: NSS -> nRF52 Pin: P1.13
+
+LoRa Module Pin: DIO0 -> nRF52 Pin: P0.29
+
+LoRa Module Pin: DIO1 -> nRF52 Pin: P0.10
+
+LoRa Module Pin: RESET -> nRF52 Pin: P0.09
 
 # [serveur de messagerie](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband#serveur-de-messagerie-avec-raspberry-z%C3%A9ro)
 
@@ -98,28 +119,6 @@ Pour une réalisation autonome, la consommation doit être limitée ; s'auto-ali
 sur le site gotronic.fr un poste MESHSTATIC
 
 <img width="562" height="521" alt="image" src="https://github.com/user-attachments/assets/eb581f2a-42f2-4120-89e7-7f34def04011" />
-
-# MESH avec écran OLED 
-
-les modules gérent un bluetooth économe en énergie (BLE) : ils dialoguent en réseau ; avec une radio LORA ils dialoguent en meshtastic 
-
-<img width="581" height="402" alt="image" src="https://github.com/user-attachments/assets/accff314-ca4a-4547-be26-e05ad0529112" />
-
-https://adrelien.com/meshtastic-diy-how-to-build-your-own-meshtastic-node-nrf52840-lora-radio/
-
-LoRa Module Pin: MISO -> nRF52 Pin: P0.02
-
-LoRa Module Pin: MOSI -> nRF52 Pin: P1.15
-
-LoRa Module Pin: SCK -> nRF52 Pin: P1.11
-
-LoRa Module Pin: NSS -> nRF52 Pin: P1.13
-
-LoRa Module Pin: DIO0 -> nRF52 Pin: P0.29
-
-LoRa Module Pin: DIO1 -> nRF52 Pin: P0.10
-
-LoRa Module Pin: RESET -> nRF52 Pin: P0.09
 
 # baisser la consommation LORA
 
