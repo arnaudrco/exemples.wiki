@@ -18,19 +18,13 @@ les modules gérent un bluetooth économe en énergie (BLE) : ils dialoguent en 
 
 https://adrelien.com/meshtastic-diy-how-to-build-your-own-meshtastic-node-nrf52840-lora-radio/
 
-LoRa Module Pin: MISO -> nRF52 Pin: P0.02
-
-LoRa Module Pin: MOSI -> nRF52 Pin: P1.15
-
-LoRa Module Pin: SCK -> nRF52 Pin: P1.11
-
-LoRa Module Pin: NSS -> nRF52 Pin: P1.13
-
-LoRa Module Pin: DIO0 -> nRF52 Pin: P0.29
-
-LoRa Module Pin: DIO1 -> nRF52 Pin: P0.10
-
-LoRa Module Pin: RESET -> nRF52 Pin: P0.09
+    LoRa Module Pin: MISO -> nRF52 Pin: P0.02
+    LoRa Module Pin: MOSI -> nRF52 Pin: P1.15
+    LoRa Module Pin: SCK -> nRF52 Pin: P1.11
+    LoRa Module Pin: NSS -> nRF52 Pin: P1.13
+    LoRa Module Pin: DIO0 -> nRF52 Pin: P0.29
+    LoRa Module Pin: DIO1 -> nRF52 Pin: P0.10
+    LoRa Module Pin: RESET -> nRF52 Pin: P0.09
 
 ## installation Meshtastic
 
