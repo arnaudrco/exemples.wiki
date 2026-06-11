@@ -32,6 +32,15 @@ LoRa Module Pin: DIO1 -> nRF52 Pin: P0.10
 
 LoRa Module Pin: RESET -> nRF52 Pin: P0.09
 
+## installation Meshtastic
+
+    Visit the Meshtastic web flasher
+    Select "NRF52 Pro-micro DIY variant" from the list
+    Download the UF2 file
+    Put your node in DFU mode again
+    Drag and drop the downloaded UF2 file onto the drive
+    Wait for the device to restart (this may take a minute or two)
+
 # [serveur de messagerie](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband#serveur-de-messagerie-avec-raspberry-z%C3%A9ro)
 
 Comment réaliser une "antenne" déportée ? Il faut stocker des messages lorsque 2 appareils ne peuvent pas communiquer en même temps ; un serveur est idéal : il stocke les messages et sert de relai pour les envoyer lorsqu'un chemin est trouvé dans le réseau.
