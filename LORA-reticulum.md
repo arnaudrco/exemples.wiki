@@ -34,6 +34,9 @@ echange entre 2 montages XIAO et HELTEC
 
 installation avec rnodeconf
 
+    rnodeconf --autoinstall --baud-flash 115200
+
+
 <img width="629" height="211" alt="image" src="https://github.com/user-attachments/assets/aa534647-e09b-4f14-9d00-813e6471c313" />
 
 XIAO est present sur /dev/ttyACM0
