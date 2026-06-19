@@ -6,7 +6,9 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 
 Comment réparer une station météo en panne à cause du [fabricant](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#ne-jetez-pas-votre-station-m%C3%A9t%C3%A9o) ? 
 
-<img width="338" height="518" alt="image" src="https://github.com/user-attachments/assets/61257191-6ccf-458f-89ea-ca0c94280a87" />
+<img width="389" height="429" alt="image" src="https://github.com/user-attachments/assets/622866dc-c4ef-47d5-9bcf-c571eebd874b" />
+
+Le protocole de communication TX29 
 
 http://fredboboss.free.fr/articles/tx29.php/
 
