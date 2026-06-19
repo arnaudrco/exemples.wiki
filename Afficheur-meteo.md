@@ -2,9 +2,11 @@
 
 les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un programme de test est bien pratique ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt sur des "bancs de test" : un montage simple avec un programme en [Python](https://github.com/arnaudrco/CROUS-micro-python/wiki#affichage-sur-%C3%A9cran-oled-pour-esp32) ou des exemples déjà préparés en C :
 
-# capteur météo
+# Prévision météo
 
 Comment réparer une station météo en panne à cause du [fabricant](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#ne-jetez-pas-votre-station-m%C3%A9t%C3%A9o) ? 
+
+## capteur météo
 
 <img width="389" height="429" alt="image" src="https://github.com/user-attachments/assets/622866dc-c4ef-47d5-9bcf-c571eebd874b" />
 
