@@ -26,8 +26,7 @@ Calcul CRC
 
     #define CRC_POLY 0x31
     uint8_t crc = 0; /* global variable, holds the CRC */
-
-void compute_crc(uint8_t b)
+    void compute_crc(uint8_t b)
 {
     uint8_t do_xor;
     uint8_t reg;
