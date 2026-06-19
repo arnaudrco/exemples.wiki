@@ -4,6 +4,10 @@ Ne faites plus d'études. Vraiment ? Thierry ( Verrières ) , est content de ne 
 
 Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même ici pour un escape game dans un mariage ! Lire [Bien‐être-sobriété-frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)  
 
+# Souveraineté numérique
+
+"A la veille de l’ouverture de VivaTech, le Premier ministre a annoncé 655 millions d’euros supplémentaires pour l’IA dans le cadre de France 2030. Derrière cette enveloppe destinée à soutenir les infrastructures, les entreprises et la recherche, le gouvernement assume désormais une préoccupation centrale : réduire la dépendance aux technologies américaines après s’être fait “couper le robinet” d’accès aux modèles d’Anthropic par la Maison Blanche."
+
 # Test de performance
 
 [Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
