@@ -11,7 +11,7 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 Souce : https://www.usine-digitale.fr/intelligence-artificielle/souverainete-numerique-alors-quanthropic-a-coupe-le-robinet-claude-fable-la-france-debloque-655-millions-deuros-pour-assurer-son-autonomie-dans-lintelligence-artificielle.YNUUJ7YGVBA23G3OTI5TH6GGZQ.html
 
-Pierre Haski 
+Pierre Haski a propos d'Anthropic ( Obs juin 2026 )
 
 <img width="110" height="151" alt="image" src="https://github.com/user-attachments/assets/7f144bd7-80b7-4c8c-bf4d-d81598124db2" />
 
