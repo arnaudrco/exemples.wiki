@@ -6,7 +6,7 @@ Amusez vous à automatiser votre maison ! Il est possible d'acheter une installa
 
 Ne jeter pas vos vieux Nabaztag. Depuis que le projet a été arreté, ils ne fonctionnent plus.  "Lancé sur le marché en juin 2005 et sorti dans une version plus moderne (Nabaztag : tag) en 2006, le Nabaztag est l’aïeul des objets connectés et des haut-parleurs intelligents. Il clignote, remue des oreilles et diffuse les informations sélectionnées par les utilisateurs lorsqu’il est connecté au Wi-fi." Comprendre les objets connectés permet d'être pied et poing lié à un industriel et de réparer 
 
-<img width="818" height="760" alt="image" src="https://github.com/user-attachments/assets/5b5ced77-220a-404d-bd80-68960329c79d" />
+<img width="466" height="457" alt="image" src="https://github.com/user-attachments/assets/ffc68af9-a616-44f8-9eaf-008eaf7d4b12" />
 
 https://papacitoyen.reves-connectes.com/blog/2023/01/20/nabaztag-reborn-redemarrez-votre-objet-communiquant/
 
