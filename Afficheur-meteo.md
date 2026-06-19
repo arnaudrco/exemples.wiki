@@ -19,13 +19,13 @@ Le protocole de communication TX29
 
 http://fredboboss.free.fr/articles/tx29.php/
 
-/*
- Bit by bit on the fly CRC computation for :
-   CRC-8 = 0x31 / x8 + x5 + x4 + 1
-*/
+Calcul CRC
 
-#define CRC_POLY 0x31
-uint8_t crc = 0; /* global variable, holds the CRC */
+   CRC-8 = 0x31 / x8 + x5 + x4 + 1
+
+
+    #define CRC_POLY 0x31
+    uint8_t crc = 0; /* global variable, holds the CRC */
 
 void compute_crc(uint8_t b)
 {
