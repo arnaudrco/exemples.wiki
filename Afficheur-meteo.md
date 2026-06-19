@@ -10,6 +10,12 @@ Comment réparer une station météo en panne à cause du [fabricant](https://gi
 
 http://fredboboss.free.fr/articles/tx29.php/
 
+## la station
+
+<img width="346" height="260" alt="image" src="https://github.com/user-attachments/assets/73d9d11b-ea9f-4508-ae00-0d7cbd4d4480" />
+
+https://www.linux-magazine.com/Online/Features/Reading-Weather-Data-with-Software-Defined-Radio
+
 # affichage météo simple
 
 Comment creer un écran d'affichage ? j'utilise l'information météo des aéroports
