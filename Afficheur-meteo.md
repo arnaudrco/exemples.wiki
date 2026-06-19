@@ -4,10 +4,11 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 
 # capteur météo
 
-Comment réparer ? Sur le site de google : Les stations « Star Météo » de La Crosse Technology n’afficheront plus jamais les prévisions de de Météo-France, a confirmé le 1er juin 2026 l’entreprise américaine. Les particuliers lésés n’ont plus qu’à se tourner vers un nouvel appareil… à leurs propres frais
+Comment réparer une station météo en panne à cause du [fabricant](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#ne-jetez-pas-votre-station-m%C3%A9t%C3%A9o) ? 
 
 <img width="338" height="518" alt="image" src="https://github.com/user-attachments/assets/61257191-6ccf-458f-89ea-ca0c94280a87" />
 
+http://fredboboss.free.fr/articles/tx29.php/
 
 # affichage météo simple
 
