@@ -8,6 +8,8 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 "A la veille de l’ouverture de VivaTech, le Premier ministre a annoncé 655 millions d’euros supplémentaires pour l’IA dans le cadre de France 2030. Derrière cette enveloppe destinée à soutenir les infrastructures, les entreprises et la recherche, le gouvernement assume désormais une préoccupation centrale : réduire la dépendance aux technologies américaines après s’être fait “couper le robinet” d’accès aux modèles d’Anthropic par la Maison Blanche."
 
+Souce : https://www.usine-digitale.fr/intelligence-artificielle/souverainete-numerique-alors-quanthropic-a-coupe-le-robinet-claude-fable-la-france-debloque-655-millions-deuros-pour-assurer-son-autonomie-dans-lintelligence-artificielle.YNUUJ7YGVBA23G3OTI5TH6GGZQ.html
+
 # Test de performance
 
 [Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
