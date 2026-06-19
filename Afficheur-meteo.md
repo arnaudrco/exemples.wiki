@@ -37,8 +37,7 @@ Calcul CRC
     {
         reg ^= CRC_POLY;
     }
-    crc = reg;
-}
+    crc = reg;}
 
 
 
