@@ -10,6 +10,11 @@ Comment réparer une station météo en panne à cause du [fabricant](https://gi
 
 <img width="389" height="429" alt="image" src="https://github.com/user-attachments/assets/622866dc-c4ef-47d5-9bcf-c571eebd874b" />
 
+
+## Communication
+
+<img width="803" height="341" alt="image" src="https://github.com/user-attachments/assets/4ed28fd6-150a-4983-8bdb-693b7ddc06db" />
+
 Le protocole de communication TX29 
 
 http://fredboboss.free.fr/articles/tx29.php/
