@@ -2,6 +2,12 @@
 
 les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un programme de test est bien pratique ; lorsque c'est possible, un montage sans soudure sur une plaque : je branche et je teste aussitôt sur des "bancs de test" : un montage simple avec un programme en [Python](https://github.com/arnaudrco/CROUS-micro-python/wiki#affichage-sur-%C3%A9cran-oled-pour-esp32) ou des exemples déjà préparés en C :
 
+# capteur météo
+
+Comment réparer ? Sur le site de google : Les stations « Star Météo » de La Crosse Technology n’afficheront plus jamais les prévisions de de Météo-France, a confirmé le 1er juin 2026 l’entreprise américaine. Les particuliers lésés n’ont plus qu’à se tourner vers un nouvel appareil… à leurs propres frais
+
+<img width="338" height="518" alt="image" src="https://github.com/user-attachments/assets/61257191-6ccf-458f-89ea-ca0c94280a87" />
+
 
 # affichage météo simple
 
