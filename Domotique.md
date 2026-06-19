@@ -2,6 +2,14 @@
 
 Amusez vous à automatiser votre maison ! Il est possible d'acheter une installation de domotique toute faite ; le plus amusant est de la construire pas à pas et à très peu de frais avec des logiciels libres et un peu de matériel ; il est même possible de récupérer du matériel d'occasion pour faire un serveur ; en procédant de façon progressive nous allons voir notre installation s'agrandir rapidement, nous comprendrons les mécanismes en jeu : nous allons créer des **objets connectés** qui seront intégrés dans un **réseau de communication** et jouer avec les **automatismes** des échanges de messages, de visualisation ou de commandes des appareils !
 
+# Lapin connecté
+
+Ne jeter pas vos vieux Nabaztag. Depuis que le projet a été arreté, ils ne fonctionnent plus.  "Lancé sur le marché en juin 2005 et sorti dans une version plus moderne (Nabaztag : tag) en 2006, le Nabaztag est l’aïeul des objets connectés et des haut-parleurs intelligents. Il clignote, remue des oreilles et diffuse les informations sélectionnées par les utilisateurs lorsqu’il est connecté au Wi-fi." Comprendre les objets connectés permet d'être pied et poing lié à un industriel et de réparer 
+
+<img width="818" height="760" alt="image" src="https://github.com/user-attachments/assets/5b5ced77-220a-404d-bd80-68960329c79d" />
+
+https://papacitoyen.reves-connectes.com/blog/2023/01/20/nabaztag-reborn-redemarrez-votre-objet-communiquant/
+
 # [Objets-connectés météo](https://github.com/anumby-source/jouets/wiki/Objets-connect%C3%A9s-m%C3%A9t%C3%A9o)
 # [lampe-connectée-LED-multicolore](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
 
