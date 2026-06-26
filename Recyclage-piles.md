@@ -2,6 +2,14 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# REGENPILE programmable
+
+Fred propose d'utiliser un micro circuit économique stm8s003
+
+<img width="466" height="337" alt="image" src="https://github.com/user-attachments/assets/81e27bee-fe81-41f5-8e13-d7c6c86c9db8" />
+
+CODE
+
 # [Chargeur à impulsion](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
 
 Jeter les piles ? J'ai cherché à remplacer les piles jetables par des piles rechargeables ; mais c'est possible de régénérer des piles de 5 à 10 fois si la tension n'est pas trop faible et le module calcule meme l'état de la pile avec une estimation de sa résistance interne tout seul. 
