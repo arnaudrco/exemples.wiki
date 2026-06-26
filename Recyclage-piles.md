@@ -8,7 +8,11 @@ Fred propose d'utiliser un micro circuit économique stm8s003
 
 <img width="466" height="337" alt="image" src="https://github.com/user-attachments/assets/81e27bee-fe81-41f5-8e13-d7c6c86c9db8" />
 
-CODE
+Cela fait beaucoup de fils pour simplement avoir un voltmètre
+
+<img width="544" height="717" alt="image" src="https://github.com/user-attachments/assets/2795b89d-a945-49f9-9398-211be401774d" />
+
+[CODE](https://github.com/arnaudrco/exemples/blob/main/Regen-pile/voltmetre.cpp)
 
 # [Chargeur à impulsion](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
 
