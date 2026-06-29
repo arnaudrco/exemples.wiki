@@ -6,6 +6,14 @@ les afficheurs ne sont pas toujours fiables ; un module arduino ou esp avec un p
 
 Comment réparer une station météo en panne à cause du [fabricant](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#ne-jetez-pas-votre-station-m%C3%A9t%C3%A9o) ? 
 
+## recevoir le signal 
+
+    sudo rtl_433 -R 32 -f 868300000
+
+<img width="898" height="592" alt="image" src="https://github.com/user-attachments/assets/403fa5e8-e457-4d24-934a-3ca8d2057572" />
+
+https://github.com/merbanan/rtl_433
+
 ## capteur météo
 
 <img width="389" height="429" alt="image" src="https://github.com/user-attachments/assets/622866dc-c4ef-47d5-9bcf-c571eebd874b" />
