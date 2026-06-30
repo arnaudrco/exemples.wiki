@@ -8,9 +8,11 @@ Comment réparer une station météo en panne à cause du [fabricant](https://gi
 
 ## recevoir le signal 
 
+Pour comprendre le fonctionnement, l'utilitaire  "rtl_433" est particulièrment efficace ; il fonctionne sur 433 MHz mais aussi 868 MHz 
+
     sudo rtl_433 -R 32 -f 868300000
 
-<img width="898" height="592" alt="image" src="https://github.com/user-attachments/assets/403fa5e8-e457-4d24-934a-3ca8d2057572" />
+<img width="871" height="574" alt="image" src="https://github.com/user-attachments/assets/fe247995-921e-44be-8ced-1ca4190a84ad" />
 
 https://github.com/merbanan/rtl_433
 
