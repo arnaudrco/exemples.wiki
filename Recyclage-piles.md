@@ -4,11 +4,11 @@
 
 # REGENPILE programmable
 
-Fred propose d'utiliser un micro circuit économique stm8s003
+En cours. Un module programmable permet de créer une animation lumineuse avec des voyants en plus de l'afficheur. Fred propose d'utiliser un micro circuit économique stm8s003 : quelques dizaines de centimes
 
 <img width="466" height="337" alt="image" src="https://github.com/user-attachments/assets/81e27bee-fe81-41f5-8e13-d7c6c86c9db8" />
 
-Cela fait beaucoup de fils pour simplement avoir un voltmètre
+Pour l'instant seule la fontion voltage est testée. Cela fait beaucoup de fils pour simplement avoir un voltmètre. Et il marche !
 
 <img width="544" height="717" alt="image" src="https://github.com/user-attachments/assets/2795b89d-a945-49f9-9398-211be401774d" />
 
