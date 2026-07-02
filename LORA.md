@@ -11,7 +11,7 @@ Laura, j’aurai tant à apprendre de toi
 Tous ces mots tendres qu’on sait
 Moi je ne les sais pas
 
-Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la chance d'avoir un bon réseau fibré
+Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la chance d'avoir un bon réseau fibré et maintenant nous préparons une couverture avec LORA pour la vallée de l'Yvette et plus !
 
 
 | NIVEAU | commentaire |
