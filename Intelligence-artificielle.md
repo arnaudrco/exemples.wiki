@@ -4,6 +4,12 @@ Ne faites plus d'études. Vraiment ? Thierry ( Verrières ) , est content de ne 
 
 Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même ici pour un escape game dans un mariage ! Lire [Bien‐être-sobriété-frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)  
 
+# IA presentée à la journée des associations 2026
+
+<img width="891" height="493" alt="image" src="https://github.com/user-attachments/assets/793fc932-b0b5-4ecf-9391-20df2b3efcfe" />
+
+Projet préparé par Chris 
+
 # Souveraineté numérique
 
 
