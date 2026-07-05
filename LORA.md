@@ -33,9 +33,7 @@ il exsite des boitiers commerciaux
 
 ou faire son boitier avec une imprimante 3D 
 
-
-<img width="1059" height="639" alt="image" src="https://github.com/user-attachments/assets/6b6234d5-641d-4996-ba6e-959322722312" />
-
+<img width="596" height="433" alt="image" src="https://github.com/user-attachments/assets/9a3d183f-16b6-4bf5-a839-663f97d754cb" />
 
 https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules
 
