@@ -29,11 +29,13 @@ Article https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
 il exsite des boitiers commerciaux
 
-<img width="1059" height="639" alt="image" src="https://github.com/user-attachments/assets/6b6234d5-641d-4996-ba6e-959322722312" />
+<img width="251" height="224" alt="image" src="https://github.com/user-attachments/assets/bf8221aa-2ca3-4f52-bf98-b68924fc850e" />
 
 ou faire son boitier avec une imprimante 3D 
 
-<img width="251" height="224" alt="image" src="https://github.com/user-attachments/assets/bf8221aa-2ca3-4f52-bf98-b68924fc850e" />
+
+<img width="1059" height="639" alt="image" src="https://github.com/user-attachments/assets/6b6234d5-641d-4996-ba6e-959322722312" />
+
 
 https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules
 
