@@ -156,9 +156,9 @@ J'ai ici une version pico ; la puce SX1262 a une fonction "busy" et une gestion 
 Comprendre les composants
 * [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
 * [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
-[NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
-[SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
-[LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
-
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
+* [LLCC68](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-LLCC68)
 
 
