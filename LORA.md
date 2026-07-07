@@ -16,7 +16,7 @@ Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la 
 
 | NIVEAU | commentaire |
 | --- | --- |
-| LORA | couche "radio" indispensable ; essais à faire en 868 et 433 MHz avec 4 modes de communication  |
+| LORA pur| couche "radio" indispensable ; essais à faire en 868 et 433 MHz avec 4 modes de communication  |
 | MESH | produits mondialement reconnus,  pas de recherche associée : il faut rester sur les réglages |
 | RETICULUM | complexe, repose sur 1 inventeur principalement, multibande, prometteur |
 | FRUGAL | Pi maitrisé grace à Jean Pierre ; nrf52480 prometteur |
