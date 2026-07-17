@@ -27,6 +27,11 @@ Article https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
 # [Construire](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules) LORA
 
+voici notre module à moins de 10 euros ; la consommation est extrêmement réduite avec le nrf52840 ; le circuit coûte moins de 50 cts 
+
+<img width="550" height="399" alt="image" src="https://github.com/user-attachments/assets/a0609ec0-c85d-49b2-89cd-c55de6600b83" />
+
+
 il exsite des boitiers commerciaux
 
 <img width="251" height="224" alt="image" src="https://github.com/user-attachments/assets/bf8221aa-2ca3-4f52-bf98-b68924fc850e" />
