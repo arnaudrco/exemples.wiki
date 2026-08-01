@@ -386,12 +386,6 @@ https://valentin-saugnier.fr/article/bidouille/scanner-wifi-aprs-lora-ttgo-esp32
 
 # références
 
-
-pour la propagation de LORA excellent document
-
-<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
-
-
 https://lora.readthedocs.io/en/latest/
 
 ##  LORA et LibreMesh
