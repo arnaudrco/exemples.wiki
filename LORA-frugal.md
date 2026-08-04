@@ -2,9 +2,15 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+Comment consommer peu ? Tout est à regarder ! Pour réaliser un circuit à faible consommation tous les composants sont importants. Un module LORA consomme 4 à 10 mA. Un module esp32 dépasse 100 mA. Les afficheurs aussi sont gourmands s'ils restent allumés… J'ai aussi regardé les processeurs nrf52480 à 64MHz
+
+
+
 # [serveur de messagerie](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband#serveur-de-messagerie-avec-raspberry-z%C3%A9ro)
 
-Comment réaliser une "antenne" déportée ? Il faut stocker des messages lorsque 2 appareils ne peuvent pas communiquer en même temps ; un serveur est idéal : il stocke les messages et sert de relai pour les envoyer lorsqu'un chemin est trouvé dans le réseau.
+Comment réaliser un système "off line" pour stocker les messages ? Le téléphone équipé de LORA peut emettre un message à un correspondant absent, puis lui même eteindre son téléphone ; merci à Jean Pierre qui a réalisé cet exploit avec le nouveau projet "reticulum".
+
+Il faut stocker des messages lorsque 2 appareils ne peuvent pas communiquer en même temps ; un serveur est idéal : il stocke les messages et sert de relai pour les envoyer lorsqu'un chemin est trouvé dans le réseau.
 
 <img width="537" height="301" alt="image" src="https://github.com/user-attachments/assets/eb0a2280-4e51-4acb-a779-d9820c622960" />
 
