@@ -8,7 +8,7 @@ Comment consommer peu ? Tout est à regarder ! Pour réaliser un circuit à faib
 
 # [serveur de messagerie](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband#serveur-de-messagerie-avec-raspberry-z%C3%A9ro)
 
-Comment réaliser un système "off line" pour stocker les messages ? Le téléphone équipé de LORA peut emettre un message à un correspondant absent, puis lui même eteindre son téléphone ; merci à Jean Pierre qui a réalisé cet exploit avec le nouveau projet "reticulum".
+Comment réaliser un système "off line" pour stocker les messages ? Le téléphone équipé de LORA peut emettre un message à un correspondant absent, puis lui même eteindre son téléphone ; merci à Jean Pierre qui a réalisé cet exploit avec le nouveau projet "[reticulum](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum)".
 
 Il faut stocker des messages lorsque 2 appareils ne peuvent pas communiquer en même temps ; un serveur est idéal : il stocke les messages et sert de relai pour les envoyer lorsqu'un chemin est trouvé dans le réseau.
 
