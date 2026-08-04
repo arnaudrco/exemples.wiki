@@ -167,7 +167,7 @@ le montage de mischianti a été simplifié : pas besoin de résistances "pullup
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
-## version avec écran et interface PC
+## version avec écran et version PC
 
 <img width="898" height="677" alt="image" src="https://github.com/user-attachments/assets/85841be1-73f6-4769-a336-90784f87b483" />
 
@@ -210,7 +210,7 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/lora.py)
 
 https://domoticx.net/docs/lora-communication-advanced/
 
-## avec un esp
+
 
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
