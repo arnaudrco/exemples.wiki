@@ -25,6 +25,8 @@ Savoir communiquer n'est pas facile ; LoRA aussi est française ; nous avons la 
 
 Article https://www.anumby.org/batir-avec-lora-un-nouvel-internet/
 
+https://www.anumby.org/realisation-dun-reseau-lora-frugal/
+
 # [Construire](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules) LORA
 
 voici notre module à moins de 10 euros ; la consommation est extrêmement réduite avec le nrf52840 ; le circuit imprimé PCB coûte moins de 50 cts 
