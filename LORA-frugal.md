@@ -172,3 +172,20 @@ Je ne trouve pas l'équivalent dans le commerce. Les circuits LLCC68, SI446X, TI
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 1. [Mode d'emploi pour ajouter des animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 1. [Mode d'emploi pour utiliser le processeur ULP](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-sur-le-coeur-faible-consommation-ULP-d'un-esp32)
+
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA)
+
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
+
+Aller plus loin sur le site CROUS
+
+* [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
+* [LLCC68](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-LLCC68)
