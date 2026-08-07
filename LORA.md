@@ -214,15 +214,16 @@ https://domoticx.net/docs/lora-communication-advanced/
 
 
 
-LORA
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA)
+
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
 * [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
 * [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
 * [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
 
-Comprendre les composants
+Aller plus loin sur le site CROUS
+
 * [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
-* [propagation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Propagation)
 * [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
 * [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
 * [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
