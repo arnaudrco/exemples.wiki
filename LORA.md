@@ -213,6 +213,7 @@ https://domoticx.net/docs/lora-communication-advanced/
 
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
 * [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [MESHSCORE](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore)
 * [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
 * [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
 
