@@ -155,6 +155,7 @@ J'ai ici une version pico ; la puce SX1262 a une fonction "busy" et une gestion 
 
 Aller plus loin sur le site CROUS
 
+* [Meshcore](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore)
 * [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
 * [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
 * [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
