@@ -110,7 +110,7 @@ Comment trouver son chemin dans le réseau ? il existe des logiciels comme mesht
 
 https://meshtastic.org/docs/overview/mesh-algo/#direct-messages-using-next-hop-routing
 
-### meshcore
+### meshtastic versus [meshcore](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore)
 
 <img width="1163" height="420" alt="image" src="https://github.com/user-attachments/assets/29413b1b-5298-4390-ae84-19c5262602b3" />
 
