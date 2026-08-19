@@ -147,6 +147,7 @@ J'ai ici une version pico ; la puce SX1262 a une fonction "busy" et une gestion 
      https://client.meshtastic.org/nodes
 
 <img width="1265" height="648" alt="image" src="https://github.com/user-attachments/assets/9fd93fbb-9ff3-44b0-9b8d-319062b003c0" />
+
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA)
 
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
