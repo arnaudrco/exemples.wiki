@@ -49,10 +49,6 @@ un réseau LORA utilitaire, pédagogique, technologique
 
 Kit Lora avec réponduer qui envoie "bonjour anumby" toutes les secondes
 
-Laurent, un bénévole d'Orsay a lancé un projet éducatif pour les élèves de MONDETOUR en 433 MHz autour de ruches : nous avons déjà un jeu de 3 ou 4 répondeurs 
-
-<img width="331" height="265" alt="image" src="https://github.com/user-attachments/assets/5d2ef612-390c-46b8-8dff-585df4e1ccd2" />
-
 Avec le téléphone de Fred et un poste fixe : une démo MESH avec un poste fixe ( LORA PICO ou T114 )
 
 Avec un ancien téléphone sans carte SIM : une démo RETICULUM avec un poste fixe ( HELTEC ou ce que l'on veut)
@@ -63,6 +59,8 @@ matériels pour rentrée 2026
 
     jeu de 2 LR30
     commande groupée de RASPBERRY ( avec réduction KUBII )
+
+* [applications](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique)
 
 # Balise en Python
 
@@ -219,7 +217,7 @@ https://domoticx.net/docs/lora-communication-advanced/
 * [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
 
 Aller plus loin sur le site CROUS
-
+* [applications](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique)
 * [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
 * [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
 * [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
