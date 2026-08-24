@@ -4,7 +4,7 @@ Commencer une installation complète de [Domotique](https://github.com/arnaudrco
 
 # avec Tasmota
 
-installer TASMOTA sur un esp32 
+Après plusieurs années de bons services, voici la mise à jour de la page wiki avec la mise à jour de Nicolas B ;  pour faire simple, je commence par la nouvelle version de TASMOTA : pour installer TASMOTA sur un esp
 
     https://tasmota.github.io/install/
 
@@ -43,6 +43,8 @@ ref https://github.com/hallard/WeMos-TIC
 
 # capteur esp avec LINKY en mode "standard"
 
+NB L'ancienne version de l'excellent site de Charles Hallard est obsolète mais utile pour comprendre le fonctionnement
+
 https://github.com/arnaudrco/exemples/wiki/Router-solaire
 
 Le LINKY est à mettre en mode [standard](https://github.com/arnaudrco/exemples/wiki/Router-solaire#passage-du-mode-historique-au-mode-standard) ; j'ai ajouté un opto-coupleur ; à lire sur [Routeur Solaire](https://github.com/arnaudrco/exemples/wiki/Router-solaire)
@@ -65,7 +67,7 @@ En réglant un mode particulier des broches esp (PULLUP) la résistance de 20 Ko
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/bc5ce4f6-f2c8-48a6-8ebc-3e888e22f2dc)
 
-Il faut modifier le code mais j'aime bien avoir une indication de fonctionnement de la liaison wifi : je fais clignoter la LED qui est présente sur mon esp ( broche 2 ou 22 suivant le modèle LED_BUILTIN ) ; très pratique d'avoir un bip toutes les 2 secondes lors de la transmission des données lorsque le wifi est connecté.
+Je dois modifier le code mais j'aime bien avoir une indication de fonctionnement de la liaison wifi : je fais clignoter la LED qui est présente sur mon esp ( broche 2 ou 22 suivant le modèle LED_BUILTIN ) ; très pratique d'avoir un bip toutes les 2 secondes lors de la transmission des données lorsque le wifi est connecté.
 
 # Capteur esp Tasmota en mode "historique"
 
