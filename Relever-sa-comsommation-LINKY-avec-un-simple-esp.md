@@ -10,7 +10,11 @@ installer TASMOTA sur un esp32
 
 <img width="595" height="560" alt="image" src="https://github.com/user-attachments/assets/9682ebb9-344c-4641-8084-7d2bd95987e8" />
 
-[LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
+Faire la mise à jour Charles 
+
+Sélectionner la broche RX
+
+Voir aussi [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
 
 # capteur esp avec LINKY en mode "standard"
 
