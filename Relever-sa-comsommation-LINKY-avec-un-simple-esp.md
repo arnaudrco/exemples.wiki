@@ -20,6 +20,9 @@ Faire la mise à jour Charles B
 
 Sélectionner la broche RX
 
+<img width="374" height="291" alt="image" src="https://github.com/user-attachments/assets/c7dd93cb-a951-44aa-a7bb-2f09b9fe6cfe" />
+
+
 Voir aussi [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
 
 # capteur esp avec LINKY en mode "standard"
