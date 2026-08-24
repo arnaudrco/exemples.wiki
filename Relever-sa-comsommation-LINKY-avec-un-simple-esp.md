@@ -10,6 +10,10 @@ installer TASMOTA sur un esp32
 
 <img width="595" height="560" alt="image" src="https://github.com/user-attachments/assets/9682ebb9-344c-4641-8084-7d2bd95987e8" />
 
+Installer le wifi
+
+<img width="507" height="338" alt="image" src="https://github.com/user-attachments/assets/b06f4182-1d45-4dab-96ae-39ea49bb68f1" />
+
 Faire la mise à jour Charles 
 
 Sélectionner la broche RX
