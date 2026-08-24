@@ -31,6 +31,11 @@ prendre teleinfo
 
 <img width="308" height="168" alt="image" src="https://github.com/user-attachments/assets/e786499b-e2f4-4f48-ba7d-31a1e9591f0b" />
 
+tasmota affiche aucune donnée tant que le signal LINKY n'est pas connecté
+
+<img width="359" height="276" alt="image" src="https://github.com/user-attachments/assets/130e4713-fe3e-4dd6-84e7-a67b51d1cd1c" />
+
+
 Voir aussi [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
 
 # capteur esp avec LINKY en mode "standard"
