@@ -2,6 +2,16 @@
 
 Commencer une installation complète de [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) n'est pas facile. J'ai réalisé un appareil de mesure autonome pour regarder travailler le Linky et relever les informations ; il n'y a pas de logiciel à développer : je paramètre une version de TASMOTA bien pratique et la sonde opto-coupleur a été simplifiée au maximum
 
+# avec Tasmota
+
+installer TASMOTA sur un esp32 
+
+    https://tasmota.github.io/install/
+
+<img width="595" height="560" alt="image" src="https://github.com/user-attachments/assets/9682ebb9-344c-4641-8084-7d2bd95987e8" />
+
+[LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
+
 # capteur esp avec LINKY en mode "standard"
 
 https://github.com/arnaudrco/exemples/wiki/Router-solaire
