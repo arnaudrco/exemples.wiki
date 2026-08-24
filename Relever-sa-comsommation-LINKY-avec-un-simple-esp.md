@@ -20,6 +20,9 @@ Faire la mise à jour Nicolas B
 
 choisir le mode "standard" ou "historique"
 
+<img width="385" height="281" alt="image" src="https://github.com/user-attachments/assets/4204846d-f4bd-404e-a31c-28205f15b114" />
+
+
 Sélectionner la broche RX
 
 <img width="374" height="291" alt="image" src="https://github.com/user-attachments/assets/c7dd93cb-a951-44aa-a7bb-2f09b9fe6cfe" />
