@@ -4,6 +4,8 @@ Commencer une installation complète de [Domotique](https://github.com/arnaudrco
 
 # avec Tasmota
 
+<img width="479" height="265" alt="image" src="https://github.com/user-attachments/assets/f8a382ef-3e08-4516-936a-2a59074fff8f" />
+
 Après plusieurs années de bons services, voici la mise à jour de la page wiki avec la mise à jour de Nicolas B ;  pour faire simple, je commence par la nouvelle version de TASMOTA : pour installer TASMOTA sur un esp
 
     https://tasmota.github.io/install/
