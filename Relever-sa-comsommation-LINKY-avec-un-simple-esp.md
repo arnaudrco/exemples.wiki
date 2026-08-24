@@ -35,8 +35,11 @@ tasmota affiche aucune donnée tant que le signal LINKY n'est pas connecté
 
 <img width="359" height="276" alt="image" src="https://github.com/user-attachments/assets/130e4713-fe3e-4dd6-84e7-a67b51d1cd1c" />
 
-
 Voir aussi [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
+
+<img width="496" height="164" alt="image" src="https://github.com/user-attachments/assets/b57bee05-1b3b-4d75-b34f-ba917f1070c7" />
+
+ref https://github.com/hallard/WeMos-TIC
 
 # capteur esp avec LINKY en mode "standard"
 
