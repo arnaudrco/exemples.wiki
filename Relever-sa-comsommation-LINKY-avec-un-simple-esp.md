@@ -14,9 +14,11 @@ Installer le wifi
 
 <img width="507" height="338" alt="image" src="https://github.com/user-attachments/assets/b06f4182-1d45-4dab-96ae-39ea49bb68f1" />
 
-Faire la mise à jour Charles B
+Faire la mise à jour Nicolas B
 
 <img width="393" height="369" alt="image" src="https://github.com/user-attachments/assets/64ff664f-d191-49fb-aecd-376099ee19e3" />
+
+choisir le mode "standard" ou "historique"
 
 Sélectionner la broche RX
 
