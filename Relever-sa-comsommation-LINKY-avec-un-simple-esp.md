@@ -27,6 +27,9 @@ Sélectionner la broche RX
 
 <img width="374" height="291" alt="image" src="https://github.com/user-attachments/assets/c7dd93cb-a951-44aa-a7bb-2f09b9fe6cfe" />
 
+prendre teleinfo
+
+<img width="308" height="168" alt="image" src="https://github.com/user-attachments/assets/e786499b-e2f4-4f48-ba7d-31a1e9591f0b" />
 
 Voir aussi [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
 
