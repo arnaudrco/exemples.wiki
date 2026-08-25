@@ -2,8 +2,11 @@
 
 # Nouvelles applications européennes
 
-<img width="581" height="198" alt="image" src="https://github.com/user-attachments/assets/e35a6cae-8189-4c92-9b4b-332c621cd8ee" />
+<img width="637" height="368" alt="image" src="https://github.com/user-attachments/assets/9813c867-c271-46aa-8a49-132380a81386" />
 
+Voici les conseils du site "lesnumeriques.com"
+
+<img width="581" height="198" alt="image" src="https://github.com/user-attachments/assets/e35a6cae-8189-4c92-9b4b-332c621cd8ee" />
 
 https://www.lesnumeriques.com/societe-numerique/adieu-google-chatgpt-et-whatsapp-nous-avons-remplace-leurs-applications-du-quotidien-par-des-equivalents-europeens-n260695.html
 
