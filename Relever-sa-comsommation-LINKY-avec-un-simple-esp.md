@@ -12,10 +12,6 @@ courbe automatiquement dessinée
 
 <img width="1104" height="775" alt="image" src="https://github.com/user-attachments/assets/8c922d78-1963-46d0-a542-fafc00f2546c" />
 
-Après plusieurs années de bons services, voici la mise à jour de la page wiki avec la mise à jour de Nicolas B ;  pour faire simple, je commence par la nouvelle version de TASMOTA
-
-<img width="479" height="265" alt="image" src="https://github.com/user-attachments/assets/f8a382ef-3e08-4516-936a-2a59074fff8f" />
-
 pour installer TASMOTA sur un micro contrôleur esp
 
     https://tasmota.github.io/install/
@@ -59,6 +55,10 @@ ref https://github.com/hallard/WeMos-TIC
 # capteur esp avec LINKY en mode "standard"
 
 NB L'ancienne version de l'excellent site de Charles Hallard est obsolète mais utile pour comprendre le fonctionnement
+
+Après plusieurs années de bons services, voici la mise à jour de la page wiki avec la mise à jour de Nicolas B ;  pour faire simple, je commence par la nouvelle version de TASMOTA
+
+<img width="479" height="265" alt="image" src="https://github.com/user-attachments/assets/f8a382ef-3e08-4516-936a-2a59074fff8f" />
 
 https://github.com/arnaudrco/exemples/wiki/Router-solaire
 
