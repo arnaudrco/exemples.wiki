@@ -51,6 +51,8 @@ ref https://github.com/hallard/WeMos-TIC
 
 <img width="222" height="247" alt="image" src="https://github.com/user-attachments/assets/71ec8cea-3c1c-453f-881d-f502a73e6aec" />
 
+    https://github.com/NicolasBernaerts/tasmota/raw/master/teleinfo/binary/tasmota32-teleinfo-denkyd4.bin
+
 
 # capteur esp avec LINKY en mode "standard"
 
