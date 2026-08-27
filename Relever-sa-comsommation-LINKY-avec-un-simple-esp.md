@@ -26,6 +26,10 @@ Faire la mise à jour Nicolas B
 
 <img width="393" height="369" alt="image" src="https://github.com/user-attachments/assets/64ff664f-d191-49fb-aecd-376099ee19e3" />
 
+Pour un esp32 , la mise à jour est sur le site de Nicolas ; merci les chercheurs de Grenoble !
+
+    https://github.com/NicolasBernaerts/tasmota/raw/master/teleinfo/binary/tasmota32-teleinfo-denkyd4.bin
+
 choisir le mode "standard" ou "historique"
 
 <img width="385" height="281" alt="image" src="https://github.com/user-attachments/assets/4204846d-f4bd-404e-a31c-28205f15b114" />
@@ -58,8 +62,6 @@ Le compteur LINKY est souvent éloigné ; j'ai refait mon installation linky ; u
 il est possible d'jouter un transistor pour avoir moins d'erreur de trame
 
 <img width="222" height="247" alt="image" src="https://github.com/user-attachments/assets/71ec8cea-3c1c-453f-881d-f502a73e6aec" />
-
-    https://github.com/NicolasBernaerts/tasmota/raw/master/teleinfo/binary/tasmota32-teleinfo-denkyd4.bin
 
 voir [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky)
 
