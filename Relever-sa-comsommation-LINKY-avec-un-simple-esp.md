@@ -59,9 +59,9 @@ Le compteur LINKY est souvent éloigné ; j'ai refait mon installation linky ; u
 
 <img width="620" height="454" alt="image" src="https://github.com/user-attachments/assets/fa225c67-e1d6-48be-a14f-2b8548cf3666" />
 
-il est possible d'ajouter un transistor pour avoir moins d'erreur de trame mais cela n'a pas été nécessaire même pour une distance de 50 m
+montage coté compteur 
 
-<img width="222" height="247" alt="image" src="https://github.com/user-attachments/assets/71ec8cea-3c1c-453f-881d-f502a73e6aec" />
+<img width="697" height="313" alt="image" src="https://github.com/user-attachments/assets/6e2cd8ab-96c6-434f-9b7f-594982434728" />
 
 le montage final : RX de teleinfo est réglé sur GPIO22 (flèche rouge ) ; la LED intégrée bleu clignote 
 
@@ -88,6 +88,10 @@ Le LINKY est à mettre en mode [standard](https://github.com/arnaudrco/exemples/
 Le montage comprend un opto coupleur relié à un esp 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/c3c95a88-de33-4352-b199-c8d4e94e9edf)
+
+il est possible d'ajouter un transistor pour avoir moins d'erreur de trame mais cela n'a pas été nécessaire même pour une distance de 50 m
+
+<img width="222" height="247" alt="image" src="https://github.com/user-attachments/assets/71ec8cea-3c1c-453f-881d-f502a73e6aec" />
 
 Enedis donne un relevé toutes les 30 minutes. Avec un esp, le relevé est toutes les 2 secondes et je visualise meme le fonctionnement ( créneaux tout ou rien de plus de 1000 W ) des radiateurs électriques. En vitesse lente 1200 bauds ( historique ) je n'ai pas besoin d'avoir un transistor [capteur-esp-tasmota-en-mode-historique](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp#capteur-esp-tasmota-en-mode-historique)
 
