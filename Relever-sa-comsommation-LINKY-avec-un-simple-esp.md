@@ -49,10 +49,21 @@ Voir aussi [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Link
 
 ref https://github.com/hallard/WeMos-TIC
 
+## compteur linky éloigné
+
+Le compteur LINKY est souvent éloigné ; j'ai refait mon installation linky ; un optocoupleur coté lINKY et avec un potentiomètre fois pour régler le niveau TIC coté esp !
+
+<img width="620" height="454" alt="image" src="https://github.com/user-attachments/assets/fa225c67-e1d6-48be-a14f-2b8548cf3666" />
+
+il est possible d'jouter un transistor pour avoir moins d'erreur de trame
+
 <img width="222" height="247" alt="image" src="https://github.com/user-attachments/assets/71ec8cea-3c1c-453f-881d-f502a73e6aec" />
 
     https://github.com/NicolasBernaerts/tasmota/raw/master/teleinfo/binary/tasmota32-teleinfo-denkyd4.bin
 
+voir [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky)
+
+ou avec un composant à 2€ [HC-12](https://github.com/arnaudrco/CROUS-micro-python/wiki/HC%E2%80%9012-port-s%C3%A9rie-distant)
 
 # capteur esp avec LINKY en mode "standard"
 
