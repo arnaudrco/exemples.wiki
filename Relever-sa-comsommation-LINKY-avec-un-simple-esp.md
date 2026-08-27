@@ -35,16 +35,14 @@ choisir le mode "standard" ou "historique"
 <img width="385" height="281" alt="image" src="https://github.com/user-attachments/assets/4204846d-f4bd-404e-a31c-28205f15b114" />
 
 
-Sélectionner la broche RX
-
-<img width="386" height="469" alt="image" src="https://github.com/user-attachments/assets/42984745-7567-4899-80c6-a0eaa6203579" />
+Tasmota demande (en rouge ) de sélectionner la broche Tele RX
 
 
 <img width="374" height="291" alt="image" src="https://github.com/user-attachments/assets/c7dd93cb-a951-44aa-a7bb-2f09b9fe6cfe" />
 
 prendre teleinfo dans le menu configuration
 
-<img width="308" height="168" alt="image" src="https://github.com/user-attachments/assets/e786499b-e2f4-4f48-ba7d-31a1e9591f0b" />
+<img width="386" height="469" alt="image" src="https://github.com/user-attachments/assets/42984745-7567-4899-80c6-a0eaa6203579" />
 
 tasmota affiche aucune donnée tant que le signal LINKY n'est pas connecté
 
