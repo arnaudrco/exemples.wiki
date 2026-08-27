@@ -48,15 +48,8 @@ tasmota affiche aucune donnée tant que le signal LINKY n'est pas connecté
 
 <img width="359" height="276" alt="image" src="https://github.com/user-attachments/assets/130e4713-fe3e-4dd6-84e7-a67b51d1cd1c" />
 
-Voir aussi [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky#couplage-esp32-avec-linky)
 
-<img width="496" height="164" alt="image" src="https://github.com/user-attachments/assets/b57bee05-1b3b-4d75-b34f-ba917f1070c7" />
-
-ref https://github.com/hallard/WeMos-TIC
-
-## compteur linky éloigné
-
-Le compteur LINKY est souvent éloigné ; j'ai refait mon installation linky ; un optocoupleur coté lINKY et avec un potentiomètre fois pour régler le niveau TIC coté esp ! Valeur 890 ohms avec 50 mètres de câble 
+Le compteur LINKY peut être éloigné ;  un optocoupleur coté lINKY et un potentiomètre pour régler le niveau TIC coté esp : Valeur 890 ohms avec 50 mètres de câble 
 
 <img width="620" height="454" alt="image" src="https://github.com/user-attachments/assets/fa225c67-e1d6-48be-a14f-2b8548cf3666" />
 
@@ -71,6 +64,8 @@ le montage final : RX de teleinfo est réglé sur GPIO22 (flèche rouge ) ; la L
 voir [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky)
 
 ou avec un composant à 2€ [HC-12](https://github.com/arnaudrco/CROUS-micro-python/wiki/HC%E2%80%9012-port-s%C3%A9rie-distant)
+
+ref https://github.com/hallard/WeMos-TIC
 
 # capteur esp avec LINKY en mode "standard"
 
