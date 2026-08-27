@@ -12,7 +12,7 @@ https://www.fnirsi.com/fr/pages/manuals-firmwares
 
 Liens
 
-[Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
+* [Oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 
-[Oscilloscope-pour-les-nuls](https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls)
+* [Oscilloscope-pour-les-nuls](https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls)
 
