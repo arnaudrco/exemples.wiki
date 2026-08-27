@@ -39,7 +39,7 @@ Sélectionner la broche RX
 
 <img width="374" height="291" alt="image" src="https://github.com/user-attachments/assets/c7dd93cb-a951-44aa-a7bb-2f09b9fe6cfe" />
 
-prendre teleinfo
+prendre teleinfo dans le menu configuration
 
 <img width="308" height="168" alt="image" src="https://github.com/user-attachments/assets/e786499b-e2f4-4f48-ba7d-31a1e9591f0b" />
 
