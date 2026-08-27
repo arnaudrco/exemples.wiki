@@ -63,10 +63,9 @@ il est possible d'ajouter un transistor pour avoir moins d'erreur de trame mais 
 
 <img width="222" height="247" alt="image" src="https://github.com/user-attachments/assets/71ec8cea-3c1c-453f-881d-f502a73e6aec" />
 
-le montage final : RX est réglé sur GPIO22 ; le LED intégrée bleu clignote 
+le montage final : RX de teleinfo est réglé sur GPIO22 (flèche rouge ) ; la LED intégrée bleu clignote 
 
-<img width="408" height="380" alt="image" src="https://github.com/user-attachments/assets/9a3508ae-ee22-40b6-b552-4d70a4d2bee9" />
-
+<img width="408" height="380" alt="image" src="https://github.com/user-attachments/assets/4ed4a2a9-5458-4c8c-8b55-e18a2d92114d" />
 
 voir [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky)
 
