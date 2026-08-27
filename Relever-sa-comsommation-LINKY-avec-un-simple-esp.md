@@ -57,6 +57,16 @@ montage coté esp après le cable de 50 m : RX de teleinfo est réglé sur GPIO2
 
 <img width="408" height="380" alt="image" src="https://github.com/user-attachments/assets/4ed4a2a9-5458-4c8c-8b55-e18a2d92114d" />
 
+pour ceux qui ont un oscilloscope,
+
+<img width="502" height="468" alt="image" src="https://github.com/user-attachments/assets/4bb17fd1-124c-4257-bf72-f49493634f3b" />
+
+a la fin d'une trame, le signal est continu 
+
+<img width="293" height="137" alt="image" src="https://github.com/user-attachments/assets/23eb4509-634f-4c98-8250-c4fc3c962863" />
+
+
+
 voir [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky)
 
 ou avec un composant à 2€ [HC-12](https://github.com/arnaudrco/CROUS-micro-python/wiki/HC%E2%80%9012-port-s%C3%A9rie-distant)
