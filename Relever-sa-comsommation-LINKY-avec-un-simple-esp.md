@@ -55,13 +55,18 @@ ref https://github.com/hallard/WeMos-TIC
 
 ## compteur linky éloigné
 
-Le compteur LINKY est souvent éloigné ; j'ai refait mon installation linky ; un optocoupleur coté lINKY et avec un potentiomètre fois pour régler le niveau TIC coté esp !
+Le compteur LINKY est souvent éloigné ; j'ai refait mon installation linky ; un optocoupleur coté lINKY et avec un potentiomètre fois pour régler le niveau TIC coté esp ! Valeur 890 ohms avec 50 mètres de câble 
 
 <img width="620" height="454" alt="image" src="https://github.com/user-attachments/assets/fa225c67-e1d6-48be-a14f-2b8548cf3666" />
 
-il est possible d'jouter un transistor pour avoir moins d'erreur de trame
+il est possible d'ajouter un transistor pour avoir moins d'erreur de trame mais cela n'a pas été nécessaire même pour une distance de 50 m
 
 <img width="222" height="247" alt="image" src="https://github.com/user-attachments/assets/71ec8cea-3c1c-453f-881d-f502a73e6aec" />
+
+le montage final : RX est réglé sur GPIO22 ; le LED intégrée bleu clignote 
+
+<img width="408" height="380" alt="image" src="https://github.com/user-attachments/assets/9a3508ae-ee22-40b6-b552-4d70a4d2bee9" />
+
 
 voir [LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Linky)
 
@@ -72,7 +77,7 @@ ou avec un composant à 2€ [HC-12](https://github.com/arnaudrco/CROUS-micro-py
 NB L'ancienne version de l'excellent site de Charles Hallard est obsolète mais utile pour comprendre le fonctionnement
 
 Après plusieurs années de bons services, voici la mise à jour de la page wiki avec la mise à jour de Nicolas B ;  pour faire simple, je commence par la nouvelle version de TASMOTA
-
+Capture d’écran du 2026-08-27 10-23-12
 <img width="479" height="265" alt="image" src="https://github.com/user-attachments/assets/f8a382ef-3e08-4516-936a-2a59074fff8f" />
 
 https://github.com/arnaudrco/exemples/wiki/Router-solaire
