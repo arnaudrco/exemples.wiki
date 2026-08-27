@@ -37,6 +37,9 @@ choisir le mode "standard" ou "historique"
 
 Sélectionner la broche RX
 
+<img width="386" height="469" alt="image" src="https://github.com/user-attachments/assets/42984745-7567-4899-80c6-a0eaa6203579" />
+
+
 <img width="374" height="291" alt="image" src="https://github.com/user-attachments/assets/c7dd93cb-a951-44aa-a7bb-2f09b9fe6cfe" />
 
 prendre teleinfo dans le menu configuration
