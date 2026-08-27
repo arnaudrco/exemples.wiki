@@ -49,15 +49,11 @@ tasmota affiche aucune donnée tant que le signal LINKY n'est pas connecté
 <img width="359" height="276" alt="image" src="https://github.com/user-attachments/assets/130e4713-fe3e-4dd6-84e7-a67b51d1cd1c" />
 
 
-Le compteur LINKY peut être éloigné ;  un optocoupleur coté lINKY et un potentiomètre pour régler le niveau TIC coté esp : Valeur 890 ohms avec 50 mètres de câble 
-
-<img width="620" height="454" alt="image" src="https://github.com/user-attachments/assets/fa225c67-e1d6-48be-a14f-2b8548cf3666" />
-
-montage coté compteur 
+Le compteur LINKY peut être éloigné ;  un optocoupleur coté lINKY et un potentiomètre pour régler le niveau TIC coté esp : Valeur 890 ohms avec 50 mètres de câble ; montage coté compteur 
 
 <img width="697" height="313" alt="image" src="https://github.com/user-attachments/assets/6e2cd8ab-96c6-434f-9b7f-594982434728" />
 
-le montage final : RX de teleinfo est réglé sur GPIO22 (flèche rouge ) ; la LED intégrée bleu clignote 
+montage coté esp après le cable de 50 m : RX de teleinfo est réglé sur GPIO22 (flèche rouge ) ; la LED intégrée bleu clignote lorsque les 2 fils ( bleu masse et rouge GPIO22 ) sont connectés
 
 <img width="408" height="380" alt="image" src="https://github.com/user-attachments/assets/4ed4a2a9-5458-4c8c-8b55-e18a2d92114d" />
 
