@@ -42,6 +42,11 @@ courbe automatiquement dessinée
 
 <img width="1104" height="775" alt="image" src="https://github.com/user-attachments/assets/8c922d78-1963-46d0-a542-fafc00f2546c" />
 
+pour une semaine ou 24H , les pics de consommation apparaissent aussitôt
+
+<img width="614" height="459" alt="image" src="https://github.com/user-attachments/assets/36c2abd0-398c-4e7a-9f19-363ca90351ad" />
+
+
 pour installer TASMOTA sur un micro contrôleur esp
 
     https://tasmota.github.io/install/
