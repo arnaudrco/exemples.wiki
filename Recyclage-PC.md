@@ -95,7 +95,7 @@ le PC est trop ancien ou la carte mère est abimée ; avec une carte mère avec 
 * kit 2 : avec processeur de serveur type XEON et mémoire DDR3 
 * kit 3 : avec processeur XEON et mémoire DDR4
 
-voir aussi :
+# Liens
 
 
 * [Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
