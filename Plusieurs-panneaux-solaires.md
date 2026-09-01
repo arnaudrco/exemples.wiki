@@ -6,12 +6,12 @@ Un chauffe eau élecrique est un gouffre en énergie ; il consomme même sans pr
 
 <img width="533" height="388" alt="image" src="https://github.com/user-attachments/assets/0cf27683-d616-45a2-a496-d309332da44f" />
 
-La pose sur le toit demande un installateur . L'installation de panneaux solaires photovoltaïques avec une cloture de terrain est de plus en plus fréquente 
+La pose sur le toit demande un installateur . L'installation de panneaux solaires photovoltaïques avec une cloture de terrain est de plus en plus fréquente ; j'ai posé la question avant de le lancer
 
-Rendement : une clôture orientée est-ouest produit environ 11 % de moins qu'une toiture plein sud.  10 m linéaires ≈ 1,8 kWc et jusqu'à 2,2 MWh/an en conditions optimales. 
-Panneaux recommandés : bifaciaux (captent la lumière des deux faces, +5 à 15 % en pose verticale), monocristallins, 300-400 W par module. 
-Structure : poteaux renforcés (50×50 mm minimum, idéalement 60×60 mm), soubassement en béton, supports aluminium ou acier galvanisé. 
-Orientation : plein sud avec inclinaison 30-40° si possible, ou verticalement (est-ouest) avec micro-onduleurs. 
+    Rendement : une clôture orientée est-ouest produit environ 11 % de moins qu'une toiture plein sud.  10 m linéaires ≈ 1,8 kWc et jusqu'à 2,2 MWh/an en conditions optimales. 
+    Panneaux recommandés : bifaciaux (captent la lumière des deux faces, +5 à 15 % en pose verticale), monocristallins, 300-400 W par module. 
+    Structure : poteaux renforcés (50×50 mm minimum, idéalement 60×60 mm), soubassement en béton, supports aluminium ou acier galvanisé. 
+    Orientation : plein sud avec inclinaison 30-40° si possible, ou verticalement (est-ouest) avec micro-onduleurs. 
 
 # analyser sa consommation électrique 
 
