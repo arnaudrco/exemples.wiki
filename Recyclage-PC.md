@@ -97,5 +97,8 @@ le PC est trop ancien ou la carte mère est abimée ; avec une carte mère avec 
 
 voir aussi :
 
-[NVME](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme)
-[réparation PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+
+* [Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
+* [PC-portable](https://github.com/arnaudrco/exemples/wiki/PC-portable)
+* [NVME](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme)
+* [réparation PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
