@@ -2,6 +2,11 @@
 
 Un chauffe eau élecrique est un gouffre en énergie ; il consomme même sans prendre un seul bain par ses pertes thermique ; comment réduire sa consommations en installant plusieurs panneaux solaire ?
 
+# cloture
+
+<img width="533" height="388" alt="image" src="https://github.com/user-attachments/assets/0cf27683-d616-45a2-a496-d309332da44f" />
+
+
 
 # analyser sa consommation électrique 
 
