@@ -58,3 +58,11 @@ https://www.youtube.com/watch?v=TOj35LnsVyk
 
  # la chaîne
 https://www.youtube.com/@OccazoutMultimedia
+
+# Liens
+
+
+* [Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
+* [PC-portable](https://github.com/arnaudrco/exemples/wiki/PC-portable)
+* [NVME](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme)
+* [réparation PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
