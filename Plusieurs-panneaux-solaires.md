@@ -13,6 +13,8 @@ La pose sur le toit demande un installateur . L'installation de panneaux solaire
     Structure : poteaux renforcés (50×50 mm minimum, idéalement 60×60 mm), soubassement en béton, supports aluminium ou acier galvanisé. 
     Orientation : plein sud avec inclinaison 30-40° si possible, ou verticalement (est-ouest) avec micro-onduleurs. 
 
+source https://www.diy-builder.fr/guides/cloture-solaire-brise-vue-photovoltaique-2026
+
 # analyser sa consommation électrique 
 
 
