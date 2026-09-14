@@ -2,6 +2,13 @@
 
 Réaliser une installation photo voltaïque : réaliser son installation tout seul n'est pas simple ; nous avons créé une groupe de discussion pour un échange d'expériences, un achat groupé de matériel, les panneaux d'occasion à tester ou le branchement des connecteurs CM4. 
 
+# balcon
+
+un simple panneau solaire de 100 W suffit pour recharger une batterie solaire ou réduire la consommation avec un micro onduleur 
+
+<img width="641" height="489" alt="image" src="https://github.com/user-attachments/assets/1d3732c0-3b15-40ee-979e-c30da606f187" />
+
+
 Avec un simple panneau de récupération, il est possible de réduire sa consommation en journée pour ne plus consommer d'énergie même avec un réfrigérateur, un ventilateur de VMC ou des appareils en veille. Le relevé est en KW pour une journée d'avril. 
 
 ![image](https://user-images.githubusercontent.com/90700891/234210717-5b6f5959-4a94-4fc5-b290-5d7fcddb1635.png)
