@@ -115,6 +115,8 @@ J'utilise mon balon d'eau chaude en le chauffant avec [Plusieurs-panneaux-solair
 
 
 pour aller plus loin lire l'article https://www.anumby.org/vous-avez-dit-low-tech/ ou https://www.anumby.org/mix-energetique-a-lanumby/
+
+* [batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 * [interrupteur](https://github.com/arnaudrco/exemples/wiki/Interrupteur-et-variateur)
 * [batterie-de-vélo-électrique](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#batterie-de-v%C3%A9lo-%C3%A9lectrique)
 * [Réalisations à Bures](https://github.com/anumby-source/developpement-voiture/wiki/Energie-renouvelable)
