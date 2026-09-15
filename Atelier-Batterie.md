@@ -4,11 +4,11 @@ Les batteries électriques sont de plus en plus présentes dans notre quotidien.
 
 # Batterie solaire
 
-Comment changer la capacité d'une batterie solaire ?
+Comment changer la capacité d'une batterie solaire ? 
 
 <img width="260" height="247" alt="image" src="https://github.com/user-attachments/assets/4fe2636d-3ce5-4d42-95dc-f2b2b07e2c5a" />
 
-J'ai commencé par les vis sous les caches
+J'ai commencé par les vis cruciformes sous les caches ; changer la batterie n'est pas prévu manifestement ; le démontage est accessible 
 
 <img width="278" height="331" alt="image" src="https://github.com/user-attachments/assets/9521a49e-f172-4fb7-b238-793dafe3d357" />
 
