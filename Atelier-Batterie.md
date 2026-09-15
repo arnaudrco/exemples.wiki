@@ -9,7 +9,11 @@ Comment changer la capactité d'une batterie solaire ?
 <img width="278" height="331" alt="image" src="https://github.com/user-attachments/assets/9521a49e-f172-4fb7-b238-793dafe3d357" />
 
 
-Étapes générales de démontage (selon les modèles)Retirer les caches et vis extérieurs : Selon le modèle (River ou Delta), retirez les patins en caoutchouc, les clips ou les vis dissimulées sous la poignée ou le panneau supérieur (souvent à l'aide d'un tournevis cruciforme ou d'une clé Allen). [[1](https://www.youtube.com/watch?v=OTUValSLnrQ)] (https://www.youtube.com/watch?v=OTUValSLnrQ), [[2](https://www.youtube.com/watch?v=T91FMXSTdUw&t=56)] (https://www.youtube.com/watch?v=T91FMXSTdUw&t=56)
+Étapes générales de démontage (selon les modèles)Retirer les caches et vis extérieurs : Selon le modèle (River ou Delta), retirez les patins en caoutchouc, les clips ou les vis dissimulées sous la poignée ou le panneau supérieur (souvent à l'aide d'un tournevis cruciforme ou d'une clé Allen). 
+
+[[1](https://www.youtube.com/watch?v=OTUValSLnrQ)] (https://www.youtube.com/watch?v=OTUValSLnrQ)
+
+[[2](https://www.youtube.com/watch?v=T91FMXSTdUw&t=56)] (https://www.youtube.com/watch?v=T91FMXSTdUw&t=56)
 
 # Equilibrage des charges sans électronique 
 
