@@ -4,6 +4,10 @@ Les batteries électriques sont de plus en plus présentes dans notre quotidien.
 
 # Batterie solaire
 
+il existe des packs
+
+<img width="284" height="192" alt="image" src="https://github.com/user-attachments/assets/8f0efb1e-be0c-4850-ab67-fc4e925fd881" />
+
 Comment changer la capacité d'une batterie solaire ? 
 
 <img width="260" height="247" alt="image" src="https://github.com/user-attachments/assets/4fe2636d-3ce5-4d42-95dc-f2b2b07e2c5a" />
