@@ -2,6 +2,15 @@
 
 Les batteries électriques sont de plus en plus présentes dans notre quotidien. Nous avions déjà commencé lors de la journée zéro déchet à faire de la récupération pour les éléments non endommagés et à réparer l’électronique de commande. Nous avons 2 soudeuses à point pour assembler des éléments au lithium. Il est déjà possible de recharger des piles alcalines classiques avec des chargeurs à impulsion ( [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) comme pour les batteries au plomb). Pour les éléments au lithium rechargeables qui sont endommagés, cela marche aussi !
 
+# Batterie solaire
+
+Comment changer la capactité d'une batterie solaire ?
+
+<img width="278" height="331" alt="image" src="https://github.com/user-attachments/assets/9521a49e-f172-4fb7-b238-793dafe3d357" />
+
+
+Étapes générales de démontage (selon les modèles)Retirer les caches et vis extérieurs : Selon le modèle (River ou Delta), retirez les patins en caoutchouc, les clips ou les vis dissimulées sous la poignée ou le panneau supérieur (souvent à l'aide d'un tournevis cruciforme ou d'une clé Allen). [[1](https://www.youtube.com/watch?v=OTUValSLnrQ)] (https://www.youtube.com/watch?v=OTUValSLnrQ), [[2](https://www.youtube.com/watch?v=T91FMXSTdUw&t=56)] (https://www.youtube.com/watch?v=T91FMXSTdUw&t=56)
+
 # Equilibrage des charges sans électronique 
 
 il n'est pas toujours possible de changer l'électronique ; pour 2 batteries, je vérifie manuellement les tensions ; avec quelques résistance, les tensions de 2 même batterie vont s'équilibrer
