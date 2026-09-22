@@ -4,6 +4,14 @@ Les moustiques sont particulièrement agressifs avec l'apparition en région par
 
 ![image](https://github.com/user-attachments/assets/76cb82df-3832-4603-9c20-e56b36e0ab31)
 
+# Prévention
+
+Un simple récupérateur d'eau peut être rempli de larves ; le meilleur des pièges reste la prévention ; le Bacillus thuringiensis israelensis (BTI) est une bactérie naturelle qui produit des cristaux toxiques uniquement pour le tube digestif des larves des moustiques et mouches noires
+
+<img width="394" height="385" alt="image" src="https://github.com/user-attachments/assets/97c49583-7baa-421d-a7b1-2fcf5486bf97" />
+
+https://www.quechoisir.org/actualite-lutte-contre-les-moustiques-une-option-en-plus-avec-le-bti-n125334/
+
 # Passage à un ventilateur 12 cm
 
 <img width="678" height="577" alt="image" src="https://github.com/user-attachments/assets/32df5777-1437-4539-a5da-b51f10856de4" />
