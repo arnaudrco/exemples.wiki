@@ -13,7 +13,7 @@ Un simple récupérateur d'eau peut être rempli de larves ; le meilleur des pi�
 
 https://www.quechoisir.org/actualite-lutte-contre-les-moustiques-une-option-en-plus-avec-le-bti-n125334/
 
-"En 24h toutes les larves que tu as là sont mortes. Après tu n'auras plus besoin de Bti si ton étanchéité est bonne, mais je te le conseille quand même jusqu'en octobre."
+J'ai bouché avec un ruban collant le couvercle . "En 24h toutes les larves que tu as là sont mortes. Après tu n'auras plus besoin de Bti si ton étanchéité est bonne, mais je te le conseille quand même jusqu'en octobre."
 
 # Passage à un ventilateur 12 cm
 
