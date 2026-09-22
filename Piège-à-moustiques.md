@@ -3,6 +3,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 Les moustiques sont particulièrement agressifs avec l'apparition en région parisienne des "tigres" ; nous sommes plusieurs à vouloir tester et construire des Pièges à moustiques en reprenant des projets existants dans un premier temps.
 
 ![image](https://github.com/user-attachments/assets/76cb82df-3832-4603-9c20-e56b36e0ab31)
+<img width="421" height="414" alt="image" src="https://github.com/user-attachments/assets/f1a960a9-0c55-4678-8bf3-848078592623" />
 
 # Prévention
 
