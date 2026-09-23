@@ -2,6 +2,10 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # réparation d'une pompe de Kitesurf
 
+<img width="189" height="254" alt="image" src="https://github.com/user-attachments/assets/5411737c-05f8-49d7-966a-0bfbff2f2586" />
+
+beaucoup de modèles sont électriques ; rien ne marchait alors que le moteur ékectrique de la pompe seule, la batterie sont intacts
+
 <img width="297" height="355" alt="image" src="https://github.com/user-attachments/assets/d2a3e4a2-5ddb-4d2a-acbd-ec112772ec60" />
 
 La carte est "tropicalisée" : les composants sont collés avec un vernis
