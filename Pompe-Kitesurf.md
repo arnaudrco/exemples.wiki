@@ -12,6 +12,11 @@ La carte est "tropicalisée" : les composants sont collés avec un vernis
 
 <img width="363" height="318" alt="image" src="https://github.com/user-attachments/assets/854d8ace-5373-42fb-943a-fc43ef9a7e40" />
 
+avec l'application, j'ai un suivi de la réparation 
+
+<img width="373" height="377" alt="image" src="https://github.com/user-attachments/assets/847b666a-6969-48c6-818a-a3f45da33c1e" />
+
+
 # capteur de pression
 
 <img width="357" height="290" alt="image" src="https://github.com/user-attachments/assets/352a28b7-b7bb-487a-b2a8-7a710813c798" />
