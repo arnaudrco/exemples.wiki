@@ -11,3 +11,10 @@ beaucoup de modèles sont électriques ; rien ne marchait alors que le moteur é
 La carte est "tropicalisée" : les composants sont collés avec un vernis
 
 <img width="363" height="318" alt="image" src="https://github.com/user-attachments/assets/854d8ace-5373-42fb-943a-fc43ef9a7e40" />
+
+# capteur de pression
+
+<img width="357" height="290" alt="image" src="https://github.com/user-attachments/assets/352a28b7-b7bb-487a-b2a8-7a710813c798" />
+
+
+[CODE](https://github.com/anumby-source/developpement-voiture/tree/main/ms5837#readme)
