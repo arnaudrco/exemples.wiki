@@ -129,7 +129,7 @@ Faire un guide de réparation est complexe. Je devais expliquer des systèmes co
 == Composants ==
 
 * [https://github.com/anumby-source/jouets/wiki/Montages Montages]
-* [https://github.com/arnaudrco/CROUS-micro-python Montages en python CROUS]
+* [https://github.com/arnaudrco/CROUS-micro-python Banc de test CROUS]
 * [https://github.com/arnaudrco/CROUS-micro-python/blob/main/read-me-esp-C3.pdf Montages sur esp32-C3]
 * [https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf Montages lutins pour programmer des jeux sur esp32]
 * [https://github.com/arnaudrco/exemples/wiki/Capteurs Capteurs]
