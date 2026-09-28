@@ -15,10 +15,9 @@ boîtier de la radio
 
 # par logiciel avec une clé USB
 
-Comment voir le signal a très haute fréquence ? Une [radio](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique) est bien pratique ; j'ai testé un logiciel gratuit  
+Comment voir le signal a très haute fréquence ? Une [radio](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique) est bien pratique ; j'ai testé un logiciel gratuit  ; appuyer sur le bouton pour faire défiler le signal [radio](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique)
 
-<img width="885" height="682" alt="image" src="https://github.com/user-attachments/assets/8e8f6707-5f46-41c8-8c5e-5511670e2adf" />
-
+<img width="790" height="595" alt="image" src="https://github.com/user-attachments/assets/b787f60a-6ea0-47bd-98bc-c2cf3cc633f9" />
 
 # Générateur de signaux
 
