@@ -6,6 +6,25 @@ Boitier pour mesurer de Fred de Bures avec testeur de composants, [alimentation]
 
 Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developpement-voiture/wiki) des [drones](https://github.com/arnaudrco/exemples/wiki/Drone), de la [domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) : lorsque l'on monte un projet, de nombreux composants sont utilisés : télécommande, contrôleur, accéléromètre
 
+
+# Scanner de fréquence
+
+# radio logicielle
+
+<img width="575" height="341" alt="image" src="https://github.com/user-attachments/assets/16c69184-92c9-4039-a32d-3b892e38fa1a" />
+
+boîtier de la radio
+
+<img width="583" height="335" alt="image" src="https://github.com/user-attachments/assets/738c572a-b0cc-4837-bdb7-182a3e56c100" />
+
+
+# par logiciel avec une clé USB
+
+Comment voir le signal a très haute fréquence ? Une [radio](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique) est bien pratique ; j'ai testé un logiciel gratuit  ; appuyer sur le bouton pour faire défiler le signal [radio](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique)
+
+<img width="790" height="595" alt="image" src="https://github.com/user-attachments/assets/b787f60a-6ea0-47bd-98bc-c2cf3cc633f9" />
+
+
 # [Banc-de-test-microphone-I2S](https://github.com/anumby-source/jouets/wiki/Banc-de-test-microphone-MEMS)
 
 <img width="823" height="583" alt="image" src="https://github.com/user-attachments/assets/f6f2be48-034a-47c0-b50f-c4f4750fbffd" />
