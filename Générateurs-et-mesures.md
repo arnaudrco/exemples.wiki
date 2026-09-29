@@ -2,23 +2,6 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 Les réalisations sont aussi possibles par [simulation](https://github.com/arnaudrco/exemples/wiki/Simulation-LTspice#simulation-dun-d%C3%A9tecteur-de-m%C3%A9taux) comme un détecteur de métaux ; mais c'est agréable de réaliser son propre Générateurs ou son système de mesures
 
-# Scanner de fréquence
-
-# radio logicielle
-
-<img width="575" height="341" alt="image" src="https://github.com/user-attachments/assets/16c69184-92c9-4039-a32d-3b892e38fa1a" />
-
-boîtier de la radio
-
-<img width="583" height="335" alt="image" src="https://github.com/user-attachments/assets/738c572a-b0cc-4837-bdb7-182a3e56c100" />
-
-
-# par logiciel avec une clé USB
-
-Comment voir le signal a très haute fréquence ? Une [radio](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique) est bien pratique ; j'ai testé un logiciel gratuit  ; appuyer sur le bouton pour faire défiler le signal [radio](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique)
-
-<img width="790" height="595" alt="image" src="https://github.com/user-attachments/assets/b787f60a-6ea0-47bd-98bc-c2cf3cc633f9" />
-
 # Générateur de signaux
 
 Pour préparer un stand mesure pour les [éco délégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s), j'avais besoin de 2 oscillateurs identiques ; en utilisant des fréquences multiples, cela donne de très beaux sons !
