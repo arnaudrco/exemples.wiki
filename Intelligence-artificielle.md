@@ -2,6 +2,8 @@
 
 # Réparer par IA
 
+message de Franco : "Merci à Claude opus 5.5 pour son aide, toute la démarche de tests. Que c'est bien l'IA"
+
 <img width="362" height="302" alt="image" src="https://github.com/user-attachments/assets/d991f760-5b83-4fe7-97a4-950d06bb42e0" />
 
 [Pompe](https://github.com/arnaudrco/exemples/wiki/Pompe-Kitesurf)
