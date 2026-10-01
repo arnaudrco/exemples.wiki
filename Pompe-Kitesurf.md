@@ -16,10 +16,13 @@ avec l'application, j'ai un suivi de la réparation
 
 <img width="373" height="377" alt="image" src="https://github.com/user-attachments/assets/847b666a-6969-48c6-818a-a3f45da33c1e" />
 
-## visuellement
+## réparation de la carte
 
-je n'avais pu vu ; 
+je n'avais pu vu ; avec une loupe une diode est effectivement brulee
 
+<img width="525" height="427" alt="image" src="https://github.com/user-attachments/assets/50cc7457-b712-4014-9ad7-8631bb8a1e1d" />
+
+le diagnostic a ensuite été réalisé par [IA](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle#r%C3%A9parer-par-ia)
 
 # capteur de pression
 
