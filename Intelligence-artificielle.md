@@ -8,6 +8,8 @@ message de Franco : "Merci à Claude opus 5.5 pour son aide, toute la démarche 
 
 [Pompe](https://github.com/arnaudrco/exemples/wiki/Pompe-Kitesurf)
 
+# A Surveiller
+
 Quelle traduction trompeuse de l'anglais intelligence ; pourquoi alors ne pas traduire CIA en agence de surveillance et le MI5 en agence intelligente ? 
 
 <img width="552" height="368" alt="image" src="https://github.com/user-attachments/assets/e815f016-db5c-4047-b851-86acd000fbfa" />
