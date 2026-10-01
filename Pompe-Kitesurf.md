@@ -16,6 +16,10 @@ avec l'application, j'ai un suivi de la réparation
 
 <img width="373" height="377" alt="image" src="https://github.com/user-attachments/assets/847b666a-6969-48c6-818a-a3f45da33c1e" />
 
+## visuellement
+
+je n'avais pu vu ; 
+
 
 # capteur de pression
 
