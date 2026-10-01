@@ -24,17 +24,6 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 Projet préparé par Chris de Bures ; ce qui est étonnant c'est que la méthode n'a pas changé depuis des années ; l'application Grand modèle de langage (LLM) par contre est récente
 
-# Souveraineté numérique
-
-
-"A la veille de l’ouverture de VivaTech, le Premier ministre a annoncé 655 millions d’euros supplémentaires pour l’IA dans le cadre de France 2030. Derrière cette enveloppe destinée à soutenir les infrastructures, les entreprises et la recherche, le gouvernement assume désormais une préoccupation centrale : réduire la dépendance aux technologies américaines après s’être fait “couper le robinet” d’accès aux modèles d’Anthropic par la Maison Blanche."
-
-Souce : https://www.usine-digitale.fr/intelligence-artificielle/souverainete-numerique-alors-quanthropic-a-coupe-le-robinet-claude-fable-la-france-debloque-655-millions-deuros-pour-assurer-son-autonomie-dans-lintelligence-artificielle.YNUUJ7YGVBA23G3OTI5TH6GGZQ.html
-
-Pierre Haski a propos d'Anthropic ( Obs juin 2026 )
-
-<img width="110" height="151" alt="image" src="https://github.com/user-attachments/assets/7f144bd7-80b7-4c8c-bf4d-d81598124db2" />
-
 # Test de performance
 
 [Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
@@ -220,12 +209,12 @@ Extrait du rapport CFTC n°182 de Thomas Panouillé
 
 # Liens 
 
+* [Souveraineté-numérique](https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique)
 * [Commande vocale Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
 * [Robot avec traitement d'images](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
-
-1. [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki)
-1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
-1. [Développement-IA-en-python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
-1. [Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
+* [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki)
+* [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
+* [Développement-IA-en-python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+* [Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
 
 
