@@ -4,6 +4,9 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 message de Franco : "Merci à Claude opus 5.5 pour son aide, toute la démarche de tests. Que c'est bien l'IA"
 
+Utiliser Claude pour l'association ? Maxime : Si Claude paye sa cotise .. il ne faut pas non plus oublier que Claude c'est une base de données statistiques.. et que Claude est plutôt nul en bricolage. C'est un peu comme regarder sur internet quelle maladie on a avant d'aller vérifier chez le toubib si on a pioché la bonne page dans le Vidal
+
+
 <img width="362" height="302" alt="image" src="https://github.com/user-attachments/assets/d991f760-5b83-4fe7-97a4-950d06bb42e0" />
 
 [Pompe](https://github.com/arnaudrco/exemples/wiki/Pompe-Kitesurf)
