@@ -24,6 +24,7 @@ Comment voir le signal a très haute fréquence ? Une [radio](https://github.com
 
 <img width="790" height="595" alt="image" src="https://github.com/user-attachments/assets/b787f60a-6ea0-47bd-98bc-c2cf3cc633f9" />
 
+Lire [radio logicielle](https://github.com/anumby-source/jouets/wiki/Radio-num%C3%A9rique) 
 
 # [Banc-de-test-microphone-I2S](https://github.com/anumby-source/jouets/wiki/Banc-de-test-microphone-MEMS)
 
