@@ -11,7 +11,7 @@ Utiliser Claude pour l'association ? Maxime : Si Claude paye sa cotise .. il ne 
 
 [Pompe](https://github.com/arnaudrco/exemples/wiki/Pompe-Kitesurf)
 
-# A Surveiller
+# Surveiller
 
 Quelle traduction trompeuse de l'anglais intelligence ; pourquoi alors ne pas traduire CIA en agence de surveillance et le MI5 en agence intelligente ? 
 
