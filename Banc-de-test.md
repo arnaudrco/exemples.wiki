@@ -6,6 +6,14 @@ Boitier pour mesurer de Fred de Bures avec testeur de composants, [alimentation]
 
 Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developpement-voiture/wiki) des [drones](https://github.com/arnaudrco/exemples/wiki/Drone), de la [domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) : lorsque l'on monte un projet, de nombreux composants sont utilisés : télécommande, contrôleur, accéléromètre
 
+# Antenne
+
+## NanoVNA
+
+    pipx install git+https://github.com/NanoVNA-Saver/nanovna-saver
+
+NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données au format Touchstone (.s1p/.s2p). Il propose notamment des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
+
 
 # Scanner de fréquence
 
