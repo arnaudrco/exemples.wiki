@@ -23,6 +23,11 @@ pour installer Qt
 
 NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données au format Touchstone (.s1p/.s2p). Il propose notamment des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
 
+Cliquez pour connecter
+
+<img width="257" height="179" alt="image" src="https://github.com/user-attachments/assets/9ea237ba-8542-4f1b-a0c2-f864c1a2d728" />
+
+
 
 # Scanner de fréquence
 
