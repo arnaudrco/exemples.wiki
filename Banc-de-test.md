@@ -10,7 +10,16 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 ## NanoVNA
 
+pour installer le logiciel NanoVNA-Saver
+
     pipx install git+https://github.com/NanoVNA-Saver/nanovna-saver
+
+<img width="442" height="176" alt="image" src="https://github.com/user-attachments/assets/f02ab43b-13ba-48a9-b712-413da14e7f43" />
+
+pour installer Qt
+
+   sudo apt update
+   sudo apt install libxcb-cursor0
 
 NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données au format Touchstone (.s1p/.s2p). Il propose notamment des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
 
