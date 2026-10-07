@@ -18,8 +18,8 @@ pour installer le logiciel NanoVNA-Saver
 
 pour installer Qt
 
-   sudo apt update
-   sudo apt install libxcb-cursor0
+    sudo apt update
+    sudo apt install libxcb-cursor0
 
 NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données au format Touchstone (.s1p/.s2p). Il propose notamment des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
 
