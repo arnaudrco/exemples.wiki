@@ -10,6 +10,10 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 ## analyse vectorielle NanoVNA
 
+<img width="647" height="540" alt="image" src="https://github.com/user-attachments/assets/a6049ca2-0fd8-4490-bf8a-b11f2ba2fda4" />
+
+Nano a 2 ports noté CH0 et CH1
+
 <img width="474" height="246" alt="image" src="https://github.com/user-attachments/assets/bbad9d68-ed7c-4bed-8c55-62aef0faa365" />
 
     S11 est le coefficient de réflexion à l’entrée 
