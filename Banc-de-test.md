@@ -8,6 +8,13 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 # Antenne
 
+## TOS
+
+Le TOS (taux d'onde stationnaire) mesure l’adaptation de l’antenne à votre poste : tos-mètre intercalé entre les deux 
+
+<img width="474" height="355" alt="image" src="https://github.com/user-attachments/assets/372f687c-b717-48cb-b5b7-a2f4f0f5278d" />
+
+
 ## analyse vectorielle NanoVNA
 
 <img width="647" height="540" alt="image" src="https://github.com/user-attachments/assets/a6049ca2-0fd8-4490-bf8a-b11f2ba2fda4" />
