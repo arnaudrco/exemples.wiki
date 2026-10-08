@@ -38,10 +38,9 @@ Cliquez pour connecter
 
 ## calibration
 
-Pas facile ; j'tulise l'outil de calibration
+Pas facile avec le manuel ; j'tulise l'assistant de calibration avec les bouchons "LOAD" ( résistance 30 ohms ) "OPEN" et "SHORT" ( court circuit )
 
-<img width="340" height="262" alt="image" src="https://github.com/user-attachments/assets/58f69842-1b00-4e12-87b3-3738524b4c17" />
-
+<img width="271" height="350" alt="image" src="https://github.com/user-attachments/assets/ad8da7dc-551d-4590-8d9d-6aacc75efaa6" />
 
 https://nanovna.com/?page_id=2
 
