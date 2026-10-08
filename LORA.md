@@ -36,9 +36,10 @@ ou faire son boitier avec une imprimante 3D
 
 <img width="596" height="433" alt="image" src="https://github.com/user-attachments/assets/9a3d183f-16b6-4bf5-a839-663f97d754cb" />
 
-[STL](https://github.com/arnaudrco/exemples/tree/main/LORA-blink/Faketec%20STL)
+[Boitier Faketec STL](https://github.com/arnaudrco/exemples/tree/main/LORA-blink/Faketec%20STL)
 
-https://github.com/arnaudrco/exemples/blob/main/LORA-blink/Faketec%20STL/STL.mp4
+<img width="332" height="172" alt="image" src="https://github.com/user-attachments/assets/7aae1917-e77f-4982-b1b2-abd9648d17e8" />
+
 
 https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules
 
