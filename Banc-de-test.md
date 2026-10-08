@@ -17,6 +17,8 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 Une valeur de S11 très négative en dB indique une faible réflexion ; une valeur de S21 proche de 0 dB indique une faible perte de transmission.
 
+<img width="340" height="262" alt="image" src="https://github.com/user-attachments/assets/c16c511c-05e9-4e79-952b-1686ec5a33ea" />
+
 pour installer le logiciel NanoVNA-Saver
 
     pipx install git+https://github.com/NanoVNA-Saver/nanovna-saver
