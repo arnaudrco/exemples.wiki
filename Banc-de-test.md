@@ -14,6 +14,7 @@ Le TOS (taux d'onde stationnaire) mesure l’adaptation de l’antenne à votre 
 
 <img width="474" height="355" alt="image" src="https://github.com/user-attachments/assets/372f687c-b717-48cb-b5b7-a2f4f0f5278d" />
 
+source http://nwatl.free.fr/Content/radio/tos.htm
 
 ## analyse vectorielle NanoVNA
 
