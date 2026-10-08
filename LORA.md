@@ -36,6 +36,10 @@ ou faire son boitier avec une imprimante 3D
 
 <img width="596" height="433" alt="image" src="https://github.com/user-attachments/assets/9a3d183f-16b6-4bf5-a839-663f97d754cb" />
 
+[STL](https://github.com/arnaudrco/exemples/tree/main/LORA-blink/Faketec%20STL)
+
+https://github.com/arnaudrco/exemples/blob/main/LORA-blink/Faketec%20STL/STL.mp4
+
 https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules
 
 # Présentation journée des associations 2026
