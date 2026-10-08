@@ -38,6 +38,10 @@ Cliquez pour connecter
 
 ## calibration
 
+Pas facile ; j'tulise l'outil de calibration
+
+<img width="340" height="262" alt="image" src="https://github.com/user-attachments/assets/58f69842-1b00-4e12-87b3-3738524b4c17" />
+
 
 https://nanovna.com/?page_id=2
 
