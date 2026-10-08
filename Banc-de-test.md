@@ -8,7 +8,14 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 # Antenne
 
-## NanoVNA
+## analyse vectorielle NanoVNA
+
+<img width="474" height="246" alt="image" src="https://github.com/user-attachments/assets/bbad9d68-ed7c-4bed-8c55-62aef0faa365" />
+
+    S11 est le coefficient de réflexion à l’entrée 
+    S21 est le coefficient de transmission du port 1 vers le port 2 
+
+Une valeur de S11 très négative en dB indique une faible réflexion ; une valeur de S21 proche de 0 dB indique une faible perte de transmission.
 
 pour installer le logiciel NanoVNA-Saver
 
@@ -27,7 +34,10 @@ Cliquez pour connecter
 
 <img width="257" height="179" alt="image" src="https://github.com/user-attachments/assets/9ea237ba-8542-4f1b-a0c2-f864c1a2d728" />
 
+## calibration
 
+
+https://nanovna.com/?page_id=2
 
 # Scanner de fréquence
 
