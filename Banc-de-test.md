@@ -27,7 +27,10 @@ Nano a 2 ports noté CH0 (port 1) et CH1
     S11 est le coefficient de réflexion à l’entrée 
     S21 est le coefficient de transmission du port 1 vers le port 2 
 
-Une valeur de S11 très négative en dB indique une faible réflexion ; une valeur de S21 proche de 0 dB indique une faible perte de transmission.
+Une valeur de S11 très négative en dB indique une faible réflexion ; une valeur de S21 proche de 0 dB indique une faible perte de transmission. Pour passer sur un adaptateur coaxial
+
+<img width="393" height="362" alt="image" src="https://github.com/user-attachments/assets/743be69e-66fc-4fa3-8e91-6c35f918b521" />
+
 
 <img width="340" height="262" alt="image" src="https://github.com/user-attachments/assets/c16c511c-05e9-4e79-952b-1686ec5a33ea" />
 
