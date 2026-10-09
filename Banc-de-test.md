@@ -8,6 +8,12 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 # Antenne
 
+avec une antenne 433 MHz
+
+<img width="476" height="402" alt="image" src="https://github.com/user-attachments/assets/a0eaa712-0679-4eeb-a05e-0db29d712719" />
+
+avec un simple fil
+
 <img width="321" height="274" alt="image" src="https://github.com/user-attachments/assets/78a338f7-9008-4b89-ac0d-a6ccbdac481a" />
 
 
