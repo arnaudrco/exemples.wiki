@@ -8,6 +8,9 @@ Cela ne suffit pas ! Pour des [robots](https://github.com/anumby-source/developp
 
 # Antenne
 
+<img width="321" height="274" alt="image" src="https://github.com/user-attachments/assets/78a338f7-9008-4b89-ac0d-a6ccbdac481a" />
+
+
 ## TOS
 
 Le TOS (taux d'onde stationnaire) mesure l’adaptation de l’antenne à votre poste : tos-mètre intercalé entre les deux 
