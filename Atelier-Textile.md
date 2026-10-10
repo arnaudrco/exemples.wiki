@@ -17,6 +17,9 @@ après assemblage, un beau patchwork
 
 <img width="509" height="520" alt="image" src="https://github.com/user-attachments/assets/53e2ed19-8206-4949-8b7c-5dc2e6dfa301" />
 
+on peut faire aussi des sacs
+
+<img width="718" height="596" alt="image" src="https://github.com/user-attachments/assets/02b23fe1-96e6-4a89-8aa9-428f354499b7" />
 
 ce qu'il reste
 
