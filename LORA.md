@@ -36,7 +36,7 @@ il existe des boitiers commerciaux
 
 <img width="251" height="224" alt="image" src="https://github.com/user-attachments/assets/bf8221aa-2ca3-4f52-bf98-b68924fc850e" />
 
-ou faire son boitier avec une imprimante 3D 
+mais faire son boîtier avec une imprimante 3D évite de le faire venir de Chine.
 
 <img width="596" height="433" alt="image" src="https://github.com/user-attachments/assets/9a3d183f-16b6-4bf5-a839-663f97d754cb" />
 
