@@ -28,7 +28,11 @@ https://www.anumby.org/realisation-dun-reseau-lora-frugal/
 
 # [Construire](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules) LORA
 
-il exsite des boitiers commerciaux
+merci à Pascal pour sa réalisation d'un superbe boîtier 3D 
+
+<img width="909" height="728" alt="image" src="https://github.com/user-attachments/assets/16fa1772-b53e-447c-a67b-3a1ee928469e" />
+
+il existe des boitiers commerciaux
 
 <img width="251" height="224" alt="image" src="https://github.com/user-attachments/assets/bf8221aa-2ca3-4f52-bf98-b68924fc850e" />
 
