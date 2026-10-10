@@ -23,8 +23,11 @@ on peut faire aussi des sacs
 
 ce qu'il reste
 
-<img width="501" height="321" alt="image" src="https://github.com/user-attachments/assets/a4040ed5-32b6-4098-84d5-2124dff00ebc" />
+<img width="501" height="321" alt="image" src="https://github.com/user-attachments/assets/a4040ed5-32b6-4098-84d5-2124dff00ebc" /
 
+ne jetez pas des vieux jeans !
+
+<img width="686" height="576" alt="image" src="https://github.com/user-attachments/assets/d0170d83-aae5-4f17-930e-ae20925a9e87" />
 
 # [Raccommodage](https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental) ornemental. 
 
