@@ -40,8 +40,7 @@ mais faire son boîtier avec une imprimante 3D évite de le faire venir de Chine
 
 <img width="332" height="172" alt="image" src="https://github.com/user-attachments/assets/7aae1917-e77f-4982-b1b2-abd9648d17e8" />
 
-
-https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules
+Lire aussi [Meshcore](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#construction-de-modules)
 
 # Présentation journée des associations 2026
 
@@ -135,7 +134,10 @@ Pour ajouter la prise en compte des commandes AT
 
 ## sans programmation
 
-comment avoir une installation minimale LORA indépendante des évolutions de matériel et de logiciel ? Les constructeurs ne sont pas raisonnables :  la prise en charge d'un récepteur/emetteur HELTEC V2 n'est plus prise en charge depuis la sortie de la version V3 et V4 ; des améliorations des surcouches de réseau "mesh" rendent obsoletes les matériels précédents ; voici un dispositif contenant le protocole LORA avec une simmple communication vers le controleur à deux fils ( rx/tx )
+comment avoir une installation minimale LORA indépendante des évolutions de matériel et de logiciel ? Les constructeurs ne sont pas raisonnables :  la prise en charge d'un récepteur/emetteur HELTEC V2 n'est plus prise en charge depuis la sortie de la version V3 et V4 ; des améliorations des surcouches de réseau "mesh" rendent obsoletes les matériels précédents ; voici un dispositif contenant le protocole LORA avec une simmple communication versrci à Pascal pour sa réalisation d'un superbe boîtier 3D 
+
+<img width="909" height="728" alt="image" src="https://github.com/user-attachments/assets/16fa1772-b53e-447c-a67b-3a1ee928469e" />
+ le controleur à deux fils ( rx/tx )
 
 ## avec une LED
 
