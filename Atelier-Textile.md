@@ -1,5 +1,28 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Fabrication de tabliers
+
+<img width="263" height="430" alt="image" src="https://github.com/user-attachments/assets/9d3ba56d-815b-4e73-a695-142727ec95cc" />
+
+Fabrication de tabliers pour repair café à partir de Jeans recycles
+
+<img width="502" height="539" alt="image" src="https://github.com/user-attachments/assets/773bfe49-2deb-4823-a229-3aae856c663f" />
+
+fabrication
+
+<img width="371" height="442" alt="image" src="https://github.com/user-attachments/assets/c1036acd-ddf3-4c55-914e-37e987278492" />
+
+
+après assemblage, un beau patchwork
+
+<img width="509" height="520" alt="image" src="https://github.com/user-attachments/assets/53e2ed19-8206-4949-8b7c-5dc2e6dfa301" />
+
+
+ce qu'il reste
+
+<img width="501" height="321" alt="image" src="https://github.com/user-attachments/assets/a4040ed5-32b6-4098-84d5-2124dff00ebc" />
+
+
 # [Raccommodage](https://github.com/arnaudrco/visio/wiki/Animations-2024#raccommodage-ornemental) ornemental. 
 
 <img width="1024" height="691" alt="image" src="https://github.com/user-attachments/assets/132f83b3-0ee2-4ec4-a73c-05f08ef849fc" />
