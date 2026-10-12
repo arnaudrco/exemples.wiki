@@ -16,6 +16,21 @@ J'ai ma réponse
 
 <img width="599" height="569" alt="image" src="https://github.com/user-attachments/assets/2f8a2ca5-2b45-4036-b290-83a2b67e1e3c" />
 
+# Conservation des grappes
+
+En visitant le chateau de St Jean de Beauregard , voici le procédé Thomery
+
+<img width="429" height="517" alt="image" src="https://github.com/user-attachments/assets/bf0d3118-9131-4d35-ba00-2e47fc07d25f" />
+
+Déposées sur de grandes claies plates dont le fond est recouvert de fougère, les grappes de chasselas sont vendues pendant les mois qui suivent la cueillette entre mi-octobre et mi-novembre. Mais le raisin est un fruit fragile qui se conserve peu. En 1848, Baptiste Larpenteur invente, un peu par hasard, un procédé révolutionnaire : la conservation « à rafle fraîche » ou « rafle verte ».
+Grâce à cette découverte, le chasselas se conserve jusqu’en mai dans de petites bouteilles en verre (où trempent les rafles des grappes) dont l’utilisation se généralise à partir de 1865 et que l’on peut encore voir dans les derniers fruitiers de la commune. Cela va donner une impulsion décisive à l’économie thomeryonne, car offrir du raisin frais en hiver, c’est la certitude de pouvoir le vendre bien et cher.
+Les premières serres de forçage en 1843 et les serres chauffées vont également permettre de proposer du raisin frais toute l’année.
+
+Source https://www.thomery.fr/votre-mairie-et-ses-services/decouvrir-thomery/histoire-et-patrimoine
+
+
+
+
 # références
 
 <img width="759" height="784" alt="image" src="https://github.com/user-attachments/assets/efab65f3-6dce-4cfe-b3de-9dc7a9fed61a" />
