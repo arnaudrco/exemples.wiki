@@ -36,3 +36,36 @@ Il existe un programme Python pour ce capteur ; voici le montage réalisé avec 
 
 
 [CODE](https://github.com/anumby-source/developpement-voiture/tree/main/ms5837#readme)
+
+# reprise du circuit de puissance
+
+Mauvaise surprise en remontant : le circuit de puissance était aussi HS ; le cpatuer de pression ne controle plus rien ; j'ai monté un étage de puissance avec un variateur (PWM) pour commander le moteur ; le PWM est une super idée : ça marche et c'est plus costaud que la carte d'origine
+
+merci Franco ! 
+
+<img width="589" height="688" alt="image" src="https://github.com/user-attachments/assets/abc32fd4-5fa2-4b92-8e59-4db404bf1ac7" />
+
+# Liens
+
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Ateliers](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+*  [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
+*  [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+*  [désulfatage](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
+*  [BMS pour batterie de vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+*  [stockage-d'énergie](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie)
+* [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
+* [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
+* [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+* [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
