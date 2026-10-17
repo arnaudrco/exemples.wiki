@@ -39,9 +39,11 @@ Il existe un programme Python pour ce capteur ; voici le montage réalisé avec 
 
 # reprise du circuit de puissance
 
-Mauvaise surprise en remontant : le circuit de puissance était aussi HS ; le cpatuer de pression ne controle plus rien ; j'ai monté un étage de puissance avec un variateur (PWM) pour commander le moteur ; le PWM est une super idée : ça marche et c'est plus costaud que la carte d'origine
+Mauvaise surprise en remontant : le circuit de puissance était aussi HS ; le cpatuer de pression ne controle plus rien ; j'ai monté un étage de puissance avec un variateur (PWM) pour commander le moteur
 
-merci Franco ! 
+<img width="392" height="398" alt="image" src="https://github.com/user-attachments/assets/e3d37559-20e7-4bb5-a0bb-bcbc5732409e" />
+
+le PWM est une super idée : ça marche et c'est plus costaud que la carte d'origine ; merci Franco ! 
 
 <img width="589" height="688" alt="image" src="https://github.com/user-attachments/assets/abc32fd4-5fa2-4b92-8e59-4db404bf1ac7" />
 
