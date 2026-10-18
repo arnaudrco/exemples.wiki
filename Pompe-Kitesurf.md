@@ -2,6 +2,8 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # réparation d'une pompe de Kitesurf
 
+Les pompes électriques sont fragiles et le boitier n'est pas étanche : elle laisse entrer l'air pour gongler et souvent des gouttes d'eau salée ; la répation est difficile avec des composants proprétaires que même Clude IA ne trouve pas ; le circuit de puissance n'est pas toujours adapté aux fortes surtensions des moteurs au démarrage. Mais c'est possible !
+
 <img width="189" height="254" alt="image" src="https://github.com/user-attachments/assets/5411737c-05f8-49d7-966a-0bfbff2f2586" />
 
 beaucoup de modèles sont électriques ; rien ne marchait alors que le moteur ékectrique de la pompe seule, la batterie sont intacts
