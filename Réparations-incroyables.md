@@ -145,11 +145,9 @@ Mais reparti comme neuf après démontage et nettoyage pour le plus grand bonheu
 <img width="764" height="638" alt="image" src="https://github.com/user-attachments/assets/564e23b8-035d-4d06-8cab-0d8bd011e4c2" />
 
 
-# Liens
 
-SAV indélicat ? lire "ne pas réparer". 
+SAV indélicat ? lire "[ne pas réparer](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)". 
 
-https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer
 
 Pièce impossible à coller ? Nous avons une soudeuse à batterie lithium, une soudeuse à plastique, des colles spéciales pour verre ... Une pièce est introuvable ? regarder ce que nous avons réalisé en impression-3D
 
@@ -190,6 +188,9 @@ La coopération avec les autres repair cafés pour la transmission des savoirs
 
 https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
 
-# références
+# Liens
+
+* [Traceur-de-caractéristiques](https://github.com/arnaudrco/exemples/wiki/Traceur-de-caract%C3%A9ristiques)
+
 
 https://www.repaircafe-orsay.org/pas-a-pas/
