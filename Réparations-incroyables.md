@@ -145,6 +145,13 @@ Mais reparti comme neuf après démontage et nettoyage pour le plus grand bonheu
 <img width="764" height="638" alt="image" src="https://github.com/user-attachments/assets/564e23b8-035d-4d06-8cab-0d8bd011e4c2" />
 
 
+# Liens
+
+* [Traceur-de-caractéristiques](https://github.com/arnaudrco/exemples/wiki/Traceur-de-caract%C3%A9ristiques)
+
+
+https://www.repaircafe-orsay.org/pas-a-pas/
+
 
 SAV indélicat ? lire "[ne pas réparer](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)". 
 
@@ -187,10 +194,3 @@ https://github.com/arnaudrco/visio/wiki/OLYMPIADE
 La coopération avec les autres repair cafés pour la transmission des savoirs
 
 https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
-
-# Liens
-
-* [Traceur-de-caractéristiques](https://github.com/arnaudrco/exemples/wiki/Traceur-de-caract%C3%A9ristiques)
-
-
-https://www.repaircafe-orsay.org/pas-a-pas/
