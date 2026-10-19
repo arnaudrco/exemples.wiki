@@ -7,7 +7,7 @@ LORA meshstatic avec une puce LLCC68 et un controleur nrf52840 frugal
 <img width="394" height="436" alt="image" src="https://github.com/user-attachments/assets/88e88908-dcd4-4803-9d1e-6eec7ae5e4c8" />
   
 
-j'ai testé des montages avec des modules en laison série : 2 fils suffisent (RX et TX) mais ils ne sont pas pris en compte par des réseaux comme MESHSTATIC ; j'utilise maintenant le mode "SPI" avec au moins 3 fils comme pour les afficheurs ; amusons nous à les programmer ! 
+Les montages avec des modules en liaison série sont simples : 2 fils suffisent (RX et TX) mais ils ne sont pas pris en compte par des réseaux comme MESHSTATIC ; j'utilise maintenant le mode "SPI" avec au moins 3 fils comme pour les afficheurs ; amusons nous à les programmer ! 
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/7321c59b-fb94-4d58-beb5-e94490ac5ce5" />
 
