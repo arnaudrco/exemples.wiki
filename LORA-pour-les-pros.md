@@ -2,7 +2,7 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique.
 
-LORA meshstatic avec une puce LLCC68
+LORA meshstatic avec une puce LLCC68 et un controleur nrf52840 frugal
 
 <img width="394" height="436" alt="image" src="https://github.com/user-attachments/assets/88e88908-dcd4-4803-9d1e-6eec7ae5e4c8" />
   
