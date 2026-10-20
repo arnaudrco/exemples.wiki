@@ -24,6 +24,8 @@ Avant de vous décider, vérifiez que le thème est compatible avec votre versio
 
 # Publii
 
+<img width="1035" height="1309" alt="image" src="https://github.com/user-attachments/assets/a77a1f6a-92ae-4422-af30-413c3a642351" />
+
 "Avec Antoine, j'avais discuté CMS et l'avais orienté vers Publii pour faire un site internet qu'il devait faire pour des amis (tous devant le MAJ). Après étude il a choisi Hugo (que j'avais repéré mais moins facile de mon point de vue), et a fait le site. Je trouve simple et efficace. C'est donc du statique mais le contenu est sur github comme on peut le faire avec Publii. Mais au lieu d'avoir un soft sur chaque pc, c'est une sorte de CMS sur le site qui permet la maj."
 
 <img width="948" height="745" alt="image" src="https://github.com/user-attachments/assets/f6984d48-c253-4875-abaa-7b094265b72a" />
