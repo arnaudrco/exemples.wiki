@@ -8,6 +8,8 @@ Comment disposer d'un site internet ? nous voulions un logicel libre ou avec jus
 
 # Hugo
 
+
+
 <img width="302" height="157" alt="image" src="https://github.com/user-attachments/assets/832c6737-0d4d-4038-ab8b-e8b7c2fddf6a" />
 
 Pour choisir un thème Hugo, partez surtout de l’usage du site et de la facilité de configuration.
@@ -25,3 +27,6 @@ Avant de vous décider, vérifiez que le thème est compatible avec votre versio
 <img width="948" height="745" alt="image" src="https://github.com/user-attachments/assets/f6984d48-c253-4875-abaa-7b094265b72a" />
 
 Source https://getpublii.com/
+
+# Liens
+
