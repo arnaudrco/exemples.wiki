@@ -8,8 +8,6 @@ Comment disposer d'un site internet ? nous voulions un logicel libre ou avec jus
 
 # Hugo
 
-
-
 <img width="302" height="157" alt="image" src="https://github.com/user-attachments/assets/832c6737-0d4d-4038-ab8b-e8b7c2fddf6a" />
 
 Pour choisir un thème Hugo, partez surtout de l’usage du site et de la facilité de configuration.
@@ -21,23 +19,24 @@ Pour choisir un thème Hugo, partez surtout de l’usage du site et de la facili
 
 Avant de vous décider, vérifiez que le thème est compatible avec votre version de Hugo, qu’il est encore maintenu, qu’il dispose d’une documentation claire et que sa licence convient à votre projet. Testez-le localement avec quelques pages avant de personnaliser le design.
 
+Site créé par Antoine sous HUGO
+
+<img width="965" height="717" alt="image" src="https://github.com/user-attachments/assets/6562e0fb-0261-41bd-8f5d-46add7c41861" />
+
+https://villa-luisa-luchon.antoine-grisart.workers.dev/
 
 # Publii
 
-<img width="1035" height="1309" alt="image" src="https://github.com/user-attachments/assets/a77a1f6a-92ae-4422-af30-413c3a642351" />
-
-"Avec Antoine, j'avais discuté CMS et l'avais orienté vers Publii pour faire un site internet qu'il devait faire pour des amis (tous devant le MAJ). Après étude il a choisi Hugo (que j'avais repéré mais moins facile de mon point de vue), et a fait le site. Je trouve simple et efficace. C'est donc du statique mais le contenu est sur github comme on peut le faire avec Publii. Mais au lieu d'avoir un soft sur chaque pc, c'est une sorte de CMS sur le site qui permet la maj."
+J'ai commencé un bac à sable
 
 <img width="948" height="745" alt="image" src="https://github.com/user-attachments/assets/f6984d48-c253-4875-abaa-7b094265b72a" />
 
 Source https://getpublii.com/
 
-Site créé par Antoine sous HUGO
+<img width="1035" height="1309" alt="image" src="https://github.com/user-attachments/assets/a77a1f6a-92ae-4422-af30-413c3a642351" />
 
-<img width="965" height="717" alt="image" src="https://github.com/user-attachments/assets/6562e0fb-0261-41bd-8f5d-46add7c41861" />
+"Avec Antoine, j'avais discuté CMS et l'avais orienté vers Publii pour faire un site internet qu'il devait faire pour des amis (tous devant le MAJ). Après étude il a choisi Hugo (que j'avais repéré mais moins facile de mon point de vue), et a fait le site. Je trouve simple et efficace. C'est donc du statique mais le contenu est sur github comme on peut le faire avec Publii. Mais au lieu d'avoir un soft sur chaque pc, c'est une sorte de CMS sur le site qui permet la maj."
 
-
-https://villa-luisa-luchon.antoine-grisart.workers.dev/
 
 # Liens
 
