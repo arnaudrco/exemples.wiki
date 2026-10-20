@@ -24,9 +24,20 @@ Avant de vous décider, vérifiez que le thème est compatible avec votre versio
 
 # Publii
 
+"Avec Antoine, j'avais discuté CMS et l'avais orienté vers Publii pour faire un site internet qu'il devait faire pour des amis (tous devant le MAJ). Après étude il a choisi Hugo (que j'avais repéré mais moins facile de mon point de vue), et a fait le site. Je trouve simple et efficace. C'est donc du statique mais le contenu est sur github comme on peut le faire avec Publii. Mais au lieu d'avoir un soft sur chaque pc, c'est une sorte de CMS sur le site qui permet la maj."
+
 <img width="948" height="745" alt="image" src="https://github.com/user-attachments/assets/f6984d48-c253-4875-abaa-7b094265b72a" />
 
 Source https://getpublii.com/
 
+Site créé par Antoine sous HUGO
+
+<img width="965" height="717" alt="image" src="https://github.com/user-attachments/assets/6562e0fb-0261-41bd-8f5d-46add7c41861" />
+
+
+https://villa-luisa-luchon.antoine-grisart.workers.dev/
+
 # Liens
 
+* [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
+* [Webcam](https://github.com/arnaudrco/exemples/wiki/Webcam%C3%A9ra)
