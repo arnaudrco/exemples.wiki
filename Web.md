@@ -10,7 +10,7 @@ Comment disposer d'un site internet ? nous voulions un logicel libre ou avec jus
 
 <img width="302" height="157" alt="image" src="https://github.com/user-attachments/assets/832c6737-0d4d-4038-ab8b-e8b7c2fddf6a" />
 
-Pour choisir un thème Hugo, partez surtout de l’usage du site et de la facilité de configuration.
+Réponse IA "Pour choisir un thème Hugo, partez surtout de l’usage du site et de la facilité de configuration".
 
     Blog ou site personnel : privilégiez un thème simple, lisible, avec catégories, recherche et flux RSS.
     Portfolio : cherchez une page d’accueil personnalisable, des galeries et une bonne présentation sur mobile.
