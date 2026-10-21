@@ -2,6 +2,10 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Apprendre à des enfants
 
+Comment expliquer IA aux enfants ? J'ai utilisé le bio mimétisme avec des caméras de robot qui reconnaissent les panneaux routiers ; la rétine de notre oeil fait pareil avec un réseau de neurones
+
+<img width="372" height="410" alt="image" src="https://github.com/user-attachments/assets/582bf1f4-c207-43ba-84b8-84ba0dbc71c0" />
+
 https://www.anumby.org/atelier-robotique-2026/
 
 # Réparer par IA
