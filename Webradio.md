@@ -11,6 +11,21 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-HP-auto)
 
+## boitier 3D
+
+merci Pascal pour le magnifique 3D
+
+<img width="389" height="500" alt="image" src="https://github.com/user-attachments/assets/5b122f74-d3ee-43c7-bdd4-3b139fa0b4c7" />
+
+boitier ouvert
+
+<img width="355" height="307" alt="image" src="https://github.com/user-attachments/assets/e730fc81-ea59-4bd0-8393-e4ced8b41d53" />
+
+fichiers [STL](https://github.com/arnaudrco/exemples/tree/main/jack3/webradioSTL)
+
+<img width="239" height="179" alt="image" src="https://github.com/user-attachments/assets/715dbb22-8e00-44f1-9df2-9a61e13565f4" />
+
+
 ## prototype avec un s3 "super mini"
 
 version prise audio "jack"
