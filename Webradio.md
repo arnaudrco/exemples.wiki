@@ -13,11 +13,13 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 ## boitier 3D
 
+<img width="628" height="466" alt="image" src="https://github.com/user-attachments/assets/be5e9d21-8efd-4908-b9f1-80e9016c4717" />
+
 merci Pascal pour le magnifique 3D
 
 <img width="389" height="500" alt="image" src="https://github.com/user-attachments/assets/5b122f74-d3ee-43c7-bdd4-3b139fa0b4c7" />
 
-boitier ouvert
+boitier ouvert avec connexion wifi établie 
 
 <img width="355" height="307" alt="image" src="https://github.com/user-attachments/assets/e730fc81-ea59-4bd0-8393-e4ced8b41d53" />
 
