@@ -15,7 +15,7 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 <img width="628" height="466" alt="image" src="https://github.com/user-attachments/assets/be5e9d21-8efd-4908-b9f1-80e9016c4717" />
 
-merci Pascal pour le magnifique 3D
+merci Pascal pour le magnifique 3D ; les codes des couleurs sont rouge : alimentation , bleu : non connectée ; vert wifi okrouge : alimentation , bleu : non connectée ; vert wifi ok
 
 <img width="389" height="500" alt="image" src="https://github.com/user-attachments/assets/5b122f74-d3ee-43c7-bdd4-3b139fa0b4c7" />
 
