@@ -1,5 +1,16 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Biomimétisme
+
+<img width="450" height="248" alt="image" src="https://github.com/user-attachments/assets/e1ae3744-00e6-427f-9348-a6a0a82de25c" />
+
+"au début il n'y avait rien" 
+
+L'intelligence articielle devrait s'appeler des algorithmes biomimétiques. Lorsque j'étais étudiant, je n'imaginais pas que les algorithmes des rétines électroniques du projet PERCEPTRON seraient aussi perfomants. Il me manquait des données. C'est fou me dit Chris, ce sont les mêmes utilisés par les LLM des systèmes génératifs comme ChatGPT !
+
+<img width="450" height="338" alt="image" src="https://github.com/user-attachments/assets/b03c72a9-1c29-4948-9826-57e70b1381bb" />
+
+
 # Apprendre à des enfants
 
 Comment expliquer IA aux enfants ? J'ai utilisé le bio mimétisme avec des caméras de robot qui reconnaissent les panneaux routiers ; la rétine de notre oeil fait pareil avec un réseau de neurones
