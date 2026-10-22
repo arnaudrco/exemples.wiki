@@ -15,6 +15,10 @@ Comment expliquer IA aux enfants ? J'ai utilisé le bio mimétisme avec des cam�
 
 <img width="372" height="410" alt="image" src="https://github.com/user-attachments/assets/582bf1f4-c207-43ba-84b8-84ba0dbc71c0" />
 
+les images à apprendre
+
+<img width="1875" height="1887" alt="image" src="https://github.com/user-attachments/assets/bac1be0a-2a84-44b3-bec0-c2d2069c75c0" />
+
 https://www.anumby.org/atelier-robotique-2026/
 
 # Réparer par IA
