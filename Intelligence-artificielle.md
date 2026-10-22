@@ -30,7 +30,7 @@ Utiliser Claude pour l'association ? Maxime : Si Claude paye sa cotise .. il ne 
 
 # Surveiller
 
-Quelle traduction trompeuse de l'anglais intelligence ; pourquoi alors ne pas traduire CIA en agence de surveillance et le MI5 en agence intelligente ? 
+Quelle traduction trompeuse de l'anglais intelligence ;  la CIA est une agence de surveillance ; ce ne sont que des algorithmes. 
 
 <img width="552" height="368" alt="image" src="https://github.com/user-attachments/assets/e815f016-db5c-4047-b851-86acd000fbfa" />
 
