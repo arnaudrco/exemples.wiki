@@ -27,13 +27,9 @@ Je suis effaré par le nombre d'objets jetés. Souvent en parfait état de march
 
 # Liens
 
-
 * [lampes de jardin](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#batterie-pour-%C3%A9clairer-un-chemin-de-nuit)
-
 Fred de Bures est effrayé par le nombre de lampes de jardin jetées ; elle se recharge mais leur durée de vie est trop courte ; une simple guirlande et une batterie recyclée suffisent ; Fred recycle même les anciennes lampes de secours
-
 <img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/22cac5ba-ec98-4863-af18-b9bbe7062e82" />
-
 * [Enceinte](https://github.com/arnaudrco/exemples/wiki/Webradio) 
 Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une radio internet ! C'est économique en plus !
 * [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
