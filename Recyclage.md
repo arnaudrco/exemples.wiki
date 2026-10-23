@@ -20,6 +20,14 @@ voir la préparation d'une [animation](https://github.com/arnaudrco/visio/wiki/A
 
 Je suis effaré par le nombre d'objets jetés. Souvent en parfait état de marche. Les bénévoles de l'association ont des idées. Mếme des matériaux simples sont recyclables 
 
+
+# références
+
+* [et-soudain-le-futur](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9#et-soudain-le-futur)
+
+# Liens
+
+
 # [lampes de jardin](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#batterie-pour-%C3%A9clairer-un-chemin-de-nuit)
 
 Fred de Bures est effrayé par le nombre de lampes de jardin jetées ; elle se recharge mais leur durée de vie est trop courte ; une simple guirlande et une batterie recyclée suffisent ; Fred recycle même les anciennes lampes de secours
@@ -38,33 +46,27 @@ Il est possible de régénérer des piles de 5 à 10 fois si la batterie n'a pas
 
 Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, amusez vous à les [réparer](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) .
 
-# [Jardinières](https://github.com/arnaudrco/exemples/wiki/Jardins#jardini%C3%A8res)
+* [Jardinières](https://github.com/arnaudrco/exemples/wiki/Jardins#jardini%C3%A8res)
 
 Réemploi de dalles de plancher en chêne récupérées, bâches de récupération de l'Université : ce sont d'anciennes affiches très robustes qui trouvent ici une nouvelle vie
 
-# [Vélos](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+* [Vélos](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 
 C'est un véritable Lego : tout se démonter et se répare
 
-# [Zéro plastique](https://github.com/arnaudrco/exemples/wiki/Z%C3%A9ro-plastique)
+* [Zéro plastique](https://github.com/arnaudrco/exemples/wiki/Z%C3%A9ro-plastique)
 
 rubrique indispensable : trop d'objets en plastique sont jetés ; lire aussi la rubrique [Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour refaire les pièces et créer une rubrique soudure pour plastique avec notre agrafeuse
 
 <img width="403" height="355" alt="image" src="https://github.com/user-attachments/assets/b2308e8a-fbc5-4052-90a7-96e3bef90d85" />
 
-# [bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 
 Que de beaux meubles en bois sont détruits ; pourtant le bois est facile à travailler, découper, assembler ; regardez comment réaliser une étagère à épices ou une table basse avec une caisse en bois.
 
-# [recyclable-pc](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#recyclable-pc)
+* [recyclable-pc](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#recyclable-pc)
 
 Le site est participatif ; pour ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
-
-# références
-
-* [et-soudain-le-futur](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9#et-soudain-le-futur)
-
-# Liens
 
 * [recycler une torche](https://github.com/arnaudrco/exemples/wiki/Lampe-torche)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
