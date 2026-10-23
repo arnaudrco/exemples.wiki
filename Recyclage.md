@@ -2,8 +2,6 @@
 
 Les réparations ne sont pas toujours possibles ; l'alimentation d'une lampe torche par des vieilles batteries au Nickel maintenant introuvable ? Je peux refaire une nouvelle alimentation encore plus performante que l'ancienne
 
-# [recycler une torche](https://github.com/arnaudrco/exemples/wiki/Lampe-torche)
-
 # récupération de composants
 
 plateau pour dessouder
@@ -64,10 +62,11 @@ Le site est participatif ; pour ajouter des articles ou ou des pages wiki [Mode-
 
 # références
 
-##  [et-soudain-le-futur](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9#et-soudain-le-futur)
+* [et-soudain-le-futur](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9#et-soudain-le-futur)
 
+# Liens
 
-
+* [recycler une torche](https://github.com/arnaudrco/exemples/wiki/Lampe-torche)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
 * [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
