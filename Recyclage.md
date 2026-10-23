@@ -46,12 +46,12 @@ C'est un véritable Lego : tout se démonter et se répare
 rubrique indispensable : trop d'objets en plastique sont jetés ; lire aussi la rubrique [Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour refaire les pièces et créer une rubrique soudure pour plastique avec notre agrafeuse
 
 <img width="403" height="355" alt="image" src="https://github.com/user-attachments/assets/b2308e8a-fbc5-4052-90a7-96e3bef90d85" />
+
 * [bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 
 Que de beaux meubles en bois sont détruits ; pourtant le bois est facile à travailler, découper, assembler ; regardez comment réaliser une étagère à épices ou une table basse avec une caisse en bois.
 
 * [recyclable-pc](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#recyclable-pc)
-
 Le site est participatif ; pour ajouter des articles ou ou des pages wiki [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 
 * [recycler une torche](https://github.com/arnaudrco/exemples/wiki/Lampe-torche)
