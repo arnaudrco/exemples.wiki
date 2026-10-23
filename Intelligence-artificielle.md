@@ -8,6 +8,15 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 L'intelligence articielle devrait s'appeler des algorithmes biomimétiques. Lorsque j'étais étudiant, je n'imaginais pas que les algorithmes des rétines électroniques du projet PERCEPTRON seraient aussi perfomants. Il me manquait des données. C'est fou me dit Chris, ce sont les mêmes utilisés par les LLM des systèmes génératifs comme ChatGPT !
 
+# Réseaux neuronaux
+
+Quel contre sens en français !  Intelligence ? C'est une horrible traduction. Lorsque vous parler de CIA pour un américain cela signifie controle et surveillance. Artificielle ? Ce sont juste des données et des algos. Le pillage de Wikipédia et la destruction des livres sont réelles.  Les données sont naturelles : c'est toute la production intellectuelle humaine. 
+
+Il n'y a pas de programmation mais un apprentissage par des algos biomimétiques. 
+
+<img width="576" height="289" alt="image" src="https://github.com/user-attachments/assets/ec7d0fc9-5a20-4705-9e13-7993dd4dfe84" />
+
+
 
 # Apprendre à des enfants
 
