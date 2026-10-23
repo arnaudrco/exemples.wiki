@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # ventilation d'un puits canadien
 
-Question de Philippe : contrôle d'un ventilateur en fonction de la température et/ou de l'hygrométrie. L'idée est d'utiliser un puits canadien sous-dimensionné au mieux : le dispositif couperait en intersaison selon des seuils haut et bas de température et d'hygrométrie. J'ai la possibilité de commencer avec un Raspberry mais je cherche une solution plus légère avec un ESP32? ou plus intégrée comme une solution à base de modules Shelly. 
+Question de Philippe : Comment contrôler un ventilateur en fonction de la température et/ou de l'hygrométrie ? L'idée est d'utiliser un puits canadien sous-dimensionné au mieux : le dispositif couperait en intersaison selon des seuils haut et bas de température et d'hygrométrie. J'ai la possibilité de commencer avec un Raspberry mais je cherche une solution plus légère avec un ESP32? ou plus intégrée comme une solution à base de modules Shelly. 
 
 <img width="677" height="421" alt="image" src="https://github.com/user-attachments/assets/9b141cfe-a4cb-46e0-abad-5270c71c4a4a" />
 
