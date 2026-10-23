@@ -28,8 +28,13 @@ reconnaissance des images
 
 <img width="539" height="836" alt="image" src="https://github.com/user-attachments/assets/d7599316-12e7-431c-ad63-66c7131e6c25" />
 
-
 https://www.anumby.org/atelier-robotique-2026/
+
+# le paradoxe de Moravec
+
+Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des taches souvent les plus difficiles à automatiser. À l'inverse, certaines tâches intellectuelles complexes sont relativement faciles pour une machine"
+
+<img width="719" height="391" alt="image" src="https://github.com/user-attachments/assets/918512a1-eba9-4c35-8a45-c9115fe91038" />
 
 # Réparer par IA
 
@@ -149,18 +154,6 @@ Pas de carte graphique sur ce PC ; les vitesses de transfert sont correctes
 
     Kernel launch latency : 7.13 us
 
-# [IA pour jeux](https://github.com/anumby-source/developpement-voiture/wiki#pr%C3%A9paration-des-robots-2026)
-
-# [PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC) 
-
-Recyclage de PC anciens
-
-# le paradoxe de Moravec
-
-Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des taches souvent les plus difficiles à automatiser. À l'inverse, certaines tâches intellectuelles complexes sont relativement faciles pour une machine"
-
-<img width="719" height="391" alt="image" src="https://github.com/user-attachments/assets/918512a1-eba9-4c35-8a45-c9115fe91038" />
-
 
 # Data Center
 
@@ -243,6 +236,8 @@ Extrait du rapport CFTC n°182 de Thomas Panouillé
 
 # Liens 
 
+* [IA pour jeux](https://github.com/anumby-source/developpement-voiture/wiki#pr%C3%A9paration-des-robots-2026)
+* [Recyclage de PC anciens](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC) 
 * [Souveraineté-numérique](https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique)
 * [Commande vocale Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
 * [Robot avec traitement d'images](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
