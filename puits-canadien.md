@@ -24,3 +24,11 @@ En été, le sol étant plus frais que l’air extérieur, et le puits permet de
 <img width="456" height="324" alt="image" src="https://github.com/user-attachments/assets/99cf0a8e-7cbb-4294-8d50-84dd8106bd69" />
 
 source https://www.toutvert.fr/puits-canadien
+
+# Solution
+
+avec tasmota ou esp easy , pour relever température et hygrométrie  et actionner un ventilateur avec et un capteur ATH20 
+
+# Liens
+
+* [MQTT](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT)
