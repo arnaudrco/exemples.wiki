@@ -22,6 +22,13 @@ Un jeu d'enfant !
 
 # Apprendre à des enfants
 
+la rétine de notre oeil est un réseau de neurone particulièrement efficace ; 
+
+<img width="450" height="392" alt="image" src="https://github.com/user-attachments/assets/e692404f-ecd8-4b82-9cd2-9272b39231ea" />
+
+<img width="474" height="319" alt="image" src="https://github.com/user-attachments/assets/fd57f47f-f12a-443c-847b-3236d1b1456a" />
+
+
 Comment expliquer IA aux enfants ? J'ai utilisé le bio mimétisme avec des caméras de robot qui reconnaissent les panneaux routiers ; la rétine de notre oeil fait pareil avec un réseau de neurones
 
 <img width="429" height="377" alt="image" src="https://github.com/user-attachments/assets/6564a726-f8d3-4334-ad40-0623f08858af" />
