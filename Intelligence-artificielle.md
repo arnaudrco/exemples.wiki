@@ -28,8 +28,6 @@ la rétine de notre oeil est un réseau de neurone particulièrement efficace ; 
 
 Comment expliquer IA aux enfants ? J'ai utilisé le bio mimétisme avec des caméras de robot qui reconnaissent les panneaux routiers ; la rétine de notre oeil fait pareil avec un réseau de neurones
 
-<img width="429" height="377" alt="image" src="https://github.com/user-attachments/assets/6564a726-f8d3-4334-ad40-0623f08858af" />
-
 Source : https://www.britannica.com/science/human-eye
 
 reconnaissance des images
