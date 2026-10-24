@@ -29,6 +29,17 @@ source https://www.toutvert.fr/puits-canadien
 
 avec tasmota ou esp easy , pour relever température et hygrométrie  et actionner un ventilateur avec et un capteur ATH20 
 
+Test avec simple ampoule 🙂 La deuxième étape est de rajouter une sonde de température supplémentaire sur le SonOff
+
+## avec espeasy
+
+<img width="1600" height="222" alt="image" src="https://github.com/user-attachments/assets/39f06703-6a83-4b15-a7bd-1f3c3638cf60" />
+
+Un capteur s'ajoute dans le menu "device"
+
+<img width="608" height="593" alt="image" src="https://github.com/user-attachments/assets/60678461-d898-4c0f-a32a-acf5126a58af" />
+
+
 # Liens
 
 * [MQTT](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-un-r%C3%A9seau-sans-logiciel-de-domotique-avec-MQTT)
