@@ -12,6 +12,8 @@ L'intelligence articielle devrait s'appeler des algorithmes biomimétiques. Lors
 
 Quel contre sens en français !  Intelligence ? C'est une horrible traduction. Lorsque vous parler de CIA pour un américain cela signifie controle et surveillance. Artificielle ? Ce sont des données et des algos. Le pillage de Wikipédia et la destruction des livres sont réelles.  Les données sont naturelles : c'est toute la production intellectuelle humaine. 
 
+<img width="269" height="187" alt="image" src="https://github.com/user-attachments/assets/dbbcfc03-8170-4443-acfd-d6997d28b7ca" />
+
 Il n'y a pas de programmation mais un apprentissage par des algos biomimétiques. 
 
 <img width="576" height="289" alt="image" src="https://github.com/user-attachments/assets/ec7d0fc9-5a20-4705-9e13-7993dd4dfe84" />
