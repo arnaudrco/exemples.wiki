@@ -67,7 +67,7 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 <img width="891" height="493" alt="image" src="https://github.com/user-attachments/assets/793fc932-b0b5-4ecf-9391-20df2b3efcfe" />
 
-Projet préparé par Chris de Bures ; ce qui est étonnant c'est que la méthode n'a pas changé depuis des années ; l'application Grand modèle de langage (LLM) par contre est récente
+Projet préparé par Chris de Bures ; ce qui est étonnant c'est que la méthode n'a pas changé depuis des années ; l'application Grand modèle de langage (LLM) est récente
 
 # Test de performance
 
