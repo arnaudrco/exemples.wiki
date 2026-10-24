@@ -25,9 +25,11 @@ En été, le sol étant plus frais que l’air extérieur, et le puits permet de
 
 source https://www.toutvert.fr/puits-canadien
 
-# Solution
+# Paramétrage
 
-avec tasmota ou esp easy , pour relever température et hygrométrie  et actionner un ventilateur avec et un capteur ATH20 
+avec tasmota ou esp easy , pour relever température et hygrométrie  et actionner un ventilateur  
+
+## allumer une ampoule
 
 Test avec simple ampoule 🙂 La deuxième étape est de rajouter une sonde de température supplémentaire sur le SonOff
 
