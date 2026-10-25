@@ -2,6 +2,23 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# REGENPILE à courant constant
+
+## avec un pont de résistance
+
+un pont de résistance détermine une tension V , une résistance R donne un courant V/R constant 
+
+<img width="183" height="233" alt="image" src="https://github.com/user-attachments/assets/b9871be8-281f-4cbe-8f1d-a25dc36c4621" />
+
+## avec une diode Zener ou 2 simples diodes
+
+l'idéal est de prendre un zener pour etre indépendant de la tension ; voici un montage alternatif avec deux diodes ; R vaut 47 ohms pour donner un courant constant
+
+<img width="725" height="692" alt="image" src="https://github.com/user-attachments/assets/654b8fce-5152-4149-8e1b-1c7dac0c7bd1" />
+
+une diode fournit une tension constante de 0.7 Volts : la tension de référence est cette fois indépendante de la tension d'alimentation.
+
+
 # REGENPILE programmable
 
 En cours. Un module programmable permet de créer une animation lumineuse avec des voyants en plus de l'afficheur. Fred propose d'utiliser un micro circuit économique stm8s003 : quelques dizaines de centimes
