@@ -2,7 +2,9 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
-# REGENPILE à courant constant
+# REGENPILE rustique
+
+Comment avoir un montage rustique pour recycler des piles ? j'utilise un transistor pour avoir un générateur de courant constant plus facile à souder qu'un régulateur ( type AMS117 )
 
 ## avec un pont de résistance
 
