@@ -42,6 +42,12 @@ Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des ta
 
 <img width="719" height="391" alt="image" src="https://github.com/user-attachments/assets/918512a1-eba9-4c35-8a45-c9115fe91038" />
 
+# Architecture 
+
+<img width="378" height="340" alt="image" src="https://github.com/user-attachments/assets/2eb11065-249d-45d1-a50f-fc603066aa5e" />
+
+thèse https://theses.fr/1990PA077023
+
 # Réparer par IA
 
 message de Franco : "Merci à Claude opus 5.5 pour son aide, toute la démarche de tests. Que c'est bien l'IA"
