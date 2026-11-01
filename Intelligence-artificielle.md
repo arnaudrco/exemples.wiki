@@ -52,6 +52,13 @@ Pas facile de trouver une documentation grand public précise ; estimations de l
 
 <img width="378" height="340" alt="image" src="https://github.com/user-attachments/assets/2eb11065-249d-45d1-a50f-fc603066aa5e" />
 
+Source https://www.youtube.com/watch?v=9XuHRYwD34w
+
+Pour l'apprentissage
+
+<img width="365" height="227" alt="image" src="https://github.com/user-attachments/assets/e00cf83a-3ff6-49ea-9454-80d23092f797" />
+
+
 thèse https://theses.fr/1990PA077023
 
 # Réparer par IA
