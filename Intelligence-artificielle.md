@@ -44,6 +44,12 @@ Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des ta
 
 # Architecture 
 
+Quel est l'impact des calculs IA ? Les joueurs sont malheureux : le prix de la mémoire flambe ; les architectures IA sont très gourmandes en mémoire à large bande passante (HBM ) 
+
+<img width="559" height="414" alt="image" src="https://github.com/user-attachments/assets/7888770c-42e9-4c58-8fae-c9ae0a9e149d" />
+
+Pas facile de trouver une documentation grand public précise ; estimations de la RAM nécessaire : 1 péta octets !
+
 <img width="378" height="340" alt="image" src="https://github.com/user-attachments/assets/2eb11065-249d-45d1-a50f-fc603066aa5e" />
 
 thèse https://theses.fr/1990PA077023
