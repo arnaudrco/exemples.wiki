@@ -2,6 +2,12 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="381" height="436" alt="image" src="https://github.com/user-attachments/assets/913e535a-38a1-46b5-bcd6-b9bc2da95f47" />
 
+# Fourrage pour animaux
+
+<img width="391" height="354" alt="image" src="https://github.com/user-attachments/assets/ab54ef27-40f9-45e1-9654-5f9345722c3a" />
+
+
+
 # Vignes
 
 <img width="496" height="356" alt="image" src="https://github.com/user-attachments/assets/68f09b20-1b41-450d-8d4d-57a65144e455" />
