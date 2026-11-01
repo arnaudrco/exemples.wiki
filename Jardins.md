@@ -6,7 +6,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="391" height="354" alt="image" src="https://github.com/user-attachments/assets/ab54ef27-40f9-45e1-9654-5f9345722c3a" />
 
-
+Les animaux manquent de fourrage. Pour les chevaux et les lapins, j'ai fait séher des feuilles de noisetier dans des clayettes. Ils adorent !
 
 # Vignes
 
