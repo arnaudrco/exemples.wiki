@@ -58,7 +58,7 @@ Pour l'apprentissage
 
 <img width="365" height="227" alt="image" src="https://github.com/user-attachments/assets/e00cf83a-3ff6-49ea-9454-80d23092f797" />
 
-Fin des années 1980, un laboratoire français (ETCA à Arcueil) avait étudié une multitude d'architecture
+Fin des années 1980, un laboratoire français (ETCA à Arcueil) avait étudié une multitude d'architectures
 
 pyramide de calculateurs : https://theses.fr/1990PA077023
 
