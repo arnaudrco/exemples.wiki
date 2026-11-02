@@ -14,7 +14,7 @@ installation avec AppImage
 
 https://github.com/leag1234/elixiroffice/releases/download/v0.6.2/ElixirOffice-0.6.2-x86_64.AppImage
 
-il n'y a aucune télémétrie, et l'IA dans le traitement de texte reste éteinte tant que vous n'avez pas branché un modèle compatible OpenAI : un Ollama sur votre ordi fera l'affaire.
+il n'y a aucune télémétrie, et l'IA dans le traitement de texte reste éteinte tant que vous n'avez pas branché un modèle compatible OpenAI : un [Ollama](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC#saisie-vocale) sur votre ordi fera l'affaire.
 
 https://korben.info/elixiroffice-suite-bureautique-open-source.html
 
