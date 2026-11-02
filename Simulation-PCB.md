@@ -1,0 +1,30 @@
+
+
+
+    Créer un projet
+        Ouvrez EasyEDA et créez un projet, puis un nouveau schéma.
+        Donnez au projet un nom clair et choisissez l’espace de travail adapté (en ligne ou application de bureau).
+
+    Dessiner le schéma
+        Placez les composants depuis la bibliothèque.
+        Reliez leurs broches avec l’outil de câblage, puis ajoutez les alimentations et les étiquettes de nets.
+        Vérifiez les références et les valeurs des composants. Lancez le contrôle électrique (ERC) et corrigez les erreurs importantes.
+
+    Associer les empreintes
+        Pour chaque composant, vérifiez que l’empreinte correspond bien au boîtier réel : dimensions, nombre et espacement des broches.
+        Si nécessaire, choisissez ou créez une empreinte adaptée. Une empreinte incorrecte peut rendre le PCB inutilisable.
+
+    Passer au PCB
+        Utilisez la commande de conversion du schéma vers le PCB.
+        Définissez le contour de la carte et son nombre de couches, puis placez les composants en tenant compte des connecteurs, des zones de montage et des contraintes mécaniques.
+
+    Router les pistes
+        Réglez les règles de conception selon vos composants et votre fabricant : largeur minimale des pistes, espacements, vias et diamètres de perçage.
+        Routez les connexions, généralement en évitant les angles aigus, puis ajoutez un plan de cuivre de masse si utile.
+        Vérifiez les largeurs nécessaires pour les pistes d’alimentation ou de courant élevé.
+
+    Contrôler et exporter
+        Lancez le contrôle des règles (DRC) et corrigez les violations. Vérifiez aussi visuellement les sérigraphies, polarités, trous et dégagements.
+        Exportez les fichiers de fabrication, généralement Gerber et perçages, puis contrôlez-les avant commande.
+
+Pour un premier projet, commencez par une carte simple et vérifiez les règles de fabrication auprès du fabricant choisi. Les noms de menus peuvent varier selon la version d’EasyEDA.
