@@ -148,3 +148,7 @@ traceur de caractéristiques sans désoudage des composants
 # [fiches de réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
 
 moteur de [recherche](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration#classement-des-pages-wiki) en cours
+
+# Liens
+
+* [traceur de caractéristiques](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#oscillo-en-mode-xy--traceur-de-caract%C3%A9ristiques) 
