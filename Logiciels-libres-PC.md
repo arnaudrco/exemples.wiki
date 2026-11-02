@@ -1,5 +1,23 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# ElixirOffice
+
+une suite d'outils libres
+
+<img width="692" height="517" alt="image" src="https://github.com/user-attachments/assets/b783208c-63aa-48be-8589-7d290c6243c6" />
+
+traitement de texte 
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/0ab5b231-0553-435d-9269-01e806af2f2b" />
+
+installation avec AppImage 
+
+https://github.com/leag1234/elixiroffice/releases/download/v0.6.2/ElixirOffice-0.6.2-x86_64.AppImage
+
+il n'y a aucune télémétrie, et l'IA dans le traitement de texte reste éteinte tant que vous n'avez pas branché un modèle compatible OpenAI : un Ollama sur votre ordi fera l'affaire.
+
+https://korben.info/elixiroffice-suite-bureautique-open-source.html
+
 # Nouvelles applications européennes
 
 <img width="637" height="368" alt="image" src="https://github.com/user-attachments/assets/9813c867-c271-46aa-8a49-132380a81386" />
