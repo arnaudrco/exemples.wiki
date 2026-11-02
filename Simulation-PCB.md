@@ -1,5 +1,6 @@
+Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-
+# EasyEDA
 
     Créer un projet
         Ouvrez EasyEDA et créez un projet, puis un nouveau schéma.
@@ -27,4 +28,3 @@
         Lancez le contrôle des règles (DRC) et corrigez les violations. Vérifiez aussi visuellement les sérigraphies, polarités, trous et dégagements.
         Exportez les fichiers de fabrication, généralement Gerber et perçages, puis contrôlez-les avant commande.
 
-Pour un premier projet, commencez par une carte simple et vérifiez les règles de fabrication auprès du fabricant choisi. Les noms de menus peuvent varier selon la version d’EasyEDA.
