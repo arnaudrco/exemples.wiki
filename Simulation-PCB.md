@@ -1,5 +1,20 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+
+# Simulation avec Kicad
+
+KiCAD est pratique pour faire des schémas. À partir de KiCAD v8, vous pouvez importer des schémas LTSpice dans KiCAD, ça marche plutôt bien. LTSpice est ma recommandation.
+
+<img width="680" height="411" alt="image" src="https://github.com/user-attachments/assets/8ad81d3b-3af3-494c-ab4c-1109d69474f5" />
+
+## dessin de schéma
+
+Commentaire d'Etienne pour le schéma simplifié 
+Pour placer les éléments : 
+Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
+(sinon tu peux utiliser le menu : Placer -> Tracer fil)
+(ou encore la touche "w" comme wire) 
+
 # EasyEDA
 
     Créer un projet
