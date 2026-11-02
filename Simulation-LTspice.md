@@ -2,19 +2,6 @@
 
 Certains circuits sont simulés sous LTspice ou pour des circuits avec peu de composants, dessinez votre schéma avec Kicad et réalisez la simulation 
 
-# Simulation avec Kicad
-
-KiCAD est pratique pour faire des schémas. À partir de KiCAD v8, vous pouvez importer des schémas LTSpice dans KiCAD, ça marche plutôt bien. LTSpice est ma recommandation.
-
-<img width="680" height="411" alt="image" src="https://github.com/user-attachments/assets/8ad81d3b-3af3-494c-ab4c-1109d69474f5" />
-
-## dessin de schéma
-
-Commentaire d'Etienne pour le schéma simplifié 
-Pour placer les éléments : 
-Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
-(sinon tu peux utiliser le menu : Placer -> Tracer fil)
-(ou encore la touche "w" comme wire) 
 
 # Simulation 
 
