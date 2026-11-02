@@ -43,3 +43,7 @@ Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
         Lancez le contrôle des règles (DRC) et corrigez les violations. Vérifiez aussi visuellement les sérigraphies, polarités, trous et dégagements.
         Exportez les fichiers de fabrication, généralement Gerber et perçages, puis contrôlez-les avant commande.
 
+# Liens
+
+* [tutoriels Kicad](https://github.com/anumby-source/tutoriels/blob/main/Kicad.md)
+
