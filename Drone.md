@@ -11,6 +11,13 @@ Comprendre l'utilisation d'un drone ?
 
 <img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/973da091-83a9-467e-8703-cb7f40e98c2a" />
 
+# simulation 
+
+Hugo a optimisé le vol d'un drone avec perturbateurs
+
+<img width="466" height="365" alt="image" src="https://github.com/user-attachments/assets/a57490b2-e651-4ce5-b717-2b1caeb5ae42" />
+
+
 # Maquette esp drone
 
 [télécommande esp-now](https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now)
