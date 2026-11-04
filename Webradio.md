@@ -34,9 +34,7 @@ fichiers [STL](https://github.com/arnaudrco/exemples/tree/main/jack3/webradioSTL
 <img width="239" height="179" alt="image" src="https://github.com/user-attachments/assets/715dbb22-8e00-44f1-9df2-9a61e13565f4" />
 
 
-## prototype avec un s3 "super mini"
-
-version prise audio "jack"
+## prototype avec prise audio "jack"
 
 J'ai ajouté le fichier d'initialisation [platformio](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio). Pour avoir un modèle plus solide, je conseille de souder directement "esp" et "jack" ensemble ; fil bleu a ajouter pour avoir la masse ( GND sur esp et broche AGND sur jack ) et c'est tout. La compilation est extrêmement rapide avec PlatformIO. 
 
