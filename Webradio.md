@@ -11,6 +11,12 @@ Que faire d'une vieille enceinte d'ordinateur ? Recyclez la pour en faire une ra
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-HP-auto)
 
+J'ai ajouté un réglage de volume ; avec un rotary 
+
+<img width="897" height="697" alt="image" src="https://github.com/user-attachments/assets/ad8a5c84-ec86-4b48-9bea-04ae6098b626" />
+
+[CODE](https://github.com/arnaudrco/exemples/blob/main/S3-jack/jack-camille-HP-auto/jack-camille-HP-rotary.ino)
+
 ## boitier 3D
 
 <img width="628" height="466" alt="image" src="https://github.com/user-attachments/assets/be5e9d21-8efd-4908-b9f1-80e9016c4717" />
