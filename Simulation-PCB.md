@@ -17,6 +17,10 @@ Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
 
 # EasyEDA
 
+<img width="1004" height="867" alt="image" src="https://github.com/user-attachments/assets/f9936e47-68e5-4eea-b0fb-c2db1fdcabee" />
+
+    https://easyeda.com/editor
+
     Créer un projet
         Ouvrez EasyEDA et créez un projet, puis un nouveau schéma.
         Donnez au projet un nom clair et choisissez l’espace de travail adapté (en ligne ou application de bureau).
