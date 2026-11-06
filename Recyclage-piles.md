@@ -86,10 +86,9 @@ Article [anumby](https://www.anumby.org/projet-regenpile/)
 
 <img width="469" height="191" alt="image" src="https://github.com/user-attachments/assets/ab4ef3a4-3724-415b-be14-b446bb3da52a" />
 
+# Liens
 
-Pages connexes :
-1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-1. [Exemples](#Exemples)
+* [recyclage](https://github.com/arnaudrco/exemples/wiki/Recyclage)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
