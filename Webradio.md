@@ -1,6 +1,6 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-Des anciennes enceintes de PC recyclées en une radio internet ; le caisson de basse est en bas ; installation réussie !
+Les enceintes connectées coutent plusieurs centaines d'euros alors que des vieilles enceintes ou des haut-parleurs de PC sont jetés chaque jour : recyclez ! Des anciennes enceintes de PC recyclées en une radio internet ; le caisson de basse est en bas ; installation réussie !
 
 <img width="597" height="593" alt="image" src="https://github.com/user-attachments/assets/2e7820b7-de59-42cf-bca0-bd992cd178ea" />
 
@@ -217,13 +217,15 @@ pour les curieux, je fais pareil pour la météo
 
 https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo
 
-# Autres pages
+# Liens
 
-1. [Webradio-avec-affichage](https://github.com/arnaudrco/exemples/wiki/Webradio-avec-affichage)
-1. [Webradio-esp8266](https://github.com/anumby-source/jouets/wiki/Webradio-esp8266)
-1. [PlatformIO](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio)
-1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
-1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
-1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+* [recyclage](https://github.com/arnaudrco/exemples/wiki/Recyclage)
+* [Recyclage-piles](https://github.com/arnaudrco/exemples/wiki/Recyclage-piles)
+* [Webradio-avec-affichage](https://github.com/arnaudrco/exemples/wiki/Webradio-avec-affichage)
+* [Webradio-esp8266](https://github.com/anumby-source/jouets/wiki/Webradio-esp8266)
+* [PlatformIO](https://github.com/arnaudrco/CROUS-micro-python/wiki/Platformio)
+* [Développements CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+* [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
+* [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 
 [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
