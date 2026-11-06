@@ -2,6 +2,8 @@
 
 # déblocage d'un téléphone Android
 
+Cela me désespère de jeter un téléphone parce que la version Android doit être maintenant la "version 17 ou plus" pour faire tourner une nouvelle application ; c'est possible de sortir d'Android !
+
 <img width="214" height="134" alt="image" src="https://github.com/user-attachments/assets/e12dafc9-53e2-4270-8414-ac755bcbd693" />
 
 Franco a réparé un téléphone Android ancien ; c'est possible avec FastBoot ou MiFlash ; MiFlash 2018 installe une ROM Fastboot sur un téléphone Xiaomi ou Redmi 
