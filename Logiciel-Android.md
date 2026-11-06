@@ -85,11 +85,13 @@ Utilisation du mode EDL (Emergency Download ) pour flasher LineageOS avec un câ
 
 <img width="663" height="378" alt="image" src="https://github.com/user-attachments/assets/ca10e390-9413-4a96-924e-a6ef65d016ac" />
 
-# Liens
+en anglais
 
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/1dbf457b-e841-43ac-9f66-8cf6dc1ed762" />
 
 https://www.thecustomdroid.com/rog-phone-2-unbrick-guide/
+
+# Liens
 
 * [réparer un telephone-portable](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
