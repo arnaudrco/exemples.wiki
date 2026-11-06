@@ -2,7 +2,9 @@
 
 # déblocage d'un téléphone Android
 
-Franco a réparé un téléphone Android ancien avec FastBoot
+<img width="214" height="134" alt="image" src="https://github.com/user-attachments/assets/e12dafc9-53e2-4270-8414-ac755bcbd693" />
+
+Franco a réparé un téléphone Android ancien ; c'est possible avec FastBoot ou MiFlash
 
 <img width="400" height="667" alt="image" src="https://github.com/user-attachments/assets/4d8625ad-1bdd-4ce3-8d5d-ce8daf75c769" />
 
