@@ -13,10 +13,21 @@ Comprendre l'utilisation d'un drone ?
 
 # simulation 
 
+
 Hugo a optimisé le vol d'un drone avec perturbateurs
 
 <img width="466" height="365" alt="image" src="https://github.com/user-attachments/assets/a57490b2-e651-4ce5-b717-2b1caeb5ae42" />
 
+il utilise Crazyflie 2
+
+<img width="327" height="262" alt="image" src="https://github.com/user-attachments/assets/7cf9d957-f66f-495b-9eda-5aca1deaf575" />
+
+## traitement
+
+Résolution par un équation différentielle stochastique (EDS) linéaire : les fonctions de dérive et de diffusion sont des fonctions affines de l'état du système, permettant une solution explicite 
+
+[1] L. Brogat-Motte, A. Rudi, and R. Bonalli, “Safely Learning Controlled Stochastic
+Dynamics,” in Advances in Neural Information Processing Systems (NeurIPS), 2025
 
 # Maquette esp drone
 
