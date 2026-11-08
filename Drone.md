@@ -13,6 +13,9 @@ Comprendre l'utilisation d'un drone ?
 
 # simulation 
 
+Comment livrer un paquet à un destinataire de façon sure ? les turbulences sont en orange ; en violet des trajectoires perturbées "non sures" ; en vert le trajet "sur" 
+
+<img width="801" height="349" alt="image" src="https://github.com/user-attachments/assets/ef48991c-121b-4b77-a250-b80f9a8ae58d" />
 
 Hugo a optimisé le vol d'un drone avec perturbateurs
 
