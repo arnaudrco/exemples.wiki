@@ -29,6 +29,8 @@ il utilise Crazyflie 2
 
 Résolution par un équation différentielle stochastique (EDS) linéaire : les fonctions de dérive et de diffusion sont des fonctions affines de l'état du système, permettant une solution explicite 
 
+<img width="1010" height="247" alt="image" src="https://github.com/user-attachments/assets/face8002-08ab-462c-af7d-5a42e29d86c5" />
+
 [1] L. Brogat-Motte, A. Rudi, and R. Bonalli, “Safely Learning Controlled Stochastic
 Dynamics,” in Advances in Neural Information Processing Systems (NeurIPS), 2025
 
