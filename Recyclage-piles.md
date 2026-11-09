@@ -33,7 +33,7 @@ il s'installe même sur une des premières plaques PCB du projet REGEN ; les com
 
 ## mesure du courant
 
-Un voltmètre numérique n'est pas très sensible pour les faibles courants ; j'ai construit le mien à partir d'un vieux modèle analogique à aiguille ; avec une résistance de 2 ohms la chute de tension est réduite à 100 mV !
+Un voltmètre numérique n'est pas très sensible pour les faibles courants ; j'ai construit le mien à partir d'un vieux modèle analogique à aiguille ; avec une résistance de 2 ohms la chute de tension est réduite à 100 mV pour mesurer un courant de 15 mA !
 
 <img width="768" height="694" alt="image" src="https://github.com/user-attachments/assets/d77eca01-ea63-4f1e-b546-7af39f1ae4e1" />
 
