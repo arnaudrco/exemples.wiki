@@ -34,6 +34,10 @@ Résolution par un équation différentielle stochastique (EDS) linéaire : les 
 [1] L. Brogat-Motte, A. Rudi, and R. Bonalli, “Safely Learning Controlled Stochastic
 Dynamics,” in Advances in Neural Information Processing Systems (NeurIPS), 2025
 
+<img width="215" height="215" alt="image" src="https://github.com/user-attachments/assets/08937cb9-e9b8-457e-9266-088d7c3a281b" />
+
+Riccardo BONALLI https://l2s.centralesupelec.fr/poles/automatique-systemes
+
 # Maquette esp drone
 
 [télécommande esp-now](https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now)
