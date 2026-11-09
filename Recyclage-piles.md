@@ -20,6 +20,23 @@ l'idéal est de prendre un zener pour etre indépendant de la tension ; voici un
 
 une diode fournit une tension constante de 0.7 Volts : la tension de référence est cette fois indépendante de la tension d'alimentation.
 
+## avec un vieux transistor au germanium
+
+Sur des vieilles radios il existait des transistors au germanium ; ils ont une tension de seuil très faible pour faire passer me courant (état conducteur à partir de 160 mV ).  J'utilise la différence de tension entre germanium et silicium ( 600 mV )pour éviter l'achat d'une diode zener spécifique
+
+<img width="305" height="327" alt="image" src="https://github.com/user-attachments/assets/9dcb8773-272f-49c5-aa64-985687ebfb19" />
+
+il s'installe même sur une des premières plaques PCB du projet REGEN ; les composants tiennent largement sur un petit coin en haut
+
+<img width="367" height="401" alt="image" src="https://github.com/user-attachments/assets/31d46e17-3cd0-47fa-8b85-792d19c71c83" />
+
+
+## mesure du courant
+
+Un voltmètre numérique n'est pas très sensible pour les faibles courants ; j'ai construit le mien à partir d'un vieux modèle analogique à aiguille ; avec une résistance de 2 ohms la chute de tension est réduite à 100 mV !
+
+<img width="768" height="694" alt="image" src="https://github.com/user-attachments/assets/d77eca01-ea63-4f1e-b546-7af39f1ae4e1" />
+
 
 # REGENPILE programmable
 
