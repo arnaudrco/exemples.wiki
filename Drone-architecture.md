@@ -116,8 +116,9 @@ Code bno 055
 
 [Simple_BNO055_First_Test](https://github.com/ZHomeSlice/Simple_BNO055/blob/main/Examples/Simple_BNO055_First_Test/Simple_BNO055_First_Test.ino)
 
-Sur le site
+# Liens
 
+* [drone](https://github.com/arnaudrco/exemples/wiki/Drone)
 1. [boussole-gyroscope-BNO055](https://github.com/anumby-source/developpement-voiture/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre-boussole-gyroscope-BNO055)
 1. [simulateur-de-vol](https://github.com/arnaudrco/exemples/wiki/simulateur-de-vol)
 1. [instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
@@ -134,16 +135,4 @@ Sur le site
 1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
 1. [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 
-* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
-* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
-* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
-* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
-* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
-* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
-* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
-* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
-* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
-* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
-
-[Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
