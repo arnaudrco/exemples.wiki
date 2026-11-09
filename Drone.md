@@ -8,8 +8,7 @@ Comprendre l'utilisation d'un drone ?
 * Assemblage de briques matérielles "18650"
 * Simulateur de vol
 
-
-<img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/973da091-83a9-467e-8703-cb7f40e98c2a" />
+<img width="394" height="443" alt="image" src="https://github.com/user-attachments/assets/c0571145-f1b0-4524-a17d-03cba0fc2457" />
 
 # simulation 
 
