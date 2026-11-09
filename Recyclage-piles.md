@@ -8,7 +8,7 @@ Comment avoir un montage rustique pour recycler des piles ? j'utilise un transis
 
 ## avec un pont de résistance
 
-un pont de résistance détermine une tension V , une résistance R donne un courant V/R constant 
+un pont de résistance détermine une tension V , une résistance R donne un courant I = V/R constant 
 
 <img width="183" height="233" alt="image" src="https://github.com/user-attachments/assets/b9871be8-281f-4cbe-8f1d-a25dc36c4621" />
 
