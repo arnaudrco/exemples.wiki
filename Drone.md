@@ -2,16 +2,13 @@
 
 <img width="394" height="443" alt="image" src="https://github.com/user-attachments/assets/c0408a85-d17d-4f7b-aeb9-3fc13f2caf2f" />
 
+Comprendre l'utilisation d'un drone 
 
-Comprendre l'utilisation d'un drone ? 
-
-* Architecture d'un drone
+* [Architecture](https://github.com/arnaudrco/exemples/wiki/Drone-architecture) d'un drone
 * Assemblage d'un nouveau programme en micro Python "ex nihilo"
 * désassemblage du programme existant "hack"
 * Assemblage de briques matérielles "18650"
 * Simulateur de vol
-
-<img width="394" height="443" alt="image" src="https://github.com/user-attachments/assets/c0571145-f1b0-4524-a17d-03cba0fc2457" />
 
 # simulation 
 
