@@ -1,6 +1,6 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-ajouter un composant
+Pas simple à utiliser ; il existe des tutos en fin de page  ; pour ajouter un composant :
 
 <img width="187" height="33" alt="image" src="https://github.com/user-attachments/assets/d6487a64-7d4f-4156-b235-0bed7dd58e54" />
 
@@ -29,9 +29,11 @@ Voici une méthode simple pour créer un PCB avec une prise USB‑C dans EasyEDA
 
 ## EasyEDA
 
-<img width="1004" height="867" alt="image" src="https://github.com/user-attachments/assets/f9936e47-68e5-4eea-b0fb-c2db1fdcabee" />
+outil en ligne
 
     https://easyeda.com/editor
+
+<img width="1004" height="867" alt="image" src="https://github.com/user-attachments/assets/f9936e47-68e5-4eea-b0fb-c2db1fdcabee" />
 
     Créer un projet
         Ouvrez EasyEDA et créez un projet, puis un nouveau schéma.
