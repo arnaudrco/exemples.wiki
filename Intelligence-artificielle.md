@@ -45,7 +45,11 @@ Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des ta
 
 # Math
 
-Lorsque les calcutrices sont apparues, personne n'avait plus besoin de savoir calculer d'après certains ; 
+<img width="297" height="200" alt="image" src="https://github.com/user-attachments/assets/d72aea6a-85ba-4cb3-9677-ca2fc6cede84" />
+
+Lorsque les calcutrices sont apparues, personne n'avait plus besoin de savoir calculer d'après certains ; c'est toujours plus rapide de faire une règle de 3 dans un magazin que de sortir sa calculatrice !
+
+Source https://www.lemonde.fr/sciences/article/2026/10/10/nouveau-coup-de-massue-d-openai-sur-les-mathematiciens-ils-ont-annihile-mon-domaine-de-recherche_6790951_1650684.html
 
 # Architecture 
 
