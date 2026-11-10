@@ -11,8 +11,11 @@ raccourcis
 
 # JCLPCB
 
+Un générateur de signaux est fourni dans les exemples 
+
 <img width="406" height="309" alt="image" src="https://github.com/user-attachments/assets/733076d1-34ae-4833-9cc5-fd71809f5380" />
 
+Tout parait simple avec IA
 
 Voici une méthode simple pour créer un PCB avec une prise USB‑C dans EasyEDA :
 
