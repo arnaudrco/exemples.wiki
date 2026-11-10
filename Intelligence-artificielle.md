@@ -44,6 +44,11 @@ Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des ta
 
 # Architecture 
 
+Quelle course pour obtenir le plus vite son Data Center. Dans "Les Voleurs et l'Âne" Jean de La Fontaine dénonce la mésentente, : les disputes internes sont nuisibles et empêchent de résoudre le problème, permettant ainsi à un tiers de profiter de la situation.
+
+<img width="421" height="298" alt="image" src="https://github.com/user-attachments/assets/a75531b8-2c36-4d1b-a894-9fc7c2c6c2f6" />
+
+
 Quel est l'impact des calculs IA ? Les joueurs sont malheureux : le prix de la mémoire flambe ; les architectures IA sont très gourmandes en mémoire à large bande passante (HBM ) 
 
 <img width="559" height="414" alt="image" src="https://github.com/user-attachments/assets/7888770c-42e9-4c58-8fae-c9ae0a9e149d" />
