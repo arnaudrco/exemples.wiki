@@ -4,10 +4,6 @@ ajouter un composant
 
 <img width="187" height="33" alt="image" src="https://github.com/user-attachments/assets/d6487a64-7d4f-4156-b235-0bed7dd58e54" />
 
-
-<img width="1152" height="493" alt="image" src="https://github.com/user-attachments/assets/e7d9b136-d978-4e2f-b5bb-0be5736fa76b" />
-
-
 raccourcis
 
 <img width="479" height="498" alt="image" src="https://github.com/user-attachments/assets/ae49bf3b-599d-4124-8ea4-f11237737cd1" />
