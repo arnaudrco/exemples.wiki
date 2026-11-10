@@ -17,6 +17,9 @@ Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
 
 # JCLPCB
 
+<img width="406" height="309" alt="image" src="https://github.com/user-attachments/assets/733076d1-34ae-4833-9cc5-fd71809f5380" />
+
+
 Voici une méthode simple pour créer un PCB avec une prise USB‑C dans EasyEDA :
 
     Créez un projet dans EasyEDA, puis ouvrez le schéma.
