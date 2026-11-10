@@ -86,5 +86,6 @@ Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
 
 # Liens
 
+* [LTspice](https://github.com/arnaudrco/exemples/wiki/Simulation-LTspice)
 * [tutoriels Kicad](https://github.com/anumby-source/tutoriels/blob/main/Kicad.md)
 
