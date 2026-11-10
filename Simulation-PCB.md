@@ -15,7 +15,22 @@ Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
 (sinon tu peux utiliser le menu : Placer -> Tracer fil)
 (ou encore la touche "w" comme wire) 
 
-# EasyEDA
+# JCLPCB
+
+Voici une méthode simple pour créer un PCB avec une prise USB‑C dans EasyEDA :
+
+    Créez un projet dans EasyEDA, puis ouvrez le schéma.
+    Ajoutez une prise USB‑C depuis la bibliothèque. Vérifiez soigneusement son empreinte et le brochage dans sa fiche technique : les modèles USB‑C ne sont pas tous identiques.
+    Ajoutez les composants nécessaires selon votre usage :
+        Alimentation 5 V uniquement : placez une résistance de 5,1 kΩ entre CC1 et GND, et une autre entre CC2 et GND pour annoncer un appareil consommateur.
+        Données USB 2.0 : reliez D+ et D− aux pistes correspondantes du connecteur. Suivez les recommandations de routage du fabricant pour l’impédance et la longueur des pistes.
+        Ajoutez, si nécessaire, une protection ESD et un condensateur de découplage près de l’alimentation.
+    Reliez toutes les broches inutilisées ou à laisser en l’air conformément à la fiche technique — ne vous fiez pas uniquement au symbole EasyEDA.
+    Lancez la vérification électrique (ERC), puis passez au PCB avec Convert to PCB.
+    Dans l’éditeur PCB, placez la prise au bord de la carte, routez les pistes, ajoutez le plan de masse et vérifiez les règles de conception (DRC).
+    Contrôlez le PCB en vue 3D et comparez l’empreinte à la fiche technique avant de commander ou fabriquer la carte.
+
+## EasyEDA
 
 <img width="1004" height="867" alt="image" src="https://github.com/user-attachments/assets/f9936e47-68e5-4eea-b0fb-c2db1fdcabee" />
 
