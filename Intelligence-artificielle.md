@@ -42,9 +42,14 @@ Yann LeCun aime citer le paradoxe de Moravec "nous réalisons sans effort des ta
 
 <img width="719" height="391" alt="image" src="https://github.com/user-attachments/assets/918512a1-eba9-4c35-8a45-c9115fe91038" />
 
+
+# Math
+
+Lorsque les calcutrices sont apparues, personne n'avait plus besoin de savoir calculer d'après certains ; 
+
 # Architecture 
 
-Quelle course pour obtenir le plus vite son Data Center. Dans "Les Voleurs et l'Âne" Jean de La Fontaine dénonce la mésentente, : les disputes internes sont nuisibles et empêchent de résoudre le problème, permettant ainsi à un tiers de profiter de la situation.
+Quelle course pour obtenir le plus vite son Data Center. Dans "Les Voleurs et l'Âne" Jean de La Fontaine dénonce la mésentente, : les disputes internes sont nuisibles et empêchent de résoudre le problème, permettant ainsi à un tiers de profiter de la situation. Beaucoup d'innovations devaient tout changer. Apple a été précuseur pour les smartphones , mais c'est Android qui a remporté la plus grande part ! 
 
 <img width="421" height="298" alt="image" src="https://github.com/user-attachments/assets/a75531b8-2c36-4d1b-a894-9fc7c2c6c2f6" />
 
