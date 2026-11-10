@@ -1,5 +1,10 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+ajouter un composant
+
+<img width="187" height="33" alt="image" src="https://github.com/user-attachments/assets/d6487a64-7d4f-4156-b235-0bed7dd58e54" />
+
+
 <img width="1152" height="493" alt="image" src="https://github.com/user-attachments/assets/e7d9b136-d978-4e2f-b5bb-0be5736fa76b" />
 
 
