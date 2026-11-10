@@ -22,7 +22,9 @@ Hugo a optimisé le vol d'un drone avec perturbateurs
 
 il utilise Crazyflie 2
 
-<img width="327" height="262" alt="image" src="https://github.com/user-attachments/assets/7cf9d957-f66f-495b-9eda-5aca1deaf575" />
+<img width="472" height="364" alt="image" src="https://github.com/user-attachments/assets/aad3d2a5-462f-4580-8c0e-99559152d8a3" />
+
+https://www.bitcraze.io/documentation/tutorials/getting-started-with-crazyflie-2-x/#installing-the-client
 
 ## traitement
 
