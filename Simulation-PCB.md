@@ -6,6 +6,9 @@ Pas simple à utiliser ; il existe des tutos en fin de page  ; pour ajouter un c
 
 j'ai trouvé ma référence
 
+<img width="301" height="168" alt="image" src="https://github.com/user-attachments/assets/3786888b-4b63-4ec0-93da-e371e6265a6f" />
+
+
 raccourcis
 
 <img width="479" height="498" alt="image" src="https://github.com/user-attachments/assets/ae49bf3b-599d-4124-8ea4-f11237737cd1" />
