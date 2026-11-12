@@ -6,6 +6,13 @@ Les smartphones sont fragiles : il suffit d'un choc ou simplement d'une batterie
 
 ![image](https://user-images.githubusercontent.com/90700891/197530577-664903f4-827f-49a9-a5f5-5b6260624f93.png)
 
+#  Réparation écran Mi
+
+ouverture de la face arrière avec un seche cheveux ou une pompe à dessouder
+
+<img width="1089" height="656" alt="image" src="https://github.com/user-attachments/assets/f8106f1e-6f37-429d-8d4b-991090fe43d4" />
+
+
 # Réparation écran google
 
 Sans écran, un smartphone est inutilisable. Bravo Arnaud !
