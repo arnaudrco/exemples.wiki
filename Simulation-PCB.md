@@ -6,6 +6,8 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 commentatire de Franco : création d'un circuit imprimé en partant d'un prompt. Schéma créé, PCB créé, boîtier 3D créé et il te donne tous les fichiers. Je contrôle le DRC et surprise ! Très peu d'erreurs. Je poursuis le contrôle. Bref, l'IA est entrain de révolutionner le métier de la conception de PCB.
 
+source https://platform.claude.com/docs/en/models/fable-5-2/overview
+
 # avec l'outil d'un fabricant 
 
 Pas simple à utiliser JCLPCB pour moi ; j'ai du mal avec les tutos et la version en ligne a une interface différente en hors ligne  ; pour ajouter un composant il faut cliquer sur 
