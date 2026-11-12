@@ -1,7 +1,14 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# par IA
 
-Pas simple à utiliser ; j'ai du mal avec les tutos et la version en ligne a une interface différente en hors ligne  ; pour ajouter un composant il faut cliquer sur 
+<img width="831" height="655" alt="image" src="https://github.com/user-attachments/assets/02c28dd1-02b3-40e2-8461-e5e166b077a9" />
+
+commentatire de Franco : création d'un circuit imprimé en partant d'un prompt. Schéma créé, PCB créé, boîtier 3D créé et il te donne tous les fichiers. Je contrôle le DRC et surprise ! Très peu d'erreurs. Je poursuis le contrôle. Bref, l'IA est entrain de révolutionner le métier de la conception de PCB.
+
+# avec l'outil d'un fabricant 
+
+Pas simple à utiliser JCLPCB pour moi ; j'ai du mal avec les tutos et la version en ligne a une interface différente en hors ligne  ; pour ajouter un composant il faut cliquer sur 
 
 <img width="520" height="88" alt="image" src="https://github.com/user-attachments/assets/f05e0eb4-7efb-4e70-b6a9-0a10aa43caff" />
 
@@ -15,7 +22,6 @@ raccourcis
 <img width="479" height="498" alt="image" src="https://github.com/user-attachments/assets/ae49bf3b-599d-4124-8ea4-f11237737cd1" />
 
 
-# JCLPCB
 
 Un générateur de signaux est fourni dans les exemples 
 
