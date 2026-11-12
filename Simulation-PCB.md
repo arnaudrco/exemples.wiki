@@ -1,18 +1,5 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-## video
-
-Easy & Quick EasyEDA Tutorial - USB-C Power Supply Design + Box in 2 Hours
-https://www.youtube.com/watch?v=8RiLKnczvxs
-
-Creating a 3D Model and Binding with EasyEDA
-https://www.youtube.com/watch?v=Ul5CUq7Efu0
-
-EasyEDA Full Tutorial + Create Component + Tips
-https://www.youtube.com/watch?v=utBQqcuOt9U
-
-Learn PCB Designing in Just 15 Minutes!
-https://www.youtube.com/watch?v=gCwibH1YeiY
 
 Pas simple à utiliser ; il existe des tutos en fin de page  ; pour ajouter un composant comme un connecteur pour prise usb C ( code lcsc C2927034 )
 
@@ -98,8 +85,24 @@ Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
 (sinon tu peux utiliser le menu : Placer -> Tracer fil)
 (ou encore la touche "w" comme wire) 
 
+## tutos
+
+* [tutoriels Kicad](https://github.com/anumby-source/tutoriels/blob/main/Kicad.md)
+
+Easy & Quick EasyEDA Tutorial - USB-C Power Supply Design + Box in 2 Hours
+https://www.youtube.com/watch?v=8RiLKnczvxs
+
+Creating a 3D Model and Binding with EasyEDA
+https://www.youtube.com/watch?v=Ul5CUq7Efu0
+
+EasyEDA Full Tutorial + Create Component + Tips
+https://www.youtube.com/watch?v=utBQqcuOt9U
+
+Learn PCB Designing in Just 15 Minutes!
+https://www.youtube.com/watch?v=gCwibH1YeiY
+
 # Liens
 
 * [LTspice](https://github.com/arnaudrco/exemples/wiki/Simulation-LTspice)
-* [tutoriels Kicad](https://github.com/anumby-source/tutoriels/blob/main/Kicad.md)
+
 
