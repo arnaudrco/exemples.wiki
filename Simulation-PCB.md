@@ -90,16 +90,16 @@ Tu peux faire tout le schéma en utilisant les outils de la colonne de droite.
 * [tutoriels Kicad](https://github.com/anumby-source/tutoriels/blob/main/Kicad.md)
 
 Easy & Quick EasyEDA Tutorial - USB-C Power Supply Design + Box in 2 Hours
-https://www.youtube.com/watch?v=8RiLKnczvxs
+https://www.yout-ube.com/watch?v=8RiLKnczvxs
 
 Creating a 3D Model and Binding with EasyEDA
-https://www.youtube.com/watch?v=Ul5CUq7Efu0
+https://www.yout-ube.com/watch?v=Ul5CUq7Efu0
 
 EasyEDA Full Tutorial + Create Component + Tips
-https://www.youtube.com/watch?v=utBQqcuOt9U
+https://www.yout-ube.com/watch?v=utBQqcuOt9U
 
 Learn PCB Designing in Just 15 Minutes!
-https://www.youtube.com/watch?v=gCwibH1YeiY
+https://www.yout-ube.com/watch?v=gCwibH1YeiY
 
 # Liens
 
