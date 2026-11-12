@@ -46,6 +46,11 @@ J'ai ajouté le fichier d'initialisation [platformio](https://github.com/arnaudr
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/S3-jack/jack-camille-auto)
 
+version de Gilles avec volume
+
+<img width="363" height="447" alt="image" src="https://github.com/user-attachments/assets/029d253a-db3f-41c0-aca7-9685d32827f5" />
+
+
 ## prototype avec un s3 "zero"
 
 * I2S_DOUT  sur esp32s3 broche 2
