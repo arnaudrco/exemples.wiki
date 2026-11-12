@@ -2,7 +2,7 @@
 
 # RTE champion mondial du transport électrique
 
-HDCV en 400 KV pour les gros câbles enterrés !
+400 KV pour les gros câbles enterrés !
 
 <img width="653" height="712" alt="image" src="https://github.com/user-attachments/assets/601d8e03-6eb4-40dd-b160-4cc0a793c62e" />
 
