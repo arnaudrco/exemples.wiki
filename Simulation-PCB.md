@@ -4,7 +4,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="831" height="655" alt="image" src="https://github.com/user-attachments/assets/02c28dd1-02b3-40e2-8461-e5e166b077a9" />
 
-réalisation 3D
+vue en 3D
 
 <img width="736" height="544" alt="image" src="https://github.com/user-attachments/assets/95b47fae-b610-4393-9106-c2cb4be2b787" />
 
