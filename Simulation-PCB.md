@@ -4,7 +4,11 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="831" height="655" alt="image" src="https://github.com/user-attachments/assets/02c28dd1-02b3-40e2-8461-e5e166b077a9" />
 
-commentatire de Franco : création d'un circuit imprimé en partant d'un prompt. Schéma créé, PCB créé, boîtier 3D créé et il te donne tous les fichiers. Je contrôle le DRC et surprise ! Très peu d'erreurs. Je poursuis le contrôle. Bref, l'IA est entrain de révolutionner le métier de la conception de PCB.
+réalisation 3D
+
+<img width="736" height="544" alt="image" src="https://github.com/user-attachments/assets/95b47fae-b610-4393-9106-c2cb4be2b787" />
+
+commentaire de Franco : création d'un circuit imprimé en partant d'un prompt. Schéma créé, PCB créé, boîtier 3D créé et il te donne tous les fichiers. Je contrôle le DRC et surprise ! Très peu d'erreurs. Je poursuis le contrôle. Bref, l'IA est entrain de révolutionner le métier de la conception de PCB.
 
 source https://platform.claude.com/docs/en/models/fable-5-2/overview
 
