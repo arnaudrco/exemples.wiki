@@ -138,4 +138,5 @@ moteur de [recherche](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9
 
 # Liens
 
+* [Simulation PCB](https://github.com/arnaudrco/exemples/wiki/Simulation-PCB)
 * [traceur de caractéristiques](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#oscillo-en-mode-xy--traceur-de-caract%C3%A9ristiques) 
