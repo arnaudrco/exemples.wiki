@@ -1,14 +1,18 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+La caméra thermique ne permet pas de voir sous les vêtements ; "la Nature se dévoilant devant la Science" est une sculpture en marbre polychrome réalisée par Louis-Ernest Barrias en 1899, représentant une figure allégorique de la Nature s'ouvrant à la Science
+
+<img width="221" height="262" alt="image" src="https://github.com/user-attachments/assets/195dc619-3a24-4532-ac19-8aabd6439b25" />
+
+
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
 # Isolation
 
+Un volet roulant est une source intense de froid ; la photo a été prise en hiver ; les fuites thermiques ont pu être réduite avec l'ajout de liège très isolant
+
 <img width="242" height="295" alt="image" src="https://github.com/user-attachments/assets/be8d5637-cdbb-426b-91ef-92a20177971d" />
 
-avec isolation ajoutée
-
-<img width="189" height="243" alt="image" src="https://github.com/user-attachments/assets/635876d8-600e-41c3-b257-2d88af217c25" />
 
 
 
