@@ -2,6 +2,18 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# Isolation
+
+<img width="242" height="295" alt="image" src="https://github.com/user-attachments/assets/be8d5637-cdbb-426b-91ef-92a20177971d" />
+
+avec isolation ajoutée
+
+<img width="189" height="243" alt="image" src="https://github.com/user-attachments/assets/635876d8-600e-41c3-b257-2d88af217c25" />
+
+
+
+
+
 # Réparation d'une TV et d'un PC
 
 Température du circuit d'alimentation : détection d'un échauffement anormal 
