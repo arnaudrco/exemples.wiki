@@ -1,10 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organisation et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
-# [RegenPile](https://github.com/arnaudrco/exemples/wiki/Recycler-des-piles)
 
-modèle sans impulsion simple et économique
-
-# chargeur de pile arduino avec impulsions
+# modèle sans impulsion simple et économique
 
 <img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/b730db7c-62ef-47b0-9a7a-7fe0ba535287" />
 
@@ -83,7 +80,10 @@ https://patents.google.com/patent/WO2013126520A1
 <img width="475" height="806" alt="image" src="https://github.com/user-attachments/assets/2846e138-6fb5-4848-8ce1-97503bda32d6" />
 
 
-Pages connexes :
+# Liens
+
+* [RegenPile](https://github.com/arnaudrco/exemples/wiki/Recycler-des-piles)
+
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 1. [Exemples](#Exemples)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
