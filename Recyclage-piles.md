@@ -22,6 +22,8 @@ une diode fournit une tension constante de 0.7 Volts : la tension de référence
 
 ## avec un vieux transistor au germanium
 
+<img width="425" height="490" alt="image" src="https://github.com/user-attachments/assets/50acf124-5943-406c-a683-9e32fa610768" />
+
 Sur des vieilles radios il existait des transistors au germanium ; ils ont une tension de seuil très faible pour faire passer me courant (état conducteur à partir de 160 mV ).  J'utilise la différence de tension entre germanium et silicium ( 600 mV )pour éviter l'achat d'une diode zener spécifique
 
 <img width="305" height="327" alt="image" src="https://github.com/user-attachments/assets/9dcb8773-272f-49c5-aa64-985687ebfb19" />
