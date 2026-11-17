@@ -6,6 +6,9 @@
 
 Comment avoir un montage rustique pour recycler des piles ? j'utilise un transistor pour avoir un générateur de courant constant plus facile à souder qu'un régulateur ( type AMS117 )
 
+<img width="390" height="188" alt="image" src="https://github.com/user-attachments/assets/d044e13d-1464-4c92-af5d-9ec98476b6ba" />
+
+
 ## avec un pont de résistance
 
 un pont de résistance détermine une tension V , une résistance R donne un courant I = V/R constant 
