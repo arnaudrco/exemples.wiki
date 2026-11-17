@@ -10,6 +10,14 @@ Comprendre l'utilisation d'un drone
 * Assemblage de briques matérielles "18650"
 * Simulateur de vol
 
+# Commande
+
+<img width="605" height="398" alt="image" src="https://github.com/user-attachments/assets/b51246ed-4d27-41b3-9123-10ad2156eeaf" />
+
+Hugo m'a recommandé d'utiliser cflib
+
+https://www.raspberryme.com/comment-programmer-un-drone-litewing-en-utilisant-python-avec-le-sdk-crazyflie-cflib-python/
+
 # simulation 
 
 Comment livrer un paquet à un destinataire de façon sure ? les turbulences sont en orange ; en violet des trajectoires perturbées "non sures" ; en vert le trajet "sur" 
