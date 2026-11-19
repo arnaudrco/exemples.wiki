@@ -2,6 +2,50 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
+# Chimie des piles
+
+Comment recharger une simple pile ? Une cellule comprend principalement :
+
+    une électrode négative et une électrode positive ;
+    un électrolyte, où se déplacent des ions ;
+    un séparateur, qui laisse passer les ions mais empêche les électrodes de se toucher.
+
+Pendant la décharge
+
+Une réaction d’oxydation libère des électrons à une électrode. Ces électrons circulent dans le circuit extérieur et alimentent l’appareil. À l’autre électrode, une réaction de réduction les consomme.
+
+En parallèle, des ions se déplacent dans l’électrolyte afin de maintenir l’équilibre électrique. Le courant électrique dans le circuit extérieur correspond donc au déplacement des électrons ; dans l’accumulateur, le transport de charge est assuré par les ions.
+Pendant la recharge
+
+Le chargeur impose un courant dans le sens opposé à celui de la décharge. Il pousse ainsi les électrons à circuler en sens inverse dans le circuit et provoque le déplacement inverse des ions. Les réactions chimiques sont alors inversées, autant que possible.
+
+La recharge ne « remet » pas simplement de l’électricité dans la pile : elle convertit de l’énergie électrique en énergie chimique.Une cellule comprend principalement :
+
+    une électrode négative et une électrode positive ;
+    un électrolyte, où se déplacent des ions ;
+    un séparateur, qui laisse passer les ions mais empêche les électrodes de se toucher.
+
+Pendant la décharge
+
+Une réaction d’oxydation libère des électrons à une électrode. Ces électrons circulent dans le circuit extérieur et alimentent l’appareil. À l’autre électrode, une réaction de réduction les consomme.
+
+En parallèle, des ions se déplacent dans l’électrolyte afin de maintenir l’équilibre électrique. Le courant électrique dans le circuit extérieur correspond donc au déplacement des électrons ; dans l’accumulateur, le transport de charge est assuré par les ions.
+Pendant la recharge
+
+Le chargeur impose un courant dans le sens opposé à celui de la décharge. Il pousse ainsi les électrons à circuler en sens inverse dans le circuit et provoque le déplacement inverse des ions. Les réactions chimiques sont alors inversées, autant que possible.
+
+La recharge ne « remet » pas simplement de l’électricité dans la pile : elle convertit de l’énergie électrique en énergie chimique.
+
+les premières piles étaient simples
+
+<img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/5d46bb30-5ada-46b0-8621-3c370611282d" />
+
+une pile moderne 
+
+<img width="649" height="619" alt="image" src="https://github.com/user-attachments/assets/940f1280-b665-4737-a00c-ccdd43a26380" />
+
+source pressbooks.openedmb.ca
+
 # REGENPILE rustique
 
 Comment avoir un montage rustique pour recycler des piles ? j'utilise un transistor pour avoir un générateur de courant constant plus facile à souder qu'un régulateur type AMS117 très pratique pour avoir un générateur de courant ou de tension.
