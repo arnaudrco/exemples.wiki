@@ -4,7 +4,14 @@
 
 # Chimie des piles
 
-Comment recharger une simple pile ? Une cellule comprend principalement :
+Comment recharger une simple pile ? les premières piles étaient simples et robustes
+
+<img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/5d46bb30-5ada-46b0-8621-3c370611282d" />
+
+une pile moderne n'a plus de "carapace" en zinc : la recharge peut endommager la pile 
+
+
+Une cellule comprend principalement :
 
     une électrode négative et une électrode positive ;
     un électrolyte, où se déplacent des ions ;
@@ -35,12 +42,6 @@ Pendant la recharge
 Le chargeur impose un courant dans le sens opposé à celui de la décharge. Il pousse ainsi les électrons à circuler en sens inverse dans le circuit et provoque le déplacement inverse des ions. Les réactions chimiques sont alors inversées, autant que possible.
 
 La recharge ne « remet » pas simplement de l’électricité dans la pile : elle convertit de l’énergie électrique en énergie chimique.
-
-les premières piles étaient simples et robustes
-
-<img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/5d46bb30-5ada-46b0-8621-3c370611282d" />
-
-une pile moderne n'a plus de "carapace" en zinc : la recharge peut endommager la pile 
 
 <img width="649" height="619" alt="image" src="https://github.com/user-attachments/assets/940f1280-b665-4737-a00c-ccdd43a26380" />
 
