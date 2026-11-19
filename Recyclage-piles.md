@@ -4,7 +4,7 @@
 
 # Chimie des piles
 
-Comment recharger une simple pile ? les premières piles étaient simples et robustes
+Comment recharger une simple pile ? les premières piles Daniell étaient simples et robustes
 
 <img width="383" height="242" alt="image" src="https://github.com/user-attachments/assets/1aa96c7f-7715-4823-95aa-344f726aa1da" />
 
