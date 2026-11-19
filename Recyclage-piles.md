@@ -2,11 +2,6 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
-Ce n'est pas toujours une réussite et il ne faut pas être pressé ; en commençant à 12h, pour 2 piles AAA , la tension augmente lentement de 2.58 jusqu'à presque 3 V en une journée.
-
-<img width="466" height="326" alt="image" src="https://github.com/user-attachments/assets/ee54d9a4-a629-41f2-9914-cb79fdea0771" />
-
-
 # Chimie des piles
 
 Comment recharger une simple pile ? les premières piles étaient simples et robustes
@@ -38,6 +33,10 @@ La recharge ne « remet » pas simplement de l’électricité dans la pile : el
 source pressbooks.openedmb.ca
 
 # REGENPILE rustique
+
+Ce n'est pas toujours une réussite et il ne faut pas être pressé ; en commençant à 12h, pour 2 piles AAA , la tension augmente lentement de 2.58 jusqu'à presque 3 V en une journée.
+
+<img width="466" height="326" alt="image" src="https://github.com/user-attachments/assets/ee54d9a4-a629-41f2-9914-cb79fdea0771" />
 
 Comment avoir un montage rustique pour recycler des piles ? j'utilise un transistor pour avoir un générateur de courant constant plus facile à souder qu'un régulateur type AMS117 très pratique pour avoir un générateur de courant ou de tension.
 
