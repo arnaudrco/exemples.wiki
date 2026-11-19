@@ -11,7 +11,7 @@ Ce n'est pas toujours une réussite et il ne faut pas être pressé ; en commen�
 
 Comment recharger une simple pile ? les premières piles étaient simples et robustes
 
-<img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/5d46bb30-5ada-46b0-8621-3c370611282d" />
+<img width="383" height="242" alt="image" src="https://github.com/user-attachments/assets/1aa96c7f-7715-4823-95aa-344f726aa1da" />
 
 une pile moderne n'a plus de "carapace" en zinc : la recharge peut endommager la pile 
 
