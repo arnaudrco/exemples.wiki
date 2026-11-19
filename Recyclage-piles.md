@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5f86de23-b9ad-4dc3-b723-a82d7cba6403)
 
-Ce n'est pas toujours une réussite ; en commençant à 12h, pour 2 piles , la tension augmente lentement de 2.58 jusqu'à presque 3 V
+Ce n'est pas toujours une réussite ; en commençant à 12h, pour 2 piles AAA , la tension augmente lentement de 2.58 jusqu'à presque 3 V
 
 <img width="466" height="326" alt="image" src="https://github.com/user-attachments/assets/ee54d9a4-a629-41f2-9914-cb79fdea0771" />
 
