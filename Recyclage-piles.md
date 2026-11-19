@@ -36,11 +36,11 @@ Le chargeur impose un courant dans le sens opposé à celui de la décharge. Il 
 
 La recharge ne « remet » pas simplement de l’électricité dans la pile : elle convertit de l’énergie électrique en énergie chimique.
 
-les premières piles étaient simples
+les premières piles étaient simples et robustes
 
 <img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/5d46bb30-5ada-46b0-8621-3c370611282d" />
 
-une pile moderne 
+une pile moderne n'a plus de "carapace" en zinc : la recharge peut endommager la pile 
 
 <img width="649" height="619" alt="image" src="https://github.com/user-attachments/assets/940f1280-b665-4737-a00c-ccdd43a26380" />
 
