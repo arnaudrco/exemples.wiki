@@ -34,9 +34,9 @@ source pressbooks.openedmb.ca
 
 ## pile RAM
 
-Pile RAM = Rechargeable Alkaline Manganese. C'est pas une pile alcaline classique, et c'est pas une NiMH non plus.Tu ne peux PAS la recharger avec un chargeur NiMH / Li-ion classique, tu la tues.Comment la rechargerIl faut un chargeur spécial RAM, genre :
+Les indistriels ont des piles RAM (Rechargeable Alkaline Manganese) introuvables depuis 2025
 
-AccuPower AccuManager 20, Voltcraft IPC-1L, ou un vieux chargeur Rayovac Renewal / Grandcell.
+Charge : AccuPower AccuManager 20, Voltcraft IPC-1L, chargeur Rayovac Renewal / Grandcell.
 
 * Ne jamais la décharger à fond. Tu la recharges quand elle tombe à 1.2V - 1.3V. Si tu descends sous 0.9V, elle est morte, elle ne reprendra plus la charge.
 * Charge lente obligatoire : à 0.1C. Pour une AA de 1500mAh = 150mA max. Pas de charge rapide.Tension de coupure : 1.65V max. Un chargeur NiMH monte à 1.45V et ne la chargera jamais à fond, un chargeur Li-ion monte à 4.2V et la fait exploser.
