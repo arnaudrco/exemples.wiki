@@ -32,6 +32,18 @@ La recharge ne « remet » pas simplement de l’électricité dans la pile : el
 
 source pressbooks.openedmb.ca
 
+## pile RAM
+
+Pile RAM = Rechargeable Alkaline Manganese. C'est pas une pile alcaline classique, et c'est pas une NiMH non plus.Tu ne peux PAS la recharger avec un chargeur NiMH / Li-ion classique, tu la tues.Comment la rechargerIl faut un chargeur spécial RAM, genre :
+
+AccuPower AccuManager 20, Voltcraft IPC-1L, ou un vieux chargeur Rayovac Renewal / Grandcell.
+
+* Ne jamais la décharger à fond. Tu la recharges quand elle tombe à 1.2V - 1.3V. Si tu descends sous 0.9V, elle est morte, elle ne reprendra plus la charge.
+* Charge lente obligatoire : à 0.1C. Pour une AA de 1500mAh = 150mA max. Pas de charge rapide.Tension de coupure : 1.65V max. Un chargeur NiMH monte à 1.45V et ne la chargera jamais à fond, un chargeur Li-ion monte à 4.2V et la fait exploser.
+* Jamais plus de 20-30 cycles. C'est normal, c'est la techno. Au bout de 25 cycles elle ne tient plus que 50% de sa capacité.
+
+NiMH LSD type Eneloop ou en Li-ion 1.5V USB-C (type XTAR / Paleblue). C'est 500 cycles au lieu de 25, et n'importe quel chargeur NiMH fait l'affaire.
+
 # REGENPILE rustique
 
 Ce n'est pas toujours une réussite et il ne faut pas être pressé ; en commençant à 12h, pour 2 piles AAA , la tension augmente lentement de 2.58 jusqu'à presque 3 V en une journée.
