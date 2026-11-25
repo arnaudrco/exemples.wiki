@@ -34,7 +34,7 @@ source pressbooks.openedmb.ca
 
 ## pile RAM
 
-Les indistriels ont des piles RAM (Rechargeable Alkaline Manganese) introuvables depuis 2025
+Les industriels ont des piles RAM (Rechargeable Alkaline Manganese) introuvables depuis 2025
 
 Charge : AccuPower AccuManager 20, Voltcraft IPC-1L, chargeur Rayovac Renewal / Grandcell.
 
