@@ -302,6 +302,7 @@ Extrait du rapport CFTC n°182 de Thomas Panouillé
 
 # Liens 
 
+* [robot](https://github.com/anumby-source/developpement-voiture/wiki)
 * [IA pour jeux](https://github.com/anumby-source/developpement-voiture/wiki#pr%C3%A9paration-des-robots-2026)
 * [Recyclage de PC anciens](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC) 
 * [Souveraineté-numérique](https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique)
