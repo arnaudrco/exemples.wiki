@@ -104,6 +104,19 @@ Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la
 
 Projet préparé par Chris de Bures ; ce qui est étonnant c'est que la méthode n'a pas changé depuis des années ; l'application Grand modèle de langage (LLM) est récente
 
+## Projet de conférence
+
+On parle aujourd'hui d'intelligence artificielle partout : dans nos téléphones, les moteurs de recherche, les réseaux sociaux, les logiciels de traduction ou encore les nouveaux assistants conversationnels comme ChatGPT, Copilot, Gemini, ou Le Chat. 
+
+Certains y voient une révolution comparable à l'invention de l'imprimerie ou d'Internet, tandis que d'autres s'inquiètent de ses conséquences sur nos métiers, notre société ou notre liberté de pensée.
+
+Mais qu'est-ce réellement que l'intelligence artificielle ? Peut-on vraiment parler d'"intelligence" ?  Comment ces systèmes fonctionnent-ils ? Pourquoi les premières tentatives, comme les systèmes experts ou les traducteurs automatiques des années 1980, ont-elles longtemps déçu ? Que sont les grands modèles de langage (LLM) qui alimentent les IA modernes et pourquoi leurs capacités incroyables semblent parfois émerger de manière inattendue ?
+
+L'association Anumby vous propose une conférence grand public autour d'un voyage accessible à tous à travers l'histoire des idées qui ont conduit aux IA actuelles. 
+
+Nous approcherons les concept d'intelligence biologique, puis le fonctionnement simplifié des réseaux de neurones, la notion de token, le principe des modèles de langage, mais aussi leurs limites fondamentales.
+Nous évoquerons également les enjeux de demain : l'arrivée progressive d'assistants toujours plus spécialisés, qui peuvent mettre en danger notre vie sociale, l'existence même de certains métiers, la recherche d'une intelligence artificielle plus générale, les travaux de chercheurs comme Yann LeCun, les questions énergétiques liées aux gigantesques centres de calcul, ainsi que l'importance essentielle de préserver notre capacité de réflexion critique.
+
 # Test de performance
 
 [Recyclage-PC](https://github.com/arnaudrco/exemples/wiki/Recyclage-PC)
@@ -274,18 +287,7 @@ Extrait du rapport CFTC n°182 de Thomas Panouillé
 
 <img width="801" height="684" alt="image" src="https://github.com/user-attachments/assets/c77574c1-5914-4c18-bd8a-8b235e004546" />
 
-# Projet de conférence
 
-On parle aujourd'hui d'intelligence artificielle partout : dans nos téléphones, les moteurs de recherche, les réseaux sociaux, les logiciels de traduction ou encore les nouveaux assistants conversationnels comme ChatGPT, Copilot, Gemini, ou Le Chat. 
-
-Certains y voient une révolution comparable à l'invention de l'imprimerie ou d'Internet, tandis que d'autres s'inquiètent de ses conséquences sur nos métiers, notre société ou notre liberté de pensée.
-
-Mais qu'est-ce réellement que l'intelligence artificielle ? Peut-on vraiment parler d'"intelligence" ?  Comment ces systèmes fonctionnent-ils ? Pourquoi les premières tentatives, comme les systèmes experts ou les traducteurs automatiques des années 1980, ont-elles longtemps déçu ? Que sont les grands modèles de langage (LLM) qui alimentent les IA modernes et pourquoi leurs capacités incroyables semblent parfois émerger de manière inattendue ?
-
-L'association Anumby vous propose une conférence grand public autour d'un voyage accessible à tous à travers l'histoire des idées qui ont conduit aux IA actuelles. 
-
-Nous approcherons les concept d'intelligence biologique, puis le fonctionnement simplifié des réseaux de neurones, la notion de token, le principe des modèles de langage, mais aussi leurs limites fondamentales.
-Nous évoquerons également les enjeux de demain : l'arrivée progressive d'assistants toujours plus spécialisés, qui peuvent mettre en danger notre vie sociale, l'existence même de certains métiers, la recherche d'une intelligence artificielle plus générale, les travaux de chercheurs comme Yann LeCun, les questions énergétiques liées aux gigantesques centres de calcul, ainsi que l'importance essentielle de préserver notre capacité de réflexion critique.
 
 # Liens 
 
