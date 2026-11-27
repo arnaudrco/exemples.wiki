@@ -2,6 +2,15 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="512" height="683" alt="image" src="https://github.com/user-attachments/assets/2a58a4c9-f9f0-44f5-951c-72e0653b0ee9" />
 
+# Reconnaissance de formes
+
+trier des fleurs avec une petite caméra esp-cam !
+
+<img width="794" height="589" alt="image" src="https://github.com/user-attachments/assets/75253ef1-bc18-4499-94ea-af1e6875589e" />
+
+
+https://github.com/luisomoreau/ESP32-Cam-Edge-Impulse/blob/main/README.md
+
 # Biomimétisme
 
 <img width="450" height="248" alt="image" src="https://github.com/user-attachments/assets/e1ae3744-00e6-427f-9348-a6a0a82de25c" />
