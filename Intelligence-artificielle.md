@@ -1,5 +1,7 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+<img width="512" height="683" alt="image" src="https://github.com/user-attachments/assets/2a58a4c9-f9f0-44f5-951c-72e0653b0ee9" />
+
 # Biomimétisme
 
 <img width="450" height="248" alt="image" src="https://github.com/user-attachments/assets/e1ae3744-00e6-427f-9348-a6a0a82de25c" />
