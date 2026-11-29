@@ -34,7 +34,7 @@ source pressbooks.openedmb.ca
 
 ## pile RAM
 
-Les industriels ont des piles RAM (Rechargeable Alkaline Manganese) introuvables depuis 2025
+le brevet de Karl Kordesh comportait des recommandations pour fabriquer des piles alcalines rechargeables. Les industriels ont créé des piles RAM (Rechargeable Alkaline Manganese) introuvables depuis 2025 ; certaines piles fonctionnent !
 
 Charge : AccuPower AccuManager 20, Voltcraft IPC-1L, chargeur Rayovac Renewal / Grandcell.
 
@@ -156,6 +156,7 @@ Article [anumby](https://www.anumby.org/projet-regenpile/)
 
 # Liens
 
+* [Chargeur](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
 * [recyclage](https://github.com/arnaudrco/exemples/wiki/Recyclage)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
