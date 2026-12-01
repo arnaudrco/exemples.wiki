@@ -131,6 +131,7 @@ https://www.repaircafe-orsay.org/paques-aux-muses-et-palaiseau/
 
 # Liens
 
+* [Guirlande](https://github.com/anumby-source/jouets/wiki/Guirlande)
 * [faire de l'électricité](https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
