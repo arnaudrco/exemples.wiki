@@ -44,7 +44,9 @@ Schéma sans afficheur
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/4fe5102e-0f54-43b6-ba9c-453386592d03)
 
 
-# référence
+# liens
+
+* [avertisseur pour vélo de distance](https://github.com/arnaudrco/exemples/wiki/Impression-3D#avertisseur-pour-v%C3%A9lo)
 
 Le code utilise le [Capteur de distance laser à temps de vol (ToF) VL53L0X](https://www.az-delivery.de/fr/blogs/azdelivery-blog-fur-arduino-und-raspberry-pi/vl53l0x-time-of-flight-tof-laser-abstandssensor-teil-2)
 
