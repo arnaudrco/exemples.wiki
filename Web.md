@@ -6,6 +6,15 @@ Comment disposer d'un site internet ? nous voulions un logicel libre ou avec jus
 * résilient
 * "responsive"
 
+# Bac à sable
+
+J'utilise FreeFileSync pour effectuer les synchronisations
+
+     sudo apt install FreeFileSync
+
+<img width="777" height="587" alt="image" src="https://github.com/user-attachments/assets/96c6e8ff-cdb4-4f76-abf2-18cc5d796a35" />
+
+
 # Hugo
 
 <img width="302" height="157" alt="image" src="https://github.com/user-attachments/assets/832c6737-0d4d-4038-ab8b-e8b7c2fddf6a" />
