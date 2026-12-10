@@ -27,15 +27,27 @@ https://villa-luisa-luchon.antoine-grisart.workers.dev/
 
 # Publii
 
-J'ai commencé un bac à sable
-
 <img width="948" height="745" alt="image" src="https://github.com/user-attachments/assets/f6984d48-c253-4875-abaa-7b094265b72a" />
 
-Source https://getpublii.com/
+J'ai commencé un bac à sable. Téléchargement
+
+     https://getpublii.com/download/
 
 <img width="1035" height="1309" alt="image" src="https://github.com/user-attachments/assets/a77a1f6a-92ae-4422-af30-413c3a642351" />
 
 "Avec Antoine, j'avais discuté CMS et l'avais orienté vers Publii pour faire un site internet qu'il devait faire pour des amis (tous devant le MAJ). Après étude il a choisi Hugo (que j'avais repéré mais moins facile de mon point de vue), et a fait le site. Je trouve simple et efficace. C'est donc du statique mais le contenu est sur github comme on peut le faire avec Publii. Mais au lieu d'avoir un soft sur chaque pc, c'est une sorte de CMS sur le site qui permet la maj."
+
+
+## Passage de WP vers Publii
+
+Trop de failles de sécurité ! le site est maintenant plus léger, plus rapide, plus résistant 
+
+<img width="1126" height="782" alt="image" src="https://github.com/user-attachments/assets/de325864-e4d4-4209-b506-7873cf934542" />
+
+pour restaurer à partir d'un back up
+
+<img width="747" height="496" alt="image" src="https://github.com/user-attachments/assets/2a9bf0a3-045c-4236-abb1-35dcbc5e7032" />
+ 
 
 
 # Liens
