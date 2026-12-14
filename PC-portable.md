@@ -2,6 +2,8 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Pirates
 
+<img width="474" height="266" alt="image" src="https://github.com/user-attachments/assets/d524bbf6-b3f7-4577-a475-ce048a3eb0a2" />
+
 La webcam et le micro ne fonctionnait plus. Après de nombreux tests il s’est avéré que le passage du compte utilisateur en mode administrateur solutionnait une partie du problème. Reste à poursuivre les tests au prochain Repair Café pour retrouver toutes les fonctionnalités 😁
 
 https://www.repaircafe-orsay.org/plus-que-reparer/
