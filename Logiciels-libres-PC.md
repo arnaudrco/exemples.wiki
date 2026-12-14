@@ -9,6 +9,7 @@ une suite d'outils libres
 traitement de texte 
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/0ab5b231-0553-435d-9269-01e806af2f2b" />
+
 Télécharger AppImage [ICI](https://github.com/leag1234/elixiroffice/releases/download/v0.6.2/ElixirOffice-0.6.2-x86_64.AppImage) en cochant la case 
 
 <img width="549" height="326" alt="image" src="https://github.com/user-attachments/assets/d2513595-cf3c-4b4f-98e6-fe4b17c94e27" />
