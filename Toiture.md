@@ -68,3 +68,9 @@ Bastaing posé
 nettoyage du chantier
 
 <img width="428" height="613" alt="image" src="https://github.com/user-attachments/assets/a6a4731c-e97a-449c-92a3-8037942bc576" />
+
+# Liens
+
+* [Installation-électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+* [Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+
