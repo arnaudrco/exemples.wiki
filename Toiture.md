@@ -1,6 +1,6 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jeux](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-# Refaire une toiture
+# Réparer une toiture
 
 Dans le logement d'urgence SNL, une toiture menaçait ruine. L'estimation des travaux par une entreprise n'était pas compatible de nos moyens financiers. Nous avons trouvé une solution en gardant un maximum l'ancien bâti 
 
