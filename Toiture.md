@@ -39,8 +39,6 @@ divers | tuiles | 21x40
 
 </body>
 
-</html>
-
 
 <img width="832" height="707" alt="image" src="https://github.com/user-attachments/assets/db537a12-b34b-4dd6-a88b-9d35f680fc48" />
 
