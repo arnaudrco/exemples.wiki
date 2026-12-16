@@ -10,17 +10,18 @@ Il était urgent de s'y attaquer ; par construction, la pente de la toiture éta
 
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/e9418fd2-85f1-4ca3-b824-9b00c0f0f1fc" />
 
-même les renforts des parties centrales étaient attaquées
+même les renforts des parties centrales étaient attaqués
 
 <img width="816" alt="image" src="https://github.com/user-attachments/assets/b12f5b53-e2b4-454b-a20b-4ed14b704971" />
 
 
 ## premiers schémas alternatifs
 
+Nous avons réfléchi à une solution économique, simple et écologique en réutilisant au maximum les matériaux non atteints 
 
 <img max-width="548" alt="image" src="https://github.com/user-attachments/assets/f15af30a-9aae-40f4-8a4c-72c951919f17" />
 
-Michel a redessiné le plan en supprimant les équerres pour poses les chevrons directement sur le bastaing
+Michel a redessiné le plan en supprimant les équerres pour poses les chevrons directement sur le bastaing. Pas besoin de zinc supplémentaire : la bavette existante (côté mur) a été reprise pour l'écoulement de l'eau dans une grande goutière en acier
 
 <img max-width="975" alt="image" src="https://github.com/user-attachments/assets/2d608402-37e0-40a2-9290-4091ba665634" />
 
