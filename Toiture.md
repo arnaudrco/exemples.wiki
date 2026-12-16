@@ -8,11 +8,11 @@ Dans le logement d'urgence SNL, une toiture menaçait ruine. L'estimation des tr
 
 ## premiers schémas alternatifs
 
-<img width="548" height="463" alt="image" src="https://github.com/user-attachments/assets/f15af30a-9aae-40f4-8a4c-72c951919f17" />
+<img max-width="548" alt="image" src="https://github.com/user-attachments/assets/f15af30a-9aae-40f4-8a4c-72c951919f17" />
 
 Michel a redessiné le plan en supprimant les équerres pour poses les chevrons directement sur le bastaing
 
-<img width="975" height="584" alt="image" src="https://github.com/user-attachments/assets/2d608402-37e0-40a2-9290-4091ba665634" />
+<img max-width="975" alt="image" src="https://github.com/user-attachments/assets/2d608402-37e0-40a2-9290-4091ba665634" />
 
 ## Achat des matériaux
 
@@ -40,12 +40,12 @@ divers | tuiles | 21x40
 </body>
 
 
-<img width="832" height="707" alt="image" src="https://github.com/user-attachments/assets/db537a12-b34b-4dd6-a88b-9d35f680fc48" />
+<img max-width="832" alt="image" src="https://github.com/user-attachments/assets/db537a12-b34b-4dd6-a88b-9d35f680fc48" />
 
 
 ## Dépose des tuiles
 
-<img width="426" height="528" alt="image" src="https://github.com/user-attachments/assets/bf8f3a88-6dca-41f2-8393-778f655c527a" />
+<img max-width="426" alt="image" src="https://github.com/user-attachments/assets/bf8f3a88-6dca-41f2-8393-778f655c527a" />
 
 découpe de la bavette en zinc à la meuleuse
 
