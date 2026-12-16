@@ -49,25 +49,25 @@ divers | tuiles | 21x40
 
 découpe de la bavette en zinc à la meuleuse
 
-<img width="775" height="696" alt="image" src="https://github.com/user-attachments/assets/b44bee92-9658-40ad-874b-7b5d37b90019" />
+<img max-width="775"  alt="image" src="https://github.com/user-attachments/assets/b44bee92-9658-40ad-874b-7b5d37b90019" />
 
 
 ## reprise de la boite à eau
 
-<img width="425" height="596" alt="image" src="https://github.com/user-attachments/assets/ca6b5536-82c2-4f2c-8358-da558517f4b4" />
+<img max-width="425"  alt="image" src="https://github.com/user-attachments/assets/ca6b5536-82c2-4f2c-8358-da558517f4b4" />
 
 
 Bastaing posé
 
-<img width="427" height="493" alt="image" src="https://github.com/user-attachments/assets/2e0a0c80-0689-46c2-a3dc-56273321e201" />
+<img max-width="427"  alt="image" src="https://github.com/user-attachments/assets/2e0a0c80-0689-46c2-a3dc-56273321e201" />
 
 ## nouvelle toiture
 
-<img width="572" height="549" alt="image" src="https://github.com/user-attachments/assets/29f64c7d-8897-48e2-bbc8-642436e0fc0c" />
+<img max-width="572" alt="image" src="https://github.com/user-attachments/assets/29f64c7d-8897-48e2-bbc8-642436e0fc0c" />
 
 nettoyage du chantier
 
-<img width="428" height="613" alt="image" src="https://github.com/user-attachments/assets/a6a4731c-e97a-449c-92a3-8037942bc576" />
+<img max-width="428" alt="image" src="https://github.com/user-attachments/assets/a6a4731c-e97a-449c-92a3-8037942bc576" />
 
 # Liens
 
