@@ -4,9 +4,9 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 Dans le logement d'urgence SNL, une toiture menaçait ruine. L'estimation des travaux par une entreprise n'était pas compatible de nos moyens financiers. Nous avons trouvé une solution en gardant un maximum l'ancien bâti 
 
-
-
 ## premiers schémas alternatifs
+
+Il était urgent de s'y attaquer ; par construction, la pente de la toiture était insuffisante : l'eau stagnait , le bois de la charpente était pourri, même les transformations pour étayer avait pourri. 
 
 <img max-width="548" alt="image" src="https://github.com/user-attachments/assets/f15af30a-9aae-40f4-8a4c-72c951919f17" />
 
@@ -71,7 +71,7 @@ nettoyage du chantier
 
 ## inspection des travaux
 
-Notre chef de chantier inspecte avec son épouse la fin des travaux
+Notre chef de chantier inspecte avec Catherine la fin des travaux
 
 <img width="481" alt="image" src="https://github.com/user-attachments/assets/8f1cb86a-8d3c-4757-a3e7-d65b7e6710a3" />
 
