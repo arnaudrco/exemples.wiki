@@ -69,6 +69,13 @@ nettoyage du chantier
 
 <img max-width="428" alt="image" src="https://github.com/user-attachments/assets/a6a4731c-e97a-449c-92a3-8037942bc576" />
 
+## inspection des travaux
+
+Notre chef de chantier inspecte avec son épouse la fin des travaux
+
+<img width="481" alt="image" src="https://github.com/user-attachments/assets/8f1cb86a-8d3c-4757-a3e7-d65b7e6710a3" />
+
+
 # Liens
 
 * [Installation-électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
