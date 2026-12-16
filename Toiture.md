@@ -4,9 +4,19 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 Dans le logement d'urgence SNL, une toiture menaçait ruine. L'estimation des travaux par une entreprise n'était pas compatible de nos moyens financiers. Nous avons trouvé une solution en gardant un maximum l'ancien bâti 
 
-## premiers schémas alternatifs
+## avant
 
 Il était urgent de s'y attaquer ; par construction, la pente de la toiture était insuffisante : l'eau stagnait , le bois de la charpente était pourri, même les transformations pour étayer avait pourri. 
+
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/e9418fd2-85f1-4ca3-b824-9b00c0f0f1fc" />
+
+même les renforts des parties centrales étaient attaquées
+
+<img width="816" alt="image" src="https://github.com/user-attachments/assets/b12f5b53-e2b4-454b-a20b-4ed14b704971" />
+
+
+## premiers schémas alternatifs
+
 
 <img max-width="548" alt="image" src="https://github.com/user-attachments/assets/f15af30a-9aae-40f4-8a4c-72c951919f17" />
 
