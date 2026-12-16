@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Réparer une toiture
 
-Dans le logement d'urgence SNL, une toiture menaçait ruine. L'estimation des travaux par une entreprise n'était pas compatible de nos moyens financiers. Nous avons trouvé une solution en gardant un maximum l'ancien bâti 
+Dans le logement d'urgence SNL, une toiture menaçait ruine. L'estimation des travaux par une entreprise n'était pas compatible de nos moyens financiers. Nous avons trouvé une solution en gardant un maximum l'ancien bâti ; seulement 2 tuiles neuves ont été utilisées !
 
 ## avant
 
